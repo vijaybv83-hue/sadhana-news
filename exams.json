@@ -2,9 +2,41 @@
  "updated": "2026-12-21",
  "exams": [
   {
+   "id": "upsc-nda-1-2027",
+   "body": "UPSC",
+   "name": "NDA and NA (I) 2027, applications close 22 December 2026 at 6 pm",
+   "date": "2027-04-11",
+   "kind": "exam",
+   "notification": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+   "checked": "2026-12-21",
+   "notification_date": "2026-12-02",
+   "application_last_date": "2026-12-22"
+  },
+  {
+   "id": "upsc-cds-1-2027",
+   "body": "UPSC",
+   "name": "CDS (I) 2027, applications close 22 December 2026 at 6 pm",
+   "date": "2027-04-11",
+   "kind": "exam",
+   "notification": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+   "checked": "2026-12-21",
+   "notification_date": "2026-12-02",
+   "application_last_date": "2026-12-22"
+  },
+  {
+   "id": "upsc-cbi-dsp-ldce-2027",
+   "body": "UPSC",
+   "name": "CBI (DSP) LDCE 2027, applications close 5 January 2027 at 6 pm",
+   "date": "2027-02-27",
+   "kind": "exam",
+   "notification": "https://www.upsc.gov.in/active-examinations",
+   "checked": "2026-12-21",
+   "application_last_date": "2027-01-05"
+  },
+  {
    "id": "upsc-cse-prelims-2027",
    "body": "UPSC",
-   "name": "Civil Services (Preliminary) Examination 2027",
+   "name": "Civil Services (Preliminary) 2027, applications close 2 February 2027 at 6 pm",
    "date": "2027-05-23",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
@@ -13,40 +45,20 @@
    "application_last_date": "2027-02-02"
   },
   {
-   "id": "upsc-cse-mains-2027",
+   "id": "upsc-ies-iss-2027",
    "body": "UPSC",
-   "name": "Civil Services (Main) Examination 2027",
-   "date": "2027-08-20",
-   "kind": "exam",
-   "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "upsc-nda-1-2027",
-   "body": "UPSC",
-   "name": "N.D.A. & N.A. Examination (I) 2027",
-   "date": "2027-04-11",
+   "name": "IES and ISS 2027, applications close 2 March 2027 at 6 pm",
+   "date": "2027-06-18",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
    "checked": "2026-12-21",
-   "notification_date": "2026-12-02",
-   "application_last_date": "2026-12-22"
-  },
-  {
-   "id": "upsc-ese-prelims-2027",
-   "body": "UPSC",
-   "name": "Engineering Services (Preliminary) Examination 2027",
-   "date": "2027-01-31",
-   "kind": "exam",
-   "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-21",
-   "notification_date": "2026-09-16",
-   "application_last_date": "2026-10-06"
+   "notification_date": "2027-02-10",
+   "application_last_date": "2027-03-02"
   },
   {
    "id": "upsc-capf-ac-2027",
    "body": "UPSC",
-   "name": "Central Armed Police Forces (ACs) Examination 2027",
+   "name": "CAPF (ACs) 2027, applications close 9 March 2027 at 6 pm",
    "date": "2027-07-04",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
@@ -57,7 +69,7 @@
   {
    "id": "upsc-cms-2027",
    "body": "UPSC",
-   "name": "Combined Medical Services Examination 2027",
+   "name": "Combined Medical Services 2027, applications close 23 March 2027 at 6 pm",
    "date": "2027-07-18",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
@@ -66,15 +78,13 @@
    "application_last_date": "2027-03-23"
   },
   {
-   "id": "upsc-ies-iss-2027",
+   "id": "upsc-cse-mains-2027",
    "body": "UPSC",
-   "name": "Indian Economic Service / Indian Statistical Service Examination 2027",
-   "date": "2027-06-18",
+   "name": "Civil Services (Main) 2027",
+   "date": "2027-08-20",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-21",
-   "notification_date": "2027-02-10",
-   "application_last_date": "2027-03-02"
+   "checked": "2026-12-21"
   }
  ]
 }
