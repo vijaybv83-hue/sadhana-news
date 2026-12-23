@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-23",
- "count": 23,
+ "count": 24,
  "questions": [
   {
    "id": "w01",
@@ -557,6 +557,30 @@
    "answer": 1,
    "why_en": "The package is 378 million dollars in all, 160 million for the digital services project and 218 million for the One Health project, both financed by the World Bank's IDA.",
    "why_kn": "ಒಟ್ಟು 378 ಮಿಲಿಯನ್ ಡಾಲರ್; ಡಿಜಿಟಲ್ ಸೇವಾ ಯೋಜನೆಗೆ 160 ಮಿಲಿಯನ್, ಒನ್ ಹೆಲ್ತ್ ಯೋಜನೆಗೆ 218 ಮಿಲಿಯನ್ ಡಾಲರ್; ಎರಡೂ ವಿಶ್ವ ಬ್ಯಾಂಕ್‌ನ ಐಡಿಎಯಿಂದ ಹಣ."
+  },
+  {
+   "id": "w24",
+   "item_date": "2026-12-23",
+   "item_id": "ka-9",
+   "headline_en": "Parameshwara renews pitch for second Bengaluru airport at Sira-Nelamangala",
+   "headline_kn": "ಸಿರಾ-ನೆಲಮಂಗಲದಲ್ಲಿ ಎರಡನೇ ಬೆಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ಮತ್ತೆ ಒತ್ತಾಯ",
+   "q_en": "In which region does Deputy Chief Minister G Parameshwara want Bengaluru's second international airport to come up?",
+   "q_kn": "ಬೆಂಗಳೂರಿನ ಎರಡನೇ ಅಂತರರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ ಯಾವ ಪ್ರದೇಶದಲ್ಲಿ ಆಗಬೇಕು ಎಂದು ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ. ಪರಮೇಶ್ವರ ಬಯಸಿದ್ದಾರೆ?",
+   "options_en": [
+    "Sira-Nelamangala",
+    "Devanahalli",
+    "Harohalli-Bidadi",
+    "Doddaballapur"
+   ],
+   "options_kn": [
+    "ಸಿರಾ-ನೆಲಮಂಗಲ",
+    "ದೇವನಹಳ್ಳಿ",
+    "ಹಾರೋಹಳ್ಳಿ-ಬಿಡದಿ",
+    "ದೊಡ್ಡಬಳ್ಳಾಪುರ"
+   ],
+   "answer": 0,
+   "why_en": "He said the Sira-Nelamangala region would boost development of more than a dozen districts, a week after the Chief Minister said the state would submit its proposal to the Centre soon.",
+   "why_kn": "ಸಿರಾ-ನೆಲಮಂಗಲ ಪ್ರದೇಶದಿಂದ ಒಂದು ಡಜನ್‌ಗೂ ಹೆಚ್ಚು ಜಿಲ್ಲೆಗಳ ಅಭಿವೃದ್ಧಿಗೆ ಬಲ ಬರುತ್ತದೆ ಎಂದ ಅವರು, ರಾಜ್ಯ ಶೀಘ್ರವೇ ಕೇಂದ್ರಕ್ಕೆ ಪ್ರಸ್ತಾವನೆ ಸಲ್ಲಿಸಲಿದೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಹೇಳಿದ ಒಂದು ವಾರದ ಬಳಿಕ ಈ ಒತ್ತಾಯ ಮುಂದಿಟ್ಟರು."
   }
  ]
 }
