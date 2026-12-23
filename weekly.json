@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-23",
- "count": 22,
+ "count": 23,
  "questions": [
   {
    "id": "w01",
@@ -533,6 +533,30 @@
    "answer": 2,
    "why_en": "At the 39th IB Centenary Endowment Lecture he congratulated the Home Minister on the roadmap for a drug-free India by 2029.",
    "why_kn": "39ನೇ ಗುಪ್ತಚರ ಬ್ಯೂರೋ ಶತಮಾನೋತ್ಸವ ಉಪನ್ಯಾಸದಲ್ಲಿ, 2029ರೊಳಗೆ ಮಾದಕ ವಸ್ತು ಮುಕ್ತ ಭಾರತದ ನಕ್ಷೆಗೆ ಗೃಹ ಸಚಿವರಿಗೆ ಅಭಿನಂದನೆ ಸಲ್ಲಿಸಿದರು."
+  },
+  {
+   "id": "w23",
+   "item_date": "2026-12-23",
+   "item_id": "w-12",
+   "headline_en": "World Bank approves $378 million for Bangladesh",
+   "headline_kn": "ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ವಿಶ್ವ ಬ್ಯಾಂಕ್ 378 ಮಿಲಿಯನ್ ಡಾಲರ್ ಒಪ್ಪಿಗೆ",
+   "q_en": "How much has the World Bank approved for Bangladesh's digital and health projects?",
+   "q_kn": "ಬಾಂಗ್ಲಾದೇಶದ ಡಿಜಿಟಲ್ ಮತ್ತು ಆರೋಗ್ಯ ಯೋಜನೆಗಳಿಗೆ ವಿಶ್ವ ಬ್ಯಾಂಕ್ ಎಷ್ಟು ಮೊತ್ತಕ್ಕೆ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ?",
+   "options_en": [
+    "218 million dollars",
+    "378 million dollars",
+    "47 million dollars",
+    "160 million dollars"
+   ],
+   "options_kn": [
+    "218 ಮಿಲಿಯನ್ ಡಾಲರ್",
+    "378 ಮಿಲಿಯನ್ ಡಾಲರ್",
+    "47 ಮಿಲಿಯನ್ ಡಾಲರ್",
+    "160 ಮಿಲಿಯನ್ ಡಾಲರ್"
+   ],
+   "answer": 1,
+   "why_en": "The package is 378 million dollars in all, 160 million for the digital services project and 218 million for the One Health project, both financed by the World Bank's IDA.",
+   "why_kn": "ಒಟ್ಟು 378 ಮಿಲಿಯನ್ ಡಾಲರ್; ಡಿಜಿಟಲ್ ಸೇವಾ ಯೋಜನೆಗೆ 160 ಮಿಲಿಯನ್, ಒನ್ ಹೆಲ್ತ್ ಯೋಜನೆಗೆ 218 ಮಿಲಿಯನ್ ಡಾಲರ್; ಎರಡೂ ವಿಶ್ವ ಬ್ಯಾಂಕ್‌ನ ಐಡಿಎಯಿಂದ ಹಣ."
   }
  ]
 }
