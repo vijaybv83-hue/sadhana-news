@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-23",
- "count": 44,
+ "count": 45,
  "questions": [
   {
    "id": "w01",
@@ -825,25 +825,25 @@
    "id": "m35",
    "item_date": "2026-12-23",
    "item_id": "w-7",
-   "headline_en": "Russian missiles hit Kyiv; six killed in Zaporizhzhia",
-   "headline_kn": "ಕೀವ್‌ ಮೇಲೆ ಕ್ಷಿಪಣಿ ದಾಳಿ; ಝಪೊರಿಝಿಯಾದಲ್ಲಿ ಆರು ಸಾವು",
-   "q_en": "How many people were killed in the Russian barrage on Zaporizhzhia?",
-   "q_kn": "ಝಪೊರಿಝಿಯಾದ ಮೇಲಿನ ರಷ್ಯಾ ದಾಳಿಯಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಮೃತಪಟ್ಟರು?",
+   "headline_en": "Russian attacks across Ukraine kill 16 before Christmas ceasefire",
+   "headline_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮಕ್ಕೆ ಮುನ್ನ ಉಕ್ರೇನ್‌ನಲ್ಲಿ 16 ಸಾವು",
+   "q_en": "How many people were killed across Ukraine in the Russian missile and drone attack on the eve of the Christmas ceasefire?",
+   "q_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮದ ಹಿಂದಿನ ರಾತ್ರಿ ಉಕ್ರೇನ್‌ನಲ್ಲಿ ನಡೆದ ರಷ್ಯಾ ಕ್ಷಿಪಣಿ ಮತ್ತು ಡ್ರೋನ್ ದಾಳಿಯಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಮೃತಪಟ್ಟರು?",
    "options_en": [
-    "One",
-    "Six",
-    "Eleven",
-    "Four"
+    "11",
+    "7",
+    "16",
+    "26"
    ],
    "options_kn": [
-    "ಒಬ್ಬರು",
-    "ಆರು",
-    "ಹನ್ನೊಂದು",
-    "ನಾಲ್ಕು"
+    "11",
+    "7",
+    "16",
+    "26"
    ],
-   "answer": 1,
-   "why_en": "A barrage of nearly three hours in Zaporizhzhia killed six, while the missile attack on Kyiv killed at least one and injured six.",
-   "why_kn": "ಝಪೊರಿಝಿಯಾದಲ್ಲಿ ಸುಮಾರು ಮೂರು ಗಂಟೆಗಳ ದಾಳಿಯಲ್ಲಿ ಆರು ಮಂದಿ ಮೃತಪಟ್ಟರು; ಕೀವ್ ಮೇಲಿನ ದಾಳಿಯಲ್ಲಿ ಕನಿಷ್ಠ ಒಬ್ಬರು ಮೃತಪಟ್ಟು ಆರು ಮಂದಿ ಗಾಯಗೊಂಡರು."
+   "answer": 2,
+   "why_en": "At least 16 were killed and dozens injured, with seven of the deaths in Zaporizhzhia, hours before the proposed 48-hour ceasefire.",
+   "why_kn": "ಕನಿಷ್ಠ 16 ಮಂದಿ ಮೃತಪಟ್ಟು ಹತ್ತಾರು ಮಂದಿ ಗಾಯಗೊಂಡರು; ಅವರಲ್ಲಿ ಏಳು ಮಂದಿ ಝಪೊರಿಝಿಯಾದಲ್ಲಿ ಮೃತಪಟ್ಟರು. ಪ್ರಸ್ತಾವಿತ 48 ಗಂಟೆಗಳ ಕದನ ವಿರಾಮಕ್ಕೆ ಕೆಲವೇ ಗಂಟೆ ಮೊದಲು ಈ ದಾಳಿ ನಡೆಯಿತು."
   },
   {
    "id": "m36",
@@ -1060,6 +1060,30 @@
    "answer": 0,
    "why_en": "He said the Sira-Nelamangala region would boost development of more than a dozen districts, a week after the Chief Minister said the state would submit its proposal to the Centre soon.",
    "why_kn": "ಸಿರಾ-ನೆಲಮಂಗಲ ಪ್ರದೇಶದಿಂದ ಒಂದು ಡಜನ್‌ಗೂ ಹೆಚ್ಚು ಜಿಲ್ಲೆಗಳ ಅಭಿವೃದ್ಧಿಗೆ ಬಲ ಬರುತ್ತದೆ ಎಂದ ಅವರು, ರಾಜ್ಯ ಶೀಘ್ರವೇ ಕೇಂದ್ರಕ್ಕೆ ಪ್ರಸ್ತಾವನೆ ಸಲ್ಲಿಸಲಿದೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಹೇಳಿದ ಒಂದು ವಾರದ ಬಳಿಕ ಈ ಒತ್ತಾಯ ಮುಂದಿಟ್ಟರು."
+  },
+  {
+   "id": "w25",
+   "item_date": "2026-12-23",
+   "item_id": "s-6",
+   "headline_en": "Shreyas Iyer to lead India's ODI squad against Zimbabwe",
+   "headline_kn": "ಜಿಂಬಾಬ್ವೆ ವಿರುದ್ಧ ಏಕದಿನ ತಂಡಕ್ಕೆ ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ನಾಯಕ",
+   "q_en": "Who will captain India in the three-match one-day series against Zimbabwe next month?",
+   "q_kn": "ಮುಂದಿನ ತಿಂಗಳ ಜಿಂಬಾಬ್ವೆ ವಿರುದ್ಧದ ಮೂರು ಪಂದ್ಯಗಳ ಏಕದಿನ ಸರಣಿಯಲ್ಲಿ ಭಾರತದ ನಾಯಕರು ಯಾರು?",
+   "options_en": [
+    "Rohit Sharma",
+    "Shreyas Iyer",
+    "Virat Kohli",
+    "Ishan Kishan"
+   ],
+   "options_kn": [
+    "ರೋಹಿತ್ ಶರ್ಮಾ",
+    "ಶ್ರೇಯಸ್ ಅಯ್ಯರ್",
+    "ವಿರಾಟ್ ಕೊಹ್ಲಿ",
+    "ಇಶಾನ್ ಕಿಶನ್"
+   ],
+   "answer": 1,
+   "why_en": "The BCCI named a 15-member squad with Shreyas Iyer as captain and Ishan Kishan as vice-captain, with Rohit Sharma and Virat Kohli also included.",
+   "why_kn": "15 ಸದಸ್ಯರ ತಂಡವನ್ನು ಪ್ರಕಟಿಸಿದ ಬಿಸಿಸಿಐ, ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ಅವರನ್ನು ನಾಯಕರನ್ನಾಗಿ ಮತ್ತು ಇಶಾನ್ ಕಿಶನ್ ಅವರನ್ನು ಉಪನಾಯಕರನ್ನಾಗಿ ಮಾಡಿದೆ; ರೋಹಿತ್ ಶರ್ಮಾ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಕೂಡ ಇದ್ದಾರೆ."
   }
  ]
 }
