@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-24",
- "count": 47,
+ "count": 49,
  "questions": [
   {
    "id": "w01",
@@ -1133,6 +1133,54 @@
    "answer": 3,
    "why_en": "The six-month extension keeps lower tariffs and eases export restrictions including China's rare earths, though Beijing has not officially confirmed it.",
    "why_kn": "ಆರು ತಿಂಗಳ ವಿಸ್ತರಣೆಯಿಂದ ಕಡಿಮೆ ಸುಂಕ ಮತ್ತು ಚೀನಾದ ಅಪರೂಪದ ಮಣ್ಣು ಸೇರಿ ರಫ್ತು ನಿರ್ಬಂಧ ಸಡಿಲಿಕೆ ಮುಂದುವರಿಯುತ್ತದೆ; ಆದರೆ ಚೀನಾ ಅಧಿಕೃತ ದೃಢೀಕರಣ ನೀಡಿಲ್ಲ."
+  },
+  {
+   "id": "w48",
+   "item_date": "2026-12-24",
+   "item_id": "b-10",
+   "headline_en": "Lok Sabha takes up three GST amendment bills",
+   "headline_kn": "ಮೂರು ಜಿಎಸ್‌ಟಿ ತಿದ್ದುಪಡಿ ಮಸೂದೆಗಳು ಲೋಕಸಭೆಯಲ್ಲಿ",
+   "q_en": "From about 66 lakh in 2017, how large has the GST taxpayer base grown, according to the Lok Sabha debate?",
+   "q_kn": "2017ರ ಸುಮಾರು 66 ಲಕ್ಷದಿಂದ ಜಿಎಸ್‌ಟಿ ತೆರಿಗೆದಾರರ ಸಂಖ್ಯೆ ಎಷ್ಟಕ್ಕೆ ಬೆಳೆದಿದೆ ಎಂದು ಲೋಕಸಭೆಯಲ್ಲಿ ತಿಳಿಸಲಾಯಿತು?",
+   "options_en": [
+    "More than 1.65 crore",
+    "More than 1.65 lakh",
+    "More than 66 crore",
+    "More than 16.5 lakh"
+   ],
+   "options_kn": [
+    "1.65 ಕೋಟಿಗೂ ಹೆಚ್ಚು",
+    "1.65 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು",
+    "66 ಕೋಟಿಗೂ ಹೆಚ್ಚು",
+    "16.5 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು"
+   ],
+   "answer": 0,
+   "why_en": "A member said the taxpayer base grew from about 66 lakh in 2017 to over 1.65 crore in May this year as the House took up the three GST amendment bills.",
+   "why_kn": "2017ರ ಸುಮಾರು 66 ಲಕ್ಷದಿಂದ ಈ ವರ್ಷ ಮೇ ವೇಳೆಗೆ 1.65 ಕೋಟಿಗೂ ಹೆಚ್ಚಾಗಿದೆ ಎಂದು ಸದಸ್ಯರೊಬ್ಬರು ಹೇಳಿದರು; ಆ ಸಂದರ್ಭದಲ್ಲಿ ಮೂರು ಜಿಎಸ್‌ಟಿ ತಿದ್ದುಪಡಿ ಮಸೂದೆಗಳು ಸದನದಲ್ಲಿದ್ದವು."
+  },
+  {
+   "id": "w49",
+   "item_date": "2026-12-24",
+   "item_id": "w-16",
+   "headline_en": "Suicide blast at funeral in Khyber kills 27",
+   "headline_kn": "ಖೈಬರ್‌ನಲ್ಲಿ ಅಂತ್ಯಕ್ರಿಯೆ ವೇಳೆ ಸ್ಫೋಟ: 27 ಸಾವು",
+   "q_en": "How many people were killed in the suicide blast at funeral prayers in Khyber district?",
+   "q_kn": "ಖೈಬರ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ಅಂತ್ಯಕ್ರಿಯೆ ಪ್ರಾರ್ಥನೆ ವೇಳೆ ನಡೆದ ಆತ್ಮಹತ್ಯಾ ಸ್ಫೋಟದಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಮೃತಪಟ್ಟರು?",
+   "options_en": [
+    "52",
+    "17",
+    "27",
+    "37"
+   ],
+   "options_kn": [
+    "52",
+    "17",
+    "27",
+    "37"
+   ],
+   "answer": 2,
+   "why_en": "Twenty-seven people were killed and 52 injured in the blast in the Qambar Khel area of Bara tehsil while funeral prayers were being offered.",
+   "why_kn": "ಬಾರಾ ತಹಸೀಲ್‌ನ ಕಂಬರ್ ಖೇಲ್ ಪ್ರದೇಶದಲ್ಲಿ ಪ್ರಾರ್ಥನೆ ನಡೆಯುತ್ತಿರುವಾಗ ಸ್ಫೋಟ ಸಂಭವಿಸಿ 27 ಮಂದಿ ಮೃತಪಟ್ಟು 52 ಮಂದಿ ಗಾಯಗೊಂಡರು."
   }
  ]
 }
