@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-24",
- "count": 62,
+ "count": 63,
  "questions": [
   {
    "id": "w01",
@@ -1492,6 +1492,30 @@
    "answer": 2,
    "why_en": "India won 10 gold, seven silver and two bronze, with the 10 golds making half of the 20 titles on offer.",
    "why_kn": "ಭಾರತ 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು ಗೆದ್ದಿತು; 20 ಪ್ರಶಸ್ತಿಗಳಲ್ಲಿ ಹತ್ತು ಚಿನ್ನ ಭಾರತದ ಪಾಲಾಯಿತು."
+  },
+  {
+   "id": "w43",
+   "item_date": "2026-12-24",
+   "item_id": "b-1",
+   "headline_en": "Sensex falls 786 points as IT stocks slide",
+   "headline_kn": "ಐಟಿ ಷೇರುಗಳ ಕುಸಿತದಲ್ಲಿ ಸೆನ್ಸೆಕ್ಸ್ 786 ಅಂಕ ನಷ್ಟ",
+   "q_en": "By how many points did the Sensex fall at Thursday's close?",
+   "q_kn": "ಗುರುವಾರದ ಮುಕ್ತಾಯದಲ್ಲಿ ಸೆನ್ಸೆಕ್ಸ್ ಎಷ್ಟು ಅಂಕಗಳಷ್ಟು ಕುಸಿಯಿತು?",
+   "options_en": [
+    "786.13 points",
+    "245.60 points",
+    "13.40 points",
+    "932.02 points"
+   ],
+   "options_kn": [
+    "786.13 ಅಂಕಗಳು",
+    "245.60 ಅಂಕಗಳು",
+    "13.40 ಅಂಕಗಳು",
+    "932.02 ಅಂಕಗಳು"
+   ],
+   "answer": 0,
+   "why_en": "The Sensex closed at 82,179.20, down 786.13 points or 0.95 per cent, while the Bank Nifty was almost flat and the BSE Focused IT index fell 2.40 per cent.",
+   "why_kn": "ಸೆನ್ಸೆಕ್ಸ್ 786.13 ಅಂಕಗಳು ಅಥವಾ ಶೇ.0.95 ಕುಸಿದು 82,179.20ಕ್ಕೆ ಮುಕ್ತಾಯವಾಯಿತು; ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ ಬಹುತೇಕ ಬದಲಾಗದೆ ಉಳಿದರೆ ಬಿಎಸ್‌ಇ ಫೋಕಸ್ಡ್ ಐಟಿ ಶೇ.2.40 ಕುಸಿಯಿತು."
   }
  ]
 }
