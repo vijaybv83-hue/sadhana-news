@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-24",
- "count": 60,
+ "count": 62,
  "questions": [
   {
    "id": "w01",
@@ -1444,6 +1444,54 @@
    "answer": 1,
    "why_en": "The Power Minister told the Lok Sabha that under the National Electricity Plan the network would cross 6.4 lakh circuit kilometres and 23,000 GVA of transformation capacity by March 2032.",
    "why_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಮತ್ತು 23,000 ಜಿವಿಎ ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ದಾಟುವ ಗುರಿ ಎಂದು ವಿದ್ಯುತ್ ಸಚಿವರು ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದರು."
+  },
+  {
+   "id": "w41",
+   "item_date": "2026-12-24",
+   "item_id": "n-16",
+   "headline_en": "PM asks NDA MPs to engage youth, women and MSMEs",
+   "headline_kn": "ಯುವ, ಮಹಿಳಾ ಮತ್ತು ಎಂಎಸ್‌ಎಂಇ ಸಂಪರ್ಕ ಬಲಪಡಿಸಲು ಸೂಚನೆ",
+   "q_en": "What did the Prime Minister ask NDA MPs to promote at the Parliamentary Party meeting?",
+   "q_kn": "ಸಂಸದೀಯ ಪಕ್ಷದ ಸಭೆಯಲ್ಲಿ ಪ್ರಧಾನಿ ಎನ್‌ಡಿಎ ಸಂಸದರಿಗೆ ಏನನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವಂತೆ ಹೇಳಿದರು?",
+   "options_en": [
+    "A new farm loan scheme",
+    "Only parliamentary attendance",
+    "Foreign investment missions",
+    "Sports, the Fit India movement and a drug-free India"
+   ],
+   "options_kn": [
+    "ಹೊಸ ಕೃಷಿ ಸಾಲ ಯೋಜನೆ",
+    "ಸಂಸತ್ತಿನ ಹಾಜರಾತಿ ಮಾತ್ರ",
+    "ವಿದೇಶಿ ಹೂಡಿಕೆ ನಿಯೋಗಗಳು",
+    "ಕ್ರೀಡೆ, ಫಿಟ್ ಇಂಡಿಯಾ ಮತ್ತು ಮಾದಕ ವಸ್ತು ಮುಕ್ತ ಭಾರತ"
+   ],
+   "answer": 3,
+   "why_en": "He urged MPs to promote sports, the Fit India movement and a drug-free India, and to strengthen engagement with youth, women, business communities and MSMEs.",
+   "why_kn": "ಕ್ರೀಡೆ, ಫಿಟ್ ಇಂಡಿಯಾ ಮತ್ತು ಮಾದಕ ವಸ್ತು ಮುಕ್ತ ಭಾರತವನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವಂತೆ, ಯುವಜನರು, ಮಹಿಳೆಯರು, ವ್ಯಾಪಾರ ಸಮುದಾಯ ಮತ್ತು ಎಂಎಸ್‌ಎಂಇಗಳೊಂದಿಗೆ ಸಂಪರ್ಕ ಬಲಪಡಿಸುವಂತೆ ಅವರು ಸೂಚಿಸಿದರು."
+  },
+  {
+   "id": "w42",
+   "item_date": "2026-12-24",
+   "item_id": "s-8",
+   "headline_en": "India top Asian Youth Archery with record 19 medals",
+   "headline_kn": "ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿಯಲ್ಲಿ ಭಾರತಕ್ಕೆ ದಾಖಲೆ 19 ಪದಕ",
+   "q_en": "How many gold medals did India win at the Asian Youth Archery Championships in Sharjah?",
+   "q_kn": "ಶಾರ್ಜಾದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಚಿನ್ನದ ಪದಕ ಗೆದ್ದಿತು?",
+   "options_en": [
+    "Seven",
+    "Nineteen",
+    "Ten",
+    "Five"
+   ],
+   "options_kn": [
+    "ಏಳು",
+    "ಹತ್ತೊಂಬತ್ತು",
+    "ಹತ್ತು",
+    "ಐದು"
+   ],
+   "answer": 2,
+   "why_en": "India won 10 gold, seven silver and two bronze, with the 10 golds making half of the 20 titles on offer.",
+   "why_kn": "ಭಾರತ 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು ಗೆದ್ದಿತು; 20 ಪ್ರಶಸ್ತಿಗಳಲ್ಲಿ ಹತ್ತು ಚಿನ್ನ ಭಾರತದ ಪಾಲಾಯಿತು."
   }
  ]
 }
