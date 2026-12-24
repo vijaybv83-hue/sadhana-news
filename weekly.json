@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-24",
- "count": 34,
+ "count": 36,
  "questions": [
   {
    "id": "w01",
@@ -821,6 +821,54 @@
    "answer": 3,
    "why_en": "Union Ministers and MPs of the BJP and NDA allies from both Houses are attending the NDA Parliamentary Party meeting.",
    "why_kn": "ಎರಡೂ ಸದನಗಳ ಬಿಜೆಪಿ ಮತ್ತು ಮಿತ್ರಪಕ್ಷಗಳ ಕೇಂದ್ರ ಸಚಿವರು ಹಾಗೂ ಸಂಸದರು ಎನ್‌ಡಿಎ ಸಂಸದೀಯ ಪಕ್ಷದ ಸಭೆಯಲ್ಲಿ ಭಾಗವಹಿಸುತ್ತಿದ್ದಾರೆ."
+  },
+  {
+   "id": "w35",
+   "item_date": "2026-12-24",
+   "item_id": "b-7",
+   "headline_en": "Centre defers UPI merchant discount rate framework",
+   "headline_kn": "ಯುಪಿಐ ಎಂಡಿಆರ್ ಚೌಕಟ್ಟು ಮುಂದೂಡಿಕೆ",
+   "q_en": "Who will bear the charges when the UPI merchant discount rate framework is implemented?",
+   "q_kn": "ಯುಪಿಐ ಮರ್ಚೆಂಟ್ ಡಿಸ್ಕೌಂಟ್ ರೇಟ್ ಚೌಕಟ್ಟು ಜಾರಿಯಾದರೆ ಶುಲ್ಕ ಯಾರಿಗೆ ಅನ್ವಯವಾಗುತ್ತದೆ?",
+   "options_en": [
+    "The Reserve Bank of India",
+    "Telecom operators",
+    "Merchants and banks",
+    "Consumers"
+   ],
+   "options_kn": [
+    "ಆರ್‌ಬಿಐ",
+    "ದೂರಸಂಪರ್ಕ ಸೇವಾ ಪೂರೈಕೆದಾರರು",
+    "ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಬ್ಯಾಂಕುಗಳು",
+    "ಗ್ರಾಹಕರು"
+   ],
+   "answer": 2,
+   "why_en": "The Minister of State for Finance said the charges apply to merchants and banks, not directly to consumers, and to about 4 per cent of merchant transactions.",
+   "why_kn": "ಶುಲ್ಕ ನೇರವಾಗಿ ಗ್ರಾಹಕರಿಗಲ್ಲ, ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಬ್ಯಾಂಕುಗಳಿಗೆ ಅನ್ವಯವಾಗುತ್ತದೆ; ಸುಮಾರು ಶೇ.4ರಷ್ಟು ವ್ಯಾಪಾರಿ ವಹಿವಾಟುಗಳಿಗೆ ಮಾತ್ರ ಎಂದು ಹಣಕಾಸು ರಾಜ್ಯ ಸಚಿವರು ಹೇಳಿದರು."
+  },
+  {
+   "id": "w36",
+   "item_date": "2026-12-24",
+   "item_id": "t-6",
+   "headline_en": "India's first Telecom Manufacturing Zone at Gwalior",
+   "headline_kn": "ಗ್ವಾಲಿಯರ್‌ನಲ್ಲಿ ದೇಶದ ಮೊದಲ ದೂರಸಂಪರ್ಕ ಉತ್ಪಾದನಾ ವಲಯ",
+   "q_en": "How much investment is expected in India's first Telecom Manufacturing Zone at Gwalior?",
+   "q_kn": "ಗ್ವಾಲಿಯರ್‌ನಲ್ಲಿನ ದೇಶದ ಮೊದಲ ದೂರಸಂಪರ್ಕ ಉತ್ಪಾದನಾ ವಲಯದಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿಕೆ ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ?",
+   "options_en": [
+    "About Rs 5,000 crore",
+    "About Rs 500 crore",
+    "About Rs 1,700 crore",
+    "About Rs 50,000 crore"
+   ],
+   "options_kn": [
+    "ಸುಮಾರು 5,000 ಕೋಟಿ ರೂಪಾಯಿ",
+    "ಸುಮಾರು 500 ಕೋಟಿ ರೂಪಾಯಿ",
+    "ಸುಮಾರು 1,700 ಕೋಟಿ ರೂಪಾಯಿ",
+    "ಸುಮಾರು 50,000 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 0,
+   "why_en": "Twenty-nine companies are expected to invest about Rs 5,000 crore and create 17,000 to 18,000 jobs, the Communications Minister said.",
+   "why_kn": "29 ಕಂಪನಿಗಳು ಸುಮಾರು 5,000 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆ ಮಾಡಿ 17ರಿಂದ 18 ಸಾವಿರ ಉದ್ಯೋಗ ಸೃಷ್ಟಿಸುವ ನಿರೀಕ್ಷೆ ಇದೆ ಎಂದು ಸಂವಹನ ಸಚಿವರು ಹೇಳಿದರು."
   }
  ]
 }
