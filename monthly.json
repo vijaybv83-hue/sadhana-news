@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-24",
- "count": 50,
+ "count": 51,
  "questions": [
   {
    "id": "w01",
@@ -1204,6 +1204,30 @@
    "answer": 3,
    "why_en": "He moved up two places to fourth after two centuries in the Sri Lanka series, with Shubman Gill and Virat Kohli still first and second.",
    "why_kn": "ಶ್ರೀಲಂಕಾ ಸರಣಿಯಲ್ಲಿ ಎರಡು ಶತಕ ಬಾರಿಸಿ ಅವರು ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದರು; ಶುಭಮನ್ ಗಿಲ್ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಮೊದಲ ಎರಡು ಸ್ಥಾನಗಳಲ್ಲಿದ್ದಾರೆ."
+  },
+  {
+   "id": "w31",
+   "item_date": "2026-12-24",
+   "item_id": "w-14",
+   "headline_en": "Indian vessel Desh Mahima rescues 13 crew in Gulf of Oman",
+   "headline_kn": "ಒಮಾನ್ ಕೊಲ್ಲಿಯಲ್ಲಿ ದೇಶ್ ಮಹಿಮಾ 13 ಸಿಬ್ಬಂದಿ ರಕ್ಷಣೆ",
+   "q_en": "How many crew members did the Indian vessel Desh Mahima rescue from the MV KEN G in the Gulf of Oman?",
+   "q_kn": "ಒಮಾನ್ ಕೊಲ್ಲಿಯಲ್ಲಿ ಎಂವಿ ಕೆನ್ ಜಿ ನೌಕೆಯಿಂದ ಭಾರತೀಯ ನೌಕೆ ದೇಶ್ ಮಹಿಮಾ ಎಷ್ಟು ಸಿಬ್ಬಂದಿಯನ್ನು ರಕ್ಷಿಸಿತು?",
+   "options_en": [
+    "Thirteen",
+    "Ten",
+    "Six",
+    "Twenty-three"
+   ],
+   "options_kn": [
+    "ಹದಿಮೂರು",
+    "ಹತ್ತು",
+    "ಆರು",
+    "ಇಪ್ಪತ್ತಮೂರು"
+   ],
+   "answer": 0,
+   "why_en": "Desh Mahima rescued 13 of the 23 crew, including all six Indian seafarers; the others stayed aboard to keep fighting the fire.",
+   "why_kn": "23 ಸಿಬ್ಬಂದಿಯಲ್ಲಿ 13 ಮಂದಿಯನ್ನು, ಅವರಲ್ಲಿ ಆರು ಭಾರತೀಯ ನಾವಿಕರೂ ಸೇರಿ, ರಕ್ಷಿಸಲಾಯಿತು; ಉಳಿದವರು ಬೆಂಕಿ ನಂದಿಸಲು ನೌಕೆಯಲ್ಲೇ ಉಳಿದರು."
   }
  ]
 }
