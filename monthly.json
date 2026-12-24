@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-24",
- "count": 59,
+ "count": 60,
  "questions": [
   {
    "id": "w01",
@@ -1420,6 +1420,30 @@
    "answer": 1,
    "why_en": "He proposed a body with a dual mandate that would set common safety standards, assess advanced systems and inspect the companies building them.",
    "why_kn": "ಸಾಮಾನ್ಯ ಸುರಕ್ಷತಾ ಮಾನದಂಡಗಳನ್ನು ನಿಗದಿಪಡಿಸಿ, ಮುಂದುವರಿದ ಎಐ ವ್ಯವಸ್ಥೆಗಳನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡಿ, ಕಂಪನಿಗಳನ್ನು ಪರಿಶೀಲಿಸುವ ದ್ವಿಮುಖ ಜವಾಬ್ದಾರಿಯ ಸಂಸ್ಥೆಯನ್ನು ಅವರು ಪ್ರಸ್ತಾಪಿಸಿದರು."
+  },
+  {
+   "id": "w40",
+   "item_date": "2026-12-24",
+   "item_id": "b-8",
+   "headline_en": "Power transmission network to reach 6.4 lakh circuit km by 2032",
+   "headline_kn": "2032ರ ವೇಳೆಗೆ ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ.",
+   "q_en": "By when does the government plan to expand the transmission network to more than 6.4 lakh circuit kilometres?",
+   "q_kn": "ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್‌ಗಳಿಗೂ ಹೆಚ್ಚಿಸುವ ಯೋಜನೆ ಯಾವಾಗದ್ದು?",
+   "options_en": [
+    "December 2029",
+    "March 2032",
+    "March 2030",
+    "March 2035"
+   ],
+   "options_kn": [
+    "ಡಿಸೆಂಬರ್ 2029",
+    "ಮಾರ್ಚ್ 2032",
+    "ಮಾರ್ಚ್ 2030",
+    "ಮಾರ್ಚ್ 2035"
+   ],
+   "answer": 1,
+   "why_en": "The Power Minister told the Lok Sabha that under the National Electricity Plan the network would cross 6.4 lakh circuit kilometres and 23,000 GVA of transformation capacity by March 2032.",
+   "why_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಮತ್ತು 23,000 ಜಿವಿಎ ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ದಾಟುವ ಗುರಿ ಎಂದು ವಿದ್ಯುತ್ ಸಚಿವರು ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದರು."
   }
  ]
 }
