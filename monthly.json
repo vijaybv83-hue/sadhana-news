@@ -2,8 +2,8 @@
  "period": {
   "month": "2026-12"
  },
- "generated": "2026-12-23",
- "count": 45,
+ "generated": "2026-12-24",
+ "count": 50,
  "questions": [
   {
    "id": "w01",
@@ -1084,6 +1084,126 @@
    "answer": 1,
    "why_en": "The BCCI named a 15-member squad with Shreyas Iyer as captain and Ishan Kishan as vice-captain, with Rohit Sharma and Virat Kohli also included.",
    "why_kn": "15 ಸದಸ್ಯರ ತಂಡವನ್ನು ಪ್ರಕಟಿಸಿದ ಬಿಸಿಸಿಐ, ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ಅವರನ್ನು ನಾಯಕರನ್ನಾಗಿ ಮತ್ತು ಇಶಾನ್ ಕಿಶನ್ ಅವರನ್ನು ಉಪನಾಯಕರನ್ನಾಗಿ ಮಾಡಿದೆ; ರೋಹಿತ್ ಶರ್ಮಾ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಕೂಡ ಇದ್ದಾರೆ."
+  },
+  {
+   "id": "w26",
+   "item_date": "2026-12-24",
+   "item_id": "n-12",
+   "headline_en": "India climbs to 31st in Travel and Tourism Development Index",
+   "headline_kn": "ಪ್ರವಾಸ ಅಭಿವೃದ್ಧಿ ಸೂಚ್ಯಂಕದಲ್ಲಿ ಭಾರತ 31ನೇ ಸ್ಥಾನಕ್ಕೆ",
+   "q_en": "How many jobs did India's tourism sector support in 2025, according to the Tourism Ministry?",
+   "q_kn": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯದ ಪ್ರಕಾರ 2025ರಲ್ಲಿ ಭಾರತದ ಪ್ರವಾಸೋದ್ಯಮ ಕ್ಷೇತ್ರ ಎಷ್ಟು ಉದ್ಯೋಗ ನೀಡಿತ್ತು?",
+   "options_en": [
+    "9.9 crore",
+    "2.02 crore",
+    "16.1 crore",
+    "4.3 crore"
+   ],
+   "options_kn": [
+    "9.9 ಕೋಟಿ",
+    "2.02 ಕೋಟಿ",
+    "16.1 ಕೋಟಿ",
+    "4.3 ಕೋಟಿ"
+   ],
+   "answer": 0,
+   "why_en": "The ministry said the sector supported 9.9 crore jobs in 2025, which is 16.1 per cent of total employment.",
+   "why_kn": "2025ರಲ್ಲಿ ಈ ಕ್ಷೇತ್ರ 9.9 ಕೋಟಿ ಉದ್ಯೋಗ ನೀಡಿದ್ದು, ಅದು ಒಟ್ಟು ಉದ್ಯೋಗದ ಶೇ.16.1 ಎಂದು ಸಚಿವಾಲಯ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w27",
+   "item_date": "2026-12-24",
+   "item_id": "n-13",
+   "headline_en": "Nine workers die of generator fumes in Kandhamal",
+   "headline_kn": "ಕಂಧಮಾಲ್‌ನಲ್ಲಿ ಜನರೇಟರ್ ಹೊಗೆಯಿಂದ ಒಂಬತ್ತು ಕಾರ್ಮಿಕರ ಸಾವು",
+   "q_en": "What is suspected to have caused the deaths of nine construction workers in Kandhamal district?",
+   "q_kn": "ಕಂಧಮಾಲ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ಒಂಬತ್ತು ಕಟ್ಟಡ ಕಾರ್ಮಿಕರ ಸಾವಿಗೆ ಕಾರಣವೆಂದು ಶಂಕಿಸಿರುವುದು ಏನು?",
+   "options_en": [
+    "The collapse of an under-construction wall",
+    "A gas cylinder explosion",
+    "Carbon monoxide fumes from a generator running in a closed room",
+    "Food poisoning"
+   ],
+   "options_kn": [
+    "ನಿರ್ಮಾಣ ಹಂತದ ಗೋಡೆ ಕುಸಿತ",
+    "ಗ್ಯಾಸ್ ಸಿಲಿಂಡರ್ ಸ್ಫೋಟ",
+    "ಮುಚ್ಚಿದ ಕೋಣೆಯಲ್ಲಿ ಚಾಲನೆಯಲ್ಲಿದ್ದ ಜನರೇಟರ್‌ನ ಕಾರ್ಬನ್ ಮಾನಾಕ್ಸೈಡ್ ಹೊಗೆ",
+    "ಆಹಾರ ವಿಷಕಾರಿ"
+   ],
+   "answer": 2,
+   "why_en": "The workers were sleeping in a closed room with a generator running overnight at Puruna Sahi; carbon monoxide poisoning is suspected.",
+   "why_kn": "ಪುರುಣ ಸಾಹಿಯಲ್ಲಿ ಮುಚ್ಚಿದ ಕೋಣೆಯಲ್ಲಿ ರಾತ್ರಿಯಿಡೀ ಜನರೇಟರ್ ಚಾಲನೆಯಲ್ಲಿದ್ದು, ಅಲ್ಲಿ ಮಲಗಿದ್ದ ಕಾರ್ಮಿಕರು ಮೃತಪಟ್ಟರು; ಕಾರ್ಬನ್ ಮಾನಾಕ್ಸೈಡ್ ವಿಷ ಎಂದು ಶಂಕಿಸಲಾಗಿದೆ."
+  },
+  {
+   "id": "w28",
+   "item_date": "2026-12-24",
+   "item_id": "n-14",
+   "headline_en": "India condemns Pakistan's airstrikes on Afghan territory",
+   "headline_kn": "ಅಫ್ಘಾನ್ ಭೂಪ್ರದೇಶದ ಮೇಲಿನ ಪಾಕ್ ದಾಳಿ ಖಂಡನೆ",
+   "q_en": "What did India say about Pakistan's airstrikes on Afghan territory?",
+   "q_kn": "ಅಫ್ಘಾನಿಸ್ತಾನದ ಭೂಪ್ರದೇಶದ ಮೇಲಿನ ಪಾಕಿಸ್ತಾನದ ವಾಯುದಾಳಿಗಳ ಬಗ್ಗೆ ಭಾರತ ಏನು ಹೇಳಿತು?",
+   "options_en": [
+    "That they were a justified counter-terror operation",
+    "That India would mediate between the two countries",
+    "That India had no comment",
+    "That they violate international law and threaten regional peace and security"
+   ],
+   "options_kn": [
+    "ಅವು ಸಮರ್ಥನೀಯ ಭಯೋತ್ಪಾದನಾ ವಿರೋಧಿ ಕಾರ್ಯಾಚರಣೆ",
+    "ಭಾರತ ಎರಡೂ ದೇಶಗಳ ನಡುವೆ ಮಧ್ಯಸ್ಥಿಕೆ ವಹಿಸುತ್ತದೆ",
+    "ಭಾರತಕ್ಕೆ ಯಾವುದೇ ಪ್ರತಿಕ್ರಿಯೆ ಇಲ್ಲ",
+    "ಅವು ಅಂತರರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಉಲ್ಲಂಘಿಸಿ ಪ್ರಾದೇಶಿಕ ಶಾಂತಿ ಮತ್ತು ಭದ್ರತೆಗೆ ಅಪಾಯ"
+   ],
+   "answer": 3,
+   "why_en": "The External Affairs Ministry said the strikes violated international law and killed innocent civilians, and backed Afghanistan's sovereignty and territorial integrity.",
+   "why_kn": "ದಾಳಿಗಳು ಅಂತರರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಉಲ್ಲಂಘಿಸಿ ನಿರಪರಾಧಿ ನಾಗರಿಕರನ್ನು ಬಲಿ ತೆಗೆದುಕೊಂಡಿವೆ ಎಂದು ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ಹೇಳಿ, ಅಫ್ಘಾನಿಸ್ತಾನದ ಸಾರ್ವಭೌಮತೆ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಸಮಗ್ರತೆಗೆ ಬೆಂಬಲ ವ್ಯಕ್ತಪಡಿಸಿತು."
+  },
+  {
+   "id": "w29",
+   "item_date": "2026-12-24",
+   "item_id": "w-13",
+   "headline_en": "Pakistan strike kills 12 civilians in Afghanistan's Paktika",
+   "headline_kn": "ಪಕ್ತಿಕಾದಲ್ಲಿ ಪಾಕ್ ದಾಳಿಗೆ 12 ನಾಗರಿಕರ ಸಾವು",
+   "q_en": "How many civilians were killed in the Pakistani airstrike in Afghanistan's Paktika province?",
+   "q_kn": "ಅಫ್ಘಾನಿಸ್ತಾನದ ಪಕ್ತಿಕಾ ಪ್ರಾಂತ್ಯದಲ್ಲಿ ಪಾಕಿಸ್ತಾನದ ವಾಯುದಾಳಿಯಲ್ಲಿ ಎಷ್ಟು ನಾಗರಿಕರು ಮೃತಪಟ್ಟರು?",
+   "options_en": [
+    "12",
+    "16",
+    "20",
+    "9"
+   ],
+   "options_kn": [
+    "12",
+    "16",
+    "20",
+    "9"
+   ],
+   "answer": 0,
+   "why_en": "Twelve civilians, most of them women and children, were killed and about 20 injured in Barmal district of Paktika province.",
+   "why_kn": "ಪಕ್ತಿಕಾ ಪ್ರಾಂತ್ಯದ ಬರ್ಮಲ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ಬಹುತೇಕ ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳನ್ನು ಒಳಗೊಂಡ 12 ನಾಗರಿಕರು ಮೃತಪಟ್ಟರು, ಸುಮಾರು 20 ಮಂದಿ ಗಾಯಗೊಂಡರು."
+  },
+  {
+   "id": "w30",
+   "item_date": "2026-12-24",
+   "item_id": "s-7",
+   "headline_en": "Rohit Sharma rises to fourth in ICC ODI batting rankings",
+   "headline_kn": "ಐಸಿಸಿ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ರೋಹಿತ್ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ",
+   "q_en": "How many places did Rohit Sharma climb in the ICC men's ODI batting rankings?",
+   "q_kn": "ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ರೋಹಿತ್ ಶರ್ಮಾ ಎಷ್ಟು ಸ್ಥಾನ ಏರಿದರು?",
+   "options_en": [
+    "Five",
+    "One",
+    "Four",
+    "Two"
+   ],
+   "options_kn": [
+    "ಐದು",
+    "ಒಂದು",
+    "ನಾಲ್ಕು",
+    "ಎರಡು"
+   ],
+   "answer": 3,
+   "why_en": "He moved up two places to fourth after two centuries in the Sri Lanka series, with Shubman Gill and Virat Kohli still first and second.",
+   "why_kn": "ಶ್ರೀಲಂಕಾ ಸರಣಿಯಲ್ಲಿ ಎರಡು ಶತಕ ಬಾರಿಸಿ ಅವರು ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದರು; ಶುಭಮನ್ ಗಿಲ್ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಮೊದಲ ಎರಡು ಸ್ಥಾನಗಳಲ್ಲಿದ್ದಾರೆ."
   }
  ]
 }
