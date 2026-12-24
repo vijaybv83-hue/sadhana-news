@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-24",
- "count": 63,
+ "count": 64,
  "questions": [
   {
    "id": "w01",
@@ -1516,6 +1516,30 @@
    "answer": 0,
    "why_en": "The Sensex closed at 82,179.20, down 786.13 points or 0.95 per cent, while the Bank Nifty was almost flat and the BSE Focused IT index fell 2.40 per cent.",
    "why_kn": "ಸೆನ್ಸೆಕ್ಸ್ 786.13 ಅಂಕಗಳು ಅಥವಾ ಶೇ.0.95 ಕುಸಿದು 82,179.20ಕ್ಕೆ ಮುಕ್ತಾಯವಾಯಿತು; ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ ಬಹುತೇಕ ಬದಲಾಗದೆ ಉಳಿದರೆ ಬಿಎಸ್‌ಇ ಫೋಕಸ್ಡ್ ಐಟಿ ಶೇ.2.40 ಕುಸಿಯಿತು."
+  },
+  {
+   "id": "w44",
+   "item_date": "2026-12-24",
+   "item_id": "b-9",
+   "headline_en": "Cabinet clears Odisha rail lines and NH-65 six-laning",
+   "headline_kn": "ಒಡಿಶಾ ರೈಲು ಮಾರ್ಗ ಮತ್ತು ಎನ್‌ಎಚ್-65 ವಿಸ್ತರಣೆಗೆ ಕ್ಯಾಬಿನೆಟ್ ಒಪ್ಪಿಗೆ",
+   "q_en": "What is the capital cost of the two new railway lines approved for Odisha?",
+   "q_kn": "ಒಡಿಶಾದಲ್ಲಿ ಅನುಮೋದನೆ ಪಡೆದ ಎರಡು ಹೊಸ ರೈಲು ಮಾರ್ಗಗಳ ಬಂಡವಾಳ ವೆಚ್ಚ ಎಷ್ಟು?",
+   "options_en": [
+    "Rs 21,507 crore",
+    "Rs 11,220 crore",
+    "Rs 1,122 crore",
+    "Rs 10,287 crore"
+   ],
+   "options_kn": [
+    "21,507 ಕೋಟಿ ರೂಪಾಯಿ",
+    "11,220 ಕೋಟಿ ರೂಪಾಯಿ",
+    "1,122 ಕೋಟಿ ರೂಪಾಯಿ",
+    "10,287 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 1,
+   "why_en": "The Cabinet Committee on Economic Affairs approved the 113-km Budhapank-Luburi and 50-km Balaram-Putagadia-Tentuloi lines at a capital cost of Rs 11,220 crore under PPP, plus Rs 10,287 crore for six-laning NH-65.",
+   "why_kn": "ಆರ್ಥಿಕ ವ್ಯವಹಾರಗಳ ಸಮಿತಿ 113 ಕಿ.ಮೀ. ಬುಧಪಾಂಕ-ಲುಬುರಿ ಮತ್ತು 50 ಕಿ.ಮೀ. ಬಲರಾಮ-ಪುಟಗಾಡಿಯಾ-ತೆಂತುಲೋಯಿ ಮಾರ್ಗಗಳಿಗೆ 11,220 ಕೋಟಿ ರೂಪಾಯಿ ಬಂಡವಾಳ ವೆಚ್ಚಕ್ಕೆ ಒಪ್ಪಿಗೆ ನೀಡಿತು; ಎನ್‌ಎಚ್-65ಗೆ ಪ್ರತ್ಯೇಕ 10,287 ಕೋಟಿ ರೂಪಾಯಿ."
   }
  ]
 }
