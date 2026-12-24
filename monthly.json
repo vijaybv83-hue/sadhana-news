@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-24",
- "count": 65,
+ "count": 67,
  "questions": [
   {
    "id": "w01",
@@ -1564,6 +1564,54 @@
    "answer": 2,
    "why_en": "Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and impersonation, and cited NCRB data on digital arrest scams.",
    "why_kn": "ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ ಮತ್ತು ನಕಲಿ ಗುರುತು ಸೇರಿ ಆನ್‌ಲೈನ್ ಹಾನಿ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರವನ್ನು ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬಿಡುಗಡೆ ಮಾಡಿ, ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ವಂಚನೆ ಬಗ್ಗೆ ಎನ್‌ಸಿಆರ್‌ಬಿ ಮಾಹಿತಿ ಉಲ್ಲೇಖಿಸಿದರು."
+  },
+  {
+   "id": "w46",
+   "item_date": "2026-12-24",
+   "item_id": "ka-14",
+   "headline_en": "50 extra days of guaranteed work for drought-hit Karnataka districts",
+   "headline_kn": "ಬರ ಪೀಡಿತ ಜಿಲ್ಲೆಗಳಿಗೆ ಹೆಚ್ಚುವರಿ 50 ದಿನ ಖಾತರಿ ಉದ್ಯೋಗ",
+   "q_en": "How many days of guaranteed unskilled wage employment will rural households in drought-affected areas get in 2026-27?",
+   "q_kn": "2026-27ರಲ್ಲಿ ಬರ ಪೀಡಿತ ಪ್ರದೇಶಗಳ ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಒಟ್ಟು ಎಷ್ಟು ದಿನಗಳ ಖಾತರಿ ಕೂಲಿ ಉದ್ಯೋಗ ಸಿಗುತ್ತದೆ?",
+   "options_en": [
+    "175 days",
+    "125 days",
+    "150 days",
+    "200 days"
+   ],
+   "options_kn": [
+    "175 ದಿನಗಳು",
+    "125 ದಿನಗಳು",
+    "150 ದಿನಗಳು",
+    "200 ದಿನಗಳು"
+   ],
+   "answer": 0,
+   "why_en": "The Centre added 50 days under Viksit Bharat G RAM G for five states including Karnataka, taking the total to 175 days in the financial year.",
+   "why_kn": "ವಿಕಸಿತ ಭಾರತ ಜಿ ರಾಮ್ ಜಿ ಅಡಿ ಕರ್ನಾಟಕ ಸೇರಿ ಐದು ರಾಜ್ಯಗಳಿಗೆ ಹೆಚ್ಚುವರಿ 50 ದಿನ ಸೇರಿಸಿದ್ದರಿಂದ ಒಟ್ಟು 175 ದಿನಗಳಾದವು."
+  },
+  {
+   "id": "w47",
+   "item_date": "2026-12-24",
+   "item_id": "w-15",
+   "headline_en": "US and China extend trade truce to 10 July",
+   "headline_kn": "ಅಮೆರಿಕ-ಚೀನಾ ವ್ಯಾಪಾರ ಕದನ ವಿರಾಮ ಜುಲೈ 10ರವರೆಗೆ",
+   "q_en": "Until when have the US and China extended their trade truce?",
+   "q_kn": "ಅಮೆರಿಕ ಮತ್ತು ಚೀನಾ ತಮ್ಮ ವ್ಯಾಪಾರ ಕದನ ವಿರಾಮವನ್ನು ಯಾವವರೆಗೆ ವಿಸ್ತರಿಸಿವೆ?",
+   "options_en": [
+    "1 July next year",
+    "31 December this year",
+    "10 January next year",
+    "10 July next year"
+   ],
+   "options_kn": [
+    "ಮುಂದಿನ ವರ್ಷ ಜುಲೈ 1",
+    "ಈ ವರ್ಷ ಡಿಸೆಂಬರ್ 31",
+    "ಮುಂದಿನ ವರ್ಷ ಜನವರಿ 10",
+    "ಮುಂದಿನ ವರ್ಷ ಜುಲೈ 10"
+   ],
+   "answer": 3,
+   "why_en": "The six-month extension keeps lower tariffs and eases export restrictions including China's rare earths, though Beijing has not officially confirmed it.",
+   "why_kn": "ಆರು ತಿಂಗಳ ವಿಸ್ತರಣೆಯಿಂದ ಕಡಿಮೆ ಸುಂಕ ಮತ್ತು ಚೀನಾದ ಅಪರೂಪದ ಮಣ್ಣು ಸೇರಿ ರಫ್ತು ನಿರ್ಬಂಧ ಸಡಿಲಿಕೆ ಮುಂದುವರಿಯುತ್ತದೆ; ಆದರೆ ಚೀನಾ ಅಧಿಕೃತ ದೃಢೀಕರಣ ನೀಡಿಲ್ಲ."
   }
  ]
 }
