@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-24",
- "count": 31,
+ "count": 34,
  "questions": [
   {
    "id": "w01",
@@ -749,6 +749,78 @@
    "answer": 0,
    "why_en": "Desh Mahima rescued 13 of the 23 crew, including all six Indian seafarers; the others stayed aboard to keep fighting the fire.",
    "why_kn": "23 ಸಿಬ್ಬಂದಿಯಲ್ಲಿ 13 ಮಂದಿಯನ್ನು, ಅವರಲ್ಲಿ ಆರು ಭಾರತೀಯ ನಾವಿಕರೂ ಸೇರಿ, ರಕ್ಷಿಸಲಾಯಿತು; ಉಳಿದವರು ಬೆಂಕಿ ನಂದಿಸಲು ನೌಕೆಯಲ್ಲೇ ಉಳಿದರು."
+  },
+  {
+   "id": "w32",
+   "item_date": "2026-12-24",
+   "item_id": "ka-12",
+   "headline_en": "No Karnataka candidate scores 100 percentile in CAT 2026",
+   "headline_kn": "ಸಿಎಟಿ 2026: ಕರ್ನಾಟಕದ ಯಾರಿಗೂ 100 ಪರ್ಸೆಂಟೈಲ್ ಇಲ್ಲ",
+   "q_en": "How many candidates nationally scored a perfect 100 percentile in CAT 2026?",
+   "q_kn": "ಸಿಎಟಿ 2026ರಲ್ಲಿ ದೇಶದಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಪರಿಪೂರ್ಣ 100 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆದರು?",
+   "options_en": [
+    "Two",
+    "Twenty-five",
+    "Twelve",
+    "Twenty-four"
+   ],
+   "options_kn": [
+    "ಇಬ್ಬರು",
+    "ಇಪ್ಪತ್ತೈದು ಮಂದಿ",
+    "ಹನ್ನೆರಡು ಮಂದಿ",
+    "ಇಪ್ಪತ್ತನಾಲ್ಕು ಮಂದಿ"
+   ],
+   "answer": 2,
+   "why_en": "Twelve candidates scored 100 percentile, eight from engineering and four from non-engineering streams; Karnataka's best was 99.99.",
+   "why_kn": "12 ಮಂದಿ 100 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆದರು; ಎಂಟು ಮಂದಿ ಎಂಜಿನಿಯರಿಂಗ್, ನಾಲ್ಕು ಮಂದಿ ಎಂಜಿನಿಯರಿಂಗ್‌ಯೇತರ ಹಿನ್ನೆಲೆ. ಕರ್ನಾಟಕದ ಅತ್ಯುತ್ತಮ ಫಲಿತಾಂಶ 99.99."
+  },
+  {
+   "id": "w33",
+   "item_date": "2026-12-24",
+   "item_id": "ka-13",
+   "headline_en": "Karnataka PU colleges told to hold classes till February-end",
+   "headline_kn": "ಪಿಯು ಕಾಲೇಜುಗಳಲ್ಲಿ ಫೆಬ್ರವರಿ ಅಂತ್ಯದವರೆಗೆ ತರಗತಿ",
+   "q_en": "Until when has the pre-university department told government PU colleges to conduct academic activities?",
+   "q_kn": "ಸರ್ಕಾರಿ ಪಿಯು ಕಾಲೇಜುಗಳಲ್ಲಿ ಯಾವವರೆಗೆ ಶೈಕ್ಷಣಿಕ ಚಟುವಟಿಕೆಗಳನ್ನು ನಡೆಸುವಂತೆ ಪದವಿಪೂರ್ವ ಇಲಾಖೆ ಸೂಚಿಸಿದೆ?",
+   "options_en": [
+    "End of December 2026",
+    "End of March 2027",
+    "End of February 2027",
+    "End of January 2027"
+   ],
+   "options_kn": [
+    "ಡಿಸೆಂಬರ್ 2026ರ ಅಂತ್ಯ",
+    "ಮಾರ್ಚ್ 2027ರ ಅಂತ್ಯ",
+    "ಫೆಬ್ರವರಿ 2027ರ ಅಂತ್ಯ",
+    "ಜನವರಿ 2027ರ ಅಂತ್ಯ"
+   ],
+   "answer": 2,
+   "why_en": "The department warned colleges against declaring study holidays and said classes must run till the end of February 2027.",
+   "why_kn": "ಅಧ್ಯಯನ ರಜೆ ಘೋಷಿಸಬೇಡಿ ಎಂದು ಎಚ್ಚರಿಸಿದ ಇಲಾಖೆ, ಫೆಬ್ರವರಿ 2027ರ ಅಂತ್ಯದವರೆಗೆ ತರಗತಿಗಳು ನಡೆಯಬೇಕು ಎಂದು ಸೂಚಿಸಿದೆ."
+  },
+  {
+   "id": "w34",
+   "item_date": "2026-12-24",
+   "item_id": "n-16",
+   "headline_en": "NDA Parliamentary Party meets at Parliament House",
+   "headline_kn": "ಸಂಸತ್ ಭವನದಲ್ಲಿ ಎನ್‌ಡಿಎ ಸಂಸದೀಯ ಪಕ್ಷ ಸಭೆ",
+   "q_en": "Whose Parliamentary Party meeting is being held at the Parliament House complex this morning?",
+   "q_kn": "ಇಂದು ಬೆಳಿಗ್ಗೆ ಸಂಸತ್ ಭವನ ಸಂಕೀರ್ಣದಲ್ಲಿ ಯಾವ ಪಕ್ಷದ ಸಂಸದೀಯ ಪಕ್ಷ ಸಭೆ ನಡೆಯುತ್ತಿದೆ?",
+   "options_en": [
+    "The Congress Parliamentary Party",
+    "The Trinamool Congress",
+    "The INDIA bloc",
+    "The National Democratic Alliance"
+   ],
+   "options_kn": [
+    "ಕಾಂಗ್ರೆಸ್ ಸಂಸದೀಯ ಪಕ್ಷ",
+    "ತೃಣಮೂಲ ಕಾಂಗ್ರೆಸ್",
+    "ಇಂಡಿಯಾ ಕೂಟ",
+    "ರಾಷ್ಟ್ರೀಯ ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಒಕ್ಕೂಟ (ಎನ್‌ಡಿಎ)"
+   ],
+   "answer": 3,
+   "why_en": "Union Ministers and MPs of the BJP and NDA allies from both Houses are attending the NDA Parliamentary Party meeting.",
+   "why_kn": "ಎರಡೂ ಸದನಗಳ ಬಿಜೆಪಿ ಮತ್ತು ಮಿತ್ರಪಕ್ಷಗಳ ಕೇಂದ್ರ ಸಚಿವರು ಹಾಗೂ ಸಂಸದರು ಎನ್‌ಡಿಎ ಸಂಸದೀಯ ಪಕ್ಷದ ಸಭೆಯಲ್ಲಿ ಭಾಗವಹಿಸುತ್ತಿದ್ದಾರೆ."
   }
  ]
 }
