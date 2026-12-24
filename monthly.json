@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-24",
- "count": 56,
+ "count": 59,
  "questions": [
   {
    "id": "w01",
@@ -1348,6 +1348,78 @@
    "answer": 0,
    "why_en": "Twenty-nine companies are expected to invest about Rs 5,000 crore and create 17,000 to 18,000 jobs, the Communications Minister said.",
    "why_kn": "29 ಕಂಪನಿಗಳು ಸುಮಾರು 5,000 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆ ಮಾಡಿ 17ರಿಂದ 18 ಸಾವಿರ ಉದ್ಯೋಗ ಸೃಷ್ಟಿಸುವ ನಿರೀಕ್ಷೆ ಇದೆ ಎಂದು ಸಂವಹನ ಸಚಿವರು ಹೇಳಿದರು."
+  },
+  {
+   "id": "w37",
+   "item_date": "2026-12-24",
+   "item_id": "w-8",
+   "headline_en": "General Assembly appoints Catherine Pollard caretaker UN chief",
+   "headline_kn": "ಆರೈಕೆದಾರ ವಿಶ್ವಸಂಸ್ಥೆ ಮುಖ್ಯಸ್ಥೆಯಾಗಿ ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ನೇಮಕ",
+   "q_en": "On which date does Catherine Pollard take charge as Caretaker Secretary-General, and for how long?",
+   "q_kn": "ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ಯಾವ ದಿನಾಂಕದಿಂದ ಎಷ್ಟು ಕಾಲ ಆರೈಕೆದಾರ ಮಹಾಕಾರ್ಯದರ್ಶಿಯಾಗಿ ಅಧಿಕಾರ ವಹಿಸುತ್ತಾರೆ?",
+   "options_en": [
+    "1 January, for two months",
+    "1 January, for six months",
+    "1 December, for one month",
+    "31 December, for two months"
+   ],
+   "options_kn": [
+    "ಜನವರಿ 1ರಿಂದ, ಎರಡು ತಿಂಗಳ ಕಾಲ",
+    "ಜನವರಿ 1ರಿಂದ, ಆರು ತಿಂಗಳ ಕಾಲ",
+    "ಡಿಸೆಂಬರ್ 1ರಿಂದ, ಒಂದು ತಿಂಗಳ ಕಾಲ",
+    "ಡಿಸೆಂಬರ್ 31ರಿಂದ, ಎರಡು ತಿಂಗಳ ಕಾಲ"
+   ],
+   "answer": 0,
+   "why_en": "The General Assembly approved the Security Council's recommendation; she takes charge on 1 January for two months, after Guterres completes ten years on 31 December.",
+   "why_kn": "ಭದ್ರತಾ ಮಂಡಳಿಯ ಶಿಫಾರಸನ್ನು ಮಹಾಸಭೆ ಅನುಮೋದಿಸಿದ್ದು, ಡಿಸೆಂಬರ್ 31ಕ್ಕೆ ಗುಟೆರೆಸ್ ಅವರ ಹತ್ತು ವರ್ಷಗಳ ಅವಧಿ ಮುಗಿದ ಬಳಿಕ ಜನವರಿ 1ರಿಂದ ಎರಡು ತಿಂಗಳ ಕಾಲ ಅಧಿಕಾರ ವಹಿಸುತ್ತಾರೆ."
+  },
+  {
+   "id": "w38",
+   "item_date": "2026-12-24",
+   "item_id": "n-17",
+   "headline_en": "All ten accused arrested in Chinakuri mine blast case",
+   "headline_kn": "ಚಿನಾಕುರಿ ಗಣಿ ಸ್ಫೋಟ ಪ್ರಕರಣ: ಹತ್ತೂ ಆರೋಪಿಗಳ ಬಂಧನ",
+   "q_en": "How many accused have been arrested in the Chinakuri coal mine blast case?",
+   "q_kn": "ಚಿನಾಕುರಿ ಕಲ್ಲಿದ್ದಲು ಗಣಿ ಸ್ಫೋಟ ಪ್ರಕರಣದಲ್ಲಿ ಎಷ್ಟು ಆರೋಪಿಗಳನ್ನು ಬಂಧಿಸಲಾಗಿದೆ?",
+   "options_en": [
+    "Twelve",
+    "Four",
+    "Ten",
+    "Six"
+   ],
+   "options_kn": [
+    "ಹನ್ನೆರಡು",
+    "ನಾಲ್ಕು",
+    "ಹತ್ತು",
+    "ಆರು"
+   ],
+   "answer": 2,
+   "why_en": "West Bengal Police arrested all ten accused, including the general manager and promoter of Innovative Mining Projects.",
+   "why_kn": "ಇನ್ನೋವೇಟಿವ್ ಮೈನಿಂಗ್ ಪ್ರಾಜೆಕ್ಟ್ಸ್‌ನ ಮಹಾ ವ್ಯವಸ್ಥಾಪಕ ಮತ್ತು ಪ್ರವರ್ತಕ ಸೇರಿ ಹತ್ತೂ ಆರೋಪಿಗಳನ್ನು ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪೊಲೀಸರು ಬಂಧಿಸಿದ್ದಾರೆ."
+  },
+  {
+   "id": "w39",
+   "item_date": "2026-12-24",
+   "item_id": "t-7",
+   "headline_en": "Sam Altman calls for a US federal AI regulator",
+   "headline_kn": "ಎಐ ನಿಯಂತ್ರಣಕ್ಕೆ ಅಮೆರಿಕ ಫೆಡರಲ್ ಏಜೆನ್ಸಿ ಬೇಕು: ಆಲ್ಟ್‌ಮನ್",
+   "q_en": "What kind of body has Sam Altman proposed to regulate advanced artificial intelligence in the United States?",
+   "q_kn": "ಅಮೆರಿಕದಲ್ಲಿ ಮುಂದುವರಿದ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ನಿಯಂತ್ರಣಕ್ಕೆ ಸ್ಯಾಮ್ ಆಲ್ಟ್‌ಮನ್ ಎಂತಹ ಸಂಸ್ಥೆಯನ್ನು ಪ್ರಸ್ತಾಪಿಸಿದ್ದಾರೆ?",
+   "options_en": [
+    "A private foundation funded by AI companies",
+    "A dedicated federal agency with a dual mandate of protecting people from AI risks and widening access to its benefits",
+    "A court-martial style tribunal run by the defence department",
+    "A committee of state governments"
+   ],
+   "options_kn": [
+    "ಎಐ ಕಂಪನಿಗಳು ಹಣ ನೀಡುವ ಖಾಸಗಿ ಟ್ರಸ್ಟ್",
+    "ಎಐ ಅಪಾಯಗಳಿಂದ ಜನರನ್ನು ರಕ್ಷಿಸುವುದು ಮತ್ತು ಅದರ ಪ್ರಯೋಜನಗಳಿಗೆ ಪ್ರವೇಶ ಕಲ್ಪಿಸುವುದು ಎಂಬ ದ್ವಿಮುಖ ಜವಾಬ್ದಾರಿ ಇರುವ ಪ್ರತ್ಯೇಕ ಫೆಡರಲ್ ಏಜೆನ್ಸಿ",
+    "ರಕ್ಷಣಾ ಇಲಾಖೆ ನಡೆಸುವ ಕೋರ್ಟ್-ಮಾರ್ಷಲ್ ತರಹದ ನ್ಯಾಯಮಂಡಳಿ",
+    "ರಾಜ್ಯ ಸರ್ಕಾರಗಳ ಸಮಿತಿ"
+   ],
+   "answer": 1,
+   "why_en": "He proposed a body with a dual mandate that would set common safety standards, assess advanced systems and inspect the companies building them.",
+   "why_kn": "ಸಾಮಾನ್ಯ ಸುರಕ್ಷತಾ ಮಾನದಂಡಗಳನ್ನು ನಿಗದಿಪಡಿಸಿ, ಮುಂದುವರಿದ ಎಐ ವ್ಯವಸ್ಥೆಗಳನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡಿ, ಕಂಪನಿಗಳನ್ನು ಪರಿಶೀಲಿಸುವ ದ್ವಿಮುಖ ಜವಾಬ್ದಾರಿಯ ಸಂಸ್ಥೆಯನ್ನು ಅವರು ಪ್ರಸ್ತಾಪಿಸಿದರು."
   }
  ]
 }
