@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-24",
- "count": 44,
+ "count": 45,
  "questions": [
   {
    "id": "w01",
@@ -1061,6 +1061,30 @@
    "answer": 1,
    "why_en": "The Cabinet Committee on Economic Affairs approved the 113-km Budhapank-Luburi and 50-km Balaram-Putagadia-Tentuloi lines at a capital cost of Rs 11,220 crore under PPP, plus Rs 10,287 crore for six-laning NH-65.",
    "why_kn": "ಆರ್ಥಿಕ ವ್ಯವಹಾರಗಳ ಸಮಿತಿ 113 ಕಿ.ಮೀ. ಬುಧಪಾಂಕ-ಲುಬುರಿ ಮತ್ತು 50 ಕಿ.ಮೀ. ಬಲರಾಮ-ಪುಟಗಾಡಿಯಾ-ತೆಂತುಲೋಯಿ ಮಾರ್ಗಗಳಿಗೆ 11,220 ಕೋಟಿ ರೂಪಾಯಿ ಬಂಡವಾಳ ವೆಚ್ಚಕ್ಕೆ ಒಪ್ಪಿಗೆ ನೀಡಿತು; ಎನ್‌ಎಚ್-65ಗೆ ಪ್ರತ್ಯೇಕ 10,287 ಕೋಟಿ ರೂಪಾಯಿ."
+  },
+  {
+   "id": "w45",
+   "item_date": "2026-12-24",
+   "item_id": "t-8",
+   "headline_en": "Government releases consultation paper on online safety",
+   "headline_kn": "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರ ಬಿಡುಗಡೆ",
+   "q_en": "What did the IT Minister release on online safety?",
+   "q_kn": "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತು ಐಟಿ ಸಚಿವರು ಏನನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದರು?",
+   "options_en": [
+    "A new Act",
+    "A spectrum policy",
+    "A consultation paper",
+    "A draft judicial Bill"
+   ],
+   "options_kn": [
+    "ಹೊಸ ಕಾಯ್ದೆ",
+    "ಸ್ಪೆಕ್ಟ್ರಮ್ ನೀತಿ",
+    "ಒಪ್ಪಂದ ಪತ್ರ (ಕನ್ಸಲ್ಟೇಶನ್ ಪೇಪರ್)",
+    "ಕರಡು ನ್ಯಾಯಾಂಗ ಮಸೂದೆ"
+   ],
+   "answer": 2,
+   "why_en": "Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and impersonation, and cited NCRB data on digital arrest scams.",
+   "why_kn": "ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ ಮತ್ತು ನಕಲಿ ಗುರುತು ಸೇರಿ ಆನ್‌ಲೈನ್ ಹಾನಿ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರವನ್ನು ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬಿಡುಗಡೆ ಮಾಡಿ, ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ವಂಚನೆ ಬಗ್ಗೆ ಎನ್‌ಸಿಆರ್‌ಬಿ ಮಾಹಿತಿ ಉಲ್ಲೇಖಿಸಿದರು."
   }
  ]
 }
