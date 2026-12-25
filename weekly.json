@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-25",
- "count": 54,
+ "count": 55,
  "questions": [
   {
    "id": "w01",
@@ -1301,6 +1301,30 @@
    "answer": 2,
    "why_en": "India made 191 for eight, with Ishan Kishan's 82 off 54, and held Sri Lanka to 161 for seven; the third match is in Pune on Sunday.",
    "why_kn": "ಇಶಾನ್ ಕಿಶನ್ 82 ರನ್ ಬಾರಿಸಿದ ಭಾರತ 191/8 ಗಳಿಸಿ ಶ್ರೀಲಂಕಾವನ್ನು 161/7ಕ್ಕೆ ಸೀಮಿತಗೊಳಿಸಿತು; ಮೂರನೇ ಪಂದ್ಯ ಭಾನುವಾರ ಪುಣೆಯಲ್ಲಿ."
+  },
+  {
+   "id": "w55",
+   "item_date": "2026-12-25",
+   "item_id": "t-10",
+   "headline_en": "One Pensioner, One Portal to unify pension services",
+   "headline_kn": "ಒಬ್ಬ ಪಿಂಚಣಿದಾರ, ಒಂದು ಪೋರ್ಟಲ್ ಯೋಜನೆ",
+   "q_en": "What is the outlay of the Central Sector Scheme approved for the One Pensioner, One Portal initiative?",
+   "q_kn": "'ಒಬ್ಬ ಪಿಂಚಣಿದಾರ, ಒಂದು ಪೋರ್ಟಲ್' ಯೋಜನೆಗೆ ಅನುಮೋದನೆ ಪಡೆದ ಕೇಂದ್ರ ಕ್ಷೇತ್ರ ಯೋಜನೆಯ ವೆಚ್ಚ ಎಷ್ಟು?",
+   "options_en": [
+    "Rs 38 crore",
+    "Rs 83 crore",
+    "Rs 830 crore",
+    "Rs 8.3 crore"
+   ],
+   "options_kn": [
+    "38 ಕೋಟಿ ರೂಪಾಯಿ",
+    "83 ಕೋಟಿ ರೂಪಾಯಿ",
+    "830 ಕೋಟಿ ರೂಪಾಯಿ",
+    "8.3 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 1,
+   "why_en": "The scheme runs from 2026-27 to 2030-31 and will give pensioners a unique user ID and single sign-on across pension records, grievances, Digital Life Certificates and bank transactions.",
+   "why_kn": "2026-27ರಿಂದ 2030-31ರವರೆಗೆ ಈ ಯೋಜನೆ ಇರಲಿದ್ದು, ಪಿಂಚಣಿ ದಾಖಲೆ, ಕುಂದುಕೊರತೆ, ಡಿಜಿಟಲ್ ಜೀವನ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿಗೆ ಒಂದೇ ಐಡಿ ಹಾಗೂ ಸೈನ್-ಇನ್ ಸಿಗಲಿದೆ."
   }
  ]
 }
