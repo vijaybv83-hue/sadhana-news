@@ -3,8 +3,8 @@
   "week_start": "2026-12-21",
   "week_end": "2026-12-27"
  },
- "generated": "2026-12-24",
- "count": 49,
+ "generated": "2026-12-25",
+ "count": 50,
  "questions": [
   {
    "id": "w01",
@@ -1181,6 +1181,30 @@
    "answer": 2,
    "why_en": "Twenty-seven people were killed and 52 injured in the blast in the Qambar Khel area of Bara tehsil while funeral prayers were being offered.",
    "why_kn": "ಬಾರಾ ತಹಸೀಲ್‌ನ ಕಂಬರ್ ಖೇಲ್ ಪ್ರದೇಶದಲ್ಲಿ ಪ್ರಾರ್ಥನೆ ನಡೆಯುತ್ತಿರುವಾಗ ಸ್ಫೋಟ ಸಂಭವಿಸಿ 27 ಮಂದಿ ಮೃತಪಟ್ಟು 52 ಮಂದಿ ಗಾಯಗೊಂಡರು."
+  },
+  {
+   "id": "w50",
+   "item_date": "2026-12-25",
+   "item_id": "w-17",
+   "headline_en": "First of three holiday ceasefires takes effect in Ukraine",
+   "headline_kn": "ಮೂರು ಕದನ ವಿರಾಮಗಳಲ್ಲಿ ಮೊದಲನೆಯದು ಜಾರಿ",
+   "q_en": "How many 48-hour holiday ceasefires have Russia and Ukraine agreed to observe?",
+   "q_kn": "ರಷ್ಯಾ ಮತ್ತು ಉಕ್ರೇನ್ ಎಷ್ಟು 48 ಗಂಟೆಗಳ ಹಬ್ಬದ ಕದನ ವಿರಾಮಗಳನ್ನು ಪಾಲಿಸಲು ಒಪ್ಪಿಕೊಂಡಿವೆ?",
+   "options_en": [
+    "Three",
+    "Two",
+    "One",
+    "Four"
+   ],
+   "options_kn": [
+    "ಮೂರು",
+    "ಎರಡು",
+    "ಒಂದು",
+    "ನಾಲ್ಕು"
+   ],
+   "answer": 0,
+   "why_en": "The first began on Wednesday night with no major assaults reported on Thursday; the others cover the New Year and Orthodox Christmas on 6 and 7 January.",
+   "why_kn": "ಮೊದಲನೆಯದು ಬುಧವಾರ ರಾತ್ರಿ ಆರಂಭವಾಗಿ ಗುರುವಾರ ದೊಡ್ಡ ದಾಳಿಗಳು ವರದಿಯಾಗಲಿಲ್ಲ; ಉಳಿದವು ಹೊಸ ವರ್ಷ ಮತ್ತು ಜನವರಿ 6, 7ರ ಆರ್ಥೊಡಾಕ್ಸ್ ಕ್ರಿಸ್‌ಮಸ್‌ಗೆ."
   }
  ]
 }
