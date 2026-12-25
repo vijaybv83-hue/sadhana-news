@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-25",
- "count": 50,
+ "count": 51,
  "questions": [
   {
    "id": "w01",
@@ -1205,6 +1205,30 @@
    "answer": 0,
    "why_en": "The first began on Wednesday night with no major assaults reported on Thursday; the others cover the New Year and Orthodox Christmas on 6 and 7 January.",
    "why_kn": "ಮೊದಲನೆಯದು ಬುಧವಾರ ರಾತ್ರಿ ಆರಂಭವಾಗಿ ಗುರುವಾರ ದೊಡ್ಡ ದಾಳಿಗಳು ವರದಿಯಾಗಲಿಲ್ಲ; ಉಳಿದವು ಹೊಸ ವರ್ಷ ಮತ್ತು ಜನವರಿ 6, 7ರ ಆರ್ಥೊಡಾಕ್ಸ್ ಕ್ರಿಸ್‌ಮಸ್‌ಗೆ."
+  },
+  {
+   "id": "w51",
+   "item_date": "2026-12-25",
+   "item_id": "w-18",
+   "headline_en": "Canada warns citizens and OCI holders over protests in India",
+   "headline_kn": "ಭಾರತದಲ್ಲಿ ಪ್ರತಿಭಟನೆ ಬಗ್ಗೆ ಕೆನಡಾ ಎಚ್ಚರಿಕೆ",
+   "q_en": "What has Canada warned its citizens and OCI cardholders about in its updated advisory for India?",
+   "q_kn": "ಭಾರತದ ಬಗ್ಗೆ ನವೀಕರಿಸಿದ ಸಲಹೆಯಲ್ಲಿ ಕೆನಡಾ ತನ್ನ ನಾಗರಿಕರು ಮತ್ತು ಒಸಿಐ ಕಾರ್ಡ್‌ದಾರರಿಗೆ ಏನು ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ?",
+   "options_en": [
+    "That visas will no longer be issued",
+    "That OCI cards are being cancelled",
+    "That joining anti-government protests is illegal and could lead to deportation",
+    "That travel to Karnataka is restricted"
+   ],
+   "options_kn": [
+    "ವೀಸಾ ನೀಡುವುದನ್ನು ನಿಲ್ಲಿಸಲಾಗಿದೆ",
+    "ಒಸಿಐ ಕಾರ್ಡ್‌ಗಳನ್ನು ರದ್ದು ಮಾಡಲಾಗುತ್ತಿದೆ",
+    "ಸರ್ಕಾರ ವಿರೋಧಿ ಪ್ರತಿಭಟನೆಗಳಲ್ಲಿ ಭಾಗಿಯಾಗುವುದು ಕಾನೂನುಬಾಹಿರ, ಗಡೀಪಾರಿಗೂ ಕಾರಣವಾಗಬಹುದು",
+    "ಕರ್ನಾಟಕಕ್ಕೆ ಪ್ರಯಾಣ ನಿರ್ಬಂಧ"
+   ],
+   "answer": 2,
+   "why_en": "The advisory says protests against the Indian government or its projects are illegal for foreign nationals and OCI holders and could lead to deportation, following India's amended rules.",
+   "why_kn": "ಭಾರತ ಸರ್ಕಾರ ಅಥವಾ ಅದರ ಯೋಜನೆಗಳ ವಿರುದ್ಧ ಪ್ರತಿಭಟನೆ ವಿದೇಶಿಯರಿಗೆ ಮತ್ತು ಒಸಿಐದಾರರಿಗೆ ಕಾನೂನುಬಾಹಿರ, ಗಡೀಪಾರಿಗೆ ಕಾರಣವಾಗಬಹುದು ಎಂದು ಸಲಹೆ ತಿಳಿಸಿದೆ."
   }
  ]
 }
