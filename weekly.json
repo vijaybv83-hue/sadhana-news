@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-25",
- "count": 52,
+ "count": 53,
  "questions": [
   {
    "id": "w01",
@@ -1253,6 +1253,30 @@
    "answer": 1,
    "why_en": "He said no approval has been given and no proposal has reached the Forest department, with strong local opposition in Uttara Kannada and Shivamogga and possible irreversible harm to forests.",
    "why_kn": "ಸರ್ಕಾರ ಅನುಮೋದನೆ ನೀಡಿಲ್ಲ, ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಪ್ರಸ್ತಾವನೆ ಬಂದಿಲ್ಲ ಎಂದ ಅವರು, ಉತ್ತರ ಕನ್ನಡ ಮತ್ತು ಶಿವಮೊಗ್ಗದಲ್ಲಿ ತೀವ್ರ ವಿರೋಧ ಹಾಗೂ ಅರಣ್ಯಕ್ಕೆ ಮರುಪಡೆಯಲಾಗದ ಹಾನಿಯ ಆತಂಕ ವ್ಯಕ್ತಪಡಿಸಿದರು."
+  },
+  {
+   "id": "w53",
+   "item_date": "2026-12-25",
+   "item_id": "t-9",
+   "headline_en": "DRDO completes deep-dive trials of underwater vehicle",
+   "headline_kn": "ಡಿಆರ್‌ಡಿಒ ನೀರೊಳಗಿನ ನೌಕೆಯ ಆಳದ ಪ್ರಯೋಗ ಯಶಸ್ವಿ",
+   "q_en": "Which DRDO laboratory carried out the deep-dive trials of the High Endurance Autonomous Underwater Vehicle?",
+   "q_kn": "ಹೆಚ್ಚು ಸಹಿಷ್ಣು ಸ್ವಾಯತ್ತ ನೀರೊಳಗಿನ ನೌಕೆಯ ಆಳದ ಪ್ರಯೋಗಗಳನ್ನು ಡಿಆರ್‌ಡಿಒದ ಯಾವ ಪ್ರಯೋಗಾಲಯ ನಡೆಸಿತು?",
+   "options_en": [
+    "Defence Research and Development Laboratory",
+    "Naval Science and Technological Laboratory",
+    "Gas Turbine Research Establishment",
+    "Naval Physical and Oceanographic Laboratory"
+   ],
+   "options_kn": [
+    "ರಕ್ಷಣಾ ಸಂಶೋಧನಾ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಪ್ರಯೋಗಾಲಯ",
+    "ನೌಕಾ ವಿಜ್ಞಾನ ಮತ್ತು ತಾಂತ್ರಿಕ ಪ್ರಯೋಗಾಲಯ",
+    "ಗ್ಯಾಸ್ ಟರ್ಬೈನ್ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ",
+    "ನೌಕಾ ಭೌತ ಮತ್ತು ಸಾಗರ ವಿಜ್ಞಾನ ಪ್ರಯೋಗಾಲಯ"
+   ],
+   "answer": 1,
+   "why_en": "NSTL completed the trials in the Arabian Sea over three days, and the sonars the vehicle used were built by NPOL.",
+   "why_kn": "ಎನ್‌ಎಸ್‌ಟಿಎಲ್ ಅರಬ್ಬೀ ಸಮುದ್ರದಲ್ಲಿ ಮೂರು ದಿನಗಳ ಪ್ರಯೋಗ ಪೂರ್ಣಗೊಳಿಸಿತು; ನೌಕೆ ಬಳಸಿದ ಸೋನಾರ್‌ಗಳನ್ನು ಎನ್‌ಪಿಒಎಲ್ ನಿರ್ಮಿಸಿತು."
   }
  ]
 }
