@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-25",
- "count": 73,
+ "count": 74,
  "questions": [
   {
    "id": "w01",
@@ -1756,6 +1756,30 @@
    "answer": 1,
    "why_en": "NSTL completed the trials in the Arabian Sea over three days, and the sonars the vehicle used were built by NPOL.",
    "why_kn": "ಎನ್‌ಎಸ್‌ಟಿಎಲ್ ಅರಬ್ಬೀ ಸಮುದ್ರದಲ್ಲಿ ಮೂರು ದಿನಗಳ ಪ್ರಯೋಗ ಪೂರ್ಣಗೊಳಿಸಿತು; ನೌಕೆ ಬಳಸಿದ ಸೋನಾರ್‌ಗಳನ್ನು ಎನ್‌ಪಿಒಎಲ್ ನಿರ್ಮಿಸಿತು."
+  },
+  {
+   "id": "w54",
+   "item_date": "2026-12-25",
+   "item_id": "s-9",
+   "headline_en": "India take 2-0 lead with 30-run win at Cuttack",
+   "headline_kn": "ಕಟಕ್‌ನಲ್ಲಿ 30 ರನ್ ಗೆಲುವು, ಸರಣಿಯಲ್ಲಿ 2-0 ಮುನ್ನಡೆ",
+   "q_en": "By how many runs did India beat Sri Lanka in the second Twenty20 international at Cuttack?",
+   "q_kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು?",
+   "options_en": [
+    "Five wickets",
+    "65 runs",
+    "30 runs",
+    "154 runs"
+   ],
+   "options_kn": [
+    "ಐದು ವಿಕೆಟ್",
+    "65 ರನ್",
+    "30 ರನ್",
+    "154 ರನ್"
+   ],
+   "answer": 2,
+   "why_en": "India made 191 for eight, with Ishan Kishan's 82 off 54, and held Sri Lanka to 161 for seven; the third match is in Pune on Sunday.",
+   "why_kn": "ಇಶಾನ್ ಕಿಶನ್ 82 ರನ್ ಬಾರಿಸಿದ ಭಾರತ 191/8 ಗಳಿಸಿ ಶ್ರೀಲಂಕಾವನ್ನು 161/7ಕ್ಕೆ ಸೀಮಿತಗೊಳಿಸಿತು; ಮೂರನೇ ಪಂದ್ಯ ಭಾನುವಾರ ಪುಣೆಯಲ್ಲಿ."
   }
  ]
 }
