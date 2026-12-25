@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-25",
- "count": 75,
+ "count": 77,
  "questions": [
   {
    "id": "w01",
@@ -1804,6 +1804,54 @@
    "answer": 1,
    "why_en": "The scheme runs from 2026-27 to 2030-31 and will give pensioners a unique user ID and single sign-on across pension records, grievances, Digital Life Certificates and bank transactions.",
    "why_kn": "2026-27ರಿಂದ 2030-31ರವರೆಗೆ ಈ ಯೋಜನೆ ಇರಲಿದ್ದು, ಪಿಂಚಣಿ ದಾಖಲೆ, ಕುಂದುಕೊರತೆ, ಡಿಜಿಟಲ್ ಜೀವನ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿಗೆ ಒಂದೇ ಐಡಿ ಹಾಗೂ ಸೈನ್-ಇನ್ ಸಿಗಲಿದೆ."
+  },
+  {
+   "id": "w56",
+   "item_date": "2026-12-25",
+   "item_id": "w-19",
+   "headline_en": "Both sides accuse each other of violating Christmas ceasefire",
+   "headline_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಉಲ್ಲಂಘನೆ ಆರೋಪ ಪರಸ್ಪರ",
+   "q_en": "Between which times was the US-brokered Christmas ceasefire scheduled to run?",
+   "q_kn": "ಅಮೆರಿಕ ಮಧ್ಯಸ್ಥಿಕೆಯ ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಯಾವ ಅವಧಿಗೆ ನಿಗದಿಯಾಗಿತ್ತು?",
+   "options_en": [
+    "6 am Thursday to 6 am Saturday",
+    "11.01 pm Wednesday to 11.01 pm Friday",
+    "Midnight Wednesday to midnight Thursday",
+    "11.01 pm Thursday to 11.01 pm Saturday"
+   ],
+   "options_kn": [
+    "ಗುರುವಾರ ಬೆಳಿಗ್ಗೆ 6ರಿಂದ ಶನಿವಾರ ಬೆಳಿಗ್ಗೆ 6",
+    "ಬುಧವಾರ ರಾತ್ರಿ 11:01ರಿಂದ ಶುಕ್ರವಾರ ರಾತ್ರಿ 11:01",
+    "ಬುಧವಾರ ಮಧ್ಯರಾತ್ರಿಯಿಂದ ಗುರುವಾರ ಮಧ್ಯರಾತ್ರಿ",
+    "ಗುರುವಾರ ರಾತ್ರಿ 11:01ರಿಂದ ಶನಿವಾರ ರಾತ್ರಿ 11:01"
+   ],
+   "answer": 1,
+   "why_en": "The truce ran from 11.01 pm on Wednesday to 11.01 pm on Friday, with both sides accusing the other of violations; two more 48-hour pauses are planned.",
+   "why_kn": "ಬುಧವಾರ ರಾತ್ರಿ 11:01ರಿಂದ ಶುಕ್ರವಾರ ರಾತ್ರಿ 11:01ರವರೆಗೆ ಕದನ ವಿರಾಮ ಇತ್ತು; ಎರಡೂ ಕಡೆ ಉಲ್ಲಂಘನೆ ಆರೋಪ ಮಾಡಿಕೊಂಡವು; ಇನ್ನೆರಡು 48 ಗಂಟೆಗಳ ವಿರಾಮಗಳು ಯೋಜಿತವಾಗಿವೆ."
+  },
+  {
+   "id": "w57",
+   "item_date": "2026-12-25",
+   "item_id": "n-20",
+   "headline_en": "PM to chair sixth Chief Secretaries conference from tomorrow",
+   "headline_kn": "ನಾಳೆಯಿಂದ ಆರನೇ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನ",
+   "q_en": "Where is the sixth National Conference of Chief Secretaries being held, and from when?",
+   "q_kn": "ಆರನೇ ರಾಷ್ಟ್ರೀಯ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನ ಎಲ್ಲಿ, ಯಾವಾಗಿನಿಂದ ನಡೆಯುತ್ತದೆ?",
+   "options_en": [
+    "Delhi, from 26 December",
+    "Bengaluru, from 27 December",
+    "Delhi, from 28 December",
+    "Mumbai, from 26 December"
+   ],
+   "options_kn": [
+    "ದೆಹಲಿ, ಡಿಸೆಂಬರ್ 26ರಿಂದ",
+    "ಬೆಂಗಳೂರು, ಡಿಸೆಂಬರ್ 27ರಿಂದ",
+    "ದೆಹಲಿ, ಡಿಸೆಂಬರ್ 28ರಿಂದ",
+    "ಮುಂಬೈ, ಡಿಸೆಂಬರ್ 26ರಿಂದ"
+   ],
+   "answer": 0,
+   "why_en": "The Prime Minister chairs the two-day conference in Delhi from tomorrow, with four themes for detailed discussion.",
+   "why_kn": "ಪ್ರಧಾನಿ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ನಾಳೆ ದೆಹಲಿಯಲ್ಲಿ ಎರಡು ದಿನಗಳ ಸಮ್ಮೇಳನ ನಡೆಯಲಿದ್ದು, ನಾಲ್ಕು ವಿಷಯಗಳ ವಿಸ್ತೃತ ಚರ್ಚೆ ನಡೆಯಲಿದೆ."
   }
  ]
 }
