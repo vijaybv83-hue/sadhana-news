@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-25",
- "count": 71,
+ "count": 72,
  "questions": [
   {
    "id": "w01",
@@ -1708,6 +1708,30 @@
    "answer": 2,
    "why_en": "The advisory says protests against the Indian government or its projects are illegal for foreign nationals and OCI holders and could lead to deportation, following India's amended rules.",
    "why_kn": "ಭಾರತ ಸರ್ಕಾರ ಅಥವಾ ಅದರ ಯೋಜನೆಗಳ ವಿರುದ್ಧ ಪ್ರತಿಭಟನೆ ವಿದೇಶಿಯರಿಗೆ ಮತ್ತು ಒಸಿಐದಾರರಿಗೆ ಕಾನೂನುಬಾಹಿರ, ಗಡೀಪಾರಿಗೆ ಕಾರಣವಾಗಬಹುದು ಎಂದು ಸಲಹೆ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w52",
+   "item_date": "2026-12-25",
+   "item_id": "ka-15",
+   "headline_en": "No government approval yet for Sharavathi, says Forest Minister",
+   "headline_kn": "ಶರಾವತಿಗೆ ಸರ್ಕಾರದ ಅನುಮೋದನೆ ಇಲ್ಲ: ಅರಣ್ಯ ಸಚಿವ",
+   "q_en": "What did Forest Minister Ramalinga Reddy say about the Sharavathi pumped storage project?",
+   "q_kn": "ಶರಾವತಿ ಪಂಪ್ಡ್ ಸ್ಟೋರೇಜ್ ಯೋಜನೆ ಬಗ್ಗೆ ಅರಣ್ಯ ಸಚಿವ ರಾಮಲಿಂಗಾ ರೆಡ್ಡಿ ಏನು ಹೇಳಿದರು?",
+   "options_en": [
+    "It has received forest clearance",
+    "The government has not approved it and the Forest department has received no proposal",
+    "It was approved by the Cabinet",
+    "It was scrapped by the Assembly"
+   ],
+   "options_kn": [
+    "ಅರಣ್ಯ ಅನುಮತಿ ಸಿಕ್ಕಿದೆ",
+    "ಸರ್ಕಾರ ಅನುಮೋದನೆ ನೀಡಿಲ್ಲ, ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಪ್ರಸ್ತಾವನೆಯೂ ಬಂದಿಲ್ಲ",
+    "ಸಂಪುಟ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ",
+    "ವಿಧಾನಸಭೆ ರದ್ದು ಮಾಡಿದೆ"
+   ],
+   "answer": 1,
+   "why_en": "He said no approval has been given and no proposal has reached the Forest department, with strong local opposition in Uttara Kannada and Shivamogga and possible irreversible harm to forests.",
+   "why_kn": "ಸರ್ಕಾರ ಅನುಮೋದನೆ ನೀಡಿಲ್ಲ, ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಪ್ರಸ್ತಾವನೆ ಬಂದಿಲ್ಲ ಎಂದ ಅವರು, ಉತ್ತರ ಕನ್ನಡ ಮತ್ತು ಶಿವಮೊಗ್ಗದಲ್ಲಿ ತೀವ್ರ ವಿರೋಧ ಹಾಗೂ ಅರಣ್ಯಕ್ಕೆ ಮರುಪಡೆಯಲಾಗದ ಹಾನಿಯ ಆತಂಕ ವ್ಯಕ್ತಪಡಿಸಿದರು."
   }
  ]
 }
