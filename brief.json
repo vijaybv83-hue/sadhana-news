@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "sections": [
   {
    "id": "karnataka",
@@ -45,23 +45,23 @@
    ],
    "quiz": [
     {
-     "q": "By when has Karnataka extended the deadline for filing November professional tax and sales tax returns?",
+     "q": "How many candidates from Karnataka scored a 99.99 percentile in CAT 2026?",
      "options": [
-      "15 December",
-      "31 December",
-      "31 January",
-      "20 December"
+      "One",
+      "Two",
+      "Twelve",
+      "Twenty-four"
      ],
      "answer": 1,
-     "why": "The finance department extended the deadline to 31 December after technical glitches on the state portal.",
-     "q_kn": "ನವೆಂಬರ್‌ನ ವೃತ್ತಿ ತೆರಿಗೆ ಮತ್ತು ಮಾರಾಟ ತೆರಿಗೆ ವಿವರಣೆ ಸಲ್ಲಿಸಲು ಕರ್ನಾಟಕ ಯಾವ ದಿನಾಂಕದವರೆಗೆ ಅವಧಿ ವಿಸ್ತರಿಸಿದೆ?",
+     "why": "No Karnataka candidate scored 100 percentile, and two scored 99.99 percentile; twelve candidates nationally scored a perfect 100.",
+     "q_kn": "ಸಿಎಟಿ 2026ರಲ್ಲಿ ಕರ್ನಾಟಕದ ಎಷ್ಟು ಅಭ್ಯರ್ಥಿಗಳು 99.99 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆದರು?",
      "options_kn": [
-      "ಡಿಸೆಂಬರ್ 15",
-      "ಡಿಸೆಂಬರ್ 31",
-      "ಜನವರಿ 31",
-      "ಡಿಸೆಂಬರ್ 20"
+      "ಒಬ್ಬರು",
+      "ಇಬ್ಬರು",
+      "ಹನ್ನೆರಡು ಮಂದಿ",
+      "ಇಪ್ಪತ್ತನಾಲ್ಕು ಮಂದಿ"
      ],
-     "why_kn": "ರಾಜ್ಯ ಪೋರ್ಟಲ್‌ನ ತಾಂತ್ರಿಕ ದೋಷಗಳ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಹಣಕಾಸು ಇಲಾಖೆ ಅವಧಿಯನ್ನು ಡಿಸೆಂಬರ್ 31ರವರೆಗೆ ವಿಸ್ತರಿಸಿದೆ."
+     "why_kn": "ಕರ್ನಾಟಕದ ಯಾರೂ 100 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆಯಲಿಲ್ಲ; ಇಬ್ಬರು 99.99 ಪರ್ಸೆಂಟೈಲ್ ಗಳಿಸಿದರು. ದೇಶದಲ್ಲಿ 12 ಮಂದಿ ಪರಿಪೂರ್ಣ 100 ಪಡೆದರು."
     },
     {
      "q": "Around which date is Chief Minister D K Shivakumar expected in Delhi for cabinet expansion talks?",
@@ -83,25 +83,6 @@
      "why_kn": "ಡಿಸೆಂಬರ್ 28ರ ಸುಮಾರಿಗೆ ದೆಹಲಿಗೆ ತೆರಳಿ ಹಿರಿಯ ಪಕ್ಷ ನಾಯಕರನ್ನು ಭೇಟಿಯಾಗುವ ಸಾಧ್ಯತೆ ಇದೆ ಎಂದು ಅವರ ಆಪ್ತ ಮೂಲಗಳು ತಿಳಿಸಿವೆ."
     },
     {
-     "q": "How many candidates from Karnataka scored a 99.99 percentile in CAT 2026?",
-     "options": [
-      "One",
-      "Two",
-      "Twelve",
-      "Twenty-four"
-     ],
-     "answer": 1,
-     "why": "No Karnataka candidate scored 100 percentile, and two scored 99.99 percentile; twelve candidates nationally scored a perfect 100.",
-     "q_kn": "ಸಿಎಟಿ 2026ರಲ್ಲಿ ಕರ್ನಾಟಕದ ಎಷ್ಟು ಅಭ್ಯರ್ಥಿಗಳು 99.99 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆದರು?",
-     "options_kn": [
-      "ಒಬ್ಬರು",
-      "ಇಬ್ಬರು",
-      "ಹನ್ನೆರಡು ಮಂದಿ",
-      "ಇಪ್ಪತ್ತನಾಲ್ಕು ಮಂದಿ"
-     ],
-     "why_kn": "ಕರ್ನಾಟಕದ ಯಾರೂ 100 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆಯಲಿಲ್ಲ; ಇಬ್ಬರು 99.99 ಪರ್ಸೆಂಟೈಲ್ ಗಳಿಸಿದರು. ದೇಶದಲ್ಲಿ 12 ಮಂದಿ ಪರಿಪೂರ್ಣ 100 ಪಡೆದರು."
-    },
-    {
      "q": "How many days of guaranteed unskilled wage employment will rural households in the drought-affected areas be eligible for in 2026-27?",
      "options": [
       "175 days",
@@ -119,6 +100,25 @@
       "200 ದಿನಗಳು"
      ],
      "why_kn": "ವಿಕಸಿತ ಭಾರತ ಜಿ ರಾಮ್ ಜಿ ಅಡಿ ಹೆಚ್ಚುವರಿ 50 ದಿನ ಸೇರಿ, ಕರ್ನಾಟಕ ಸೇರಿ ಐದು ರಾಜ್ಯಗಳ ಅಧಿಸೂಚಿತ ಬರ ಪೀಡಿತ ಪ್ರದೇಶಗಳ ಕುಟುಂಬಗಳಿಗೆ ಒಟ್ಟು 175 ದಿನಗಳು."
+    },
+    {
+     "q": "By when has Karnataka extended the deadline for filing November professional tax and sales tax returns?",
+     "options": [
+      "15 December",
+      "31 December",
+      "31 January",
+      "20 December"
+     ],
+     "answer": 1,
+     "why": "The finance department extended the deadline to 31 December after technical glitches on the state portal.",
+     "q_kn": "ನವೆಂಬರ್‌ನ ವೃತ್ತಿ ತೆರಿಗೆ ಮತ್ತು ಮಾರಾಟ ತೆರಿಗೆ ವಿವರಣೆ ಸಲ್ಲಿಸಲು ಕರ್ನಾಟಕ ಯಾವ ದಿನಾಂಕದವರೆಗೆ ಅವಧಿ ವಿಸ್ತರಿಸಿದೆ?",
+     "options_kn": [
+      "ಡಿಸೆಂಬರ್ 15",
+      "ಡಿಸೆಂಬರ್ 31",
+      "ಜನವರಿ 31",
+      "ಡಿಸೆಂಬರ್ 20"
+     ],
+     "why_kn": "ರಾಜ್ಯ ಪೋರ್ಟಲ್‌ನ ತಾಂತ್ರಿಕ ದೋಷಗಳ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಹಣಕಾಸು ಇಲಾಖೆ ಅವಧಿಯನ್ನು ಡಿಸೆಂಬರ್ 31ರವರೆಗೆ ವಿಸ್ತರಿಸಿದೆ."
     }
    ]
   },
@@ -128,16 +128,16 @@
    "name_kn": "ರಾಷ್ಟ್ರೀಯ",
    "items": [
     {
-     "id": "n-16",
-     "en": "Prime Minister Narendra Modi told NDA MPs at the Parliamentary Party meeting in New Delhi to strengthen their engagement with young people, women, business communities and MSMEs, and urged them to promote sports, the Fit India movement and a drug-free India by keeping young people away from substance abuse. Parliamentary Affairs Minister Kiren Rijiju said the Prime Minister also encouraged MPs to take an active part in parliamentary proceedings; women NDA MPs felicitated him over the Nari Shakti Vandan Adhiniyam.",
-     "kn": "ನವದೆಹಲಿಯಲ್ಲಿ ನಡೆದ ಎನ್‌ಡಿಎ ಸಂಸದೀಯ ಪಕ್ಷದ ಸಭೆಯಲ್ಲಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರು, ಯುವಜನರು, ಮಹಿಳೆಯರು, ವ್ಯಾಪಾರ ಸಮುದಾಯಗಳು ಮತ್ತು ಸೂಕ್ಷ್ಮ, ಅಲ್ಪ ಮತ್ತು ಮಧ್ಯಮ ಉದ್ಯಮಗಳೊಂದಿಗೆ ಸಂಪರ್ಕ ಬಲಪಡಿಸುವಂತೆ ಎನ್‌ಡಿಎ ಸಂಸದರಿಗೆ ಸೂಚಿಸಿದರು; ಕ್ರೀಡೆ, ಫಿಟ್ ಇಂಡಿಯಾ ಮತ್ತು ಮಾದಕ ವಸ್ತು ಮುಕ್ತ ಭಾರತದ ಗುರಿಗೆ ಕೊಡುಗೆ ನೀಡುವಂತೆಯೂ ಕೇಳಿಕೊಂಡರು. ಸಂಸದೀಯ ಕಾರ್ಯವಿಧಾನಗಳಲ್ಲಿ ಸಕ್ರಿಯವಾಗಿ ಪಾಲ್ಗೊಳ್ಳುವಂತೆಯೂ ಪ್ರಧಾನಿ ಪ್ರೋತ್ಸಾಹಿಸಿದರೆಂದು ಸಂಸದೀಯ ವ್ಯವಹಾರಗಳ ಸಚಿವ ಕಿರಣ್ ರಿಜಿಜು ತಿಳಿಸಿದರು; ನಾರಿ ಶಕ್ತಿ ವಂದನ್ ಅಧಿನಿಯಮದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಎನ್‌ಡಿಎ ಮಹಿಳಾ ಸಂಸದೆಯರು ಅವರನ್ನು ಅಭಿನಂದಿಸಿದರು.",
-     "source": "https://newsonair.gov.in/pm-urges-nda-mps-to-strengthen-engagement-with-youth-women-and-business-communities-calls-for-promoting-sports-and-vision-of-a-drug-free-india/"
+     "id": "n-18",
+     "en": "Good Governance Day is observed today, 25 December, the birth anniversary of former prime minister and Bharat Ratna Atal Bihari Vajpayee, to promote awareness of transparency, accountability and good governance. The week-long Good Governance Week, now in its sixth national edition, runs from 18 to 25 December, and the Prashasan Gaon Ki Ore campaign this year covers about 800 districts with grievance redressal through CPGRAMS and state portals.",
+     "kn": "ಮಾಜಿ ಪ್ರಧಾನಿ ಮತ್ತು ಭಾರತರತ್ನ ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ ಅವರ ಜನ್ಮದಿನವಾದ ಇಂದು, ಡಿಸೆಂಬರ್ 25, ಸುಶಾಸನ ದಿನವಾಗಿ ದೇಶದಾದ್ಯಂತ ಆಚರಿಸಲಾಗುತ್ತಿದೆ; ಪಾರದರ್ಶಕತೆ, ಹೊಣೆಗಾರಿಕೆ ಮತ್ತು ಸುಶಾಸನದ ಬಗ್ಗೆ ನಾಗರಿಕರಲ್ಲಿ ಅರಿವು ಮೂಡಿಸುವುದು ಇದರ ಉದ್ದೇಶ. ಈಗ ಆರನೇ ರಾಷ್ಟ್ರೀಯ ಆವೃತ್ತಿಯಾಗಿರುವ ಸುಶಾಸನ ಸಪ್ತಾಹ ಡಿಸೆಂಬರ್ 18ರಿಂದ 25ರವರೆಗೆ ನಡೆಯುತ್ತಿದ್ದು, ಈ ವರ್ಷದ 'ಪ್ರಶಾಸನ್ ಗಾಂವ್ ಕಿ ಓರೆ' ಅಭಿಯಾನ ಸುಮಾರು 800 ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಸಿಪಿಜಿಆರ್‌ಎಎಂಎಸ್ ಮತ್ತು ರಾಜ್ಯ ಪೋರ್ಟಲ್‌ಗಳ ಮೂಲಕ ದೂರು ಪರಿಹಾರವನ್ನು ಒಳಗೊಂಡಿದೆ.",
+     "source": "https://newsonair.gov.in/good-governance-day-commemorates-birth-anniversary-of-former-pm-atal-bihari-vajpayee/"
     },
     {
-     "id": "n-17",
-     "en": "West Bengal Police have arrested all ten accused in the Chinakuri coal mine blast in Asansol, including, in the latest arrests, the general manager of Innovative Mining Projects, Soumen Chatterjee, and the company's promoter Alok Agarwal. Coal and Mines Minister G Kishan Reddy commended the state police and said the government stands with the affected families and that those responsible must face the full force of the law.",
-     "kn": "ಅಸನ್ಸೋಲ್‌ನ ಚಿನಾಕುರಿ ಕಲ್ಲಿದ್ದಲು ಗಣಿ ಸ್ಫೋಟ ಪ್ರಕರಣದಲ್ಲಿ ಆರೋಪಿಗಳೆಲ್ಲರನ್ನೂ, ಒಟ್ಟು ಹತ್ತು ಮಂದಿಯನ್ನು ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪೊಲೀಸರು ಬಂಧಿಸಿದ್ದಾರೆ. ಇತ್ತೀಚಿನ ಬಂಧನಗಳಲ್ಲಿ ಇನ್ನೋವೇಟಿವ್ ಮೈನಿಂಗ್ ಪ್ರಾಜೆಕ್ಟ್ಸ್‌ನ ಮಹಾ ವ್ಯವಸ್ಥಾಪಕ ಸೌಮೆನ್ ಚಟರ್ಜಿ ಮತ್ತು ಕಂಪನಿಯ ಪ್ರವರ್ತಕ ಅಲೋಕ್ ಅಗರ್ವಾಲ್ ಇದ್ದಾರೆ. ರಾಜ್ಯ ಪೊಲೀಸ್ ತಂಡವನ್ನು ಕಲ್ಲಿದ್ದಲು ಮತ್ತು ಗಣಿ ಸಚಿವ ಜಿ. ಕಿಶನ್ ರೆಡ್ಡಿ ಅಭಿನಂದಿಸಿದ್ದು, ಸರ್ಕಾರ ಬಾಧಿತ ಕುಟುಂಬಗಳ ಜೊತೆಗಿದೆ ಮತ್ತು ಆರೋಪಿಗಳಿಗೆ ಕಾನೂನಿನ ಪೂರ್ಣ ಶಿಕ್ಷೆ ಆಗಬೇಕು ಎಂದರು.",
-     "source": "https://newsonair.gov.in/west-bengal-police-arrests-all-ten-accused-in-chinakuri-coal-mine-blast-case/"
+     "id": "n-19",
+     "en": "India has condemned the attack on the Nicaragua-flagged tanker MT AL TARF off the coast of Oman, which had 13 Indian seafarers on board. Eight were evacuated safely ashore and three injured are under treatment, while Omani authorities are searching for two missing crew; the Indian embassy in Oman is assisting the rescued and injured. New Delhi expressed grave concern at the continued attacks on commercial vessels and seafarers and thanked Oman for its support.",
+     "kn": "ಒಮಾನ್ ಕರಾವಳಿ ಬಳಿ ನಿಕರಾಗುವಾ ಧ್ವಜದ ಟ್ಯಾಂಕರ್ ಎಂಟಿ ಅಲ್ ತರ್ಫ್ ಮೇಲೆ ನಡೆದ ದಾಳಿಯನ್ನು ಭಾರತ ಖಂಡಿಸಿದೆ; ನೌಕೆಯಲ್ಲಿ 13 ಭಾರತೀಯ ನಾವಿಕರಿದ್ದರು. ಎಂಟು ಮಂದಿಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ದಡಕ್ಕೆ ತಲುಪಿಸಲಾಗಿದ್ದು, ಮೂವರು ಗಾಯಾಳುಗಳು ಚಿಕಿತ್ಸೆ ಪಡೆಯುತ್ತಿದ್ದಾರೆ; ಕಾಣೆಯಾದ ಇಬ್ಬರು ಸಿಬ್ಬಂದಿಗೆ ಒಮಾನ್ ಅಧಿಕಾರಿಗಳು ಶೋಧ ನಡೆಸುತ್ತಿದ್ದಾರೆ. ಒಮಾನ್‌ನಲ್ಲಿರುವ ಭಾರತೀಯ ರಾಯಭಾರ ಕಚೇರಿ ರಕ್ಷಿತರು ಮತ್ತು ಗಾಯಾಳುಗಳಿಗೆ ನೆರವು ನೀಡುತ್ತಿದೆ. ವಾಣಿಜ್ಯ ನೌಕೆಗಳು ಮತ್ತು ನಾವಿಕರ ಮೇಲಿನ ದಾಳಿಗಳ ಮುಂದುವರಿಕೆ ಬಗ್ಗೆ ಭಾರತ ತೀವ್ರ ಕಳವಳ ವ್ಯಕ್ತಪಡಿಸಿ, ಒಮಾನ್‌ನ ನೆರವಿಗೆ ಕೃತಜ್ಞತೆ ಸಲ್ಲಿಸಿದೆ.",
+     "source": "https://newsonair.gov.in/india-condemns-attack-on-tanker-off-oman-coast-with-13-indian-seafarers-on-board/"
     },
     {
      "id": "n-12",
@@ -165,6 +165,44 @@
     }
    ],
    "quiz": [
+    {
+     "q": "Good Governance Day on 25 December marks the birth anniversary of which former prime minister?",
+     "options": [
+      "Atal Bihari Vajpayee",
+      "Jawaharlal Nehru",
+      "Lal Bahadur Shastri",
+      "Morarji Desai"
+     ],
+     "answer": 0,
+     "why": "The day commemorates Atal Bihari Vajpayee's birth anniversary and is the last day of Good Governance Week, held from 18 to 25 December.",
+     "q_kn": "ಡಿಸೆಂಬರ್ 25ರ ಸುಶಾಸನ ದಿನ ಯಾವ ಮಾಜಿ ಪ್ರಧಾನಿಯ ಜನ್ಮದಿನವನ್ನು ಸ್ಮರಿಸುತ್ತದೆ?",
+     "options_kn": [
+      "ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ",
+      "ಜವಾಹರಲಾಲ್ ನೆಹರೂ",
+      "ಲಾಲ್ ಬಹದ್ದೂರ್ ಶಾಸ್ತ್ರಿ",
+      "ಮೊರಾರ್ಜಿ ದೇಸಾಯಿ"
+     ],
+     "why_kn": "ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ ಅವರ ಜನ್ಮದಿನವನ್ನು ಈ ದಿನ ಸ್ಮರಿಸಲಾಗುತ್ತದೆ; ಡಿಸೆಂಬರ್ 18ರಿಂದ 25ರವರೆಗಿನ ಸುಶಾಸನ ಸಪ್ತಾಹದ ಕೊನೆಯ ದಿನವೂ ಇದೇ."
+    },
+    {
+     "q": "How many Indian seafarers were on board the tanker MT AL TARF attacked off Oman?",
+     "options": [
+      "13",
+      "8",
+      "3",
+      "2"
+     ],
+     "answer": 0,
+     "why": "Thirteen Indian seafarers were aboard; eight were evacuated ashore, three are injured and under treatment, and two are missing.",
+     "q_kn": "ಒಮಾನ್ ಬಳಿ ದಾಳಿಗೆ ತುತ್ತಾದ ಎಂಟಿ ಅಲ್ ತರ್ಫ್ ಟ್ಯಾಂಕರ್‌ನಲ್ಲಿ ಎಷ್ಟು ಭಾರತೀಯ ನಾವಿಕರಿದ್ದರು?",
+     "options_kn": [
+      "13",
+      "8",
+      "3",
+      "2"
+     ],
+     "why_kn": "13 ಭಾರತೀಯ ನಾವಿಕರಿದ್ದರು; ಎಂಟು ಮಂದಿ ದಡಕ್ಕೆ ಸುರಕ್ಷಿತವಾಗಿ ತಲುಪಿದರು, ಮೂವರು ಗಾಯಾಳುಗಳು ಚಿಕಿತ್ಸೆಯಲ್ಲಿದ್ದಾರೆ, ಇಬ್ಬರು ಕಾಣೆಯಾಗಿದ್ದಾರೆ."
+    },
     {
      "q": "To which rank has India climbed in the Travel and Tourism Development Index 2026?",
      "options": [
@@ -202,25 +240,6 @@
       "ಏಳು"
      ],
      "why_kn": "ಮುಚ್ಚಿದ ಕೋಣೆಯಲ್ಲಿ ರಾತ್ರಿಯಿಡೀ ಜನರೇಟರ್ ಚಾಲನೆಯಲ್ಲಿದ್ದ ಪುರುಣ ಸಾಹಿಯಲ್ಲಿ ಒಂಬತ್ತು ಕಾರ್ಮಿಕರು ಕಾರ್ಬನ್ ಮಾನಾಕ್ಸೈಡ್ ವಿಷದಿಂದ ಮೃತಪಟ್ಟರು ಎಂದು ಶಂಕಿಸಲಾಗಿದೆ."
-    },
-    {
-     "q": "India condemned airstrikes on Afghan territory by which country?",
-     "options": [
-      "Iran",
-      "Turkey",
-      "Pakistan",
-      "China"
-     ],
-     "answer": 2,
-     "why": "The External Affairs Ministry said Pakistan's strikes violate international law and killed innocent civilians, including women and children.",
-     "q_kn": "ಅಫ್ಘಾನಿಸ್ತಾನದ ಭೂಪ್ರದೇಶದ ಮೇಲಿನ ವಾಯುದಾಳಿಗಳನ್ನು ಭಾರತ ಯಾವ ದೇಶದ ವಿರುದ್ಧ ಖಂಡಿಸಿತು?",
-     "options_kn": [
-      "ಇರಾನ್",
-      "ಟರ್ಕಿ",
-      "ಪಾಕಿಸ್ತಾನ",
-      "ಚೀನಾ"
-     ],
-     "why_kn": "ಪಾಕಿಸ್ತಾನದ ದಾಳಿಗಳು ಅಂತರರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಉಲ್ಲಂಘಿಸಿ ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳಂತಹ ನಿರಪರಾಧಿ ನಾಗರಿಕರನ್ನು ಬಲಿ ತೆಗೆದುಕೊಂಡಿವೆ ಎಂದು ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ಹೇಳಿತು."
     }
    ]
   },
@@ -229,12 +248,6 @@
    "name": "World",
    "name_kn": "ವಿಶ್ವ",
    "items": [
-    {
-     "id": "w-14",
-     "en": "The Indian-flagged Shipping Corporation of India vessel Desh Mahima rescued 13 of the 23 crew members, including all six Indian seafarers, from the Panama-flagged bulk carrier MV KEN G after it was hit by a projectile attack in the Gulf of Oman on Tuesday. Ports, Shipping and Waterways Minister Sarbananda Sonowal said the remaining crew chose to stay aboard to keep fighting the fire, and commended the master and crew of Desh Mahima.",
-     "kn": "ಒಮಾನ್ ಕೊಲ್ಲಿಯಲ್ಲಿ ಮಂಗಳವಾರ ಕ್ಷಿಪಣಿ ದಾಳಿಗೆ ತುತ್ತಾದ ಪನಾಮಾ ಧ್ವಜದ ಬಲ್ಕ್ ಕ್ಯಾರಿಯರ್ ಎಂವಿ ಕೆನ್ ಜಿ ನೌಕೆಯ 23 ಸಿಬ್ಬಂದಿಯಲ್ಲಿ 13 ಮಂದಿಯನ್ನು, ಅವರಲ್ಲಿ ಆರು ಭಾರತೀಯ ನಾವಿಕರೂ ಸೇರಿದ್ದಾರೆ, ಭಾರತೀಯ ಧ್ವಜದ ಷಿಪ್ಪಿಂಗ್ ಕಾರ್ಪೊರೇಷನ್ ಆಫ್ ಇಂಡಿಯಾ ನೌಕೆ ದೇಶ್ ಮಹಿಮಾ ರಕ್ಷಿಸಿತು. ಉಳಿದ ಸಿಬ್ಬಂದಿ ಬೆಂಕಿ ನಂದಿಸುವ ಕಾರ್ಯ ಮುಂದುವರಿಸಲು ನೌಕೆಯಲ್ಲೇ ಉಳಿಯಲು ನಿರ್ಧರಿಸಿದರು ಎಂದು ಬಂದರು, ಹಡಗು ಮತ್ತು ಜಲಮಾರ್ಗ ಸಚಿವ ಸರ್ಬಾನಂದ ಸೋನೋವಾಲ್ ತಿಳಿಸಿ, ದೇಶ್ ಮಹಿಮಾ ನೌಕೆಯ ಕ್ಯಾಪ್ಟನ್ ಮತ್ತು ಸಿಬ್ಬಂದಿಯ ಧೈರ್ಯವನ್ನು ಶ್ಲಾಘಿಸಿದರು.",
-     "source": "https://newsonair.gov.in/indian-vessel-desh-mahima-rescues-13-crew-members-including-six-indians-after-gulf-of-oman-attack/"
-    },
     {
      "id": "w-7",
      "en": "At least 16 people were killed and dozens injured in Russian missile and drone attacks across Ukraine overnight, hours before a proposed 48-hour Christmas ceasefire was to begin. President Volodymyr Zelenskyy said Russia fired more than 240 attack drones and dozens of ballistic and cruise missiles at Kyiv, Zaporizhzhia, Dnipropetrovsk and other regions; seven people were killed in Zaporizhzhia, and a major bridge in Kyiv was closed after being hit. The Kremlin said the ceasefire will take effect as scheduled and warned of an immediate response to any violation.",
@@ -258,6 +271,12 @@
      "en": "A suicide blast at funeral prayers in the Qambar Khel area of Bara tehsil in Khyber district, Khyber Pakhtunkhwa, killed 27 people and injured 52. The district police officer said the explosion came while the funeral prayer was being offered; authorities were analysing the explosive material, and emergency services said several of the injured were in critical condition.",
      "kn": "ಖೈಬರ್ ಪಖ್ತುನ್ಖ್ವಾದ ಖೈಬರ್ ಜಿಲ್ಲೆಯ ಬಾರಾ ತಹಸೀಲ್‌ನ ಕಂಬರ್ ಖೇಲ್ ಪ್ರದೇಶದಲ್ಲಿ ಅಂತ್ಯಕ್ರಿಯೆಯ ಪ್ರಾರ್ಥನೆ ವೇಳೆ ನಡೆದ ಆತ್ಮಹತ್ಯಾ ಬಾಂಬ್ ಸ್ಫೋಟದಲ್ಲಿ 27 ಮಂದಿ ಮೃತಪಟ್ಟು 52 ಮಂದಿ ಗಾಯಗೊಂಡರು. ಪ್ರಾರ್ಥನೆ ನಡೆಯುತ್ತಿರುವಾಗಲೇ ಸ್ಫೋಟ ಸಂಭವಿಸಿದೆ ಎಂದು ಜಿಲ್ಲಾ ಪೊಲೀಸ್ ಅಧಿಕಾರಿ ಹೇಳಿದರು; ಸ್ಫೋಟಕ ವಸ್ತುವಿನ ವಿಶ್ಲೇಷಣೆ ನಡೆಯುತ್ತಿದ್ದು, ಗಾಯಾಳುಗಳಲ್ಲಿ ಹಲವರ ಸ್ಥಿತಿ ಗಂಭೀರವಾಗಿದೆ ಎಂದು ತುರ್ತು ಸೇವೆಗಳು ತಿಳಿಸಿವೆ.",
      "source": "https://newsonair.gov.in/pakistan-27-killed-52-injured-in-suicide-blast-during-funeral-prayers/"
+    },
+    {
+     "id": "w-14",
+     "en": "The Indian-flagged Shipping Corporation of India vessel Desh Mahima rescued 13 of the 23 crew members, including all six Indian seafarers, from the Panama-flagged bulk carrier MV KEN G after it was hit by a projectile attack in the Gulf of Oman on Tuesday. Ports, Shipping and Waterways Minister Sarbananda Sonowal said the remaining crew chose to stay aboard to keep fighting the fire, and commended the master and crew of Desh Mahima.",
+     "kn": "ಒಮಾನ್ ಕೊಲ್ಲಿಯಲ್ಲಿ ಮಂಗಳವಾರ ಕ್ಷಿಪಣಿ ದಾಳಿಗೆ ತುತ್ತಾದ ಪನಾಮಾ ಧ್ವಜದ ಬಲ್ಕ್ ಕ್ಯಾರಿಯರ್ ಎಂವಿ ಕೆನ್ ಜಿ ನೌಕೆಯ 23 ಸಿಬ್ಬಂದಿಯಲ್ಲಿ 13 ಮಂದಿಯನ್ನು, ಅವರಲ್ಲಿ ಆರು ಭಾರತೀಯ ನಾವಿಕರೂ ಸೇರಿದ್ದಾರೆ, ಭಾರತೀಯ ಧ್ವಜದ ಷಿಪ್ಪಿಂಗ್ ಕಾರ್ಪೊರೇಷನ್ ಆಫ್ ಇಂಡಿಯಾ ನೌಕೆ ದೇಶ್ ಮಹಿಮಾ ರಕ್ಷಿಸಿತು. ಉಳಿದ ಸಿಬ್ಬಂದಿ ಬೆಂಕಿ ನಂದಿಸುವ ಕಾರ್ಯ ಮುಂದುವರಿಸಲು ನೌಕೆಯಲ್ಲೇ ಉಳಿಯಲು ನಿರ್ಧರಿಸಿದರು ಎಂದು ಬಂದರು, ಹಡಗು ಮತ್ತು ಜಲಮಾರ್ಗ ಸಚಿವ ಸರ್ಬಾನಂದ ಸೋನೋವಾಲ್ ತಿಳಿಸಿ, ದೇಶ್ ಮಹಿಮಾ ನೌಕೆಯ ಕ್ಯಾಪ್ಟನ್ ಮತ್ತು ಸಿಬ್ಬಂದಿಯ ಧೈರ್ಯವನ್ನು ಶ್ಲಾಘಿಸಿದರು.",
+     "source": "https://newsonair.gov.in/indian-vessel-desh-mahima-rescues-13-crew-members-including-six-indians-after-gulf-of-oman-attack/"
     },
     {
      "id": "w-13",
@@ -352,8 +371,8 @@
    "items": [
     {
      "id": "b-1",
-     "en": "Markets closed lower on Thursday, 24 December. The BSE Sensex ended at 82,179.20, down 786.13 points or 0.95 per cent, and the NSE Nifty at 25,280.40, down 245.60 points or 0.96 per cent. The NSE Bank Nifty was almost flat at 62,977.10, down 13.40 points or 0.02 per cent, while the BSE Focused IT index fell 932.02 points or 2.40 per cent, so IT stocks led the fall. The RBI reference rate put the rupee at 92.83 to the dollar, about 8 paise stronger than Wednesday's 92.91. The India Bullion and Jewellers Association put gold of 999 purity at Rs 1,25,452 per 10 grams at its closing rate, up Rs 1,376 from Wednesday's Rs 1,24,076.",
-     "kn": "ಗುರುವಾರ, ಡಿಸೆಂಬರ್ 24ರಂದು ಮಾರುಕಟ್ಟೆಗಳು ಕುಸಿತದೊಂದಿಗೆ ಮುಕ್ತಾಯಗೊಂಡವು. ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ 82,179.20ಕ್ಕೆ ಇಳಿದು 786.13 ಅಂಕಗಳು ಅಥವಾ ಶೇಕಡಾ 0.95 ನಷ್ಟವಾಯಿತು; ಎನ್‌ಎಸ್‌ಇ ನಿಫ್ಟಿ 25,280.40ಕ್ಕೆ ಇಳಿದು 245.60 ಅಂಕಗಳು ಅಥವಾ ಶೇಕಡಾ 0.96 ಕುಸಿಯಿತು. ಎನ್‌ಎಸ್‌ಇ ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ 62,977.10ಕ್ಕೆ ಬಹುತೇಕ ಬದಲಾಗದೆ ಉಳಿದು 13.40 ಅಂಕಗಳು ಅಥವಾ ಶೇಕಡಾ 0.02 ಮಾತ್ರ ಇಳಿಯಿತು; ಬಿಎಸ್‌ಇ ಫೋಕಸ್ಡ್ ಐಟಿ ಸೂಚ್ಯಂಕ 932.02 ಅಂಕಗಳು ಅಥವಾ ಶೇಕಡಾ 2.40 ಕುಸಿಯಿತು. ಅಂದರೆ ಇಳಿಕೆಗೆ ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಷೇರುಗಳೇ ಮುಖ್ಯ ಕಾರಣ. ಡಾಲರ್ ಎದುರು ರೂಪಾಯಿಯನ್ನು ಆರ್‌ಬಿಐ ಉಲ್ಲೇಖ ದರದಲ್ಲಿ 92.83 ಎಂದು ನಮೂದಿಸಲಾಗಿದ್ದು, ಬುಧವಾರದ 92.91ಕ್ಕೆ ಹೋಲಿಸಿದರೆ ಸುಮಾರು 8 ಪೈಸೆ ಬಲವಾಗಿದೆ. ಭಾರತೀಯ ಚಿನ್ನ ಮತ್ತು ಆಭರಣ ವ್ಯಾಪಾರಿಗಳ ಸಂಸ್ಥೆ (ಐಬಿಜೆಎ) ಮುಕ್ತಾಯ ದರದಲ್ಲಿ 999 ಪರಿಶುದ್ಧತೆಯ ಚಿನ್ನ ಪ್ರತಿ 10 ಗ್ರಾಂಗೆ 1,25,452 ರೂಪಾಯಿ ಎಂದು ತಿಳಿಸಿದೆ; ಬುಧವಾರದ 1,24,076ಕ್ಕೆ ಹೋಲಿಸಿದರೆ 1,376 ರೂಪಾಯಿ ಏರಿಕೆ.",
+     "en": "Indian equity markets are shut today, Friday 25 December, for Christmas, so there is no closing line. At Thursday's close the BSE Sensex was 82,179.20, down 786.13 points or 0.95 per cent, the NSE Nifty 25,280.40, down 245.60 points or 0.96 per cent, and the NSE Bank Nifty 62,977.10, down 13.40 points or 0.02 per cent, with the BSE Focused IT index down 2.40 per cent. The RBI reference rate was 92.83 to the dollar and the bullion association's closing gold rate was Rs 1,25,452 per 10 grams of 999 purity. Trading resumes on Monday, 28 December.",
+     "kn": "ಕ್ರಿಸ್‌ಮಸ್ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಇಂದು, ಶುಕ್ರವಾರ ಡಿಸೆಂಬರ್ 25ರಂದು ಭಾರತೀಯ ಷೇರು ಮಾರುಕಟ್ಟೆಗಳು ಬಂದ್ ಇವೆ; ಹಾಗಾಗಿ ಇಂದಿನ ಮುಕ್ತಾಯ ದರವಿಲ್ಲ. ಗುರುವಾರದ ಮುಕ್ತಾಯದಲ್ಲಿ ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ 82,179.20 (786.13 ಅಂಕ ಅಥವಾ ಶೇ.0.95 ನಷ್ಟ), ಎನ್‌ಎಸ್‌ಇ ನಿಫ್ಟಿ 25,280.40 (245.60 ಅಂಕ ಅಥವಾ ಶೇ.0.96 ನಷ್ಟ), ಎನ್‌ಎಸ್‌ಇ ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ 62,977.10 (13.40 ಅಂಕ ಅಥವಾ ಶೇ.0.02 ನಷ್ಟ) ಇತ್ತು; ಬಿಎಸ್‌ಇ ಫೋಕಸ್ಡ್ ಐಟಿ ಸೂಚ್ಯಂಕ ಶೇ.2.40 ಕುಸಿತ ಕಂಡಿತು. ಆರ್‌ಬಿಐ ಉಲ್ಲೇಖ ದರ ಡಾಲರ್‌ಗೆ 92.83 ಆಗಿತ್ತು; ಐಬಿಜೆಎ ಮುಕ್ತಾಯ ದರದಲ್ಲಿ 999 ಪರಿಶುದ್ಧತೆಯ ಚಿನ್ನ ಪ್ರತಿ 10 ಗ್ರಾಂಗೆ 1,25,452 ರೂಪಾಯಿ. ಮುಂದಿನ ವಹಿವಾಟು ಸೋಮವಾರ, ಡಿಸೆಂಬರ್ 28ರಂದು.",
      "source": "https://www.nseindia.com/market-data/live-market-indices"
     },
     {
@@ -389,23 +408,23 @@
    ],
    "quiz": [
     {
-     "q": "By how many points did the Sensex fall when the market closed on 24 December?",
+     "q": "Why is there no closing market line for Friday, 25 December?",
      "options": [
-      "786.13 points",
-      "245.60 points",
-      "13.40 points",
-      "932.02 points"
+      "The markets are shut for Christmas",
+      "The markets are shut for a bank strike",
+      "The exchanges halted trading after a crash",
+      "It is a weekend"
      ],
      "answer": 0,
-     "why": "The Sensex fell 786.13 points, or 0.95 per cent, to 82,179.20; 245.60 was the Nifty fall, 13.40 the Bank Nifty fall, and 932.02 the fall in the BSE Focused IT index.",
-     "q_kn": "ಡಿಸೆಂಬರ್ 24ರಂದು ಮಾರುಕಟ್ಟೆ ಮುಕ್ತಾಯದ ವೇಳೆ ಸೆನ್ಸೆಕ್ಸ್ ಎಷ್ಟು ಅಂಕಗಳಷ್ಟು ಕುಸಿಯಿತು?",
+     "why": "The exchanges were closed for Christmas, with the NSE page still showing the 24 December session as the latest; trading resumes on Monday, 28 December.",
+     "q_kn": "ಶುಕ್ರವಾರ, ಡಿಸೆಂಬರ್ 25ಕ್ಕೆ ಮಾರುಕಟ್ಟೆ ಮುಕ್ತಾಯ ದರ ಏಕೆ ಇಲ್ಲ?",
      "options_kn": [
-      "786.13 ಅಂಕಗಳು",
-      "245.60 ಅಂಕಗಳು",
-      "13.40 ಅಂಕಗಳು",
-      "932.02 ಅಂಕಗಳು"
+      "ಕ್ರಿಸ್‌ಮಸ್ ಹಬ್ಬಕ್ಕೆ ಮಾರುಕಟ್ಟೆ ಬಂದ್",
+      "ಬ್ಯಾಂಕ್ ಮುಷ್ಕರ",
+      "ಕುಸಿತದ ನಂತರ ವಹಿವಾಟು ನಿಲ್ಲಿಸಲಾಗಿದೆ",
+      "ವಾರಾಂತ್ಯ"
      ],
-     "why_kn": "ಸೆನ್ಸೆಕ್ಸ್ 786.13 ಅಂಕಗಳು ಅಥವಾ ಶೇ.0.95 ಕುಸಿದು 82,179.20ಕ್ಕೆ ಇಳಿಯಿತು; 245.60 ನಿಫ್ಟಿ ನಷ್ಟ, 13.40 ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ ನಷ್ಟ, 932.02 ಬಿಎಸ್‌ಇ ಫೋಕಸ್ಡ್ ಐಟಿ ನಷ್ಟ."
+     "why_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಷೇರುಪೇಟೆಗಳು ಬಂದ್ ಇದ್ದವು; ಎನ್‌ಎಸ್‌ಇ ಪುಟದಲ್ಲಿ ಇನ್ನೂ ಡಿಸೆಂಬರ್ 24ರ ಅವಧಿಯೇ ಇತ್ತೀಚಿನದು. ಮುಂದಿನ ವಹಿವಾಟು ಸೋಮವಾರ, ಡಿಸೆಂಬರ್ 28."
     },
     {
      "q": "Of the roughly Rs 1.58 lakh crore additional spending approved by Parliament, how much is supplementary grants?",
@@ -463,44 +482,6 @@
       "ದೂರಸಂಪರ್ಕ ಸೇವಾ ಪೂರೈಕೆದಾರರಿಗೆ"
      ],
      "why_kn": "ಶುಲ್ಕ ನೇರವಾಗಿ ಗ್ರಾಹಕರಿಗಲ್ಲ, ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಬ್ಯಾಂಕುಗಳಿಗೆ ಅನ್ವಯವಾಗುತ್ತದೆ; ಸುಮಾರು ಶೇ.4ರಷ್ಟು ವ್ಯಾಪಾರಿ ವಹಿವಾಟುಗಳಿಗೆ ಮಾತ್ರ ಎಂದು ಸಚಿವರು ಹೇಳಿದರು."
-    },
-    {
-     "q": "By when does the government plan to expand the power transmission network to more than 6.4 lakh circuit kilometres?",
-     "options": [
-      "March 2032",
-      "March 2030",
-      "March 2035",
-      "December 2029"
-     ],
-     "answer": 0,
-     "why": "The Power Minister told the Lok Sabha the National Electricity Plan targets more than 6.4 lakh circuit kilometres and over 23,000 GVA of transformation capacity by March 2032.",
-     "q_kn": "ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್‌ಗಳಿಗೂ ಹೆಚ್ಚಿಸುವ ಯೋಜನೆ ಯಾವಾಗದ್ದು?",
-     "options_kn": [
-      "ಮಾರ್ಚ್ 2032",
-      "ಮಾರ್ಚ್ 2030",
-      "ಮಾರ್ಚ್ 2035",
-      "ಡಿಸೆಂಬರ್ 2029"
-     ],
-     "why_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಮತ್ತು 23,000 ಜಿವಿಎಗಿಂತ ಹೆಚ್ಚು ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ಗುರಿ ಎಂದು ವಿದ್ಯುತ್ ಸಚಿವರು ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದರು."
-    },
-    {
-     "q": "By how much is the six-laning of NH-65 between Hyderabad and Vijayawada expected to cut travel time?",
-     "options": [
-      "From about 4.5 hours to three hours",
-      "From six hours to four hours",
-      "From three hours to two hours",
-      "From five hours to 3.5 hours"
-     ],
-     "answer": 0,
-     "why": "The Rs 10,287-crore project is expected to bring the drive down from about 4.5 hours to three hours and will be built in two and a half years.",
-     "q_kn": "ಹೈದರಾಬಾದ್-ವಿಜಯವಾಡ ನಡುವಿನ ಎನ್‌ಎಚ್-65 ಆರು ಪಥಗಳ ವಿಸ್ತರಣೆಯಿಂದ ಪ್ರಯಾಣ ಸಮಯ ಎಷ್ಟು ಕಡಿಮೆಯಾಗಲಿದೆ?",
-     "options_kn": [
-      "ಸುಮಾರು 4.5 ಗಂಟೆಯಿಂದ ಮೂರು ಗಂಟೆಗೆ",
-      "ಆರು ಗಂಟೆಯಿಂದ ನಾಲ್ಕು ಗಂಟೆಗೆ",
-      "ಮೂರು ಗಂಟೆಯಿಂದ ಎರಡು ಗಂಟೆಗೆ",
-      "ಐದು ಗಂಟೆಯಿಂದ 3.5 ಗಂಟೆಗೆ"
-     ],
-     "why_kn": "10,287 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚದ ಈ ಯೋಜನೆ ಪ್ರಯಾಣ ಸಮಯವನ್ನು ಸುಮಾರು 4.5 ಗಂಟೆಯಿಂದ ಮೂರು ಗಂಟೆಗೆ ತಗ್ಗಿಸಲಿದ್ದು, ಎರಡೂವರೆ ವರ್ಷಗಳಲ್ಲಿ ಪೂರ್ಣಗೊಳ್ಳಲಿದೆ."
     }
    ]
   },
@@ -547,6 +528,25 @@
     }
    ],
    "quiz": [
+    {
+     "q": "How many medals did India win at the Asian Youth Archery Championships in Sharjah?",
+     "options": [
+      "19",
+      "14",
+      "10",
+      "24"
+     ],
+     "answer": 0,
+     "why": "India topped the table with 19 medals, 10 gold, seven silver and two bronze, beating its previous best of seven golds in 2024.",
+     "q_kn": "ಶಾರ್ಜಾದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಪದಕ ಗೆದ್ದಿತು?",
+     "options_kn": [
+      "19",
+      "14",
+      "10",
+      "24"
+     ],
+     "why_kn": "10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು ಸೇರಿ 19 ಪದಕಗಳೊಂದಿಗೆ ಭಾರತ ಅಗ್ರಸ್ಥಾನ ಪಡೆಯಿತು; 2024ರ ಏಳು ಚಿನ್ನದ ದಾಖಲೆಯನ್ನು ಮೀರಿಸಿತು."
+    },
     {
      "q": "Who will captain India in the one-day series against Zimbabwe next month?",
      "options": [
@@ -603,25 +603,6 @@
       "80 ರನ್"
      ],
      "why_kn": "ಭಾರತ 378/5 ಗಳಿಸಿ ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು 224ಕ್ಕೆ ಆಲ್ ಔಟ್ ಮಾಡಿತು; 154 ರನ್ ಗೆಲುವಿನೊಂದಿಗೆ ಸರಣಿ 3-0 ಸ್ವೀಪ್."
-    },
-    {
-     "q": "How many medals did India win at the Asian Youth Archery Championships in Sharjah?",
-     "options": [
-      "19",
-      "14",
-      "10",
-      "24"
-     ],
-     "answer": 0,
-     "why": "India topped the table with 19 medals, 10 gold, seven silver and two bronze, beating its previous best of seven golds in 2024.",
-     "q_kn": "ಶಾರ್ಜಾದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಪದಕ ಗೆದ್ದಿತು?",
-     "options_kn": [
-      "19",
-      "14",
-      "10",
-      "24"
-     ],
-     "why_kn": "10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು ಸೇರಿ 19 ಪದಕಗಳೊಂದಿಗೆ ಭಾರತ ಅಗ್ರಸ್ಥಾನ ಪಡೆಯಿತು; 2024ರ ಏಳು ಚಿನ್ನದ ದಾಖಲೆಯನ್ನು ಮೀರಿಸಿತು."
     }
    ]
   },
@@ -688,6 +669,25 @@
      "why_kn": "ಅರ್ಧವಾರ್ಷಿಕ ಪಾರದರ್ಶಕತಾ ವರದಿಯಲ್ಲಿ 54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಪೋಸ್ಟ್‌ಗಳ ನಿರ್ಬಂಧ ಉಲ್ಲೇಖವಿದ್ದು, ವಿವರಣೆಗಾಗಿ ಐಟಿ ಸಚಿವಾಲಯ ಅಧಿಕಾರಿಗಳನ್ನು ಕರೆಸಿದೆ."
     },
     {
+     "q": "What did the IT Minister release to seek views on protecting citizens from online harm?",
+     "options": [
+      "A consultation paper on online safety",
+      "A new law on data protection",
+      "A draft Bill on cyber courts",
+      "A white paper on spectrum"
+     ],
+     "answer": 0,
+     "why": "Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and impersonation, and called for criminal proceedings against abusers.",
+     "q_kn": "ಆನ್‌ಲೈನ್ ಹಾನಿಯಿಂದ ನಾಗರಿಕರ ರಕ್ಷಣೆ ಬಗ್ಗೆ ಅಭಿಪ್ರಾಯ ಕೇಳಲು ಐಟಿ ಸಚಿವರು ಏನನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದರು?",
+     "options_kn": [
+      "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರ (ಕನ್ಸಲ್ಟೇಶನ್ ಪೇಪರ್)",
+      "ಮಾಹಿತಿ ಸಂರಕ್ಷಣೆ ಕುರಿತ ಹೊಸ ಕಾಯ್ದೆ",
+      "ಸೈಬರ್ ನ್ಯಾಯಾಲಯಗಳ ಕರಡು ಮಸೂದೆ",
+      "ಸ್ಪೆಕ್ಟ್ರಮ್ ಕುರಿತ ಶ್ವೈಟ್ ಪೇಪರ್"
+     ],
+     "why_kn": "ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ ಮತ್ತು ನಕಲಿ ಗುರುತು ಸೇರಿ ಆನ್‌ಲೈನ್ ಹಾನಿ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರವನ್ನು ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬಿಡುಗಡೆ ಮಾಡಿ, ದುರುಪಯೋಗದ ಆರೋಪಿಗಳ ವಿರುದ್ಧ ಕ್ರಿಮಿನಲ್ ಕ್ರಮಕ್ಕೆ ಕರೆ ನೀಡಿದರು."
+    },
+    {
      "q": "Which ISRO navigation satellite has been operational since 3 December?",
      "options": [
       "NVS-01",
@@ -724,25 +724,6 @@
       "ಜಬಲ್‌ಪುರ"
      ],
      "why_kn": "ಮಧ್ಯಪ್ರದೇಶದ ಗ್ವಾಲಿಯರ್‌ನಲ್ಲಿ ಈ ವಲಯ ಬರಲಿದ್ದು, 29 ಕಂಪನಿಗಳು ಸುಮಾರು 5,000 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆ ಮಾಡಿ 17ರಿಂದ 18 ಸಾವಿರ ಉದ್ಯೋಗ ಸೃಷ್ಟಿಸುವ ನಿರೀಕ್ಷೆ ಇದೆ."
-    },
-    {
-     "q": "What did the IT Minister release to seek views on protecting citizens from online harm?",
-     "options": [
-      "A consultation paper on online safety",
-      "A new law on data protection",
-      "A draft Bill on cyber courts",
-      "A white paper on spectrum"
-     ],
-     "answer": 0,
-     "why": "Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and impersonation, and called for criminal proceedings against abusers.",
-     "q_kn": "ಆನ್‌ಲೈನ್ ಹಾನಿಯಿಂದ ನಾಗರಿಕರ ರಕ್ಷಣೆ ಬಗ್ಗೆ ಅಭಿಪ್ರಾಯ ಕೇಳಲು ಐಟಿ ಸಚಿವರು ಏನನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದರು?",
-     "options_kn": [
-      "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರ (ಕನ್ಸಲ್ಟೇಶನ್ ಪೇಪರ್)",
-      "ಮಾಹಿತಿ ಸಂರಕ್ಷಣೆ ಕುರಿತ ಹೊಸ ಕಾಯ್ದೆ",
-      "ಸೈಬರ್ ನ್ಯಾಯಾಲಯಗಳ ಕರಡು ಮಸೂದೆ",
-      "ಸ್ಪೆಕ್ಟ್ರಮ್ ಕುರಿತ ಶ್ವೈಟ್ ಪೇಪರ್"
-     ],
-     "why_kn": "ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ ಮತ್ತು ನಕಲಿ ಗುರುತು ಸೇರಿ ಆನ್‌ಲೈನ್ ಹಾನಿ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರವನ್ನು ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬಿಡುಗಡೆ ಮಾಡಿ, ದುರುಪಯೋಗದ ಆರೋಪಿಗಳ ವಿರುದ್ಧ ಕ್ರಿಮಿನಲ್ ಕ್ರಮಕ್ಕೆ ಕರೆ ನೀಡಿದರು."
     }
    ]
   }
