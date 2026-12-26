@@ -4,7 +4,7 @@
   "week_end": "2026-12-27"
  },
  "generated": "2026-12-26",
- "count": 61,
+ "count": 68,
  "questions": [
   {
    "id": "w01",
@@ -1469,6 +1469,174 @@
    "answer": 3,
    "why_en": "At least 19 were killed and 12 injured when a crowd expecting a rice giveaway gathered at the City Boy Movement Secretariat in Calabar.",
    "why_kn": "ಕಲಬಾರ್‌ನ ಸಿಟಿ ಬಾಯ್ ಮೂವ್‌ಮೆಂಟ್ ಕಚೇರಿ ಬಳಿ ಅಕ್ಕಿ ವಿತರಣೆಯ ನಿರೀಕ್ಷೆಯಲ್ಲಿ ಜನರು ಜಮಾಯಿಸಿದಾಗ ಕನಿಷ್ಠ 19 ಮಂದಿ ಮೃತಪಟ್ಟು 12 ಮಂದಿ ಗಾಯಗೊಂಡರು."
+  },
+  {
+   "id": "w62",
+   "item_date": "2026-12-26",
+   "item_id": "n-28",
+   "headline_en": "Assam workers' toll in Meghalaya coal mine blast rises to 10",
+   "headline_kn": "ಮೇಘಾಲಯ ಗಣಿ ಸ್ಫೋಟ: ಆಸ್ಸಾಂ ಕಾರ್ಮಿಕರ ಸಾವು 10ಕ್ಕೆ",
+   "q_en": "How many workers from Assam have now been confirmed killed in the Meghalaya coal mine blast, according to the brief?",
+   "q_kn": "ಮೇಘಾಲಯದ ಕಲ್ಲಿದ್ದಲು ಗಣಿ ಸ್ಫೋಟದಲ್ಲಿ ಆಸ್ಸಾಂನ ಎಷ್ಟು ಕಾರ್ಮಿಕರು ಮೃತಪಟ್ಟಿದ್ದಾರೆ ಎಂದು ವರದಿಯಾಗಿದೆ?",
+   "options_en": [
+    "8",
+    "15",
+    "13",
+    "10"
+   ],
+   "options_kn": [
+    "8",
+    "15",
+    "13",
+    "10"
+   ],
+   "answer": 3,
+   "why_en": "The brief says the toll of workers from Assam rose to 10, with two more deaths reported on Saturday, and more workers feared trapped.",
+   "why_kn": "ಆಸ್ಸಾಂ ಕಾರ್ಮಿಕರ ಸಾವಿನ ಸಂಖ್ಯೆ 10ಕ್ಕೆ ಏರಿದ್ದು, ಶನಿವಾರ ಇನ್ನಿಬ್ಬರ ಸಾವು ವರದಿಯಾಗಿದೆ; ಇನ್ನೂ ಹಲವರು ಸಿಲುಕಿರುವ ಶಂಕೆ ಇದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w63",
+   "item_date": "2026-12-26",
+   "item_id": "n-26",
+   "headline_en": "Nine dead and seven missing as snow paralyses Kashmir",
+   "headline_kn": "ಹಿಮಪಾತದಿಂದ ಕಾಶ್ಮೀರ ಸ್ಥಗಿತ: ಒಂಬತ್ತು ಸಾವು, ಏಳು ಕಾಣೆ",
+   "q_en": "According to the brief, how many people died and how many are missing in the Kashmir snow emergency?",
+   "q_kn": "ಕಾಶ್ಮೀರದ ಹಿಮಪಾತ ತುರ್ತುಸ್ಥಿತಿಯಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ ಮತ್ತು ಎಷ್ಟು ಮಂದಿ ಕಾಣೆಯಾಗಿದ್ದಾರೆ?",
+   "options_en": [
+    "Twelve dead and two missing",
+    "Ten dead and five missing",
+    "Seven dead and nine missing",
+    "Nine dead and seven missing"
+   ],
+   "options_kn": [
+    "ಹನ್ನೆರಡು ಸಾವು, ಎರಡು ಕಾಣೆ",
+    "ಹತ್ತು ಸಾವು, ಐದು ಕಾಣೆ",
+    "ಏಳು ಸಾವು, ಒಂಬತ್ತು ಕಾಣೆ",
+    "ಒಂಬತ್ತು ಸಾವು, ಏಳು ಕಾಣೆ"
+   ],
+   "answer": 3,
+   "why_en": "The brief reports avalanches leaving nine people dead and seven missing, with all flights grounded and the Jammu-Srinagar highway shut.",
+   "why_kn": "ಹಿಮ ಕುಸಿತಗಳಿಂದ ಒಂಬತ್ತು ಮಂದಿ ಮೃತಪಟ್ಟು ಏಳು ಮಂದಿ ಕಾಣೆಯಾಗಿದ್ದಾರೆ; ಎಲ್ಲ ವಿಮಾನಗಳು ರದ್ದಾಗಿ ಜಮ್ಮು-ಶ್ರೀನಗರ ಹೆದ್ದಾರಿ ಬಂದ್ ಆಗಿದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w64",
+   "item_date": "2026-12-26",
+   "item_id": "w-23",
+   "headline_en": "Sheikh Hasina announces her return to Bangladesh",
+   "headline_kn": "ಶೇಖ್ ಹಸೀನಾ ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳುವ ಘೋಷಣೆ",
+   "q_en": "What date has Bangladesh's security forces been preparing for, ahead of Sheikh Hasina's announced return?",
+   "q_kn": "ಶೇಖ್ ಹಸೀನಾ ಮರಳುವ ಘೋಷಣೆಯ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶದ ಭದ್ರತಾ ಪಡೆಗಳು ಯಾವ ದಿನಾಂಕಕ್ಕೆ ಸಿದ್ಧತೆ ನಡೆಸಿವೆ?",
+   "options_en": [
+    "5 August",
+    "21 December",
+    "1 January",
+    "28 December"
+   ],
+   "options_kn": [
+    "ಆಗಸ್ಟ್ 5",
+    "ಡಿಸೆಂಬರ್ 21",
+    "ಜನವರಿ 1",
+    "ಡಿಸೆಂಬರ್ 28"
+   ],
+   "answer": 3,
+   "why_en": "The brief says her announcement came two days before the 28 December date on which Bangladeshi security forces are preparing for her possible return.",
+   "why_kn": "ಅವರು ಮರಳಬಹುದೆಂದು ಬಾಂಗ್ಲಾದೇಶದ ಭದ್ರತಾ ಪಡೆಗಳು ಸಿದ್ಧತೆ ನಡೆಸುತ್ತಿರುವ ಡಿಸೆಂಬರ್ 28ಕ್ಕೆ ಎರಡು ದಿನ ಮೊದಲು ಈ ಘೋಷಣೆ ಬಂದಿದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w65",
+   "item_date": "2026-12-26",
+   "item_id": "w-26",
+   "headline_en": "Russia hammers Kyiv minutes after the Christmas ceasefire ends",
+   "headline_kn": "ಕದನ ವಿರಾಮ ಮುಗಿದ ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ಕೀವ್ ಮೇಲೆ ದಾಳಿ",
+   "q_en": "What did Russia use to attack Kyiv minutes after the Christmas truce ended, according to the brief?",
+   "q_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಮುಗಿದ ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ರಷ್ಯಾ ಕೀವ್ ಮೇಲೆ ಯಾವ ಆಯುಧದಿಂದ ದಾಳಿ ನಡೆಸಿತು?",
+   "options_en": [
+    "Drones only",
+    "Ballistic missiles",
+    "Naval gunfire",
+    "Artillery only"
+   ],
+   "options_kn": [
+    "ಕೇವಲ ಡ್ರೋಣ್‌ಗಳು",
+    "ಬ್ಯಾಲಿಸ್ಟಿಕ್ ಕ್ಷಿಪಣಿಗಳು",
+    "ನೌಕಾ ಗುಂಡಿನ ದಾಳಿ",
+    "ಕೇವಲ ಫಿರಂಗಿ"
+   ],
+   "answer": 1,
+   "why_en": "The brief says Russia attacked Kyiv with ballistic missiles minutes after the truce negotiated by the Trump administration ended.",
+   "why_kn": "ಟ್ರಂಪ್ ಆಡಳಿತ ಮಧ್ಯಸ್ಥಿಕೆ ವಹಿಸಿದ ಕದನ ವಿರಾಮ ಮುಗಿದ ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ರಷ್ಯಾ ಬ್ಯಾಲಿಸ್ಟಿಕ್ ಕ್ಷಿಪಣಿಗಳಿಂದ ಕೀವ್ ಮೇಲೆ ದಾಳಿ ನಡೆಸಿತು ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w66",
+   "item_date": "2026-12-26",
+   "item_id": "t-11",
+   "headline_en": "BESCOM server hit by LockBit 3.0 ransomware",
+   "headline_kn": "ಬೆಸ್ಕಾಂ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ 3.0 ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ",
+   "q_en": "Which ransomware is named in the attack on BESCOM's application server, according to the brief?",
+   "q_kn": "ಬೆಸ್ಕಾಂ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್ ಮೇಲಿನ ದಾಳಿಯಲ್ಲಿ ಯಾವ ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ಹೆಸರಿಸಲಾಗಿದೆ?",
+   "options_en": [
+    "Conti",
+    "WannaCry",
+    "LockBit 3.0",
+    "REvil"
+   ],
+   "options_kn": [
+    "ಕಾಂಟಿ",
+    "ವಾನಾಕ್ರೈ",
+    "ಲಾಕ್‌ಬಿಟ್ 3.0",
+    "ಆರ್‌ಇವಿಲ್"
+   ],
+   "answer": 2,
+   "why_en": "The brief reports a LockBit 3.0 attack on the Azure-hosted SRTPV and DSPV application server, which encrypted files including the MySQL database.",
+   "why_kn": "ಅಜೂರ್‌ನಲ್ಲಿ ಹೋಸ್ಟ್ ಮಾಡಲಾಗಿದ್ದ ಎಸ್‌ಆರ್‌ಟಿಪಿವಿ ಮತ್ತು ಡಿಎಸ್‌ಪಿವಿ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ 3.0 ದಾಳಿ ನಡೆದು ಮೈಎಸ್‌ಕ್ಯೂಎಲ್ ಡೇಟಾಬೇಸ್ ಸೇರಿ ಎಲ್ಲ ಫೈಲ್‌ಗಳು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿವೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w67",
+   "item_date": "2026-12-26",
+   "item_id": "ka-20",
+   "headline_en": "Shivakumar urges farmers to conserve groundwater",
+   "headline_kn": "ಅಂತರ್ಜಲ ಉಳಿಸುವಂತೆ ರೈತರಿಗೆ ಶಿವಕುಮಾರ್ ಮನವಿ",
+   "q_en": "According to the brief, how much has Karnataka budgeted this year for free power to irrigation pump sets?",
+   "q_kn": "ನೀರಾವರಿ ಪಂಪ್‌ಸೆಟ್‌ಗಳಿಗೆ ಉಚಿತ ವಿದ್ಯುತ್‌ಗಾಗಿ ಈ ವರ್ಷ ಕರ್ನಾಟಕ ಎಷ್ಟು ಬಜೆಟ್ ಮೀಸಲಿಟ್ಟಿದೆ?",
+   "options_en": [
+    "Rs 12,900 crore",
+    "Rs 19,200 crore",
+    "Rs 30,000 crore",
+    "Rs 9,200 crore"
+   ],
+   "options_kn": [
+    "12,900 ಕೋಟಿ ರೂಪಾಯಿ",
+    "19,200 ಕೋಟಿ ರೂಪಾಯಿ",
+    "30,000 ಕೋಟಿ ರೂಪಾಯಿ",
+    "9,200 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 1,
+   "why_en": "The brief says Rs 19,200 crore is budgeted for free power to irrigation pump sets this financial year, though the bill is expected to cross Rs 30,000 crore.",
+   "why_kn": "ಈ ಹಣಕಾಸು ವರ್ಷದಲ್ಲಿ ನೀರಾವರಿ ಪಂಪ್‌ಸೆಟ್‌ಗಳಿಗೆ ಉಚಿತ ವಿದ್ಯುತ್‌ಗೆ 19,200 ಕೋಟಿ ರೂಪಾಯಿ ಬಜೆಟ್ ಇದೆ; ಆದರೆ ವೆಚ್ಚ 30,000 ಕೋಟಿ ರೂಪಾಯಿ ದಾಟುವ ನಿರೀಕ್ಷೆ ಇದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w68",
+   "item_date": "2026-12-26",
+   "item_id": "ka-22",
+   "headline_en": "Anganwadi workers call off 11-day protest after CM's assurance",
+   "headline_kn": "ಮುಖ್ಯಮಂತ್ರಿಯ ಭರವಸೆ ಬಳಿಕ ಅಂಗನವಾಡಿ ಧರಣಿ ಕೈಬಿಟ್ಟರು",
+   "q_en": "According to the brief, how much compensation did the government announce for the anganwadi worker who died during the protest?",
+   "q_kn": "ಪ್ರತಿಭಟನೆ ವೇಳೆ ಮೃತಪಟ್ಟ ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಗೆ ಸರ್ಕಾರ ಎಷ್ಟು ಪರಿಹಾರ ಘೋಷಿಸಿತು?",
+   "options_en": [
+    "Rs 2 lakh",
+    "Rs 5 lakh",
+    "Rs 23,000",
+    "Rs 10 lakh"
+   ],
+   "options_kn": [
+    "2 ಲಕ್ಷ ರೂಪಾಯಿ",
+    "5 ಲಕ್ಷ ರೂಪಾಯಿ",
+    "23,000 ರೂಪಾಯಿ",
+    "10 ಲಕ್ಷ ರೂಪಾಯಿ"
+   ],
+   "answer": 1,
+   "why_en": "The brief says the government announced Rs 5 lakh compensation and agreed to review the notices and unpaid wages, after which the 11-day protest was called off.",
+   "why_kn": "5 ಲಕ್ಷ ರೂಪಾಯಿ ಪರಿಹಾರ ಘೋಷಿಸಿ, ನೋಟಿಸ್ ಮತ್ತು ಬಾಕಿ ವೇತನ ಪರಿಶೀಲಿಸಲು ಒಪ್ಪಿದ ನಂತರ 11 ದಿನಗಳ ಪ್ರತಿಭಟನೆ ಕೈಬಿಡಲಾಯಿತು ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
   }
  ]
 }
