@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "exams": [
   {
    "id": "upsc-cbi-dsp-ldce-2027",
@@ -8,7 +8,7 @@
    "date": "2027-02-27",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/active-examinations",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "application_last_date": "2027-01-05"
   },
   {
@@ -18,7 +18,7 @@
    "date": "2027-05-23",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "notification_date": "2027-01-13",
    "application_last_date": "2027-02-02"
   },
@@ -29,7 +29,7 @@
    "date": "2027-06-18",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "notification_date": "2027-02-10",
    "application_last_date": "2027-03-02"
   },
@@ -40,7 +40,7 @@
    "date": "2027-07-04",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "notification_date": "2027-02-17",
    "application_last_date": "2027-03-09"
   },
@@ -51,7 +51,7 @@
    "date": "2027-07-18",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "notification_date": "2027-03-03",
    "application_last_date": "2027-03-23"
   },
@@ -62,7 +62,7 @@
    "date": "2027-08-20",
    "kind": "exam",
    "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   }
  ]
 }
