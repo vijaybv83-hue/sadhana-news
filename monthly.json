@@ -2,8 +2,8 @@
  "period": {
   "month": "2026-12"
  },
- "generated": "2026-12-25",
- "count": 77,
+ "generated": "2026-12-26",
+ "count": 81,
  "questions": [
   {
    "id": "w01",
@@ -1852,6 +1852,102 @@
    "answer": 0,
    "why_en": "The Prime Minister chairs the two-day conference in Delhi from tomorrow, with four themes for detailed discussion.",
    "why_kn": "ಪ್ರಧಾನಿ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ನಾಳೆ ದೆಹಲಿಯಲ್ಲಿ ಎರಡು ದಿನಗಳ ಸಮ್ಮೇಳನ ನಡೆಯಲಿದ್ದು, ನಾಲ್ಕು ವಿಷಯಗಳ ವಿಸ್ತೃತ ಚರ್ಚೆ ನಡೆಯಲಿದೆ."
+  },
+  {
+   "id": "w58",
+   "item_date": "2026-12-26",
+   "item_id": "ka-16",
+   "headline_en": "No deadline yet for Bengaluru's Doppler weather radars",
+   "headline_kn": "ಬೆಂಗಳೂರಿನ ಡಾಪ್ಲರ್ ರಾಡಾರ್‌ಗಳಿಗೆ ಗಡುವು ಇಲ್ಲ",
+   "q_en": "What range will the C-Band Doppler radar planned for Hesaraghatta have?",
+   "q_kn": "ಹೆಸರಘಟ್ಟದಲ್ಲಿ ಯೋಜಿಸಿರುವ ಸಿ-ಬ್ಯಾಂಡ್ ಡಾಪ್ಲರ್ ರಾಡಾರ್ ವ್ಯಾಪ್ತಿ ಎಷ್ಟು?",
+   "options_en": [
+    "250 km",
+    "100 km",
+    "50 km",
+    "500 km"
+   ],
+   "options_kn": [
+    "250 ಕಿ.ಮೀ.",
+    "100 ಕಿ.ಮೀ.",
+    "50 ಕಿ.ಮೀ.",
+    "500 ಕಿ.ಮೀ."
+   ],
+   "answer": 0,
+   "why_en": "The Hesaraghatta C-Band radar has a 250 km range with the contract awarded; the X-Band radar will cover 100 km and still has no site.",
+   "why_kn": "ಹೆಸರಘಟ್ಟದ ಸಿ-ಬ್ಯಾಂಡ್ ರಾಡಾರ್ ವ್ಯಾಪ್ತಿ 250 ಕಿ.ಮೀ.; ಒಪ್ಪಂದ ನೀಡಲಾಗಿದೆ. ಎಕ್ಸ್-ಬ್ಯಾಂಡ್ ರಾಡಾರ್ 100 ಕಿ.ಮೀ. ವ್ಯಾಪ್ತಿ ಹೊಂದಿದ್ದು ಸ್ಥಳ ಇನ್ನೂ ನಿಗದಿಯಾಗಿಲ್ಲ."
+  },
+  {
+   "id": "w59",
+   "item_date": "2026-12-26",
+   "item_id": "ka-17",
+   "headline_en": "Karnataka orders inspections of IVF and surrogacy centres",
+   "headline_kn": "ಐವಿಎಫ್, ಸರೋಗಸಿ ಕೇಂದ್ರಗಳ ತಪಾಸಣೆಗೆ ಆದೇಶ",
+   "q_en": "What has Karnataka's health department asked IVF and surrogacy centres to submit within a month?",
+   "q_kn": "ಒಂದು ತಿಂಗಳೊಳಗೆ ಐವಿಎಫ್ ಮತ್ತು ಸರೋಗಸಿ ಕೇಂದ್ರಗಳು ಏನನ್ನು ಸಲ್ಲಿಸಬೇಕು ಎಂದು ಆರೋಗ್ಯ ಇಲಾಖೆ ಸೂಚಿಸಿದೆ?",
+   "options_en": [
+    "Annual balance sheets",
+    "Donor records and informed consent forms",
+    "Copies of doctors' degrees",
+    "Lists of foreign clients"
+   ],
+   "options_kn": [
+    "ವಾರ್ಷಿಕ ಆಸ್ತಿ ವಿವರ",
+    "ದಾನಿಗಳ ದಾಖಲೆಗಳು ಮತ್ತು ಮಾಹಿತಿ ಆಧಾರಿತ ಒಪ್ಪಿಗೆ ಪತ್ರ",
+    "ವೈದ್ಯರ ಪದವಿ ಪ್ರತಿಗಳು",
+    "ವಿದೇಶಿ ಗ್ರಾಹಕರ ಪಟ್ಟಿ"
+   ],
+   "answer": 1,
+   "why_en": "A circular following reports of illegal egg harvesting asks all ART clinics, IVF centres and surrogacy facilities for donor records and consent forms.",
+   "why_kn": "ಕಾನೂನುಬಾಹಿರ ಅಂಡಾಣು ಸಂಗ್ರಹದ ವರದಿಗಳ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಎಲ್ಲ ಕೇಂದ್ರಗಳಿಗೆ ದಾನಿಗಳ ದಾಖಲೆ ಮತ್ತು ಒಪ್ಪಿಗೆ ಪತ್ರ ಸಲ್ಲಿಸುವಂತೆ ಸುತ್ತೋಲೆ ಸೂಚಿಸಿದೆ."
+  },
+  {
+   "id": "w60",
+   "item_date": "2026-12-26",
+   "item_id": "ka-18",
+   "headline_en": "Anganwadi protest in Bengaluru enters ninth day",
+   "headline_kn": "ಬೆಂಗಳೂರಿನ ಅಂಗನವಾಡಿ ಪ್ರತಿಭಟನೆ ಒಂಬತ್ತನೇ ದಿನಕ್ಕೆ",
+   "q_en": "What are the anganwadi workers at Freedom Park demanding?",
+   "q_kn": "ಫ್ರೀಡಂ ಪಾರ್ಕ್‌ನಲ್ಲಿ ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಯರು ಏನನ್ನು ಒತ್ತಾಯಿಸುತ್ತಿದ್ದಾರೆ?",
+   "options_en": [
+    "Closure of private play schools",
+    "Implementation of minimum wages",
+    "A new pension scheme",
+    "Transfer of supervisors"
+   ],
+   "options_kn": [
+    "ಖಾಸಗಿ ಆಟದ ಶಾಲೆಗಳ ಮುಚ್ಚುವಿಕೆ",
+    "ಕನಿಷ್ಠ ವೇತನ ಜಾರಿ",
+    "ಹೊಸ ಪಿಂಚಣಿ ಯೋಜನೆ",
+    "ಮೇಲ್ವಿಚಾರಕರ ವರ್ಗಾವಣೆ"
+   ],
+   "answer": 1,
+   "why_en": "Thousands have been sitting day and night at Freedom Park demanding minimum wages; the agitation intensified after the death of Lakshmi, a 30-year-old worker.",
+   "why_kn": "ಕನಿಷ್ಠ ವೇತನ ಒತ್ತಾಯಿಸಿ ಸಾವಿರಾರು ಮಂದಿ ಫ್ರೀಡಂ ಪಾರ್ಕ್‌ನಲ್ಲಿ ಹಗಲಿರುಳು ಧರಣಿ ನಡೆಸಿದ್ದಾರೆ; 30 ವರ್ಷದ ಲಕ್ಷ್ಮಿ ಅವರ ಮೃತ್ಯುವಿನ ನಂತರ ಆಂದೋಲನ ತೀವ್ರಗೊಂಡಿದೆ."
+  },
+  {
+   "id": "w61",
+   "item_date": "2026-12-26",
+   "item_id": "w-20",
+   "headline_en": "Christmas Day stampede in Nigeria kills 19",
+   "headline_kn": "ನೈಜೀರಿಯಾದಲ್ಲಿ ಕ್ರಿಸ್‌ಮಸ್ ಕಾಲ್ತುಳಿತ: 19 ಸಾವು",
+   "q_en": "How many people were killed in the Christmas Day stampede in Cross River State, Nigeria?",
+   "q_kn": "ನೈಜೀರಿಯಾದ ಕ್ರಾಸ್ ರಿವರ್ ರಾಜ್ಯದಲ್ಲಿ ಕ್ರಿಸ್‌ಮಸ್ ದಿನದ ಕಾಲ್ತುಳಿತದಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಮೃತಪಟ್ಟರು?",
+   "options_en": [
+    "At least 9",
+    "At least 12",
+    "At least 29",
+    "At least 19"
+   ],
+   "options_kn": [
+    "ಕನಿಷ್ಠ 9",
+    "ಕನಿಷ್ಠ 12",
+    "ಕನಿಷ್ಠ 29",
+    "ಕನಿಷ್ಠ 19"
+   ],
+   "answer": 3,
+   "why_en": "At least 19 were killed and 12 injured when a crowd expecting a rice giveaway gathered at the City Boy Movement Secretariat in Calabar.",
+   "why_kn": "ಕಲಬಾರ್‌ನ ಸಿಟಿ ಬಾಯ್ ಮೂವ್‌ಮೆಂಟ್ ಕಚೇರಿ ಬಳಿ ಅಕ್ಕಿ ವಿತರಣೆಯ ನಿರೀಕ್ಷೆಯಲ್ಲಿ ಜನರು ಜಮಾಯಿಸಿದಾಗ ಕನಿಷ್ಠ 19 ಮಂದಿ ಮೃತಪಟ್ಟು 12 ಮಂದಿ ಗಾಯಗೊಂಡರು."
   }
  ]
 }
