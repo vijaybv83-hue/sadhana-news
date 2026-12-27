@@ -7,10 +7,10 @@
    "name_kn": "ಕರ್ನಾಟಕ",
    "items": [
     {
-     "id": "ka-25",
-     "en": "Nine pilgrims, including two children, were killed and two others injured when their SUV crashed into the road divider on the Bengaluru-Mysuru highway near Bidadi in Ramanagara district in the early hours of Sunday. The dead were three men, four women and two children, all returning from Tirupati to Mysuru. Two critically injured children were shifted to a nearby hospital.",
-     "kn": "ಭಾನುವಾರ ಮುಂಜಾನೆ ರಾಮನಗರ ಜಿಲ್ಲೆಯ ಬಿಡದಿ ಬಳಿ ಬೆಂಗಳೂರು-ಮೈಸೂರು ಹೆದ್ದಾರಿಯಲ್ಲಿ ಎಸ್‌ಯುವಿ ರಸ್ತೆ ವಿಭಾಜಕಕ್ಕೆ ಡಿಕ್ಕಿ ಹೊಡೆದ ಪರಿಣಾಮ ಇಬ್ಬರು ಮಕ್ಕಳು ಸೇರಿ ಒಂಬತ್ತು ಮಂದಿ ತೀರ್ಥಯಾತ್ರಿಗಳು ಮೃತಪಟ್ಟು ಇನ್ನಿಬ್ಬರು ಗಾಯಗೊಂಡರು. ಮೃತರಲ್ಲಿ ಮೂವರು ಪುರುಷರು, ನಾಲ್ವರು ಮಹಿಳೆಯರು ಮತ್ತು ಇಬ್ಬರು ಮಕ್ಕಳಿದ್ದು, ಎಲ್ಲರೂ ತಿರುಪತಿಯಿಂದ ಮೈಸೂರಿಗೆ ಹಿಂತಿರುಗುತ್ತಿದ್ದರು. ಗಂಭೀರವಾಗಿ ಗಾಯಗೊಂಡ ಇಬ್ಬರು ಮಕ್ಕಳನ್ನು ಸಮೀಪದ ಆಸ್ಪತ್ರೆಗೆ ಸ್ಥಳಾಂತರಿಸಲಾಗಿದೆ.",
-     "source": "https://www.deccanherald.com/india/karnataka/nine-pilgrims-returning-from-tirupati-killed-in-road-accident-on-bengaluru-mysuru-highway-4268793"
+     "id": "ka-26",
+     "en": "Ten people were killed and one critically injured when their car crashed on the Mysuru-Bengaluru Expressway near Ketaganahalli village in Bidadi, Bengaluru South district, in the early hours of Sunday. The victims were two families from Siddalingapura in Mysuru returning from a Tirupati pilgrimage: four members of Kiran's family and six of Madhu's family. Relatives said the families had left on Thursday to fulfil a religious vow, and the lone survivor is in hospital.",
+     "kn": "ಭಾನುವಾರ ಮುಂಜಾನೆ ಬೆಂಗಳೂರು ದಕ್ಷಿಣ ಜಿಲ್ಲೆಯ ಬಿಡದಿ ಬಳಿಯ ಕೆಟಗನಹಳ್ಳಿ ಗ್ರಾಮದ ಹತ್ತಿರ ಮೈಸೂರು-ಬೆಂಗಳೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇಯಲ್ಲಿ ಕಾರು ಅಪಘಾತಕ್ಕೀಡಾಗಿ ಹತ್ತು ಮಂದಿ ಮೃತಪಟ್ಟು ಓರ್ವ ಗಂಭೀರವಾಗಿ ಗಾಯಗೊಂಡಿದ್ದಾರೆ. ಮೃತರು ಮೈಸೂರಿನ ಸಿದ್ದಲಿಂಗಾಪುರದ ಎರಡು ಕುಟುಂಬಗಳಿಗೆ ಸೇರಿದವರು; ಕಿರಣ್ ಕುಟುಂಬದ ನಾಲ್ವರು ಮತ್ತು ಮಧು ಕುಟುಂಬದ ಆರು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ. ಧಾರ್ಮಿಕ ಹರಕೆ ಈಡೇರಿಸಲು ಗುರುವಾರ ತಿರುಪತಿಗೆ ತೆರಳಿದ್ದರು ಎಂದು ಸಂಬಂಧಿಕರು ತಿಳಿಸಿದ್ದಾರೆ; ಬದುಕುಳಿದ ಏಕೈಕ ವ್ಯಕ್ತಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಚಿಕಿತ್ಸೆ ಪಡೆಯುತ್ತಿದ್ದಾರೆ.",
+     "source": "https://www.deccanherald.com/india/karnataka/10-killed-as-tirupati-trip-ends-in-tragedy-on-mysuru-bengaluru-expressway-4268830"
     },
     {
      "id": "ka-24",
@@ -460,6 +460,12 @@
    "name": "Sports",
    "name_kn": "ಕ್ರೀಡೆ",
    "items": [
+    {
+     "id": "s-11",
+     "en": "New Zealand bowled Australia out for 228 in their first innings after lunch on day two of the third Test at the Melbourne Cricket Ground. Australia lost their last three wickets for 33 runs after resuming on 195 for seven; Rachin Ravindra finished with 4-14 and Kyle Jamieson took 3-66, while captain Pat Cummins top-scored with 58. Glenn Phillips took a one-handed catch at leg gully to remove Steve Smith for 27.",
+     "kn": "ಮೆಲ್ಬರ್ನ್ ಕ್ರಿಕೆಟ್ ಮೈದಾನದಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಮೂರನೇ ಟೆಸ್ಟ್‌ನ ಎರಡನೇ ದಿನ ಮಧ್ಯಾಹ್ನದ ನಂತರ ಆಸ್ಟ್ರೇಲಿಯಾ ತನ್ನ ಮೊದಲ ಇನ್ನಿಂಗ್ಸ್‌ನಲ್ಲಿ 228 ರನ್‌ಗಳಿಗೆ ಆಲೌಟ್ ಆಯಿತು. 195ಕ್ಕೆ ಏಳು ವಿಕೆಟ್ ಎಂದು ಮರುಪ್ರಾರಂಭಿಸಿದ ಆಸ್ಟ್ರೇಲಿಯಾ ಕೊನೆಯ ಮೂರು ವಿಕೆಟ್‌ಗಳನ್ನು 33 ರನ್‌ಗಳಿಗೆ ಕಳೆದುಕೊಂಡಿತು; ರಚಿನ್ ರವೀಂದ್ರ 4-14, ಕೈಲ್ ಜೇಮಿಸನ್ 3-66 ಪಡೆದರು. ನಾಯಕ ಪ್ಯಾಟ್ ಕಮಿನ್ಸ್ 58 ರನ್ ಮಾಡಿದರು. ಸ್ಟೀವ್ ಸ್ಮಿತ್ ಅವರನ್ನು 27 ರನ್‌ಗೆ ಔಟ್ ಮಾಡಲು ಗ್ಲೆನ್ ಫಿಲಿಪ್ಸ್ ಲೆಗ್ ಗಲ್ಲಿ ಬಳಿ ಒನ್-ಹ್ಯಾಂಡ್ ಕ್ಯಾಚ್ ಹಿಡಿದರು.",
+     "source": "https://www.deccanherald.com/sports/cricket/australia-bowled-out-for-228-in-first-innings-of-boxing-day-test-against-new-zealand-4268816"
+    },
     {
      "id": "s-9",
      "en": "India beat Sri Lanka by 30 runs in the second Twenty20 international at Cuttack to take an unassailable 2-0 lead in the three-match series. Put in to bat, India made 191 for eight with Ishan Kishan making 82 off 54 balls and taking the player of the match award; Sri Lanka, chasing 192, finished on 161 for seven. The third and final match is in Pune on Sunday at 7 pm.",
