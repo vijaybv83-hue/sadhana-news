@@ -3,8 +3,8 @@
   "week_start": "2026-12-21",
   "week_end": "2026-12-27"
  },
- "generated": "2026-12-26",
- "count": 68,
+ "generated": "2026-12-27",
+ "count": 87,
  "questions": [
   {
    "id": "w01",
@@ -1637,6 +1637,462 @@
    "answer": 1,
    "why_en": "The brief says the government announced Rs 5 lakh compensation and agreed to review the notices and unpaid wages, after which the 11-day protest was called off.",
    "why_kn": "5 ಲಕ್ಷ ರೂಪಾಯಿ ಪರಿಹಾರ ಘೋಷಿಸಿ, ನೋಟಿಸ್ ಮತ್ತು ಬಾಕಿ ವೇತನ ಪರಿಶೀಲಿಸಲು ಒಪ್ಪಿದ ನಂತರ 11 ದಿನಗಳ ಪ್ರತಿಭಟನೆ ಕೈಬಿಡಲಾಯಿತು ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w69",
+   "item_date": "2026-12-27",
+   "item_id": "ka-29",
+   "headline_en": "Tiger hunt continues in Kodagu after man killed at Begur",
+   "headline_kn": "ಬೇಗೂರಿನಲ್ಲಿ ಮನುಷ್ಯನ ಸಾವು: ಕೊಡಗಿನಲ್ಲಿ ಹುಲಿ ಶೋಧ ಮುಂದುವರಿಕೆ",
+   "q_en": "Where is the forest department searching for the tiger that killed a man in Kodagu?",
+   "q_kn": "ಕೊಡಗಿನಲ್ಲಿ ಮನುಷ್ಯನನ್ನು ಕೊಂದ ಹುಲಿಯನ್ನು ಅರಣ್ಯ ಇಲಾಖೆ ಎಲ್ಲಿ ಹುಡುಕುತ್ತಿದೆ?",
+   "options_en": [
+    "Gonikoppal in Mysuru district",
+    "Begur in Ponnampet taluk",
+    "Aanekadu in Hassan district",
+    "Kushalnagar in Somwarpet taluk"
+   ],
+   "options_kn": [
+    "ಮೈಸೂರು ಜಿಲ್ಲೆಯ ಗೋಣಿಕೊಪ್ಪಲು",
+    "ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರು",
+    "ಹಾಸನ ಜಿಲ್ಲೆಯ ಆನೆಕಾಡು",
+    "ಸೋಮವಾರಪೇಟೆ ತಾಲೂಕಿನ ಕುಶಾಲನಗರ"
+   ],
+   "answer": 1,
+   "why_en": "The operation is at Begur in Ponnampet taluk of Kodagu, with drones in use and cages placed at five locations.",
+   "why_kn": "ಕೊಡಗಿನ ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರಿನಲ್ಲಿ ಶೋಧ ನಡೆಯುತ್ತಿದ್ದು, ಡ್ರೋನ್ ಬಳಸಲಾಗುತ್ತಿದೆ ಮತ್ತು ಐದು ಸ್ಥಳಗಳಲ್ಲಿ ಬೋನುಗಳಿವೆ."
+  },
+  {
+   "id": "w70",
+   "item_date": "2026-12-27",
+   "item_id": "ka-28",
+   "headline_en": "Karnataka not bankrupt, says Deputy CM Parameshwara",
+   "headline_kn": "ಕರ್ನಾಟಕ ದಿವಾಳಿಯಲ್ಲ ಎಂದ ಉಪಮುಖ್ಯಮಂತ್ರಿ ಪರಮೇಶ್ವರ",
+   "q_en": "How much does Karnataka spend a year on its five guarantee schemes, according to Deputy Chief Minister G Parameshwara?",
+   "q_kn": "ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ ಪರಮೇಶ್ವರ ಅವರ ಪ್ರಕಾರ ರಾಜ್ಯದ ಐದು ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ಎಷ್ಟು ವೆಚ್ಚವಾಗುತ್ತಿದೆ?",
+   "options_en": [
+    "Rs 24,000 crore",
+    "Rs 19,200 crore",
+    "Rs 30,000 crore",
+    "Rs 52,000 crore"
+   ],
+   "options_kn": [
+    "24,000 ಕೋಟಿ ರೂಪಾಯಿ",
+    "19,200 ಕೋಟಿ ರೂಪಾಯಿ",
+    "30,000 ಕೋಟಿ ರೂಪಾಯಿ",
+    "52,000 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 3,
+   "why_en": "Parameshwara said the state spends Rs 52,000 crore a year on the five guarantees and cited the Rs 24,000 crore Yettinahole project as proof of its financial strength.",
+   "why_kn": "ಐದು ಗ್ಯಾರಂಟಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ 52,000 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಗುತ್ತಿದೆ ಎಂದು ಪರಮೇಶ್ವರ ಹೇಳಿದ್ದು, 24,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಯೆಟ್ಟಿನಹೊಳೆ ಯೋಜನೆಯನ್ನು ಆರ್ಥಿಕ ಸದೃಢತೆಯ ಉದಾಹರಣೆಯಾಗಿ ನೀಡಿದರು."
+  },
+  {
+   "id": "w71",
+   "item_date": "2026-12-27",
+   "item_id": "ka-27",
+   "headline_en": "Police cases threatened for singing Vande Mataram beyond two stanzas",
+   "headline_kn": "ಎರಡು ಪಾದ ಮೀರಿ ವಂದೇ ಮಾತರಂ ಹಾಡಿದರೆ ಪ್ರಕರಣ: ಸಚಿವ ತಂಗಡಗಿ ಎಚ್ಚರಿಕೆ",
+   "q_en": "Under the state directive, how many stanzas of Vande Mataram may be sung at a standard official Karnataka event?",
+   "q_kn": "ರಾಜ್ಯದ ಆದೇಶದ ಪ್ರಕಾರ ಸಾಮಾನ್ಯ ಅಧಿಕೃತ ಕರ್ನಾಟಕ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ವಂದೇ ಮಾತರಂನ ಎಷ್ಟು ಪಾದಗಳನ್ನು ಹಾಡಬಹುದು?",
+   "options_en": [
+    "One",
+    "Two",
+    "Three",
+    "The full song"
+   ],
+   "options_kn": [
+    "ಒಂದು",
+    "ಎರಡು",
+    "ಮೂರು",
+    "ಪೂರ್ಣ ಗೀತೆ"
+   ],
+   "answer": 1,
+   "why_en": "The 8 September directive caps the national song at two stanzas, and only events attended by the President, Vice-President, Prime Minister or Governor are exempt.",
+   "why_kn": "ಸೆಪ್ಟೆಂಬರ್ 8ರ ಆದೇಶ ರಾಷ್ಟ್ರಗೀತೆಯನ್ನು ಎರಡು ಪಾದಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಿದೆ; ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ವಿನಾಯಿತಿ."
+  },
+  {
+   "id": "w72",
+   "item_date": "2026-12-27",
+   "item_id": "ka-26",
+   "headline_en": "Ten killed on Mysuru-Bengaluru Expressway; PM announces ex-gratia",
+   "headline_kn": "ಮೈಸೂರು-ಬೆಂಗಳೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ ಅಪಘಾತ: ಹತ್ತು ಸಾವು, ಪ್ರಧಾನಿ ಪರಿಹಾರ ಘೋಷಣೆ",
+   "q_en": "What ex-gratia did the Prime Minister announce for the next of kin of each person killed in the Bengaluru South expressway crash?",
+   "q_kn": "ಬೆಂಗಳೂರು ದಕ್ಷಿಣ ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ ಅಪಘಾತದಲ್ಲಿ ಮೃತರ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ಪ್ರಧಾನಿ ಎಷ್ಟು ಪರಿಹಾರ ಘೋಷಿಸಿದರು?",
+   "options_en": [
+    "Rs 5 lakh",
+    "Rs 2 lakh",
+    "Rs 50,000",
+    "Rs 10 lakh"
+   ],
+   "options_kn": [
+    "5 ಲಕ್ಷ ರೂಪಾಯಿ",
+    "2 ಲಕ್ಷ ರೂಪಾಯಿ",
+    "50,000 ರೂಪಾಯಿ",
+    "10 ಲಕ್ಷ ರೂಪಾಯಿ"
+   ],
+   "answer": 1,
+   "why_en": "Modi announced Rs 2 lakh from the PM National Relief Fund to the next of kin of each person killed, and Rs 50,000 to each of the injured.",
+   "why_kn": "ಪ್ರಧಾನಮಂತ್ರಿ ರಾಷ್ಟ್ರೀಯ ಪರಿಹಾರ ನಿಧಿಯಿಂದ ಮೃತರ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ 2 ಲಕ್ಷ ರೂಪಾಯಿ ಮತ್ತು ಗಾಯಾಳುಗಳಿಗೆ ತಲಾ 50,000 ರೂಪಾಯಿ ಘೋಷಿಸಲಾಯಿತು."
+  },
+  {
+   "id": "w73",
+   "item_date": "2026-12-27",
+   "item_id": "ka-23",
+   "headline_en": "Drought leaves Byadgi taluk villages short of drinking water",
+   "headline_kn": "ಬ್ಯಾಡಗಿ ತಾಲೂಕಿನ ಹಳ್ಳಿಗಳಲ್ಲಿ ಕುಡಿಯುವ ನೀರಿನ ತೀವ್ರ ಕೊರತೆ",
+   "q_en": "In which district is Byadgi taluk, where a severe drinking water crisis has been reported?",
+   "q_kn": "ತೀವ್ರ ಕುಡಿಯುವ ನೀರಿನ ಸಮಸ್ಯೆ ವರದಿಯಾಗಿರುವ ಬ್ಯಾಡಗಿ ತಾಲೂಕು ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ?",
+   "options_en": [
+    "Belagavi",
+    "Koppal",
+    "Haveri",
+    "Chitradurga"
+   ],
+   "options_kn": [
+    "ಬೆಳಗಾವಿ",
+    "ಕೊಪ್ಪಳ",
+    "ಹಾವೇರಿ",
+    "ಚಿತ್ರದುರ್ಗ"
+   ],
+   "answer": 2,
+   "why_en": "The item places Byadgi taluk in Haveri district, with the worst situation in Motebennur village.",
+   "why_kn": "ಬ್ಯಾಡಗಿ ತಾಲೂಕು ಹಾವೇರಿ ಜಿಲ್ಲೆಯಲ್ಲಿದ್ದು, ಅತ್ಯಂತ ತೀವ್ರ ಪರಿಸ್ಥಿತಿ ಮೋಟೇಬೆನ್ನೂರು ಗ್ರಾಮದಲ್ಲಿದೆ."
+  },
+  {
+   "id": "w74",
+   "item_date": "2026-12-27",
+   "item_id": "n-39",
+   "headline_en": "Snowfall blackout leaves Kashmir homes without power for days",
+   "headline_kn": "ಹಿಮಪಾತದಿಂದ ಕಾಶ್ಮೀರದ ಹಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ದಿನಗಳಿಂದ ವಿದ್ಯುತ್ ಇಲ್ಲ",
+   "q_en": "In which part of Kashmir do residents fear at least another week without electricity?",
+   "q_kn": "ಕಾಶ್ಮೀರದ ಯಾವ ಭಾಗದ ನಿವಾಸಿಗಳು ಕನಿಷ್ಠ ಇನ್ನೊಂದು ವಾರ ವಿದ್ಯುತ್ ಇರುವುದಿಲ್ಲ ಎಂದು ಆತಂಕಪಡುತ್ತಿದ್ದಾರೆ?",
+   "options_en": [
+    "Pir Panjal",
+    "South Kashmir",
+    "North Kashmir",
+    "Ladakh"
+   ],
+   "options_kn": [
+    "ಪೀರ್ ಪಂಜಾಲ್",
+    "ದಕ್ಷಿಣ ಕಾಶ್ಮೀರ",
+    "ಉತ್ತರ ಕಾಶ್ಮೀರ",
+    "ಲಡಾಖ್"
+   ],
+   "answer": 2,
+   "why_en": "Residents in parts of north Kashmir fear at least another week without electricity after snowfall damaged power lines.",
+   "why_kn": "ಹಿಮಪಾತದಿಂದ ವಿದ್ಯುತ್ ಮಾರ್ಗಗಳು ಹಾನಿಗೊಂಡ ಬಳಿಕ ಉತ್ತರ ಕಾಶ್ಮೀರದ ಭಾಗಗಳ ನಿವಾಸಿಗಳು ಕನಿಷ್ಠ ಇನ್ನೊಂದು ವಾರ ವಿದ್ಯುತ್ ಇರುವುದಿಲ್ಲ ಎಂದು ಆತಂಕಪಡುತ್ತಿದ್ದಾರೆ."
+  },
+  {
+   "id": "w75",
+   "item_date": "2026-12-27",
+   "item_id": "n-38",
+   "headline_en": "CPI(M) seeks cancellation of Rs 38 crore Madurai festival amid drought",
+   "headline_kn": "ಬರದ ನಡುವೆ 38 ಕೋಟಿ ರೂ. ಮಧುರೈ ಉತ್ಸವ ರದ್ದುಗೊಳಿಸಲು ಸಿಪಿಐ(ಎಂ) ಒತ್ತಾಯ",
+   "q_en": "How much is the Madurai festival reported to cost, which the CPI(M) wants Tamil Nadu to cancel?",
+   "q_kn": "ರದ್ದು ಮಾಡುವಂತೆ ಸಿಪಿಐ(ಎಂ) ಒತ್ತಾಯಿಸಿರುವ ಮಧುರೈ ಉತ್ಸವದ ವೆಚ್ಚ ಎಷ್ಟು ಎಂದು ವರದಿಯಾಗಿದೆ?",
+   "options_en": [
+    "Rs 12 crore",
+    "Rs 83 crore",
+    "Rs 24 crore",
+    "Rs 38 crore"
+   ],
+   "options_kn": [
+    "12 ಕೋಟಿ ರೂಪಾಯಿ",
+    "83 ಕೋಟಿ ರೂಪಾಯಿ",
+    "24 ಕೋಟಿ ರೂಪಾಯಿ",
+    "38 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 3,
+   "why_en": "The CPI(M) questioned the reported Rs 38 crore cost of the three-day Pongal festival while 24 districts are drought-affected and rainfall since 1 October is 22 per cent below normal.",
+   "why_kn": "24 ಜಿಲ್ಲೆಗಳು ಬರಪೀಡಿತವಾಗಿದ್ದು ಅಕ್ಟೋಬರ್ 1ರಿಂದ ಮಳೆ ಶೇ 22ರಷ್ಟು ಕಡಿಮೆಯಾಗಿರುವಾಗ, ಮೂರು ದಿನಗಳ ಪೊಂಗಲ್ ಉತ್ಸವಕ್ಕೆ 38 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚದ ಅಂದಾಜನ್ನು ಸಿಪಿಐ(ಎಂ) ಪ್ರಶ್ನಿಸಿದೆ."
+  },
+  {
+   "id": "w76",
+   "item_date": "2026-12-27",
+   "item_id": "n-37",
+   "headline_en": "Panel suggests 10 per cent discount on tickets bought at vending machines",
+   "headline_kn": "ಟಿಕೆಟ್ ವೆಂಡಿಂಗ್ ಯಂತ್ರಗಳಲ್ಲಿ ಟಿಕೆಟ್‌ಗೆ ಶೇ 10 ರಿಯಾಯಿತಿ ಸೂಚನೆ",
+   "q_en": "What discount has a parliamentary panel suggested on unreserved tickets bought through automatic ticket vending machines?",
+   "q_kn": "ಸ್ವಯಂಚಾಲಿತ ಟಿಕೆಟ್ ವೆಂಡಿಂಗ್ ಯಂತ್ರಗಳ ಮೂಲಕ ಖರೀದಿಸುವ ಅನಾರಕ್ಷಿತ ಟಿಕೆಟ್‌ಗಳ ಮೇಲೆ ಸಂಸತ್ತಿನ ಸಮಿತಿ ಯಾವ ರಿಯಾಯಿತಿ ಸೂಚಿಸಿದೆ?",
+   "options_en": [
+    "20 per cent on long-distance tickets only",
+    "A flat 10 per cent",
+    "No cash discount, only extra value on smart card recharge",
+    "A flat 5 per cent"
+   ],
+   "options_kn": [
+    "ದೀರ್ಘ ದೂರದ ಟಿಕೆಟ್‌ಗಳಿಗೆ ಮಾತ್ರ ಶೇ 20",
+    "ಶೇ 10ರಷ್ಟು ಏಕರೂಪದ ರಿಯಾಯಿತಿ",
+    "ನಗದು ರಿಯಾಯಿತಿ ಇಲ್ಲ, ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್ ಮರುಭರ್ತಿಗೆ ಹೆಚ್ಚುವರಿ ಮೌಲ್ಯ ಮಾತ್ರ",
+    "ಶೇ 5ರಷ್ಟು ಏಕರೂಪದ ರಿಯಾಯಿತಿ"
+   ],
+   "answer": 1,
+   "why_en": "The Public Accounts Committee recommended a flat 10 per cent instant discount on every unreserved ticket bought at an ATVM, whatever the distance or passenger category.",
+   "why_kn": "ದೂರ ಅಥವಾ ಪ್ರಯಾಣಿಕರ ವರ್ಗ ಲೆಕ್ಕಿಸದೆ ಎಟಿವಿಎಂನಲ್ಲಿ ಖರೀದಿಸುವ ಪ್ರತಿ ಅನಾರಕ್ಷಿತ ಟಿಕೆಟ್‌ಗೂ ಶೇ 10ರಷ್ಟು ತಕ್ಷಣದ ರಿಯಾಯಿತಿ ನೀಡುವಂತೆ ಸಾರ್ವಜನಿಕ ಲೆಕ್ಕಪತ್ರ ಸಮಿತಿ ಶಿಫಾರಸು ಮಾಡಿದೆ."
+  },
+  {
+   "id": "w77",
+   "item_date": "2026-12-27",
+   "item_id": "n-36",
+   "headline_en": "Railways carry 25,000 passengers as snow shuts highway and airport",
+   "headline_kn": "ಹಿಮದ ನಡುವೆ ರೈಲ್ವೆ ಆಸರೆ: 25,000 ಪ್ರಯಾಣಿಕರ ಸಾಗಣೆ",
+   "q_en": "How many passengers did the railways carry to and from the Kashmir Valley over 26 and 27 December?",
+   "q_kn": "ಡಿಸೆಂಬರ್ 26 ಮತ್ತು 27ರಂದು ರೈಲ್ವೆ ಕಾಶ್ಮೀರ ಕಣಿವೆಗೆ ಮತ್ತು ಅಲ್ಲಿಂದ ಎಷ್ಟು ಪ್ರಯಾಣಿಕರನ್ನು ಸಾಗಿಸಿತು?",
+   "options_en": [
+    "More than 50,000",
+    "About 14,000",
+    "More than 25,000",
+    "About 11,000"
+   ],
+   "options_kn": [
+    "50,000ಕ್ಕೂ ಹೆಚ್ಚು",
+    "ಸುಮಾರು 14,000",
+    "25,000ಕ್ಕೂ ಹೆಚ್ಚು",
+    "ಸುಮಾರು 11,000"
+   ],
+   "answer": 2,
+   "why_en": "Over 11,000 travelled on 26 December and about 14,000 were expected on 27 December, taking the two-day total past 25,000.",
+   "why_kn": "26ರಂದು 11,000ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿ ಪ್ರಯಾಣಿಸಿದ್ದು, 27ರಂದು ಸುಮಾರು 14,000 ಮಂದಿ ಪ್ರಯಾಣಿಸಿದರು; ಎರಡು ದಿನಗಳ ಒಟ್ಟು ಸಂಖ್ಯೆ 25,000 ಮೀರಿತು."
+  },
+  {
+   "id": "w78",
+   "item_date": "2026-12-27",
+   "item_id": "n-35",
+   "headline_en": "Calcutta High Court orders appointment of CAPF candidate with tattoo-removal scar",
+   "headline_kn": "ಹಚ್ಚೆ ತೆಗೆದ ಗುರುತಿನಿಂದ ಅನರ್ಹ: ನೇಮಕಕ್ಕೆ ಕಲ್ಕತ್ತಾ ಹೈಕೋರ್ಟ್ ಆದೇಶ",
+   "q_en": "What did the Calcutta High Court hold about a CAPF candidate's tattoo-removal scar?",
+   "q_kn": "ಹಚ್ಚೆ ತೆಗೆದ ಗುರುತಿನ ಬಗ್ಗೆ ಕಲ್ಕತ್ತಾ ಹೈಕೋರ್ಟ್ ಏನು ತೀರ್ಪು ನೀಡಿತು?",
+   "options_en": [
+    "Only the Union government can decide such cases",
+    "The candidate must get the tattoo re-done before joining",
+    "Such a scar disqualifies a candidate for good",
+    "A scar from a removed tattoo cannot by itself make a candidate medically unfit"
+   ],
+   "options_kn": [
+    "ಇಂತಹ ಪ್ರಕರಣಗಳನ್ನು ಕೇಂದ್ರ ಸರ್ಕಾರವಷ್ಟೇ ನಿರ್ಣಯಿಸಬಹುದು",
+    "ಅಭ್ಯರ್ಥಿ ಸೇರುವ ಮೊದಲು ಮತ್ತೆ ಹಚ್ಚೆ ಹಾಕಿಸಿಕೊಳ್ಳಬೇಕು",
+    "ಅಂತಹ ಗುರುತು ಅಭ್ಯರ್ಥಿಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಅನರ್ಹಗೊಳಿಸುತ್ತದೆ",
+    "ಹಚ್ಚೆ ತೆಗೆದ ಗುರುತಿನ ಕಾರಣಕ್ಕಷ್ಟೇ ಅಭ್ಯರ್ಥಿಯನ್ನು ವೈದ್ಯಕೀಯವಾಗಿ ಅನರ್ಹಗೊಳಿಸಲಾಗದು"
+   ],
+   "answer": 3,
+   "why_en": "The division bench said disqualifying a candidate only for a scar from a removed tattoo amounts to discrimination, and ordered his appointment.",
+   "why_kn": "ಹಚ್ಚೆ ತೆಗೆದ ಗುರುತಿನ ಕಾರಣಕ್ಕಷ್ಟೇ ಅಭ್ಯರ್ಥಿಯನ್ನು ಅನರ್ಹಗೊಳಿಸುವುದು ತಾರತಮ್ಯ ಎಂದು ವಿಭಾಗೀಯ ಪೀಠ ಹೇಳಿ, ಅವರ ನೇಮಕಕ್ಕೆ ಆದೇಶಿಸಿತು."
+  },
+  {
+   "id": "w79",
+   "item_date": "2026-12-27",
+   "item_id": "n-34",
+   "headline_en": "Modi says 2026 full of achievements in 141st Mann Ki Baat",
+   "headline_kn": "141ನೇ ಮನ್ ಕೀ ಬಾತ್: 2026 ಸಾಧನೆಗಳ ವರ್ಷ ಎಂದ ಪ್ರಧಾನಿ ಮೋದಿ",
+   "q_en": "Which episode of Mann Ki Baat did the Prime Minister address on Sunday?",
+   "q_kn": "ಭಾನುವಾರ ಪ್ರಧಾನಿ ಯಾವ ಸಂಚಿಕೆಯ ಮನ್ ಕೀ ಬಾತ್ ಭಾಷಣ ಮಾಡಿದರು?",
+   "options_en": [
+    "141st",
+    "114th",
+    "151st",
+    "140th"
+   ],
+   "options_kn": [
+    "141ನೇ",
+    "114ನೇ",
+    "151ನೇ",
+    "140ನೇ"
+   ],
+   "answer": 0,
+   "why_en": "The item says it was the 141st episode of the monthly radio programme, broadcast at 11 am.",
+   "why_kn": "ಇದು ಮಾಸಿಕ ರೇಡಿಯೋ ಕಾರ್ಯಕ್ರಮದ 141ನೇ ಸಂಚಿಕೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w80",
+   "item_date": "2026-12-27",
+   "item_id": "w-31",
+   "headline_en": "Police officer shot dead in Bangladesh a day before Hasina return",
+   "headline_kn": "ಹಸೀನಾ ಮರಳುವ ಮುನ್ನ ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿ ಪೊಲೀಸ್ ಅಧಿಕಾರಿ ಹತ್ಯೆ",
+   "q_en": "Who was shot dead in Jashore on Sunday, a day before Sheikh Hasina's planned return?",
+   "q_kn": "ಹಸೀನಾ ಮರಳಲು ಉದ್ದೇಶಿಸಿದ್ದಕ್ಕೆ ಒಂದು ದಿನ ಮೊದಲು ಭಾನುವಾರ ಜಶೋರ್‌ನಲ್ಲಿ ಗುಂಡಿಗೆ ಬಲಿಯಾದವರು ಯಾರು?",
+   "options_en": [
+    "A police sub-inspector, Babla Das",
+    "A National Citizen Party activist",
+    "A Border Guard Bangladesh officer",
+    "An Awami League member of Parliament"
+   ],
+   "options_kn": [
+    "ಪೊಲೀಸ್ ಸಬ್ ಇನ್ಸ್ಪೆಕ್ಟರ್ ಬಬ್ಲಾ ದಾಸ್",
+    "ರಾಷ್ಟ್ರೀಯ ನಾಗರಿಕ ಪಕ್ಷದ ಕಾರ್ಯಕರ್ತ",
+    "ಬಾರ್ಡರ್ ಗಾರ್ಡ್ ಬಾಂಗ್ಲಾದೇಶ ಅಧಿಕಾರಿ",
+    "ಅವಾಮಿ ಲೀಗ್ ಸಂಸದರು"
+   ],
+   "answer": 0,
+   "why_en": "Sub-Inspector Babla Das was killed and at least five others injured when activists opened fire and threw crude bombs at police in Jashore, near the Benapole border.",
+   "why_kn": "ಬೆನಾಪೋಲ್ ಗಡಿ ಬಳಿಯ ಜಶೋರ್‌ನಲ್ಲಿ ಕಾರ್ಯಕರ್ತರು ಪೊಲೀಸರ ಮೇಲೆ ಗುಂಡು ಹಾರಿಸಿ ಸಿಡಿಮದ್ದು ಎಸೆದ ಪರಿಣಾಮ ಸಬ್ ಇನ್ಸ್ಪೆಕ್ಟರ್ ಬಬ್ಲಾ ದಾಸ್ ಮೃತಪಟ್ಟರು, ಕನಿಷ್ಠ ಐವರು ಗಾಯಗೊಂಡರು."
+  },
+  {
+   "id": "w81",
+   "item_date": "2026-12-27",
+   "item_id": "w-30",
+   "headline_en": "High Commission helps family of Indian driver shot dead in Singapore",
+   "headline_kn": "ಸಿಂಗಾಪುರದಲ್ಲಿ ಗುಂಡಿಗೆ ಬಲಿಯಾದ ಭಾರತೀಯ ಚಾಲಕ ಕುಟುಂಬಕ್ಕೆ ಹೈಕಮಿಷನ್ ನೆರವು",
+   "q_en": "How many vehicles were damaged when the bus was driven into traffic in Singapore?",
+   "q_kn": "ಸಿಂಗಾಪುರದಲ್ಲಿ ಬಸ್ ಸಂಚಾರಿ ವಾಹನಗಳ ನಡುವೆ ಡಿಕ್ಕಿ ಹೊಡೆದಾಗ ಎಷ್ಟು ವಾಹನಗಳಿಗೆ ಹಾನಿಯಾಯಿತು?",
+   "options_en": [
+    "40",
+    "21",
+    "45",
+    "15"
+   ],
+   "options_kn": [
+    "40",
+    "21",
+    "45",
+    "15"
+   ],
+   "answer": 2,
+   "why_en": "The bus damaged 45 vehicles and injured 21 people before the driver was shot on public safety grounds.",
+   "why_kn": "ಬಸ್ 45 ವಾಹನಗಳಿಗೆ ಹಾನಿ ಮಾಡಿ 21 ಮಂದಿಗೆ ಗಾಯ ಮಾಡಿತ್ತು; ಬಳಿಕ ಚಾಲಕನನ್ನು ಸಾರ್ವಜನಿಕ ಸುರಕ್ಷತೆಯ ದೃಷ್ಟಿಯಿಂದ ಪೊಲೀಸರು ಗುಂಡಿಕ್ಕಿ ಕೊಂದರು."
+  },
+  {
+   "id": "w82",
+   "item_date": "2026-12-27",
+   "item_id": "w-28",
+   "headline_en": "Hasina will be arrested immediately if she returns, warns prosecutor",
+   "headline_kn": "ಹಸೀನಾ ಮರಳಿದರೆ ತಕ್ಷಣ ಬಂಧನ: ಬಾಂಗ್ಲಾದೇಶ ಮುಖ್ಯ ಅಭಿಯೋಜಕ ಎಚ್ಚರಿಕೆ",
+   "q_en": "Who warned that Sheikh Hasina will be arrested immediately if she returns to Bangladesh?",
+   "q_kn": "ಶೇಖ್ ಹಸೀನಾ ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳಿದರೆ ತಕ್ಷಣ ಬಂಧಿಸಲಾಗುವುದು ಎಂದು ಎಚ್ಚರಿಕೆ ನೀಡಿದವರು ಯಾರು?",
+   "options_en": [
+    "Bangladesh's chief prosecutor",
+    "The interim leader Muhammad Yunus",
+    "The army chief",
+    "The home minister"
+   ],
+   "options_kn": [
+    "ಬಾಂಗ್ಲಾದೇಶದ ಮುಖ್ಯ ಅಭಿಯೋಜಕರು",
+    "ಮಧ್ಯಂತರ ನಾಯಕ ಮುಹಮ್ಮದ್ ಯುನುಸ್",
+    "ಸೇನಾ ಮುಖ್ಯಸ್ಥರು",
+    "ಗೃಹ ಸಚಿವರು"
+   ],
+   "answer": 0,
+   "why_en": "The chief prosecutor said any perpetrator spotted along the border will be arrested under the law on crimes against humanity.",
+   "why_kn": "ಗಡಿಯ ಬಳಿ ಯಾವುದೇ ಅಪರಾಧಿ ಕಂಡುಬಂದರೆ ಮಾನವೀಯತೆ ವಿರುದ್ಧದ ಅಪರಾಧಗಳ ಕಾನೂನಿನಡಿ ಬಂಧಿಸಲಾಗುವುದು ಎಂದು ಮುಖ್ಯ ಅಭಿಯೋಜಕರು ಹೇಳಿದರು."
+  },
+  {
+   "id": "w83",
+   "item_date": "2026-12-27",
+   "item_id": "w-29",
+   "headline_en": "Maldives reverses Christmas celebrations ban after US criticism",
+   "headline_kn": "ಅಮೆರಿಕ ಟೀಕೆ ಬಳಿಕ ಮಾಲ್ದೀವ್ಸ್ ಕ್ರಿಸ್‌ಮಸ್ ನಿಷೇಧ ಹಿಂಪಡೆಯಿತು",
+   "q_en": "Why did the Maldives reverse its ban on Christmas celebrations?",
+   "q_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಆಚರಣೆ ನಿಷೇಧವನ್ನು ಮಾಲ್ದೀವ್ಸ್ ಏಕೆ ಹಿಂಪಡೆಯಿತು?",
+   "options_en": [
+    "After protests by resort owners",
+    "After a vote in parliament",
+    "After a Supreme Court order",
+    "After criticism from the United States"
+   ],
+   "options_kn": [
+    "ರೆಸಾರ್ಟ್ ಮಾಲೀಕರ ಪ್ರತಿಭಟನೆಯ ನಂತರ",
+    "ಸಂಸತ್ತಿನ ಮತದಾನದ ನಂತರ",
+    "ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಆದೇಶದ ನಂತರ",
+    "ಅಮೆರಿಕದ ಟೀಕೆಯ ನಂತರ"
+   ],
+   "answer": 3,
+   "why_en": "The Maldives lifted the ban on Sunday after criticism from the United States.",
+   "why_kn": "ಅಮೆರಿಕದ ಟೀಕೆಯ ಬಳಿಕ ಭಾನುವಾರ ಮಾಲ್ದೀವ್ಸ್ ನಿಷೇಧವನ್ನು ಹಿಂಪಡೆಯಿತು."
+  },
+  {
+   "id": "w84",
+   "item_date": "2026-12-27",
+   "item_id": "b-11",
+   "headline_en": "Trade agreements open new doors for farmers and MSMEs, says Amit Shah",
+   "headline_kn": "ರೈತರು, ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಹೊಸ ಅವಕಾಶ: ಅಮಿತ್ ಶಾ",
+   "q_en": "With which three partners did Amit Shah say recent trade agreements help farmers and MSMEs?",
+   "q_kn": "ಇತ್ತೀಚಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ರೈತರು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ನೀಡಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದ ಮೂರು ಪಾಲುದಾರರು ಯಾರು?",
+   "options_en": [
+    "Britain, UAE and Singapore",
+    "China, Russia and Iran",
+    "Japan, Australia and Brazil",
+    "Canada, the United States and the European Union"
+   ],
+   "options_kn": [
+    "ಬ್ರಿಟನ್, ಯುಎಇ ಮತ್ತು ಸಿಂಗಾಪುರ",
+    "ಚೀನಾ, ರಷ್ಯಾ ಮತ್ತು ಇರಾನ್",
+    "ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಬ್ರೆಜಿಲ್",
+    "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ"
+   ],
+   "answer": 3,
+   "why_en": "He named Canada, the United States and the European Union.",
+   "why_kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ ಎಂದು ಅವರು ಹೆಸರಿಸಿದರು."
+  },
+  {
+   "id": "w85",
+   "item_date": "2026-12-27",
+   "item_id": "b-4",
+   "headline_en": "FPIs put Rs 30,684 crore into Indian equities in December",
+   "headline_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಷೇರುಗಳಿಗೆ 30,684 ಕೋಟಿ ರೂ. ವಿದೇಶಿ ಹೂಡಿಕೆ",
+   "q_en": "How much have foreign portfolio investors put into Indian equities in December so far?",
+   "q_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೋ ಹೂಡಿಕೆದಾರರು ಭಾರತೀಯ ಷೇರುಗಳಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿದ್ದಾರೆ?",
+   "options_en": [
+    "Rs 30,684 crore",
+    "Rs 3,068 crore",
+    "Rs 20,457 crore",
+    "Rs 13,000 crore"
+   ],
+   "options_kn": [
+    "30,684 ಕೋಟಿ ರೂಪಾಯಿ",
+    "3,068 ಕೋಟಿ ರೂಪಾಯಿ",
+    "20,457 ಕೋಟಿ ರೂಪಾಯಿ",
+    "13,000 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 0,
+   "why_en": "FPIs put in Rs 30,684 crore in December so far, of which Rs 20,457 crore came through stock purchases.",
+   "why_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ 30,684 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆಯಾಗಿದ್ದು, ಅದರಲ್ಲಿ 20,457 ಕೋಟಿ ರೂಪಾಯಿ ಷೇರು ಖರೀದಿ ಮೂಲಕ ಬಂದಿದೆ."
+  },
+  {
+   "id": "w86",
+   "item_date": "2026-12-27",
+   "item_id": "s-11",
+   "headline_en": "New Zealand bowl Australia out for 228 in Boxing Day Test",
+   "headline_kn": "ಬಾಕ್ಸಿಂಗ್ ಡೇ ಟೆಸ್ಟ್: ಆಸ್ಟ್ರೇಲಿಯಾ 228ಕ್ಕೆ ಆಲೌಟ್",
+   "q_en": "How many runs did Australia make in their first innings of the third Test against New Zealand?",
+   "q_kn": "ನ್ಯೂಜಿಲೆಂಡ್ ವಿರುದ್ಧದ ಮೂರನೇ ಟೆಸ್ಟ್‌ನ ಮೊದಲ ಇನಿಂಗ್ಸ್‌ನಲ್ಲಿ ಆಸ್ಟ್ರೇಲಿಯಾ ಎಷ್ಟು ರನ್ ಗಳಿಸಿತು?",
+   "options_en": [
+    "128",
+    "328",
+    "258",
+    "228"
+   ],
+   "options_kn": [
+    "128",
+    "328",
+    "258",
+    "228"
+   ],
+   "answer": 3,
+   "why_en": "New Zealand bowled Australia out for 228 after lunch on day two of the third Test at the Melbourne Cricket Ground.",
+   "why_kn": "ಮೆಲ್ಬರ್ನ್ ಕ್ರಿಕೆಟ್ ಗ್ರೌಂಡ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಮೂರನೇ ಟೆಸ್ಟ್‌ನ ಎರಡನೇ ದಿನ ಮಧ್ಯಾಹ್ನದ ನಂತರ ನ್ಯೂಜಿಲೆಂಡ್ ಆಸ್ಟ್ರೇಲಿಯಾವನ್ನು 228ಕ್ಕೆ ಆಲೌಟ್ ಮಾಡಿತು."
+  },
+  {
+   "id": "w87",
+   "item_date": "2026-12-27",
+   "item_id": "s-10",
+   "headline_en": "Australia to tour India for five-Test Border-Gavaskar Trophy",
+   "headline_kn": "ಐದು ಟೆಸ್ಟ್‌ಗಳ ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿಗೆ ಆಸ್ಟ್ರೇಲಿಯಾ ಭಾರತ ಪ್ರವಾಸ",
+   "q_en": "Where will the first Test of the Border-Gavaskar Trophy be played?",
+   "q_kn": "ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿಯ ಮೊದಲ ಟೆಸ್ಟ್ ಎಲ್ಲಿ ನಡೆಯಲಿದೆ?",
+   "options_en": [
+    "Ranchi",
+    "Nagpur",
+    "Chennai",
+    "Guwahati"
+   ],
+   "options_kn": [
+    "ರಾಂಚಿ",
+    "ನಾಗಪುರ",
+    "ಚೆನ್ನೈ",
+    "ಗುವಾಹಟಿ"
+   ],
+   "answer": 1,
+   "why_en": "Nagpur hosts the first Test from 21 to 25 January.",
+   "why_kn": "ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ ಮೊದಲ ಟೆಸ್ಟ್ ನಡೆಯಲಿದೆ."
   }
  ]
 }
