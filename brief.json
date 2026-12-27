@@ -1,11 +1,17 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "sections": [
   {
    "id": "karnataka",
    "name": "Karnataka",
    "name_kn": "ಕರ್ನಾಟಕ",
    "items": [
+    {
+     "id": "ka-23",
+     "en": "Deficient monsoon rain has caused a severe drought and drinking water crisis in Byadgi taluk of Haveri district. In Motebennur, one of the taluk's largest villages, residents queue for hours every day to collect water. Lakes planned to be filled with river water under the Upper Tunga Project are dry, the groundwater table has fallen sharply, and the crisis has spread through Motebennur, Kalledevaru, Alalageri, Bannihatti and Bisalahalli since early December.",
+     "kn": "ಈ ಮುಂಗಾರಿನಲ್ಲಿ ಮಳೆ ಕೊರತೆಯಿಂದ ಹಾವೇರಿ ಜಿಲ್ಲೆಯ ಬ್ಯಾಡಗಿ ತಾಲೂಕಿನಲ್ಲಿ ತೀವ್ರ ಬರ ಮತ್ತು ಕುಡಿಯುವ ನೀರಿನ ಸಮಸ್ಯೆ ಉಂಟಾಗಿದೆ. ತಾಲೂಕಿನ ದೊಡ್ಡ ಗ್ರಾಮಗಳಲ್ಲಿ ಒಂದಾದ ಮೊಟೆಬೆನ್ನೂರಿನಲ್ಲಿ ನಿವಾಸಿಗಳು ಪ್ರತಿದಿನ ಗಂಟೆಗಟ್ಟಲೆ ಸರದಿಯಲ್ಲಿ ನೀರು ಪಡೆಯುತ್ತಿದ್ದಾರೆ. ಮೇಲ್ತುಂಗಾ ಯೋಜನೆಯಡಿ ನದಿ ನೀರಿನಿಂದ ತುಂಬಿಸಬೇಕಿದ್ದ ಕೆರೆಗಳು ಬತ್ತಿವೆ, ಅಂತರ್ಜಲ ಮಟ್ಟ ತೀವ್ರವಾಗಿ ಕುಸಿದಿದೆ; ಡಿಸೆಂಬರ್ ಆರಂಭದಿಂದ ಮೊಟೆಬೆನ್ನೂರು, ಕಲ್ಲೇದೇವರು, ಅಲಲಗೇರಿ, ಬನ್ನಿಹಟ್ಟಿ ಮತ್ತು ಬಿಸಲಹಳ್ಳಿ ಗ್ರಾಮಗಳಿಗೆ ಸಮಸ್ಯೆ ಹರಡಿದೆ.",
+     "source": "https://www.deccanherald.com/india/karnataka/drought-triggers-severe-water-crisis-in-byadgi-villages-4268606"
+    },
     {
      "id": "ka-22",
      "en": "Anganwadi workers called off their 11-day sit-in at Freedom Park in Bengaluru on Saturday after Chief Minister D K Shivakumar assured them their demands would be considered in the coming state budget. The government announced Rs 5 lakh compensation for the worker who died during the protest and agreed to review the notices served on protesters and unpaid wages. The decision followed a meeting between the Chief Minister's advisor G C Chandrashekhar and representatives of the workers' organisations.",
@@ -25,18 +31,6 @@
      "source": "https://www.deccanherald.com/india/karnataka/bengaluru/centre-yet-to-set-deadline-for-commissioning-bengalurus-doppler-weather-radars-4266983"
     },
     {
-     "id": "ka-17",
-     "en": "The Department of Health and Family Welfare has told deputy commissioners across Karnataka to step up inspections of Assisted Reproductive Technology clinics, IVF centres and surrogacy facilities after reports of illegal egg harvesting and exploitation of women. A circular issued on Thursday asks all such centres to submit documents including donor records and informed consent forms within a month.",
-     "kn": "ಕಾನೂನುಬಾಹಿರ ಅಂಡಾಣು ಸಂಗ್ರಹ ಮತ್ತು ಮಹಿಳೆಯರ ಶೋಷಣೆಯ ವರದಿಗಳ ಹಿನ್ನೆಲೆಯಲ್ಲಿ, ಸಹಾಯಕ ಸಂತಾನೋತ್ಪತ್ತಿ ತಂತ್ರಜ್ಞಾನ (ಎಆರ್‌ಟಿ) ಕ್ಲಿನಿಕ್‌ಗಳು, ಐವಿಎಫ್ ಕೇಂದ್ರಗಳು ಮತ್ತು ಸರೋಗಸಿ ಸೌಲಭ್ಯಗಳ ತಪಾಸಣೆ ತೀವ್ರಗೊಳಿಸುವಂತೆ ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಇಲಾಖೆ ರಾಜ್ಯದ ಎಲ್ಲ ಜಿಲ್ಲಾಧಿಕಾರಿಗಳಿಗೆ ಸೂಚಿಸಿದೆ. ಗುರುವಾರ ಹೊರಡಿಸಿದ ಸುತ್ತೋಲೆಯಲ್ಲಿ, ದಾನಿಗಳ ದಾಖಲೆಗಳು ಮತ್ತು ಮಾಹಿತಿ ಆಧಾರಿತ ಒಪ್ಪಿಗೆ ಪತ್ರಗಳು ಸೇರಿ ಸಂಬಂಧಿತ ದಾಖಲೆಗಳನ್ನು ಒಂದು ತಿಂಗಳೊಳಗೆ ಸಲ್ಲಿಸುವಂತೆ ಎಲ್ಲ ಕೇಂದ್ರಗಳಿಗೆ ತಿಳಿಸಲಾಗಿದೆ.",
-     "source": "https://www.deccanherald.com/india/karnataka/karnataka-puts-ivf-surrogacy-centres-under-scanner-over-illegal-egg-harvesting-4266989"
-    },
-    {
-     "id": "ka-12",
-     "en": "CAT 2026 results were announced on Monday and no candidate from Karnataka secured a 100 percentile, while two scored 99.99 percentile. Twelve candidates nationally scored a perfect 100, eight of them from the engineering stream and four from non-engineering backgrounds. Of 2.84 lakh registered candidates, 2.44 lakh appeared for the exam.",
-     "kn": "ಸೋಮವಾರ ಪ್ರಕಟವಾದ ಸಿಎಟಿ 2026 ಫಲಿತಾಂಶದಲ್ಲಿ ಕರ್ನಾಟಕದ ಯಾವ ಅಭ್ಯರ್ಥಿಯೂ 100 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆಯಲಿಲ್ಲ; ಇಬ್ಬರು 99.99 ಪರ್ಸೆಂಟೈಲ್ ಗಳಿಸಿದ್ದಾರೆ. ದೇಶದಲ್ಲಿ 12 ಮಂದಿ ಪರಿಪೂರ್ಣ 100 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆದಿದ್ದು, ಅವರಲ್ಲಿ ಎಂಟು ಮಂದಿ ಎಂಜಿನಿಯರಿಂಗ್ ಹಿನ್ನೆಲೆಯವರು, ನಾಲ್ಕು ಮಂದಿ ಎಂಜಿನಿಯರಿಂಗ್‌ಯೇತರ ಹಿನ್ನೆಲೆಯವರು. ಒಟ್ಟು 2.84 ಲಕ್ಷ ನೋಂದಾಯಿತ ಅಭ್ಯರ್ಥಿಗಳಲ್ಲಿ 2.44 ಲಕ್ಷ ಮಂದಿ ಪರೀಕ್ಷೆಗೆ ಹಾಜರಾಗಿದ್ದರು.",
-     "source": "https://www.deccanherald.com/india/karnataka/cat-2026-results-no-candidate-from-karnataka-secures-100-percentile-4265773"
-    },
-    {
      "id": "ka-15",
      "en": "Forest Minister Ramalinga Reddy said the government has not approved the Sharavathi pumped storage hydel project or the Bedti-Varada river-linking project, and the Forest department has received no proposal on either. Speaking in Honnavar after inaugurating the Apsarakonda marine wildlife sanctuary, he said both face strong opposition from people in Uttara Kannada and Shivamogga districts and could cause irreversible harm to forests, and that the department cannot assess the damage without a proposal before it.",
      "kn": "ಶರಾವತಿ ಪಂಪ್ಡ್ ಸ್ಟೋರೇಜ್ ಜಲವಿದ್ಯುತ್ ಯೋಜನೆ ಮತ್ತು ಬೆಟ್ಟಿ-ವರದಾ ನದಿ ಜೋಡಣೆ ಯೋಜನೆಗಳಿಗೆ ಸರ್ಕಾರ ಅನುಮೋದನೆ ನೀಡಿಲ್ಲ; ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಈ ಬಗ್ಗೆ ಯಾವುದೇ ಪ್ರಸ್ತಾವನೆ ಬಂದಿಲ್ಲ ಎಂದು ಅರಣ್ಯ ಸಚಿವ ರಾಮಲಿಂಗಾ ರೆಡ್ಡಿ ಹೇಳಿದರು. ಹೊನ್ನಾವರದಲ್ಲಿ ಅಪ್ಸರಕೊಂಡ ಸಾಗರ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯ ಉದ್ಘಾಟಿಸಿದ ಬಳಿಕ ಸುದ್ದಿಗಾರರೊಂದಿಗೆ ಮಾತನಾಡಿದ ಅವರು, ಉತ್ತರ ಕನ್ನಡ ಮತ್ತು ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಗಳ ಜನರಿಂದ ಎರಡೂ ಯೋಜನೆಗಳಿಗೆ ತೀವ್ರ ವಿರೋಧ ಇದೆ, ಅವು ಅರಣ್ಯಕ್ಕೆ ಮರುಪಡೆಯಲಾಗದ ಹಾನಿ ಮಾಡಬಹುದು; ಪ್ರಸ್ತಾವನೆ ಇಲ್ಲದೆ ಹಾನಿಯ ಪ್ರಮಾಣ ಅಳೆಯಲಾಗದು ಎಂದರು.",
@@ -45,7 +39,64 @@
    ],
    "quiz": [
     {
-     "q": "How much of a range will the C-Band Doppler radar planned for Hesaraghatta have?",
+     "q": "In which district is Byadgi taluk, where a severe drinking water crisis has been reported?",
+     "options": [
+      "Haveri",
+      "Belagavi",
+      "Koppal",
+      "Chitradurga"
+     ],
+     "answer": 0,
+     "why": "The item places Byadgi taluk in Haveri district, with the worst situation in Motebennur village.",
+     "q_kn": "ತೀವ್ರ ಕುಡಿಯುವ ನೀರಿನ ಸಮಸ್ಯೆ ವರದಿಯಾದ ಬ್ಯಾಡಗಿ ತಾಲೂಕು ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ?",
+     "options_kn": [
+      "ಹಾವೇರಿ",
+      "ಬೆಳಗಾವಿ",
+      "ಕೊಪ್ಪಳ",
+      "ಚಿತ್ರದುರ್ಗ"
+     ],
+     "why_kn": "ಮೊಟೆಬೆನ್ನೂರಿನಲ್ಲಿ ಪರಿಸ್ಥಿತಿ ತೀವ್ರವಾಗಿದ್ದು, ಬ್ಯಾಡಗಿ ತಾಲೂಕು ಹಾವೇರಿ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
+    },
+    {
+     "q": "What compensation did the government announce for the anganwadi worker who died during the protest?",
+     "options": [
+      "Rs 5 lakh",
+      "Rs 10 lakh",
+      "Rs 2 lakh",
+      "Rs 23,000"
+     ],
+     "answer": 0,
+     "why": "The government announced Rs 5 lakh and agreed to review the notices and unpaid wages, after which the 11-day protest ended.",
+     "q_kn": "ಪ್ರತಿಭಟನೆ ವೇಳೆ ಮೃತಪಟ್ಟ ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಗೆ ಸರ್ಕಾರ ಎಷ್ಟು ಪರಿಹಾರ ಘೋಷಿಸಿತು?",
+     "options_kn": [
+      "5 ಲಕ್ಷ ರೂಪಾಯಿ",
+      "10 ಲಕ್ಷ ರೂಪಾಯಿ",
+      "2 ಲಕ್ಷ ರೂಪಾಯಿ",
+      "23,000 ರೂಪಾಯಿ"
+     ],
+     "why_kn": "5 ಲಕ್ಷ ರೂಪಾಯಿ ಪರಿಹಾರ ಘೋಷಿಸಿ ನೋಟಿಸ್ ಮತ್ತು ಬಾಕಿ ವೇತನ ಪರಿಶೀಲಿಸಲು ಒಪ್ಪಿದ ನಂತರ 11 ದಿನಗಳ ಪ್ರತಿಭಟನೆ ಕೊನೆಗೊಂಡಿತು."
+    },
+    {
+     "q": "How much has Karnataka budgeted this year for free power to irrigation pump sets?",
+     "options": [
+      "Rs 19,200 crore",
+      "Rs 30,000 crore",
+      "Rs 9,200 crore",
+      "Rs 12,900 crore"
+     ],
+     "answer": 0,
+     "why": "Rs 19,200 crore is budgeted this financial year, though the bill is expected to cross Rs 30,000 crore.",
+     "q_kn": "ನೀರಾವರಿ ಪಂಪ್‌ಸೆಟ್‌ಗಳಿಗೆ ಉಚಿತ ವಿದ್ಯುತ್‌ಗಾಗಿ ಈ ವರ್ಷ ಕರ್ನಾಟಕ ಎಷ್ಟು ಬಜೆಟ್ ಮಾಡಿದೆ?",
+     "options_kn": [
+      "19,200 ಕೋಟಿ ರೂಪಾಯಿ",
+      "30,000 ಕೋಟಿ ರೂಪಾಯಿ",
+      "9,200 ಕೋಟಿ ರೂಪಾಯಿ",
+      "12,900 ಕೋಟಿ ರೂಪಾಯಿ"
+     ],
+     "why_kn": "ಈ ಹಣಕಾಸು ವರ್ಷದಲ್ಲಿ 19,200 ಕೋಟಿ ರೂಪಾಯಿ ಬಜೆಟ್ ಇದ್ದು, ವೆಚ್ಚ 30,000 ಕೋಟಿ ರೂಪಾಯಿ ದಾಟುವ ನಿರೀಕ್ಷೆ ಇದೆ."
+    },
+    {
+     "q": "What range will the C-Band Doppler radar planned for Hesaraghatta have?",
      "options": [
       "250 km",
       "100 km",
@@ -53,72 +104,15 @@
       "50 km"
      ],
      "answer": 0,
-     "why": "The C-Band radar at Hesaraghatta has a 250 km range and its contract is awarded, while the X-Band radar will have a 100 km range and no site has been fixed for it.",
-     "q_kn": "ಹೆಸರಘಟ್ಟದಲ್ಲಿ ಯೋಜಿಸಿರುವ ಸಿ-ಬ್ಯಾಂಡ್ ಡಾಪ್ಲರ್ ರಾಡಾರ್ ಎಷ್ಟು ವ್ಯಾಪ್ತಿ ಹೊಂದಿರುತ್ತದೆ?",
+     "why": "The Hesaraghatta C-Band radar has a 250 km range with the contract awarded; the X-Band radar will cover 100 km and has no site fixed.",
+     "q_kn": "ಹೆಸರಘಟ್ಟಕ್ಕೆ ಯೋಜಿಸಿರುವ ಸಿ-ಬ್ಯಾಂಡ್ ಡಾಪ್ಲರ್ ರಾಡಾರ್ ವ್ಯಾಪ್ತಿ ಎಷ್ಟು?",
      "options_kn": [
       "250 ಕಿ.ಮೀ.",
       "100 ಕಿ.ಮೀ.",
       "500 ಕಿ.ಮೀ.",
       "50 ಕಿ.ಮೀ."
      ],
-     "why_kn": "ಹೆಸರಘಟ್ಟದ ಸಿ-ಬ್ಯಾಂಡ್ ರಾಡಾರ್ ವ್ಯಾಪ್ತಿ 250 ಕಿ.ಮೀ.; ಒಪ್ಪಂದ ನೀಡಲಾಗಿದೆ. ಎಕ್ಸ್-ಬ್ಯಾಂಡ್ ರಾಡಾರ್ ವ್ಯಾಪ್ತಿ 100 ಕಿ.ಮೀ.; ಅದಕ್ಕೆ ಸ್ಥಳ ಇನ್ನೂ ನಿಗದಿಯಾಗಿಲ್ಲ."
-    },
-    {
-     "q": "What has the health department asked IVF and surrogacy centres to submit within a month?",
-     "options": [
-      "Donor records and informed consent forms",
-      "Their annual balance sheets",
-      "Lists of foreign clients",
-      "Copies of doctors' degrees"
-     ],
-     "answer": 0,
-     "why": "The circular follows reports of illegal egg harvesting and asks all ART clinics, IVF centres and surrogacy facilities to submit documents including donor records and consent forms.",
-     "q_kn": "ಐವಿಎಫ್ ಮತ್ತು ಸರೋಗಸಿ ಕೇಂದ್ರಗಳು ಒಂದು ತಿಂಗಳೊಳಗೆ ಏನನ್ನು ಸಲ್ಲಿಸಬೇಕು ಎಂದು ಆರೋಗ್ಯ ಇಲಾಖೆ ಸೂಚಿಸಿದೆ?",
-     "options_kn": [
-      "ದಾನಿಗಳ ದಾಖಲೆಗಳು ಮತ್ತು ಮಾಹಿತಿ ಆಧಾರಿತ ಒಪ್ಪಿಗೆ ಪತ್ರ",
-      "ವಾರ್ಷಿಕ ಆಸ್ತಿ ವಿವರ",
-      "ವಿದೇಶಿ ಗ್ರಾಹಕರ ಪಟ್ಟಿ",
-      "ವೈದ್ಯರ ಪದವಿ ಪ್ರತಿಗಳು"
-     ],
-     "why_kn": "ಕಾನೂನುಬಾಹಿರ ಅಂಡಾಣು ಸಂಗ್ರಹದ ವರದಿಗಳ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಎಲ್ಲ ಎಆರ್‌ಟಿ, ಐವಿಎಫ್ ಮತ್ತು ಸರೋಗಸಿ ಕೇಂದ್ರಗಳಿಗೆ ದಾನಿಗಳ ದಾಖಲೆ ಹಾಗೂ ಒಪ್ಪಿಗೆ ಪತ್ರ ಸಲ್ಲಿಸುವಂತೆ ಸೂಚಿಸಲಾಗಿದೆ."
-    },
-    {
-     "q": "How many candidates from Karnataka scored a 99.99 percentile in CAT 2026?",
-     "options": [
-      "One",
-      "Two",
-      "Twelve",
-      "Twenty-four"
-     ],
-     "answer": 1,
-     "why": "No Karnataka candidate scored 100 percentile, and two scored 99.99 percentile; twelve candidates nationally scored a perfect 100.",
-     "q_kn": "ಸಿಎಟಿ 2026ರಲ್ಲಿ ಕರ್ನಾಟಕದ ಎಷ್ಟು ಅಭ್ಯರ್ಥಿಗಳು 99.99 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆದರು?",
-     "options_kn": [
-      "ಒಬ್ಬರು",
-      "ಇಬ್ಬರು",
-      "ಹನ್ನೆರಡು ಮಂದಿ",
-      "ಇಪ್ಪತ್ತನಾಲ್ಕು ಮಂದಿ"
-     ],
-     "why_kn": "ಕರ್ನಾಟಕದ ಯಾರೂ 100 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆಯಲಿಲ್ಲ; ಇಬ್ಬರು 99.99 ಪರ್ಸೆಂಟೈಲ್ ಗಳಿಸಿದರು. ದೇಶದಲ್ಲಿ 12 ಮಂದಿ ಪರಿಪೂರ್ಣ 100 ಪಡೆದರು."
-    },
-    {
-     "q": "What did Forest Minister Ramalinga Reddy say about the Sharavathi pumped storage project?",
-     "options": [
-      "The government has not approved it and the Forest department has no proposal",
-      "It has received forest clearance",
-      "It was approved by the Cabinet",
-      "It was scrapped by the Assembly"
-     ],
-     "answer": 0,
-     "why": "He said the government has not given approval and the Forest department has received no proposal, with strong opposition in Uttara Kannada and Shivamogga.",
-     "q_kn": "ಶರಾವತಿ ಪಂಪ್ಡ್ ಸ್ಟೋರೇಜ್ ಯೋಜನೆ ಬಗ್ಗೆ ಅರಣ್ಯ ಸಚಿವ ರಾಮಲಿಂಗಾ ರೆಡ್ಡಿ ಏನು ಹೇಳಿದರು?",
-     "options_kn": [
-      "ಸರ್ಕಾರ ಅನುಮೋದನೆ ನೀಡಿಲ್ಲ, ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಪ್ರಸ್ತಾವನೆಯೂ ಬಂದಿಲ್ಲ",
-      "ಅರಣ್ಯ ಅನುಮತಿ ಸಿಕ್ಕಿದೆ",
-      "ಸಂಪುಟ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ",
-      "ವಿಧಾನಸಭೆ ರದ್ದು ಮಾಡಿದೆ"
-     ],
-     "why_kn": "ಸರ್ಕಾರ ಅನುಮೋದನೆ ನೀಡಿಲ್ಲ, ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಪ್ರಸ್ತಾವನೆ ಬಂದಿಲ್ಲ ಎಂದ ಅವರು, ಉತ್ತರ ಕನ್ನಡ ಮತ್ತು ಶಿವಮೊಗ್ಗದಲ್ಲಿ ತೀವ್ರ ವಿರೋಧ ಇದೆ ಎಂದರು."
+     "why_kn": "ಹೆಸರಘಟ್ಟದ ಸಿ-ಬ್ಯಾಂಡ್ ರಾಡಾರ್ ವ್ಯಾಪ್ತಿ 250 ಕಿ.ಮೀ.; ಒಪ್ಪಂದ ನೀಡಲಾಗಿದೆ. ಎಕ್ಸ್-ಬ್ಯಾಂಡ್ ರಾಡಾರ್ 100 ಕಿ.ಮೀ. ವ್ಯಾಪ್ತಿ ಹೊಂದಿದ್ದು ಸ್ಥಳ ನಿಗದಿಯಾಗಿಲ್ಲ."
     }
    ]
   },
@@ -127,6 +121,12 @@
    "name": "National",
    "name_kn": "ರಾಷ್ಟ್ರೀಯ",
    "items": [
+    {
+     "id": "n-29",
+     "en": "Prime Minister Narendra Modi will share his thoughts in the 141st episode of the monthly radio programme Mann Ki Baat on Akashvani at 11 am today. The programme will be broadcast across the Akashvani and Doordarshan networks, the AIR News website and the Newsonair app, streamed on the YouTube channels of AIR News, DD News, the PMO and the Information and Broadcasting Ministry, and broadcast in regional languages immediately after the Hindi broadcast.",
+     "kn": "ಮಾಸಿಕ ರೇಡಿಯೋ ಕಾರ್ಯಕ್ರಮ ಮನ್ ಕೀ ಬಾತ್‌ನ 141ನೇ ಸಂಚಿಕೆಯಲ್ಲಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಇಂದು ಬೆಳಗ್ಗೆ 11ಕ್ಕೆ ಆಕಾಶವಾಣಿಯಲ್ಲಿ ತಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಲಿದ್ದಾರೆ. ಆಕಾಶವಾಣಿ ಮತ್ತು ದೂರದರ್ಶನ ಜಾಲ, ಎಐಆರ್ ನ್ಯೂಸ್ ವೆಬ್‌ಸೈಟ್ ಮತ್ತು ನ್ಯೂಸನ್‌ಎయರ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ಪ್ರಸಾರವಾಗಲಿದೆ; ಎಐಆರ್ ನ್ಯೂಸ್, ಡಿಡಿ ನ್ಯೂಸ್, ಪಿಎಂಒ ಮತ್ತು ಮಾಹಿತಿ ಹಾಗೂ ಪ್ರಸಾರ ಸಚಿವಾಲಯದ ಯೂಟ್ಯೂಬ್ ಚಾನೆಲ್‌ಗಳಲ್ಲಿ ಲೈವ್ ಆಗಲಿದೆ; ಹಿಂದಿ ಪ್ರಸಾರದ ನಂತರ ಪ್ರಾದೇಶಿಕ ಭಾಷೆಗಳಲ್ಲಿ ಪ್ರಸಾರವಾಗಲಿದೆ.",
+     "source": "https://newsonair.gov.in/pm-modi-to-address-141st-episode-of-mann-ki-baat-tomorrow/"
+    },
     {
      "id": "n-28",
      "en": "The toll of workers from Assam killed in the blast at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills district has risen to 10, with two more deaths reported on Saturday, and more workers are feared trapped. Post-mortem examinations and last rites have been completed for the victims from Darrang, Dhubri and South Salmara-Mankachar districts, and Assam Chief Minister Himanta Biswa Sarma is seeking compensation for their families. NDRF and SDRF teams are at the mine.",
@@ -140,106 +140,88 @@
      "source": "https://www.deccanherald.com/india/jammu-and-kashmir/9-dead-7-missing-as-snow-paralyses-kashmir-flights-cancelled-highway-shut-4268151"
     },
     {
-     "id": "n-20",
-     "en": "Prime Minister Narendra Modi will chair the sixth National Conference of Chief Secretaries in Delhi from tomorrow. The two-day conference brings the Centre, States and Union Territories together to set a common development agenda, share best practices and speed up inclusive growth, with four themes picked for detailed discussion.",
-     "kn": "ಆರನೇ ರಾಷ್ಟ್ರೀಯ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನವನ್ನು ನಾಳೆಯಿಂದ ದೆಹಲಿಯಲ್ಲಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅಧ್ಯಕ್ಷತೆ ವಹಿಸಲಿದ್ದಾರೆ. ಎರಡು ದಿನಗಳ ಈ ಸಮ್ಮೇಳನ ಕೇಂದ್ರ, ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳನ್ನು ಒಟ್ಟಾಗಿಸಿ ಸಾಮಾನ್ಯ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಸೂಚಿ ರೂಪಿಸುವುದು, ಉತ್ತಮ ಅನುಷ್ಠಾನಗಳ ಹಂಚಿಕೆ ಮತ್ತು ಸಮಗ್ರ ಬೆಳವಣಿಗೆ ವೇಗಗೊಳಿಸುವುದನ್ನು ಉದ್ದೇಶಿಸಿದೆ; ವಿಸ್ತೃತ ಚರ್ಚೆಗೆ ನಾಲ್ಕು ಪ್ರಮುಖ ವಿಷಯಗಳನ್ನು ಗುರುತಿಸಲಾಗಿದೆ.",
-     "source": "https://newsonair.gov.in/pm-modi-to-chair-sixth-national-conference-of-chief-secretaries-tomorrow/"
-    },
-    {
-     "id": "n-19",
-     "en": "India has condemned the attack on the Nicaragua-flagged tanker MT AL TARF off the coast of Oman, which had 13 Indian seafarers on board. Eight were evacuated safely ashore and three injured are under treatment, while Omani authorities are searching for two missing crew; the Indian embassy in Oman is assisting the rescued and injured. New Delhi expressed grave concern at the continued attacks on commercial vessels and seafarers and thanked Oman for its support.",
-     "kn": "ಒಮಾನ್ ಕರಾವಳಿ ಬಳಿ ನಿಕರಾಗುವಾ ಧ್ವಜದ ಟ್ಯಾಂಕರ್ ಎಂಟಿ ಅಲ್ ತರ್ಫ್ ಮೇಲೆ ನಡೆದ ದಾಳಿಯನ್ನು ಭಾರತ ಖಂಡಿಸಿದೆ; ನೌಕೆಯಲ್ಲಿ 13 ಭಾರತೀಯ ನಾವಿಕರಿದ್ದರು. ಎಂಟು ಮಂದಿಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ದಡಕ್ಕೆ ತಲುಪಿಸಲಾಗಿದ್ದು, ಮೂವರು ಗಾಯಾಳುಗಳು ಚಿಕಿತ್ಸೆ ಪಡೆಯುತ್ತಿದ್ದಾರೆ; ಕಾಣೆಯಾದ ಇಬ್ಬರು ಸಿಬ್ಬಂದಿಗೆ ಒಮಾನ್ ಅಧಿಕಾರಿಗಳು ಶೋಧ ನಡೆಸುತ್ತಿದ್ದಾರೆ. ಒಮಾನ್‌ನಲ್ಲಿರುವ ಭಾರತೀಯ ರಾಯಭಾರ ಕಚೇರಿ ರಕ್ಷಿತರು ಮತ್ತು ಗಾಯಾಳುಗಳಿಗೆ ನೆರವು ನೀಡುತ್ತಿದೆ. ವಾಣಿಜ್ಯ ನೌಕೆಗಳು ಮತ್ತು ನಾವಿಕರ ಮೇಲಿನ ದಾಳಿಗಳ ಮುಂದುವರಿಕೆ ಬಗ್ಗೆ ಭಾರತ ತೀವ್ರ ಕಳವಳ ವ್ಯಕ್ತಪಡಿಸಿ, ಒಮಾನ್‌ನ ನೆರವಿಗೆ ಕೃತಜ್ಞತೆ ಸಲ್ಲಿಸಿದೆ.",
-     "source": "https://newsonair.gov.in/india-condemns-attack-on-tanker-off-oman-coast-with-13-indian-seafarers-on-board/"
-    },
-    {
-     "id": "n-13",
-     "en": "Nine construction workers died after inhaling toxic fumes from a generator that had been running overnight in a closed room at Puruna Sahi village in Kandhamal district, Odisha. Fire service personnel rescued them and took them to hospital, where they were declared dead; carbon monoxide poisoning is suspected. Chief Minister Mohan Charan Majhi ordered an inquiry by the Revenue Divisional Commissioner and announced Rs 4 lakh ex-gratia to each family, and the Prime Minister announced Rs 2 lakh from the Prime Minister's National Relief Fund.",
-     "kn": "ಒಡಿಶಾದ ಕಂಧಮಾಲ್ ಜಿಲ್ಲೆಯ ಪುರುಣ ಸಾಹಿ ಗ್ರಾಮದಲ್ಲಿ ಮುಚ್ಚಿದ ಕೋಣೆಯಲ್ಲಿ ರಾತ್ರಿಯಿಡೀ ಚಾಲನೆಯಲ್ಲಿದ್ದ ಜನರೇಟರ್‌ನ ವಿಷಕಾರಿ ಹೊಗೆ ಸೇವಿಸಿ ಒಂಬತ್ತು ಕಟ್ಟಡ ಕಾರ್ಮಿಕರು ಮೃತಪಟ್ಟರು. ಅಗ್ನಿಶಾಮಕ ಸಿಬ್ಬಂದಿ ಅವರನ್ನು ರಕ್ಷಿಸಿ ಆಸ್ಪತ್ರೆಗೆ ಸಾಗಿಸಿದರೂ ಅಲ್ಲಿ ಮೃತಪಟ್ಟರು ಎಂದು ಘೋಷಿಸಲಾಯಿತು; ಕಾರ್ಬನ್ ಮಾನಾಕ್ಸೈಡ್ ವಿಷದ ಪ್ರಭಾವ ಸಂಶಯಿಸಲಾಗಿದೆ. ಕಂದಾಯ ವಿಭಾಗೀಯ ಆಯುಕ್ತರಿಂದ ತನಿಖೆಗೆ ಮುಖ್ಯಮಂತ್ರಿ ಮೋಹನ್ ಚರಣ್ ಮಾಜಿ ಆದೇಶಿಸಿ, ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ನಾಲ್ಕು ಲಕ್ಷ ರೂಪಾಯಿ ಪರಿಹಾರ ಘೋಷಿಸಿದರು; ಪ್ರಧಾನಿ ರಾಷ್ಟ್ರೀಯ ಪರಿಹಾರ ನಿಧಿಯಿಂದ ಎರಡು ಲಕ್ಷ ರೂಪಾಯಿ ಘೋಷಿಸಿದರು.",
-     "source": "https://newsonair.gov.in/odisha-9-construction-workers-die-due-to-toxic-fumes-cm-orders-inquiry/"
-    },
-    {
-     "id": "n-18",
-     "en": "President Droupadi Murmu, Vice President C P Radhakrishnan and Prime Minister Narendra Modi paid floral tributes to former prime minister Atal Bihari Vajpayee at his samadhi, Sadaiv Atal, in New Delhi today, his 102nd birth anniversary, which is observed as Good Governance Day. Former President Ram Nath Kovind, former Vice President M Venkaiah Naidu, Lok Sabha Speaker Om Birla, BJP president Nitin Nabin and several Union Ministers were among those who paid tributes.",
-     "kn": "ಮಾಜಿ ಪ್ರಧಾನಿ ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ ಅವರ 102ನೇ ಜನ್ಮದಿನವಾದ ಇಂದು, ನವದೆಹಲಿಯಲ್ಲಿರುವ ಅವರ ಸಮಾಧಿ ಸದೈವ ಅಟಲ್‌ನಲ್ಲಿ ರಾಷ್ಟ್ರಪತಿ ದ್ರೌಪದಿ ಮುರ್ಮು, ಉಪರಾಷ್ಟ್ರಪತಿ ಸಿ.ಪಿ. ರಾಧಾಕೃಷ್ಣನ್ ಮತ್ತು ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಪುಷ್ಪನಮನ ಸಲ್ಲಿಸಿದರು. ಈ ದಿನವನ್ನು ಸುಶಾಸನ ದಿನವಾಗಿ ಆಚರಿಸಲಾಗುತ್ತದೆ. ಮಾಜಿ ರಾಷ್ಟ್ರಪತಿ ರಾಮನಾಥ ಕೋವಿಂದ್, ಮಾಜಿ ಉಪರಾಷ್ಟ್ರಪತಿ ಎಂ. ವೆಂಕಯ್ಯ ನಾಯ್ಡು, ಲೋಕಸಭಾ ಸಭಾಪತಿ ಓಂ ಬಿರ್ಲಾ, ಬಿಜೆಪಿ ಅಧ್ಯಕ್ಷ ನಿತಿನ್ ನಬಿನ್ ಮತ್ತು ಹಲವು ಕೇಂದ್ರ ಸಚಿವರು ಕೂಡ ಪುಷ್ಪನಮನ ಸಲ್ಲಿಸಿದರು.",
-     "source": "https://newsonair.gov.in/president-vice-president-and-prime-minister-pays-tribute-to-former-pm-atal-bihari-vajpayee-at-his-samadhi-sadaiv-atal/"
+     "id": "n-30",
+     "en": "India's tourism sector has jumped nine places to lead South Asia in the 2026 global rankings, according to a Ministry of Tourism year-end report. India's score rose 4.3 per cent against a global average of 2.1 per cent, the sector supported 9.9 crore jobs in 2025, or 16.1 per cent of total employment, and international tourist arrivals rose 54.35 per cent from 1.31 crore in 2014 to 2.02 crore in 2025, while domestic visits rose 234 per cent. The Ministry sanctioned 117 projects worth over Rs 5,756 crore.",
+     "kn": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯದ ವರ್ಷಾಂತ್ಯ ವರದಿಯ ಪ್ರಕಾರ, 2026ರ ಜಾಗತಿಕ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ಭಾರತ ಒಂಬತ್ತು ಸ್ಥಾನ ಏರಿ ದಕ್ಷಿಣ ಏಷ್ಯಾದಲ್ಲಿ ಮುಂಚೂಣಿಯಲ್ಲಿದೆ. ಜಾಗತಿಕ ಸರಾಸರಿ ಶೇ.2.1 ಇರುವಾಗ ಭಾರತದ ಅಂಕ ಶೇ.4.3 ಏರಿದೆ; 2025ರಲ್ಲಿ ಈ ಕ್ಷೇತ್ರ 9.9 ಕೋಟಿ ಉದ್ಯೋಗಗಳಿಗೆ ಆಧಾರವಾಗಿದ್ದು ಅದು ಒಟ್ಟು ಉದ್ಯೋಗದ ಶೇ.16.1; ಅಂತಾರಾಷ್ಟ್ರೀಯ ಪ್ರವಾಸಿಗರ ಆಗಮನ 2014ರ 1.31 ಕೋಟಿಯಿಂದ 2025ರಲ್ಲಿ 2.02 ಕೋಟಿಗೆ ಶೇ.54.35 ಏರಿದೆ, ದೇಶೀಯ ಪ್ರವಾಸ ಶೇ.234 ಹೆಚ್ಚಿದೆ. 5,756 ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚಿನ ಮೊತ್ತದ 117 ಯೋಜನೆಗಳಿಗೆ ಅನುಮೋದನೆ ನೀಡಲಾಗಿದೆ.",
+     "source": "https://newsonair.gov.in/india-rises-nine-places-to-lead-south-asia-in-2026-global-tourism-rankings/"
     }
    ],
    "quiz": [
     {
-     "q": "Good Governance Day on 25 December marks the birth anniversary of which former prime minister?",
+     "q": "Which episode of Mann Ki Baat will the Prime Minister address today?",
      "options": [
-      "Atal Bihari Vajpayee",
-      "Jawaharlal Nehru",
-      "Lal Bahadur Shastri",
-      "Morarji Desai"
+      "141st",
+      "140th",
+      "151st",
+      "114th"
      ],
      "answer": 0,
-     "why": "The day commemorates Atal Bihari Vajpayee's birth anniversary and is the last day of Good Governance Week, held from 18 to 25 December.",
-     "q_kn": "ಡಿಸೆಂಬರ್ 25ರ ಸುಶಾಸನ ದಿನ ಯಾವ ಮಾಜಿ ಪ್ರಧಾನಿಯ ಜನ್ಮದಿನವನ್ನು ಸ್ಮರಿಸುತ್ತದೆ?",
+     "why": "The item says it is the 141st episode of the monthly radio programme, broadcast at 11 am.",
+     "q_kn": "ಇಂದು ಪ್ರಧಾನಿ ಮನ್ ಕೀ ಬಾತ್‌ನ ಎಷ್ಟನೇ ಸಂಚಿಕೆಯಲ್ಲಿ ಮಾತನಾಡುತ್ತಾರೆ?",
      "options_kn": [
-      "ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ",
-      "ಜವಾಹರಲಾಲ್ ನೆಹರೂ",
-      "ಲಾಲ್ ಬಹದ್ದೂರ್ ಶಾಸ್ತ್ರಿ",
-      "ಮೊರಾರ್ಜಿ ದೇಸಾಯಿ"
+      "141ನೇ",
+      "140ನೇ",
+      "151ನೇ",
+      "114ನೇ"
      ],
-     "why_kn": "ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ ಅವರ ಜನ್ಮದಿನವನ್ನು ಈ ದಿನ ಸ್ಮರಿಸಲಾಗುತ್ತದೆ; ಡಿಸೆಂಬರ್ 18ರಿಂದ 25ರವರೆಗಿನ ಸುಶಾಸನ ಸಪ್ತಾಹದ ಕೊನೆಯ ದಿನವೂ ಇದೇ."
+     "why_kn": "ಇದು ಮಾಸಿಕ ರೇಡಿಯೋ ಕಾರ್ಯಕ್ರಮದ 141ನೇ ಸಂಚಿಕೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ; ಬೆಳಗ್ಗೆ 11ಕ್ಕೆ ಪ್ರಸಾರವಾಗಲಿದೆ."
     },
     {
-     "q": "How many Indian seafarers were on board the tanker MT AL TARF attacked off Oman?",
+     "q": "How many workers from Assam have been confirmed killed in the Meghalaya coal mine blast?",
      "options": [
-      "13",
+      "10",
       "8",
-      "3",
-      "2"
-     ],
-     "answer": 0,
-     "why": "Thirteen Indian seafarers were aboard; eight were evacuated ashore, three are injured and under treatment, and two are missing.",
-     "q_kn": "ಒಮಾನ್ ಬಳಿ ದಾಳಿಗೆ ತುತ್ತಾದ ಎಂಟಿ ಅಲ್ ತರ್ಫ್ ಟ್ಯಾಂಕರ್‌ನಲ್ಲಿ ಎಷ್ಟು ಭಾರತೀಯ ನಾವಿಕರಿದ್ದರು?",
-     "options_kn": [
       "13",
-      "8",
-      "3",
-      "2"
-     ],
-     "why_kn": "13 ಭಾರತೀಯ ನಾವಿಕರಿದ್ದರು; ಎಂಟು ಮಂದಿ ದಡಕ್ಕೆ ಸುರಕ್ಷಿತವಾಗಿ ತಲುಪಿದರು, ಮೂವರು ಗಾಯಾಳುಗಳು ಚಿಕಿತ್ಸೆಯಲ್ಲಿದ್ದಾರೆ, ಇಬ್ಬರು ಕಾಣೆಯಾಗಿದ್ದಾರೆ."
-    },
-    {
-     "q": "Where and from when is the sixth National Conference of Chief Secretaries being held?",
-     "options": [
-      "Delhi, from 26 December",
-      "Mumbai, from 26 December",
-      "Delhi, from 28 December",
-      "Bengaluru, from 27 December"
+      "15"
      ],
      "answer": 0,
-     "why": "The Prime Minister chairs the two-day conference in Delhi from tomorrow, 26 December, with four themes for detailed discussion.",
-     "q_kn": "ಆರನೇ ರಾಷ್ಟ್ರೀಯ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನ ಎಲ್ಲಿ ಮತ್ತು ಯಾವಾಗಿನಿಂದ ನಡೆಯುತ್ತದೆ?",
+     "why": "The toll rose to 10, with two more deaths reported on Saturday.",
+     "q_kn": "ಮೇಘಾಲಯದ ಕಲ್ಲಿದ್ದಲು ಗಣಿ ಸ್ಫೋಟದಲ್ಲಿ ಆಸ್ಸಾಂನ ಎಷ್ಟು ಕಾರ್ಮಿಕರು ಮೃತಪಟ್ಟಿದ್ದಾರೆ?",
      "options_kn": [
-      "ದೆಹಲಿ, ಡಿಸೆಂಬರ್ 26ರಿಂದ",
-      "ಮುಂಬೈ, ಡಿಸೆಂಬರ್ 26ರಿಂದ",
-      "ದೆಹಲಿ, ಡಿಸೆಂಬರ್ 28ರಿಂದ",
-      "ಬೆಂಗಳೂರು, ಡಿಸೆಂಬರ್ 27ರಿಂದ"
+      "10",
+      "8",
+      "13",
+      "15"
      ],
-     "why_kn": "ಪ್ರಧಾನಿ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ನಾಳೆ, ಡಿಸೆಂಬರ್ 26ರಿಂದ ದೆಹಲಿಯಲ್ಲಿ ಎರಡು ದಿನಗಳ ಸಮ್ಮೇಳನ ನಡೆಯಲಿದ್ದು, ನಾಲ್ಕು ವಿಷಯಗಳ ವಿಸ್ತೃತ ಚರ್ಚೆ ನಡೆಯಲಿದೆ."
+     "why_kn": "ಸಾವಿನ ಸಂಖ್ಯೆ 10ಕ್ಕೆ ಏರಿದ್ದು, ಶನಿವಾರ ಇನ್ನಿಬ್ಬರ ಸಾವು ವರದಿಯಾಗಿದೆ."
     },
     {
-     "q": "How many construction workers died of toxic fumes in Kandhamal district?",
+     "q": "How many people died and how many are missing in the Kashmir snow emergency?",
      "options": [
-      "Five",
+      "Nine dead and seven missing",
+      "Seven dead and nine missing",
+      "Ten dead and five missing",
+      "Twelve dead and two missing"
+     ],
+     "answer": 0,
+     "why": "Avalanches left nine dead and seven missing, with flights grounded and the Jammu-Srinagar highway shut.",
+     "q_kn": "ಕಾಶ್ಮೀರದ ಹಿಮಪಾತ ತುರ್ತುಸ್ಥಿತಿಯಲ್ಲಿ ಎಷ್ಟು ಸಾವು ಮತ್ತು ಎಷ್ಟು ಕಾಣೆಯಾಗಿದ್ದಾರೆ?",
+     "options_kn": [
+      "ಒಂಬತ್ತು ಸಾವು, ಏಳು ಕಾಣೆ",
+      "ಏಳು ಸಾವು, ಒಂಬತ್ತು ಕಾಣೆ",
+      "ಹತ್ತು ಸಾವು, ಐದು ಕಾಣೆ",
+      "ಹನ್ನೆರಡು ಸಾವು, ಎರಡು ಕಾಣೆ"
+     ],
+     "why_kn": "ಹಿಮ ಕುಸಿತಗಳಿಂದ ಒಂಬತ್ತು ಸಾವು, ಏಳು ಕಾಣೆ; ವಿಮಾನಗಳು ರದ್ದು, ಜಮ್ಮು-ಶ್ರೀನಗರ ಹೆದ್ದಾರಿ ಬಂದ್."
+    },
+    {
+     "q": "How many places did India climb in the 2026 global tourism rankings?",
+     "options": [
       "Nine",
+      "Five",
       "Twelve",
-      "Seven"
+      "Three"
      ],
-     "answer": 1,
-     "why": "Nine workers sleeping in a closed room with a generator running overnight died of suspected carbon monoxide poisoning at Puruna Sahi.",
-     "q_kn": "ಕಂಧಮಾಲ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ವಿಷಕಾರಿ ಹೊಗೆಯಿಂದ ಎಷ್ಟು ಕಟ್ಟಡ ಕಾರ್ಮಿಕರು ಮೃತಪಟ್ಟರು?",
+     "answer": 0,
+     "why": "India jumped nine places to lead South Asia, with its score rising 4.3 per cent.",
+     "q_kn": "2026ರ ಜಾಗತಿಕ ಪ್ರವಾಸೋದ್ಯಮ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಸ್ಥಾನ ಏರಿದೆ?",
      "options_kn": [
-      "ಐವರು",
       "ಒಂಬತ್ತು",
+      "ಐದು",
       "ಹನ್ನೆರಡು",
-      "ಏಳು"
+      "ಮೂರು"
      ],
-     "why_kn": "ಮುಚ್ಚಿದ ಕೋಣೆಯಲ್ಲಿ ರಾತ್ರಿಯಿಡೀ ಜನರೇಟರ್ ಚಾಲನೆಯಲ್ಲಿದ್ದ ಪುರುಣ ಸಾಹಿಯಲ್ಲಿ ಒಂಬತ್ತು ಕಾರ್ಮಿಕರು ಕಾರ್ಬನ್ ಮಾನಾಕ್ಸೈಡ್ ವಿಷದಿಂದ ಮೃತಪಟ್ಟರು ಎಂದು ಶಂಕಿಸಲಾಗಿದೆ."
+     "why_kn": "ಭಾರತ ಒಂಬತ್ತು ಸ್ಥಾನ ಏರಿ ದಕ್ಷಿಣ ಏಷ್ಯಾದಲ್ಲಿ ಮುಂಚೂಣಿಗೆ ಬಂದಿದ್ದು, ಅಂಕ ಶೇ.4.3 ಏರಿದೆ."
     }
    ]
   },
@@ -248,6 +230,12 @@
    "name": "World",
    "name_kn": "ವಿಶ್ವ",
    "items": [
+    {
+     "id": "w-23",
+     "en": "Ousted Bangladesh Prime Minister Sheikh Hasina announced in a written Address to the Nation that she is returning home, saying the death sentence passed on her in absentia does not frighten her and that she will lead a peaceful and democratic struggle to restore citizens' rights. She blamed interim leader Muhammad Yunus for dissolving a judicial inquiry into the 2024 unrest, alleged persecution of minorities and Awami League workers, and thanked India for its support. Her announcement comes two days before the 28 December date on which Bangladeshi security forces are preparing for her possible return.",
+     "kn": "ಪದಚ್ಯುತ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ, ರಾಷ್ಟ್ರವನ್ನುದ್ದೇಶಿಸಿ ಬರೆಯಿತ ಹೇಳಿಕೆಯಲ್ಲಿ ತಾವು ದೇಶಕ್ಕೆ ಮರಳುತ್ತಿರುವುದಾಗಿ ಘೋಷಿಸಿದರು. ಗೈರುಹಾಜರಿಯಲ್ಲಿ ವಿಧಿಸಿದ ಮರಣದಂಡನೆ ತಮ್ಮನ್ನು ಹೆದರಿಸುವುದಿಲ್ಲ ಎಂದೂ, ಪ್ರಜೆಗಳ ಹಕ್ಕುಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ಶಾಂತಿಯುತ ಮತ್ತು ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಹೋರಾಟ ನಡೆಸುವುದಾಗಿಯೂ ಅವರು ಹೇಳಿದರು. 2024ರ ಅಶಾಂತಿಯ ನ್ಯಾಯಿಕ ತನಿಖೆಯನ್ನು ರದ್ದು ಮಾಡಿದ್ದಕ್ಕೆ ಮಧ್ಯಂತರ ನಾಯಕ ಮುಹಮ್ಮದ್ ಯುನುಸ್ ಅವರನ್ನು ಅವರು ದೂಷಿಸಿದರು; ಅಲ್ಪಸಂಖ್ಯಾತರು ಮತ್ತು ಅವಾಮಿ ಲೀಗ್ ಕಾರ್ಯಕರ್ತರ ಮೇಲಿನ ದೌರ್ಜನ್ಯದ ಆರೋಪ ಮಾಡಿದರು ಹಾಗೂ ಭಾರತದ ಬೆಂಬಲಕ್ಕೆ ಕೃತಜ್ಞತೆ ಸಲ್ಲಿಸಿದರು. ಡಿಸೆಂಬರ್ 28ರಂದು ಅವರು ಮರಳಬಹುದೆಂದು ಬಾಂಗ್ಲಾದೇಶದ ಭದ್ರತಾ ಪಡೆಗಳು ಸಿದ್ಧತೆ ನಡೆಸುತ್ತಿರುವ ಎರಡು ದಿನ ಮೊದಲು ಈ ಘೋಷಣೆ ಬಂದಿದೆ.",
+     "source": "https://www.deccanherald.com/world/asia/sheikh-hasina-announces-return-to-bangladesh-says-death-warrant-does-not-frighten-her-4268238"
+    },
     {
      "id": "w-26",
      "en": "Russia attacked Kyiv with ballistic missiles minutes after the end of the Christmas truce negotiated by the Trump administration, Ukrainian authorities said. Kyiv's mayor Vitali Klitschko said about ten minutes after the ceasefire ended that the city had been hit and told residents to seek emergency shelter. City officials said a residential building was damaged and several people were injured, with no immediate reports of deaths. The long-range strike reflects Russia's shift since its ground offensive in eastern Ukraine began to stall, towards bombing cities to make life unbearable for civilians.",
@@ -261,31 +249,51 @@
      "source": "https://www.deccanherald.com/world/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says-4268427"
     },
     {
-     "id": "w-23",
-     "en": "Ousted Bangladesh Prime Minister Sheikh Hasina announced in a written Address to the Nation that she is returning home, saying the death sentence passed on her in absentia does not frighten her and that she will lead a peaceful and democratic struggle to restore citizens' rights. She blamed interim leader Muhammad Yunus for dissolving a judicial inquiry into the 2024 unrest, alleged persecution of minorities and Awami League workers, and thanked India for its support. Her announcement comes two days before the 28 December date on which Bangladeshi security forces are preparing for her possible return.",
-     "kn": "ಪದಚ್ಯುತ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ, ರಾಷ್ಟ್ರವನ್ನುದ್ದೇಶಿಸಿ ಬರೆಯಿತ ಹೇಳಿಕೆಯಲ್ಲಿ ತಾವು ದೇಶಕ್ಕೆ ಮರಳುತ್ತಿರುವುದಾಗಿ ಘೋಷಿಸಿದರು. ಗೈರುಹಾಜರಿಯಲ್ಲಿ ವಿಧಿಸಿದ ಮರಣದಂಡನೆ ತಮ್ಮನ್ನು ಹೆದರಿಸುವುದಿಲ್ಲ ಎಂದೂ, ಪ್ರಜೆಗಳ ಹಕ್ಕುಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ಶಾಂತಿಯುತ ಮತ್ತು ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಹೋರಾಟ ನಡೆಸುವುದಾಗಿಯೂ ಅವರು ಹೇಳಿದರು. 2024ರ ಅಶಾಂತಿಯ ನ್ಯಾಯಿಕ ತನಿಖೆಯನ್ನು ರದ್ದು ಮಾಡಿದ್ದಕ್ಕೆ ಮಧ್ಯಂತರ ನಾಯಕ ಮುಹಮ್ಮದ್ ಯುನುಸ್ ಅವರನ್ನು ಅವರು ದೂಷಿಸಿದರು; ಅಲ್ಪಸಂಖ್ಯಾತರು ಮತ್ತು ಅವಾಮಿ ಲೀಗ್ ಕಾರ್ಯಕರ್ತರ ಮೇಲಿನ ದೌರ್ಜನ್ಯದ ಆರೋಪ ಮಾಡಿದರು ಹಾಗೂ ಭಾರತದ ಬೆಂಬಲಕ್ಕೆ ಕೃತಜ್ಞತೆ ಸಲ್ಲಿಸಿದರು. ಡಿಸೆಂಬರ್ 28ರಂದು ಅವರು ಮರಳಬಹುದೆಂದು ಬಾಂಗ್ಲಾದೇಶದ ಭದ್ರತಾ ಪಡೆಗಳು ಸಿದ್ಧತೆ ನಡೆಸುತ್ತಿರುವ ಎರಡು ದಿನ ಮೊದಲು ಈ ಘೋಷಣೆ ಬಂದಿದೆ.",
-     "source": "https://www.deccanherald.com/world/asia/sheikh-hasina-announces-return-to-bangladesh-says-death-warrant-does-not-frighten-her-4268238"
-    },
-    {
      "id": "w-24",
      "en": "The Ebola outbreak in the Democratic Republic of Congo has killed more than 7,000 people, with government figures on Saturday putting the toll at 7,021 and confirmed cases at nearly 14,000 across eight provinces, up from 6,635 deaths and 13,278 cases on 15 December. The country's 17th outbreak, declared on 15 May, is its worst and is caused by the Bundibugyo species of Ebola, for which there is no approved vaccine or treatment. More than half of those infected have died, and the fatality rate exceeds 60 per cent in some areas of North Kivu such as Beni. It is second only to the 2014-16 West African outbreak.",
      "kn": "ಡೆಮಾಕ್ರಟಿಕ್ ರಿಪಬ್ಲಿಕ್ ಆಫ್ ಕಾಂಗೋದಲ್ಲಿ ಇಬೋಲಾ ಸೋಂಕಿನಿಂದ 7,000ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ. ಶನಿವಾರದ ಸರ್ಕಾರಿ ಅಂಕಿಅಂಶಗಳ ಪ್ರಕಾರ ಮೃತರ ಸಂಖ್ಯೆ 7,021ಕ್ಕೆ ಏರಿದ್ದು, ಎಂಟು ಪ್ರಾಂತ್ಯಗಳಲ್ಲಿ ದೃಢಪಟ್ಟ ಪ್ರಕರಣಗಳು ಸುಮಾರು 14,000 ತಲುಪಿವೆ; ಡಿಸೆಂಬರ್ 15ರಂದು ಇದು ಕ್ರಮವಾಗಿ 6,635 ಮತ್ತು 13,278 ಆಗಿತ್ತು. ಮೇ 15ರಂದು ಘೋಷಿಸಲಾದ ದೇಶದ 17ನೇ ಸೋಂಕು ಹಾವಳಿ ಇದುವರೆಗಿನ ಅತ್ಯಂತ ಭೀಕರವಾದುದು; ಬುಂಡಿಬುಗ್ಯೊ ತಳಿಯ ಇಬೋಲಾ ಇದಕ್ಕೆ ಕಾರಣವಾಗಿದ್ದು ಅದಕ್ಕೆ ಅನುಮೋದಿತ ಲಸಿಕೆ ಅಥವಾ ಚಿಕಿತ್ಸೆ ಇಲ್ಲ. ಸೋಂಕಿತರಲ್ಲಿ ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ; ಉತ್ತರ ಕಿವು ಪ್ರಾಂತ್ಯದ ಬೆನಿ ಮುಂತಾದ ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಮರಣ ಪ್ರಮಾಣ ಶೇಕಡ 60 ಮೀರಿದೆ. ಇದು 2014-16ರ ಪಶ್ಚಿಮ ಆಫ್ರಿಕಾ ಸೋಂಕಿನ ನಂತರದ ಅತಿದೊಡ್ಡ ಹಾವಳಿ.",
      "source": "https://www.deccanherald.com/world/rest-of-world/congo-says-ebola-outbreak-death-toll-tops-7000-4268209"
-    },
-    {
-     "id": "w-17",
-     "en": "The first of three agreed 48-hour holiday ceasefires between Russia and Ukraine took effect on Wednesday night, with no major assaults or strikes reported on Thursday, though each side accused the other of violations. Ukraine's President Volodymyr Zelenskyy said most of the battlefield was calm, with some civilians killed by Russian attacks on the front line and no missile strikes or mass drone attacks; Russia's defence ministry said it was strictly observing the truce while recording 346 Ukrainian violations. The other two ceasefires cover the New Year and Orthodox Christmas on 6 and 7 January.",
-     "kn": "ರಷ್ಯಾ ಮತ್ತು ಉಕ್ರೇನ್ ನಡುವೆ ಒಪ್ಪಿಕೊಂಡ ಮೂರು 48 ಗಂಟೆಗಳ ಹಬ್ಬದ ಕದನ ವಿರಾಮಗಳಲ್ಲಿ ಮೊದಲನೆಯದು ಬುಧವಾರ ರಾತ್ರಿ ಜಾರಿಗೆ ಬಂದಿತು. ಗುರುವಾರ ದೊಡ್ಡ ದಾಳಿಗಳು ವರದಿಯಾಗಿಲ್ಲ; ಆದರೆ ಎರಡೂ ಕಡೆಗಳು ಪರಸ್ಪರ ಉಲ್ಲಂಘನೆ ಆರೋಪಿಸಿಕೊಂಡಿವೆ. ಬಹುಪಾಲು ಕದನಭೂಮಿ ಶಾಂತವಾಗಿದೆ ಎಂದ ಉಕ್ರೇನ್ ಅಧ್ಯಕ್ಷ ವೊಲೊದಿಮಿರ್ ಝೆಲೆನ್ಸ್ಕಿ, ಮುಂಚೂಣಿಯಲ್ಲಿ ರಷ್ಯಾ ದಾಳಿಗಳಿಂದ ಕೆಲವು ನಾಗರಿಕರು ಮೃತಪಟ್ಟರೂ ಕ್ಷಿಪಣಿ ದಾಳಿ ಅಥವಾ ಸಾಮೂಹಿಕ ಡ್ರೋನ್ ದಾಳಿ ನಡೆದಿಲ್ಲ ಎಂದರು; ತಾವು ಕದನ ವಿರಾಮ ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಪಾಲಿಸುತ್ತಿದ್ದೇವೆ ಎಂದು ರಷ್ಯಾ ರಕ್ಷಣಾ ಸಚಿವಾಲಯ ಹೇಳಿದ್ದು, ಉಕ್ರೇನ್‌ನ 346 ಉಲ್ಲಂಘನೆಗಳನ್ನು ದಾಖಲಿಸಿದೆ ಎಂದು ತಿಳಿಸಿತು. ಉಳಿದ ಎರಡು ಕದನ ವಿರಾಮಗಳು ಹೊಸ ವರ್ಷ ಮತ್ತು ಜನವರಿ 6 ಹಾಗೂ 7ರ ಆರ್ಥೊಡಾಕ್ಸ್ ಕ್ರಿಸ್‌ಮಸ್‌ಗೆ ಅನ್ವಯವಾಗುತ್ತವೆ.",
-     "source": "https://ddnews.gov.in/en/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins/"
-    },
-    {
-     "id": "w-8",
-     "en": "The 193-member General Assembly has approved the Security Council's recommendation and appointed Guyanese diplomat Catherine Pollard as Caretaker Secretary-General of the United Nations; she takes charge on 1 January for two months, after Antonio Guterres completes ten years on 31 December. India extended full support to Pollard but called the Security Council's failure to choose a successor unfortunate. India's Permanent Representative Harish Parvathaneni said the process remained inconclusive after nearly a year, and pressed for Security Council reform and a greater role for the General Assembly in choosing the Secretary-General.",
-     "kn": "193 ಸದಸ್ಯರ ಮಹಾಸಭೆ ಭದ್ರತಾ ಮಂಡಳಿಯ ಶಿಫಾರಸನ್ನು ಅನುಮೋದಿಸಿ, ಗಯಾನಾ ರಾಜತಾಂತ್ರಿಕೆ ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ಅವರನ್ನು ವಿಶ್ವಸಂಸ್ಥೆಯ ಆರೈಕೆದಾರ ಮಹಾಕಾರ್ಯದರ್ಶಿಯಾಗಿ ನೇಮಿಸಿತು; ಡಿಸೆಂಬರ್ 31ಕ್ಕೆ ಆ್ಯಂಟೋನಿಯೊ ಗುಟೆರೆಸ್ ಅವರ ಹತ್ತು ವರ್ಷಗಳ ಅವಧಿ ಮುಗಿದ ಬಳಿಕ ಜನವರಿ 1ರಿಂದ ಎರಡು ತಿಂಗಳ ಕಾಲ ಅವರು ಅಧಿಕಾರ ವಹಿಸಲಿದ್ದಾರೆ. ಪೊಲಾರ್ಡ್ ಅವರಿಗೆ ಭಾರತ ಪೂರ್ಣ ಬೆಂಬಲ ವ್ಯಕ್ತಪಡಿಸಿದರೂ, ಉತ್ತರಾಧಿಕಾರಿಯನ್ನು ಆಯ್ಕೆ ಮಾಡುವಲ್ಲಿ ಭದ್ರತಾ ಮಂಡಳಿ ವಿಫಲವಾದದ್ದನ್ನು ದುರದೃಷ್ಟಕರ ಎಂದು ಕರೆದಿದೆ. ಸುಮಾರು ಒಂದು ವರ್ಷದ ಚರ್ಚೆಗಳ ನಂತರವೂ ಪ್ರಕ್ರಿಯೆ ನಿರ್ಣಯಕ್ಕೆ ಬರಲಿಲ್ಲ ಎಂದು ವಿಶ್ವಸಂಸ್ಥೆಯಲ್ಲಿ ಭಾರತದ ಶಾಶ್ವತ ಪ್ರತಿನಿಧಿ ಹರೀಶ್ ಪರವತನೇನಿ ಹೇಳಿದ್ದು, ಭದ್ರತಾ ಮಂಡಳಿ ಸುಧಾರಣೆ ಮತ್ತು ಮಹಾಕಾರ್ಯದರ್ಶಿ ಆಯ್ಕೆಯಲ್ಲಿ ಮಹಾಸಭೆಗೆ ಹೆಚ್ಚಿನ ಪಾತ್ರಕ್ಕೆ ಒತ್ತಾಯಿಸಿದರು.",
-     "source": "https://newsonair.gov.in/india-extends-support-to-catherine-pollard-as-un-caretaker-secretary-general/"
     }
    ],
    "quiz": [
+    {
+     "q": "What date have Bangladeshi security forces been preparing for, ahead of Sheikh Hasina's return?",
+     "options": [
+      "28 December",
+      "21 December",
+      "1 January",
+      "5 August"
+     ],
+     "answer": 0,
+     "why": "Her announcement came two days before the 28 December date for her possible return.",
+     "q_kn": "ಶೇಖ್ ಹಸೀನಾ ಮರಳುವ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶದ ಭದ್ರತಾ ಪಡೆಗಳು ಯಾವ ದಿನಾಂಕಕ್ಕೆ ಸಿದ್ಧತೆ ನಡೆಸಿವೆ?",
+     "options_kn": [
+      "ಡಿಸೆಂಬರ್ 28",
+      "ಡಿಸೆಂಬರ್ 21",
+      "ಜನವರಿ 1",
+      "ಆಗಸ್ಟ್ 5"
+     ],
+     "why_kn": "ಅವರು ಮರಳಬಹುದಾದ ಡಿಸೆಂಬರ್ 28ಕ್ಕೆ ಎರಡು ದಿನ ಮೊದಲು ಘೋಷಣೆ ಬಂದಿದೆ."
+    },
+    {
+     "q": "What did Russia use to attack Kyiv after the Christmas truce ended?",
+     "options": [
+      "Ballistic missiles",
+      "Drones only",
+      "Artillery only",
+      "Naval gunfire"
+     ],
+     "answer": 0,
+     "why": "Russia attacked Kyiv with ballistic missiles minutes after the truce ended.",
+     "q_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಮುಗಿದ ನಂತರ ರಷ್ಯಾ ಕೀವ್ ಮೇಲೆ ಯಾವ ಆಯುಧ ಬಳಸಿತು?",
+     "options_kn": [
+      "ಬ್ಯಾಲಿಸ್ಟಿಕ್ ಕ್ಷಿಪಣಿಗಳು",
+      "ಕೇವಲ ಡ್ರೋಣ್",
+      "ಕೇವಲ ಫಿರಂಗಿ",
+      "ನೌಕಾ ಗುಂಡಿನ ದಾಳಿ"
+     ],
+     "why_kn": "ಕದನ ವಿರಾಮ ಮುಗಿದ ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ಬ್ಯಾಲಿಸ್ಟಿಕ್ ಕ್ಷಿಪಣಿಗಳಿಂದ ದಾಳಿ ನಡೆಸಲಾಯಿತು."
+    },
     {
      "q": "In which Nigerian state did Saturday's Christmas crowd crush kill at least 20 people?",
      "options": [
@@ -295,56 +303,18 @@
       "Kano"
      ],
      "answer": 0,
-     "why": "The crush at the Government House in Bauchi state killed at least 20, a day after 19 died in Calabar in Cross River State.",
-     "q_kn": "ಶನಿವಾರದ ಕ್ರಿಸ್‌ಮಸ್ ಕಾಲ್ತುಳಿತದಲ್ಲಿ ಕನಿಷ್ಠ 20 ಮಂದಿ ಮೃತಪಟ್ಟ ನೈಜೀರಿಯಾದ ರಾಜ್ಯ ಯಾವುದು?",
+     "why": "The crush at the Government House in Bauchi killed at least 20, a day after 19 died in Calabar.",
+     "q_kn": "ಶನಿವಾರದ ಕಾಲ್ತುಳಿತದಲ್ಲಿ ಕನಿಷ್ಠ 20 ಮಂದಿ ಮೃತಪಟ್ಟ ನೈಜೀರಿಯಾ ರಾಜ್ಯ ಯಾವುದು?",
      "options_kn": [
       "ಬೌಚಿ",
       "ಕ್ರಾಸ್ ರಿವರ್",
       "ಲಾಗೋಸ್",
       "ಕಾನೋ"
      ],
-     "why_kn": "ಬೌಚಿ ರಾಜ್ಯದ ಸರ್ಕಾರಿ ಭವನದಲ್ಲಿ ನಡೆದ ಕಾಲ್ತುಳಿತದಲ್ಲಿ ಕನಿಷ್ಠ 20 ಮಂದಿ ಮೃತಪಟ್ಟರು; ಹಿಂದಿನ ದಿನ ಕ್ರಾಸ್ ರಿವರ್ ರಾಜ್ಯದ ಕಲಬಾರ್‌ನಲ್ಲಿ 19 ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದರು."
+     "why_kn": "ಬೌಚಿಯ ಸರ್ಕಾರಿ ಭವನದಲ್ಲಿ ಕನಿಷ್ಠ 20 ಮಂದಿ ಮೃತಪಟ್ಟರು; ಹಿಂದಿನ ದಿನ ಕಲಬಾರ್‌ನಲ್ಲಿ 19 ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದರು."
     },
     {
-     "q": "How long is the Christmas ceasefire between Russia and Ukraine that was to begin on Wednesday night?",
-     "options": [
-      "24 hours",
-      "48 hours",
-      "72 hours",
-      "12 hours"
-     ],
-     "answer": 1,
-     "why": "The report on the attacks said they came hours before a proposed 48-hour Christmas ceasefire was to begin.",
-     "q_kn": "ಬುಧವಾರ ರಾತ್ರಿ ಆರಂಭವಾಗಬೇಕಿದ್ದ ರಷ್ಯಾ-ಉಕ್ರೇನ್ ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಎಷ್ಟು ಗಂಟೆಗಳ ಅವಧಿಯದು?",
-     "options_kn": [
-      "24 ಗಂಟೆ",
-      "48 ಗಂಟೆ",
-      "72 ಗಂಟೆ",
-      "12 ಗಂಟೆ"
-     ],
-     "why_kn": "ದಾಳಿಗಳ ವರದಿಯ ಪ್ರಕಾರ ಪ್ರಸ್ತಾವಿತ 48 ಗಂಟೆಗಳ ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಆರಂಭವಾಗುವ ಕೆಲವೇ ಗಂಟೆ ಮೊದಲು ದಾಳಿ ನಡೆದಿತ್ತು."
-    },
-    {
-     "q": "On which date does Catherine Pollard take charge as Caretaker Secretary-General of the UN?",
-     "options": [
-      "1 January",
-      "31 December",
-      "1 December",
-      "6 January"
-     ],
-     "answer": 0,
-     "why": "The General Assembly approved her appointment and she takes charge on 1 January for two months after Guterres completes ten years.",
-     "q_kn": "ವಿಶ್ವಸಂಸ್ಥೆಯ ಆರೈಕೆದಾರ ಮಹಾಕಾರ್ಯದರ್ಶಿಯಾಗಿ ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ಯಾವ ದಿನಾಂಕ ಅಧಿಕಾರ ವಹಿಸುತ್ತಾರೆ?",
-     "options_kn": [
-      "ಜನವರಿ 1",
-      "ಡಿಸೆಂಬರ್ 31",
-      "ಡಿಸೆಂಬರ್ 1",
-      "ಜನವರಿ 6"
-     ],
-     "why_kn": "ಮಹಾಸಭೆ ಅನುಮೋದಿಸಿದ ನಂತರ, ಗುಟೆರೆಸ್ ಹತ್ತು ವರ್ಷ ಪೂರ್ಣಗೊಳಿಸಿದ ಬಳಿಕ ಜನವರಿ 1ರಿಂದ ಎರಡು ತಿಂಗಳ ಕಾಲ ಅವರು ಅಧಿಕಾರ ವಹಿಸುತ್ತಾರೆ."
-    },
-    {
-     "q": "What is the death toll from the Ebola outbreak in the Democratic Republic of Congo, according to Saturday's government figures?",
+     "q": "What is the Ebola death toll in the Democratic Republic of Congo, by Saturday's figures?",
      "options": [
       "More than 7,000",
       "More than 3,000",
@@ -352,15 +322,15 @@
       "More than 14,000"
      ],
      "answer": 0,
-     "why": "The toll rose to 7,021 with nearly 14,000 confirmed cases across eight provinces, making Congo's 17th outbreak its worst.",
-     "q_kn": "ಶನಿವಾರದ ಸರ್ಕಾರಿ ಅಂಕಿಅಂಶಗಳ ಪ್ರಕಾರ ಕಾಂಗೋದ ಇಬೋಲಾ ಸೋಂಕಿನಿಂದ ಎಷ್ಟು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ?",
+     "why": "The toll rose to 7,021 with nearly 14,000 confirmed cases across eight provinces.",
+     "q_kn": "ಶನಿವಾರದ ಅಂಕಿಅಂಶಗಳ ಪ್ರಕಾರ ಕಾಂಗೋದ ಇಬೋಲಾ ಸಾವಿನ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
      "options_kn": [
       "7,000ಕ್ಕೂ ಹೆಚ್ಚು",
       "3,000ಕ್ಕೂ ಹೆಚ್ಚು",
       "11,000ಕ್ಕೂ ಹೆಚ್ಚು",
       "14,000ಕ್ಕೂ ಹೆಚ್ಚು"
      ],
-     "why_kn": "ಎಂಟು ಪ್ರಾಂತ್ಯಗಳಲ್ಲಿ ಸುಮಾರು 14,000 ದೃಢಪಟ್ಟ ಪ್ರಕರಣಗಳ ನಡುವೆ ಮೃತರ ಸಂಖ್ಯೆ 7,021ಕ್ಕೆ ಏರಿದ್ದು, ಇದು ಕಾಂಗೋದ 17ನೇ ಮತ್ತು ಅತ್ಯಂತ ಭೀಕರ ಹಾವಳಿ."
+     "why_kn": "ಎಂಟು ಪ್ರಾಂತ್ಯಗಳಲ್ಲಿ ಸುಮಾರು 14,000 ದೃಢಪಟ್ಟ ಪ್ರಕರಣಗಳ ನಡುವೆ ಸಾವಿನ ಸಂಖ್ಯೆ 7,021."
     }
    ]
   },
@@ -371,33 +341,21 @@
    "items": [
     {
      "id": "b-1",
-     "en": "Indian equity markets are closed today, Saturday 26 December, so there is no closing line. The last session was Thursday, when the BSE Sensex ended at 82,179.20, down 786.13 points or 0.95 per cent, the NSE Nifty at 25,280.40, down 245.60 points or 0.96 per cent, and the NSE Bank Nifty at 62,977.10, down 13.40 points or 0.02 per cent, with the BSE Focused IT index down 2.40 per cent. The RBI reference rate was 92.83 to the dollar and IBJA's closing gold rate was Rs 1,25,452 per 10 grams of 999 purity. Trading resumes on Monday, 28 December.",
-     "kn": "ಇಂದು, ಶನಿವಾರ ಡಿಸೆಂಬರ್ 26ರಂದು ಭಾರತೀಯ ಷೇರು ಮಾರುಕಟ್ಟೆಗಳು ಬಂದ್ ಇವೆ; ಹಾಗಾಗಿ ಇಂದಿನ ಮುಕ್ತಾಯ ದರವಿಲ್ಲ. ಕೊನೆಯ ವಹಿವಾಟು ಗುರುವಾರ ನಡೆದಿತ್ತು: ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ 82,179.20 (786.13 ಅಂಕ ಅಥವಾ ಶೇ.0.95 ನಷ್ಟ), ಎನ್‌ಎಸ್‌ಇ ನಿಫ್ಟಿ 25,280.40 (245.60 ಅಂಕ ಅಥವಾ ಶೇ.0.96 ನಷ್ಟ), ಎನ್‌ಎಸ್‌ಇ ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ 62,977.10 (13.40 ಅಂಕ ಅಥವಾ ಶೇ.0.02 ನಷ್ಟ); ಬಿಎಸ್‌ಇ ಫೋಕಸ್ಡ್ ಐಟಿ ಸೂಚ್ಯಂಕ ಶೇ.2.40 ಕುಸಿತ ಕಂಡಿತು. ಆರ್‌ಬಿಐ ಉಲ್ಲೇಖ ದರ ಡಾಲರ್‌ಗೆ 92.83 ಆಗಿತ್ತು; ಐಬಿಜೆಎ ಮುಕ್ತಾಯ ದರದಲ್ಲಿ 999 ಪರಿಶುದ್ಧತೆಯ ಚಿನ್ನ ಪ್ರತಿ 10 ಗ್ರಾಂಗೆ 1,25,452 ರೂಪಾಯಿ. ಮುಂದಿನ ವಹಿವಾಟು ಸೋಮವಾರ, ಡಿಸೆಂಬರ್ 28ರಂದು.",
+     "en": "Indian equity markets are closed today, Sunday 27 December, so there is no closing line. The last session was Thursday, when the BSE Sensex ended at 82,179.20, down 786.13 points or 0.95 per cent, the NSE Nifty at 25,280.40, down 245.60 points or 0.96 per cent, and the NSE Bank Nifty at 62,977.10, down 13.40 points or 0.02 per cent, with the BSE Focused IT index down 2.40 per cent. The RBI reference rate was 92.83 to the dollar and IBJA's closing gold rate was Rs 1,25,452 per 10 grams of 999 purity. Trading resumes on Monday, 28 December.",
+     "kn": "ಇಂದು, ಭಾನುವಾರ ಡಿಸೆಂಬರ್ 27ರಂದು ಭಾರತೀಯ ಷೇರು ಮಾರುಕಟ್ಟೆಗಳು ಬಂದ್ ಇವೆ; ಹಾಗಾಗಿ ಇಂದಿನ ಮುಕ್ತಾಯ ದರವಿಲ್ಲ. ಕೊನೆಯ ವಹಿವಾಟು ಗುರುವಾರ ನಡೆದಿತ್ತು: ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ 82,179.20 (786.13 ಅಂಕ ಅಥವಾ ಶೇ.0.95 ನಷ್ಟ), ಎನ್‌ಎಸ್‌ಇ ನಿಫ್ಟಿ 25,280.40 (245.60 ಅಂಕ ಅಥವಾ ಶೇ.0.96 ನಷ್ಟ), ಎನ್‌ಎಸ್‌ಇ ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ 62,977.10 (13.40 ಅಂಕ ಅಥವಾ ಶೇ.0.02 ನಷ್ಟ); ಬಿಎಸ್‌ಇ ಫೋಕಸ್ಡ್ ಐಟಿ ಸೂಚ್ಯಂಕ ಶೇ.2.40 ಕುಸಿತ ಕಂಡಿತು. ಆರ್‌ಬಿಐ ಉಲ್ಲೇಖ ದರ ಡಾಲರ್‌ಗೆ 92.83 ಆಗಿತ್ತು; ಐಬಿಜೆಎ ಮುಕ್ತಾಯ ದರದಲ್ಲಿ 999 ಪರಿಶುದ್ಧತೆಯ ಚಿನ್ನ ಪ್ರತಿ 10 ಗ್ರಾಂಗೆ 1,25,452 ರೂಪಾಯಿ. ಮುಂದಿನ ವಹಿವಾಟು ಸೋಮವಾರ, ಡಿಸೆಂಬರ್ 28ರಂದು.",
      "source": "https://www.nseindia.com/market-data/live-market-indices"
     },
     {
-     "id": "b-7",
-     "en": "The Centre has deferred implementation of the proposed Merchant Discount Rate framework for UPI transactions and announced no fresh date, Minister of State for Finance Pankaj Chaudhary told the Rajya Sabha in a written reply. The framework was first scheduled for 15 October and was put off until after Diwali to avoid disrupting the festive shopping season. When implemented, the charges will fall on merchants and banks rather than consumers, and cover only about 4 per cent of merchant transactions.",
-     "kn": "ಯುಪಿಐ ವಹಿವಾಟುಗಳಿಗೆ ಪ್ರಸ್ತಾವಿತ ಮರ್ಚೆಂಟ್ ಡಿಸ್ಕೌಂಟ್ ರೇಟ್ (ಎಂಡಿಆರ್) ಚೌಕಟ್ಟಿನ ಜಾರಿಯನ್ನು ಕೇಂದ್ರ ಸರ್ಕಾರ ಮುಂದೂಡಿದ್ದು, ಹೊಸ ದಿನಾಂಕ ಘೋಷಿಸಿಲ್ಲ ಎಂದು ಹಣಕಾಸು ರಾಜ್ಯ ಸಚಿವ ಪಂಕಜ್ ಚೌಧರಿ ರಾಜ್ಯಸಭೆಗೆ ಲಿಖಿತ ಉತ್ತರದಲ್ಲಿ ತಿಳಿಸಿದರು. ಈ ಚೌಕಟ್ಟು ಮೊದಲು ಅಕ್ಟೋಬರ್ 15ರಿಂದ ಜಾರಿಯಾಗಬೇಕಿತ್ತು; ಹಬ್ಬದ ಖರೀದಿ ಋತುವಿಗೆ ಅಡ್ಡಿಯಾಗದಂತೆ ದೀಪಾವಳಿಯ ನಂತರಕ್ಕೆ ಮುಂದೂಡಲಾಗಿತ್ತು. ಜಾರಿಯಾದರೆ ಶುಲ್ಕ ಗ್ರಾಹಕರಿಗಲ್ಲ, ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಬ್ಯಾಂಕುಗಳಿಗೆ ಅನ್ವಯವಾಗುತ್ತದೆ; ಅದೂ ಸುಮಾರು ಶೇ.4ರಷ್ಟು ವ್ಯಾಪಾರಿ ವಹಿವಾಟುಗಳಿಗೆ ಮಾತ್ರ.",
-     "source": "https://newsonair.gov.in/centre-defers-implementation-of-proposed-mdr-framework-for-upi-transactions/"
+     "id": "b-11",
+     "en": "Union Home and Cooperation Minister Amit Shah said the recent trade agreements with Canada, the United States and the European Union have created opportunities for Indian farmers and micro, small and medium enterprises. Speaking at the foundation stone-laying ceremony for an academic building costing over Rs 200 crore on the Gujarat College campus in Ahmedabad, he recalled the college's role in the Navnirman Movement and the Quit India Movement.",
+     "kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದೊಂದಿಗೆ ಇತ್ತೀಚೆಗೆ ಮಾಡಿಕೊಂಡ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ಭಾರತದ ರೈತರು ಮತ್ತು ಸೂಕ್ಷ್ಮ, ಕಿರು ಹಾಗೂ ಮಧ್ಯಮ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶಗಳನ್ನು ಸೃಷ್ಟಿಸಿವೆ ಎಂದು ಕೇಂದ್ರ ಗೃಹ ಮತ್ತು ಸಹಕಾರ ಸಚಿವ ಅಮಿತ್ ಶಾ ಹೇಳಿದರು. ಅಹಮದಾಬಾದ್‌ನ ಗುಜರಾತ್ ಕಾಲೇಜು ಆವರಣದಲ್ಲಿ 200 ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ವೆಚ್ಚದ ಶೈಕ್ಷಣಿಕ ಕಟ್ಟಡದ ಶಿಲಾನ್ಯಾಸ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಮಾತನಾಡಿ, ನವನಿರ್ಮಾಣ ಚಳವಳಿ ಮತ್ತು ಭಾರತ ಛೋಡೋ ಚಳವಳಿಯಲ್ಲಿ ಕಾಲೇಜಿನ ಪಾತ್ರವನ್ನು ಅವರು ಸ್ಮರಿಸಿದರು.",
+     "source": "https://newsonair.gov.in/amit-shah-says-recent-trade-agreements-open-new-opportunities-for-farmers-and-msmes/"
     },
     {
      "id": "b-8",
      "en": "The government plans to expand the power transmission network to more than 6.4 lakh circuit kilometres and raise transformation capacity above 23,000 gigavolt-amperes by March 2032 under the National Electricity Plan, Power Minister Manohar Lal told the Lok Sabha. The present network at 220 kV and above is 5.14 lakh circuit kilometres with about 1,545 GVA of transformation capacity, and has grown more than 76 per cent since April 2014.",
      "kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್‌ಗಳಿಗೂ ಹೆಚ್ಚಿಸಿ, ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯವನ್ನು 23,000 ಗಿಗಾವೋಲ್ಟ್-ಆಂಪಿಯರ್‌ಗಳಿಗೂ ಮೇಲಕ್ಕೆತ್ತಲು ಸರ್ಕಾರ ಯೋಜಿಸಿದೆ ಎಂದು ವಿದ್ಯುತ್ ಸಚಿವ ಮನೋಹರ್ ಲಾಲ್ ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದರು. ಸದ್ಯ 220 ಕೆವಿ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಮಟ್ಟದ ಜಾಲ 5.14 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಇದ್ದು, ಸುಮಾರು 1,545 ಜಿವಿಎ ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿದೆ; 2014ರ ಏಪ್ರಿಲ್ ನಂತರ ಈ ಜಾಲ ಶೇ.76ಕ್ಕೂ ಹೆಚ್ಚು ಬೆಳೆದಿದೆ.",
      "source": "https://newsonair.gov.in/india-to-expand-power-transmission-network-to-over-6-4-lakh-circuit-kilometres-by-march-2032/"
-    },
-    {
-     "id": "b-9",
-     "en": "The Cabinet Committee on Economic Affairs approved two new railway lines in Odisha at a capital cost of Rs 11,220 crore under public-private partnership: the 113-km Budhapank-Luburi line and the 50-km Balaram-Putagadia-Tentuloi line, adding about 163 km to the network and giving first-mile rail access to coal blocks in the Talcher coalfields. It also cleared six-laning of the Hyderabad-Vijayawada section of NH-65 at Rs 10,287 crore, which is expected to cut the drive from about 4.5 hours to three and will be built in two and a half years.",
-     "kn": "ಸಾರ್ವಜನಿಕ-ಖಾಸಗಿ ಪಾಲ್ಗೊಳ್ಳುವಿಕೆಯಡಿ ಒಡಿಶಾದಲ್ಲಿ ಎರಡು ಹೊಸ ರೈಲು ಮಾರ್ಗಗಳಿಗೆ 11,220 ಕೋಟಿ ರೂಪಾಯಿ ಬಂಡವಾಳ ವೆಚ್ಚದೊಂದಿಗೆ ಆರ್ಥಿಕ ವ್ಯವಹಾರಗಳ ಸಮಿತಿ ಒಪ್ಪಿಗೆ ನೀಡಿತು: 113 ಕಿ.ಮೀ. ಬುಧಪಾಂಕ-ಲುಬುರಿ ಮಾರ್ಗ ಮತ್ತು 50 ಕಿ.ಮೀ. ಬಲರಾಮ-ಪುಟಗಾಡಿಯಾ-ತೆಂತುಲೋಯಿ ಮಾರ್ಗ. ಇದರಿಂದ ಜಾಲಕ್ಕೆ ಸುಮಾರು 163 ಕಿ.ಮೀ. ಸೇರ್ಪಡೆಯಾಗಿ ತಾಲ್ಚೆರ್ ಕಲ್ಲಿದ್ದಲು ಕ್ಷೇತ್ರದ ಗಣಿಗಳಿಗೆ ಮೊದಲ ಹಂತದ ರೈಲು ಸಂಪರ್ಕ ಸಿಗುತ್ತದೆ. ಜೊತೆಗೆ ತೆಲಂಗಾಣ ಮತ್ತು ಆಂಧ್ರಪ್ರದೇಶದಲ್ಲಿ ಎನ್‌ಎಚ್-65ರ ಹೈದರಾಬಾದ್-ವಿಜಯವಾಡ ಭಾಗವನ್ನು ಆರು ಪಥಗಳಾಗಿ ವಿಸ್ತರಿಸಲು 10,287 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚಕ್ಕೆ ಒಪ್ಪಿಗೆ ನೀಡಲಾಗಿದ್ದು, ಪ್ರಯಾಣದ ಸಮಯ ಸುಮಾರು 4.5 ಗಂಟೆಯಿಂದ ಮೂರು ಗಂಟೆಗೆ ಇಳಿಯಲಿದೆ; ಎರಡೂವರೆ ವರ್ಷಗಳಲ್ಲಿ ನಿರ್ಮಾಣ ಪೂರ್ಣಗೊಳ್ಳಲಿದೆ.",
-     "source": "https://newsonair.gov.in/cabinet-approves-two-new-rail-lines-in-odisha-six-laning-of-hyderabad-vijayawada-nh-65/"
-    },
-    {
-     "id": "b-10",
-     "en": "The Lok Sabha passed the Central, Integrated and Union Territory Goods and Services Tax (Amendment) Bills, 2026. Replying to the debate, Finance Minister Nirmala Sitharaman said GST has removed trade barriers and made the Indian economy more integrated and open, realising the vision of one nation and one market, and that consumers are now protected from cascading and overlapping taxes. The taxpayer base has grown from about 66 lakh in 2017 to more than 1.65 crore in May this year.",
-     "kn": "ಕೇಂದ್ರ, ಸಮನ್ವಿತ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶ ಸರಕು ಮತ್ತು ಸೇವಾ ತೆರಿಗೆ (ತಿದ್ದುಪಡಿ) ಮಸೂದೆಗಳನ್ನು, 2026, ಲೋಕಸಭೆ ಅಂಗೀಕರಿಸಿತು. ಚರ್ಚೆಗೆ ಉತ್ತರಿಸಿದ ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್, ವ್ಯಾಪಾರದ ವಿವಿಧ ತಡೆಗಳನ್ನು ತೆಗೆದು ಜಿಎಸ್‌ಟಿ ಭಾರತೀಯ ಆರ್ಥಿಕತೆಯನ್ನು ಹೆಚ್ಚು ಸಮನ್ವಿತ ಹಾಗೂ ಮುಕ್ತಗೊಳಿಸಿದ್ದು 'ಒಂದು ರಾಷ್ಟ್ರ, ಒಂದು ಮಾರುಕಟ್ಟೆ' ಕಲ್ಪನೆ ಸಾಕಾರವಾಗಿದೆ ಎಂದರು; ಅತಿವ್ಯಾಪ್ತಿ ಮತ್ತು ಪದರ ಪದರದ ತೆರಿಗೆಗಳಿಂದ ಗ್ರಾಹಕರು ಈಗ ರಕ್ಷಿತರಾಗಿದ್ದಾರೆ ಎಂದರು. ತೆರಿಗೆದಾರರ ಸಂಖ್ಯೆ 2017ರ ಸುಮಾರು 66 ಲಕ್ಷದಿಂದ ಈ ವರ್ಷ ಮೇ ವೇಳೆಗೆ 1.65 ಕೋಟಿಗೂ ಹೆಚ್ಚಾಗಿದೆ.",
-     "source": "https://newsonair.gov.in/hi/the-lok-sabha-passed-the-central-integrated-and-union-territory-goods-and-services-tax-amendment-bills-2026/"
     },
     {
      "id": "b-4",
@@ -408,26 +366,45 @@
    ],
    "quiz": [
     {
-     "q": "Why is there no market closing line for Saturday, 26 December?",
+     "q": "Why is there no market closing line for Sunday, 27 December?",
      "options": [
       "The exchanges are closed for the weekend",
-      "The markets were halted after a crash",
-      "It is a trading holiday for Christmas",
-      "The RBI ordered a closure"
+      "A trading holiday was declared",
+      "Systems were shut for maintenance",
+      "The markets closed early"
      ],
      "answer": 0,
-     "why": "The exchanges do not trade on Saturday or Sunday; the last session was Thursday, 24 December, and trading resumes on Monday, 28 December.",
-     "q_kn": "ಶನಿವಾರ, ಡಿಸೆಂಬರ್ 26ಕ್ಕೆ ಮಾರುಕಟ್ಟೆ ಮುಕ್ತಾಯ ದರ ಏಕೆ ಇಲ್ಲ?",
+     "why": "The exchanges are shut for the weekend and the last session was Thursday, with trading resuming on Monday, 28 December.",
+     "q_kn": "ಭಾನುವಾರ ಡಿಸೆಂಬರ್ 27ಕ್ಕೆ ಮಾರುಕಟ್ಟೆ ಮುಕ್ತಾಯ ದರ ಏಕೆ ಇಲ್ಲ?",
      "options_kn": [
-      "ವಾರಾಂತ್ಯದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಷೇರುಪೇಟೆ ಬಂದ್",
-      "ಕುಸಿತದ ನಂತರ ವಹಿವಾಟು ಸ್ಥಗಿತ",
-      "ಕ್ರಿಸ್‌ಮಸ್ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ವಹಿವಾಟು ರಜೆ",
-      "ಆರ್‌ಬಿಐ ಆದೇಶದಿಂದ ಮುಚ್ಚುವಿಕೆ"
+      "ವಾರಾಂತ್ಯದ ರಜೆಯಿಂದ ವಿನಿಮಯ ಕೇಂದ್ರಗಳು ಬಂದ್",
+      "ವಹಿವಾಟು ರಜೆ ಘೋಷಿಸಲಾಗಿದೆ",
+      "ನಿರ್ವಹಣೆಗಾಗಿ ವ್ಯವಸ್ಥೆ ಸ್ಥಗಿತ",
+      "ಮಾರುಕಟ್ಟೆ ಬೇಗ ಮುಚ್ಚಲಾಗಿದೆ"
      ],
-     "why_kn": "ಶನಿವಾರ ಮತ್ತು ಭಾನುವಾರ ವಹಿವಾಟು ನಡೆಯುವುದಿಲ್ಲ; ಕೊನೆಯ ಅವಧಿ ಗುರುವಾರ, ಡಿಸೆಂಬರ್ 24; ಮುಂದಿನ ವಹಿವಾಟು ಸೋಮವಾರ, ಡಿಸೆಂಬರ್ 28."
+     "why_kn": "ವಾರಾಂತ್ಯದ ರಜೆಯಿಂದ ವಿನಿಮಯ ಕೇಂದ್ರಗಳು ಬಂದ್; ಕೊನೆಯ ವಹಿವಾಟು ಗುರುವಾರ, ಸೋಮವಾರ ಡಿಸೆಂಬರ್ 28ರಿಂದ ಮತ್ತೆ ವಹಿವಾಟು."
     },
     {
-     "q": "By when does the government plan to take the power transmission network past 6.4 lakh circuit kilometres?",
+     "q": "With which three partners did Amit Shah say recent trade agreements help farmers and MSMEs?",
+     "options": [
+      "Canada, the United States and the European Union",
+      "Japan, Australia and Brazil",
+      "China, Russia and Iran",
+      "Britain, UAE and Singapore"
+     ],
+     "answer": 0,
+     "why": "He named Canada, the United States and the European Union.",
+     "q_kn": "ಇತ್ತೀಚಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ರೈತರು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ನೀಡಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದ ಮೂರು ಪಾಲುದಾರರು ಯಾರು?",
+     "options_kn": [
+      "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ",
+      "ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಬ್ರೆಜಿಲ್",
+      "ಚೀನಾ, ರಷ್ಯಾ ಮತ್ತು ಇರಾನ್",
+      "ಬ್ರಿಟನ್, ಯುಎಇ ಮತ್ತು ಸಿಂಗಾಪುರ"
+     ],
+     "why_kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ ಎಂದು ಅವರು ಹೆಸರಿಸಿದರು."
+    },
+    {
+     "q": "By when does the government plan to take the transmission network past 6.4 lakh circuit kilometres?",
      "options": [
       "March 2032",
       "March 2030",
@@ -435,53 +412,34 @@
       "December 2029"
      ],
      "answer": 0,
-     "why": "The Power Minister told the Lok Sabha the National Electricity Plan targets more than 6.4 lakh circuit kilometres and over 23,000 GVA of transformation capacity by March 2032.",
-     "q_kn": "ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್‌ಗಳಿಗೂ ಹೆಚ್ಚಿಸುವ ಗುರಿ ಯಾವಾಗದ್ದು?",
+     "why": "The National Electricity Plan targets more than 6.4 lakh circuit kilometres and 23,000 GVA by March 2032.",
+     "q_kn": "ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ.ಗೆ ಏರಿಸುವ ಗುರಿ ಯಾವಾಗ?",
      "options_kn": [
       "ಮಾರ್ಚ್ 2032",
       "ಮಾರ್ಚ್ 2030",
       "ಮಾರ್ಚ್ 2035",
       "ಡಿಸೆಂಬರ್ 2029"
      ],
-     "why_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಮತ್ತು 23,000 ಜಿವಿಎ ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ಗುರಿ ಎಂದು ವಿದ್ಯುತ್ ಸಚಿವರು ಹೇಳಿದರು."
+     "why_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ. ಮತ್ತು 23,000 ಜಿವಿಎ ಗುರಿ."
     },
     {
      "q": "How much have foreign portfolio investors put into Indian equities in December so far?",
      "options": [
-      "Rs 10,227 crore",
-      "Rs 20,457 crore",
       "Rs 30,684 crore",
+      "Rs 20,457 crore",
+      "Rs 13,000 crore",
       "Rs 3,068 crore"
      ],
-     "answer": 2,
-     "why": "FPIs invested Rs 30,684 crore, of which Rs 20,457 crore came through exchanges and Rs 10,227 crore through the primary market.",
-     "q_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೊ ಹೂಡಿಕೆದಾರರು ಭಾರತೀಯ ಷೇರುಗಳಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿಕೆ ಮಾಡಿದ್ದಾರೆ?",
+     "answer": 0,
+     "why": "FPIs put in Rs 30,684 crore in December so far, of which Rs 20,457 crore came through stock purchases.",
+     "q_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೋ ಹೂಡಿಕೆದಾರರು ಭಾರತೀಯ ಷೇರುಗಳಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿದ್ದಾರೆ?",
      "options_kn": [
-      "10,227 ಕೋಟಿ ರೂಪಾಯಿ",
-      "20,457 ಕೋಟಿ ರೂಪಾಯಿ",
       "30,684 ಕೋಟಿ ರೂಪಾಯಿ",
+      "20,457 ಕೋಟಿ ರೂಪಾಯಿ",
+      "13,000 ಕೋಟಿ ರೂಪಾಯಿ",
       "3,068 ಕೋಟಿ ರೂಪಾಯಿ"
      ],
-     "why_kn": "ಒಟ್ಟು 30,684 ಕೋಟಿ ರೂಪಾಯಿ; ಅದರಲ್ಲಿ 20,457 ಕೋಟಿ ಷೇರು ಮಾರುಕಟ್ಟೆಯಿಂದ, 10,227 ಕೋಟಿ ಪ್ರಾಥಮಿಕ ಮಾರುಕಟ್ಟೆಯಿಂದ."
-    },
-    {
-     "q": "When the UPI merchant discount rate framework is implemented, who will bear the charges?",
-     "options": [
-      "Consumers",
-      "Merchants and banks",
-      "The Reserve Bank of India",
-      "Telecom operators"
-     ],
-     "answer": 1,
-     "why": "The Minister said charges will apply strictly to merchants and banks, not directly to consumers, and only to about 4 per cent of merchant transactions.",
-     "q_kn": "ಯುಪಿಐ ಮರ್ಚೆಂಟ್ ಡಿಸ್ಕೌಂಟ್ ರೇಟ್ ಚೌಕಟ್ಟು ಜಾರಿಯಾದರೆ ಶುಲ್ಕ ಯಾರಿಗೆ ಅನ್ವಯವಾಗುತ್ತದೆ?",
-     "options_kn": [
-      "ಗ್ರಾಹಕರಿಗೆ",
-      "ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಬ್ಯಾಂಕುಗಳಿಗೆ",
-      "ಆರ್‌ಬಿಐಗೆ",
-      "ದೂರಸಂಪರ್ಕ ಸೇವಾ ಪೂರೈಕೆದಾರರಿಗೆ"
-     ],
-     "why_kn": "ಶುಲ್ಕ ನೇರವಾಗಿ ಗ್ರಾಹಕರಿಗಲ್ಲ, ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಬ್ಯಾಂಕುಗಳಿಗೆ ಅನ್ವಯವಾಗುತ್ತದೆ; ಸುಮಾರು ಶೇ.4ರಷ್ಟು ವ್ಯಾಪಾರಿ ವಹಿವಾಟುಗಳಿಗೆ ಮಾತ್ರ ಎಂದು ಸಚಿವರು ಹೇಳಿದರು."
+     "why_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ 30,684 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆಯಾಗಿದ್ದು, ಅದರಲ್ಲಿ 20,457 ಕೋಟಿ ರೂಪಾಯಿ ಷೇರು ಖರೀದಿಯಿಂದ ಬಂದಿದೆ."
     }
    ]
   },
@@ -495,6 +453,12 @@
      "en": "India beat Sri Lanka by 30 runs in the second Twenty20 international at Cuttack to take an unassailable 2-0 lead in the three-match series. Put in to bat, India made 191 for eight with Ishan Kishan making 82 off 54 balls and taking the player of the match award; Sri Lanka, chasing 192, finished on 161 for seven. The third and final match is in Pune on Sunday at 7 pm.",
      "kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಅಂತರರಾಷ್ಟ್ರೀಯ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು 30 ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿ ಮೂರು ಪಂದ್ಯಗಳ ಸರಣಿಯಲ್ಲಿ 2-0 ಮುನ್ನಡೆ ಸಾಧಿಸಿತು. ಮೊದಲು ಬ್ಯಾಟಿಂಗ್ ಮಾಡಿದ ಭಾರತ 8 ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 191 ರನ್ ಗಳಿಸಿತು; ಇಶಾನ್ ಕಿಶನ್ 54 ಎಸೆತಗಳಲ್ಲಿ 82 ರನ್ ಬಾರಿಸಿ ಪಂದ್ಯಶ್ರೇಷ್ಠರಾದರು. 192 ರನ್ ಗುರಿ ಬೆನ್ನಟ್ಟಿದ ಶ್ರೀಲಂಕಾ 20 ಓವರ್‌ಗಳಲ್ಲಿ 7 ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 161 ರನ್‌ಗಳಿಗೆ ಸೀಮಿತವಾಯಿತು. ಮೂರನೇ ಮತ್ತು ಅಂತಿಮ ಪಂದ್ಯ ಭಾನುವಾರ ಸಂಜೆ 7 ಗಂಟೆಗೆ ಪುಣೆಯ ಮಹಾರಾಷ್ಟ್ರ ಕ್ರಿಕೆಟ್ ಅಸೋಸಿಯೇಷನ್ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆಯಲಿದೆ.",
      "source": "https://newsonair.gov.in/india-to-take-on-sri-lanka-in-2nd-t20-international-in-cuttack-tomorrow/"
+    },
+    {
+     "id": "s-10",
+     "en": "Australia will tour India for a five-Test Border-Gavaskar Trophy series starting next month, with Nagpur hosting the first Test from 21 to 25 January, followed by Chennai from 29 January to 2 February, Guwahati from 11 to 15 February, Ranchi from 19 to 23 February and Ahmedabad from 27 February to 3 March. Australian opener Travis Head said he has always enjoyed his battles with Mohammed Siraj and called the Indian pacer a fierce competitor on the field.",
+     "kn": "ಆಸ್ಟ್ರೇಲಿಯಾ ಮುಂದಿನ ತಿಂಗಳಿನಿಂದ ಐದು ಟೆಸ್ಟ್ ಪಂದ್ಯಗಳ ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿ ಸರಣಿಗಾಗಿ ಭಾರತ ಪ್ರವಾಸ ಮಾಡಲಿದೆ. ಮೊದಲ ಟೆಸ್ಟ್ ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ, ನಂತರ ಜನವರಿ 29ರಿಂದ ಫೆಬ್ರವರಿ 2ರವರೆಗೆ ಚೆನ್ನೈ, ಫೆಬ್ರವರಿ 11ರಿಂದ 15ರವರೆಗೆ ಗುವಾಹಟಿ, ಫೆಬ್ರವರಿ 19ರಿಂದ 23ರವರೆಗೆ ರಾಂಚಿ ಮತ್ತು ಫೆಬ್ರವರಿ 27ರಿಂದ ಮಾರ್ಚ್ 3ರವರೆಗೆ ಅಹಮದಾಬಾದ್‌ನಲ್ಲಿ ಪಂದ್ಯ ನಡೆಯಲಿದೆ. ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ ಜೊತೆಗಿನ ಹೋರಾಟವನ್ನು ಯಾವಾಗಲೂ ಆನಂದಿಸಿದ್ದೇನೆ ಎಂದು ಆಸ್ಟ್ರೇಲಿಯಾದ ಆರಂಭಿಕ ಬ್ಯಾಟರ್ ಟ್ರಾವಿಸ್ ಹೆಡ್ ಹೇಳಿದ್ದು, ಅವರನ್ನು ಮೈದಾನದಲ್ಲಿ ಉಗ್ರ ಪ್ರತಿಸ್ಪರ್ಧಿ ಎಂದು ಬಣ್ಣಿಸಿದರು.",
+     "source": "https://www.deccanherald.com/sports/cricket/ive-always-enjoyed-battles-with-mohammed-siraj-travis-head-4268099"
     },
     {
      "id": "s-7",
@@ -513,96 +477,84 @@
      "en": "The BCCI has named a 15-member squad for the three-match one-day series against Zimbabwe next month, with Shreyas Iyer as captain and Ishan Kishan as vice-captain; Rohit Sharma and Virat Kohli are in the side. The matches are in Kolkata on 3 January, Hyderabad on 6 January and Mumbai on 9 January 2027. Kuldeep Yadav and Mohammed Siraj play the first two and make way for Harsh Dubey and Anshul Kamboj in the last, as they join the camp for the Border-Gavaskar Trophy.",
      "kn": "ಮುಂದಿನ ತಿಂಗಳ ಜಿಂಬಾಬ್ವೆ ವಿರುದ್ಧದ ಮೂರು ಪಂದ್ಯಗಳ ಏಕದಿನ ಸರಣಿಗೆ ಬಿಸಿಸಿಐ 15 ಸದಸ್ಯರ ತಂಡವನ್ನು ಪ್ರಕಟಿಸಿದೆ; ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ನಾಯಕರು, ಇಶಾನ್ ಕಿಶನ್ ಉಪನಾಯಕರು. ರೋಹಿತ್ ಶರ್ಮಾ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಕೂಡ ತಂಡದಲ್ಲಿದ್ದಾರೆ. ಪಂದ್ಯಗಳು ಜನವರಿ 3ರಂದು ಕೋಲ್ಕತ್ತಾ, ಜನವರಿ 6ರಂದು ಹೈದರಾಬಾದ್ ಮತ್ತು ಜನವರಿ 9, 2027ರಂದು ಮುಂಬೈನಲ್ಲಿ ನಡೆಯಲಿವೆ. ಕುಲ್ದೀಪ್ ಯಾದವ್ ಮತ್ತು ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ ಮೊದಲ ಎರಡು ಪಂದ್ಯಗಳಲ್ಲಿ ಆಡಲಿದ್ದು, ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿ ಶಿಬಿರಕ್ಕೆ ಸೇರುವ ಕಾರಣ ಕೊನೆಯ ಪಂದ್ಯದಲ್ಲಿ ಅವರ ಬದಲಿಗೆ ಹರ್ಷ ದುಬೆ ಮತ್ತು ಅಂಶುಲ್ ಕಂಬೋಜ್ ಆಡಲಿದ್ದಾರೆ.",
      "source": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/"
-    },
-    {
-     "id": "s-5",
-     "en": "India completed a 3-0 sweep of the women's one-day series in South Africa, beating the hosts by 154 runs in Bloemfontein on Tuesday. Captain Smriti Mandhana made 137 off 117 balls for her 15th ODI century and Shafali Verma 131 off 119 as India reached 378 for five; South Africa were bowled out for 224 in 38.3 overs, Shafali taking four for 31.",
-     "kn": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ಪ್ರವಾಸದ ಮಹಿಳಾ ಏಕದಿನ ಸರಣಿಯನ್ನು ಭಾರತ 3-0 ಅಂತರದಿಂದ ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಮಾಡಿತು. ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್‌ನಲ್ಲಿ ಮಂಗಳವಾರ ನಡೆದ ಮೂರನೇ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ 154 ರನ್‌ಗಳಿಂದ ಗೆದ್ದಿತು. ನಾಯಕಿ ಸ್ಮೃತಿ ಮಂದಾನ 117 ಎಸೆತಗಳಲ್ಲಿ 137 ರನ್ ಗಳಿಸಿ ತಮ್ಮ 15ನೇ ಏಕದಿನ ಶತಕ ಬಾರಿಸಿದರು; ಶಫಾಲಿ ವರ್ಮಾ 119 ಎಸೆತಗಳಲ್ಲಿ 131 ರನ್ ಗಳಿಸಿದರು. ಭಾರತ 50 ಓವರ್‌ಗಳಲ್ಲಿ 5 ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 378 ರನ್ ಗಳಿಸಿದರೆ, ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ 38.3 ಓವರ್‌ಗಳಲ್ಲಿ 224 ರನ್‌ಗಳಿಗೆ ಆಲ್ ಔಟ್ ಆಯಿತು. ಶಫಾಲಿ 31 ರನ್ ನೀಡಿ ನಾಲ್ಕು ವಿಕೆಟ್ ಪಡೆದರು.",
-     "source": "https://www.deccanherald.com/sports/cricket/smriti-mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa-4264456"
-    },
-    {
-     "id": "s-10",
-     "en": "Australia will tour India for a five-Test Border-Gavaskar Trophy series starting next month, with Nagpur hosting the first Test from 21 to 25 January, followed by Chennai from 29 January to 2 February, Guwahati from 11 to 15 February, Ranchi from 19 to 23 February and Ahmedabad from 27 February to 3 March. Australian opener Travis Head said he has always enjoyed his battles with Mohammed Siraj and called the Indian pacer a fierce competitor on the field.",
-     "kn": "ಆಸ್ಟ್ರೇಲಿಯಾ ಮುಂದಿನ ತಿಂಗಳಿನಿಂದ ಐದು ಟೆಸ್ಟ್ ಪಂದ್ಯಗಳ ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿ ಸರಣಿಗಾಗಿ ಭಾರತ ಪ್ರವಾಸ ಮಾಡಲಿದೆ. ಮೊದಲ ಟೆಸ್ಟ್ ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ, ನಂತರ ಜನವರಿ 29ರಿಂದ ಫೆಬ್ರವರಿ 2ರವರೆಗೆ ಚೆನ್ನೈ, ಫೆಬ್ರವರಿ 11ರಿಂದ 15ರವರೆಗೆ ಗುವಾಹಟಿ, ಫೆಬ್ರವರಿ 19ರಿಂದ 23ರವರೆಗೆ ರಾಂಚಿ ಮತ್ತು ಫೆಬ್ರವರಿ 27ರಿಂದ ಮಾರ್ಚ್ 3ರವರೆಗೆ ಅಹಮದಾಬಾದ್‌ನಲ್ಲಿ ಪಂದ್ಯ ನಡೆಯಲಿದೆ. ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ ಜೊತೆಗಿನ ಹೋರಾಟವನ್ನು ಯಾವಾಗಲೂ ಆನಂದಿಸಿದ್ದೇನೆ ಎಂದು ಆಸ್ಟ್ರೇಲಿಯಾದ ಆರಂಭಿಕ ಬ್ಯಾಟರ್ ಟ್ರಾವಿಸ್ ಹೆಡ್ ಹೇಳಿದ್ದು, ಅವರನ್ನು ಮೈದಾನದಲ್ಲಿ ಉಗ್ರ ಪ್ರತಿಸ್ಪರ್ಧಿ ಎಂದು ಬಣ್ಣಿಸಿದರು.",
-     "source": "https://www.deccanherald.com/sports/cricket/ive-always-enjoyed-battles-with-mohammed-siraj-travis-head-4268099"
     }
    ],
    "quiz": [
     {
+     "q": "By what margin did India beat Sri Lanka in the second T20I at Cuttack?",
+     "options": [
+      "30 runs",
+      "5 wickets",
+      "154 runs",
+      "7 wickets"
+     ],
+     "answer": 0,
+     "why": "India won by 30 runs to take a 2-0 lead, with Ishan Kishan making 82 off 54 balls.",
+     "q_kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು?",
+     "options_kn": [
+      "30 ರನ್",
+      "5 ವಿಕೆಟ್",
+      "154 ರನ್",
+      "7 ವಿಕೆಟ್"
+     ],
+     "why_kn": "ಭಾರತ 30 ರನ್‌ಗಳಿಂದ ಗೆದ್ದು 2-0 ಮುನ್ನಡೆ ಪಡೆಯಿತು; ಇಶಾನ್ ಕಿಶನ್ 54 ಎಸೆತಗಳಲ್ಲಿ 82 ರನ್ ಮಾಡಿದರು."
+    },
+    {
+     "q": "Where will the first Test of the Border-Gavaskar Trophy be played?",
+     "options": [
+      "Nagpur",
+      "Chennai",
+      "Guwahati",
+      "Ranchi"
+     ],
+     "answer": 0,
+     "why": "Nagpur hosts the first Test from 21 to 25 January.",
+     "q_kn": "ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿಯ ಮೊದಲ ಟೆಸ್ಟ್ ಎಲ್ಲಿ ನಡೆಯಲಿದೆ?",
+     "options_kn": [
+      "ನಾಗಪುರ",
+      "ಚೆನ್ನೈ",
+      "ಗುವಾಹಟಿ",
+      "ರಾಂಚಿ"
+     ],
+     "why_kn": "ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ ಮೊದಲ ಟೆಸ್ಟ್."
+    },
+    {
+     "q": "Who has climbed to fourth in the ICC men's ODI batting rankings?",
+     "options": [
+      "Rohit Sharma",
+      "Shubman Gill",
+      "Virat Kohli",
+      "Ishan Kishan"
+     ],
+     "answer": 0,
+     "why": "Rohit Sharma climbed two places to fourth after his two centuries against Sri Lanka.",
+     "q_kn": "ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಏರಿದವರು ಯಾರು?",
+     "options_kn": [
+      "ರೋಹಿತ್ ಶರ್ಮಾ",
+      "ಶುಬ್‌ಮನ್ ಗಿಲ್",
+      "ವಿರಾಟ್ ಕೊಹ್ಲಿ",
+      "ಇಶಾನ್ ಕಿಶನ್"
+     ],
+     "why_kn": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧದ ಎರಡು ಶತಕಗಳ ನಂತರ ರೋಹಿತ್ ಶರ್ಮಾ ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದರು."
+    },
+    {
      "q": "How many medals did India win at the Asian Youth Archery Championships in Sharjah?",
      "options": [
       "19",
-      "14",
       "10",
-      "24"
+      "7",
+      "23"
      ],
      "answer": 0,
-     "why": "India topped the table with 19 medals, 10 gold, seven silver and two bronze, beating its previous best of seven golds in 2024.",
-     "q_kn": "ಶಾರ್ಜಾದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಪದಕ ಗೆದ್ದಿತು?",
+     "why": "India topped the medal table with a record 19 medals: 10 gold, seven silver and two bronze.",
+     "q_kn": "ಶಾರ್ಜಾದಲ್ಲಿ ನಡೆದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಪದಕ ಗೆದ್ದಿತು?",
      "options_kn": [
       "19",
-      "14",
       "10",
-      "24"
+      "7",
+      "23"
      ],
-     "why_kn": "10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು ಸೇರಿ 19 ಪದಕಗಳೊಂದಿಗೆ ಭಾರತ ಅಗ್ರಸ್ಥಾನ ಪಡೆಯಿತು; 2024ರ ಏಳು ಚಿನ್ನದ ದಾಖಲೆಯನ್ನು ಮೀರಿಸಿತು."
-    },
-    {
-     "q": "Who will captain India in the one-day series against Zimbabwe next month?",
-     "options": [
-      "Ishan Kishan",
-      "Rohit Sharma",
-      "Shreyas Iyer",
-      "Virat Kohli"
-     ],
-     "answer": 2,
-     "why": "The BCCI named a 15-member squad with Shreyas Iyer as captain and Ishan Kishan as vice-captain.",
-     "q_kn": "ಮುಂದಿನ ತಿಂಗಳ ಜಿಂಬಾಬ್ವೆ ವಿರುದ್ಧದ ಏಕದಿನ ಸರಣಿಯಲ್ಲಿ ಭಾರತದ ನಾಯಕರು ಯಾರು?",
-     "options_kn": [
-      "ಇಶಾನ್ ಕಿಶನ್",
-      "ರೋಹಿತ್ ಶರ್ಮಾ",
-      "ಶ್ರೇಯಸ್ ಅಯ್ಯರ್",
-      "ವಿರಾಟ್ ಕೊಹ್ಲಿ"
-     ],
-     "why_kn": "ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ನಾಯಕರು ಮತ್ತು ಇಶಾನ್ ಕಿಶನ್ ಉಪನಾಯಕರನ್ನಾಗಿ 15 ಸದಸ್ಯರ ತಂಡವನ್ನು ಬಿಸಿಸಿಐ ಪ್ರಕಟಿಸಿದೆ."
-    },
-    {
-     "q": "Who holds the number one spot in the ICC men's ODI batting rankings?",
-     "options": [
-      "Virat Kohli",
-      "Shubman Gill",
-      "Rohit Sharma",
-      "Shreyas Iyer"
-     ],
-     "answer": 1,
-     "why": "Captain Shubman Gill and Virat Kohli hold the top two positions, with Rohit Sharma moving up to fourth.",
-     "q_kn": "ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ಮೊದಲ ಸ್ಥಾನದಲ್ಲಿ ಯಾರಿದ್ದಾರೆ?",
-     "options_kn": [
-      "ವಿರಾಟ್ ಕೊಹ್ಲಿ",
-      "ಶುಭಮನ್ ಗಿಲ್",
-      "ರೋಹಿತ್ ಶರ್ಮಾ",
-      "ಶ್ರೇಯಸ್ ಅಯ್ಯರ್"
-     ],
-     "why_kn": "ನಾಯಕ ಶುಭಮನ್ ಗಿಲ್ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಮೊದಲ ಎರಡು ಸ್ಥಾನಗಳಲ್ಲಿದ್ದಾರೆ; ರೋಹಿತ್ ಶರ್ಮಾ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಏರಿದ್ದಾರೆ."
-    },
-    {
-     "q": "By what margin did India win the third women's ODI at Bloemfontein?",
-     "options": [
-      "65 runs",
-      "130 runs",
-      "154 runs",
-      "80 runs"
-     ],
-     "answer": 2,
-     "why": "India made 378 for five and bowled South Africa out for 224, a 154-run win that completed a 3-0 sweep.",
-     "q_kn": "ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್‌ನಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಮಹಿಳಾ ಏಕದಿನ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಗೆದ್ದಿತು?",
-     "options_kn": [
-      "65 ರನ್",
-      "130 ರನ್",
-      "154 ರನ್",
-      "80 ರನ್"
-     ],
-     "why_kn": "ಭಾರತ 378/5 ಗಳಿಸಿ ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು 224ಕ್ಕೆ ಆಲ್ ಔಟ್ ಮಾಡಿತು; 154 ರನ್ ಗೆಲುವಿನೊಂದಿಗೆ ಸರಣಿ 3-0 ಸ್ವೀಪ್."
+     "why_kn": "ಭಾರತ 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು ಸೇರಿ ದಾಖಲೆಯ 19 ಪದಕಗಳೊಂದಿಗೆ ಪದಕ ಪಟ್ಟಿಯಲ್ಲಿ ಮುಂಚೂಣಿಯಲ್ಲಿತ್ತು."
     }
    ]
   },
@@ -624,106 +576,94 @@
      "source": "https://newsonair.gov.in/one-pensioner-one-portal-integrates-pension-related-services-on-unified-digital-platform-says-union-minister-jitendra-singh/"
     },
     {
-     "id": "t-9",
-     "en": "DRDO's Naval Science and Technological Laboratory has completed deep-dive trials of the High Endurance Autonomous Underwater Vehicle in the Arabian Sea during three days of testing this month. The vehicle carried out multiple dives, demonstrating autonomous navigation, guidance and control with an indigenously developed autopilot, and used indigenous sonars built by the Naval Physical and Oceanographic Laboratory to detect targets and map the seabed. Defence Minister Rajnath Singh said the trials strengthen India's indigenous underwater capability.",
-     "kn": "ಡಿಆರ್‌ಡಿಒದ ನೌಕಾ ವಿಜ್ಞಾನ ಮತ್ತು ತಾಂತ್ರಿಕ ಪ್ರಯೋಗಾಲಯ (ಎನ್‌ಎಸ್‌ಟಿಎಲ್) ಈ ತಿಂಗಳ ಮೂರು ದಿನಗಳ ಪ್ರಯೋಗದಲ್ಲಿ ಅರಬ್ಬೀ ಸಮುದ್ರದಲ್ಲಿ ಹೆಚ್ಚು ಸಹಿಷ್ಣು ಸ್ವಾಯತ್ತ ನೀರೊಳಗಿನ ನೌಕೆಯ (ಎಚ್‌ಇಎಯುವಿ) ಆಳದ ಪ್ರಯೋಗಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಳಿಸಿದೆ. ನೌಕೆ ಹಲವು ಬಾರಿ ಆಳಕ್ಕೆ ಇಳಿದು ಸ್ವದೇಶಿ ವಿನ್ಯಾಸದ ಆಟೋಪೈಲಟ್ ಸಹಿತ ಸ್ವಾಯತ್ತ ನ್ಯಾವಿಗೇಷನ್, ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ನಿಯಂತ್ರಣ ಸಾಮರ್ಥ್ಯ ಪ್ರದರ್ಶಿಸಿತು; ನೌಕಾ ಭೌತ ಮತ್ತು ಸಾಗರ ವಿಜ್ಞಾನ ಪ್ರಯೋಗಾಲಯ (ಎನ್‌ಪಿಒಎಲ್) ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಸ್ವದೇಶಿ ಸೋನಾರ್‌ಗಳನ್ನು ಬಳಸಿ ಗುರಿಗಳನ್ನು ಪತ್ತೆ ಮಾಡಿ ಸಮುದ್ರತಳದ ನಕ್ಷೆ ತಯಾರಿಸಿತು. ಈ ಪ್ರಯೋಗಗಳು ಭಾರತದ ಸ್ವದೇಶಿ ನೀರೊಳಗಿನ ಸಾಮರ್ಥ್ಯವನ್ನು ಬಲಪಡಿಸುತ್ತವೆ ಎಂದು ರಕ್ಷಣಾ ಸಚಿವ ರಾಜನಾಥ್ ಸಿಂಗ್ ಹೇಳಿದರು.",
-     "source": "https://newsonair.gov.in/drdo-successfully-completes-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle-in-arabian-sea/"
-    },
-    {
-     "id": "t-5",
-     "en": "The Centre has summoned Meta officials to explain why the company restricted more than 5.4 million posts on Facebook and Instagram in the first half of 2026, as reported in its biannual transparency report. The Ministry of Electronics and Information Technology said it has taken note of the takedowns and wants the reasons. Meta executives were called in July as well, after a post by Prime Minister Narendra Modi was briefly restricted; the company blamed a technical glitch and apologised, and the ministry called that explanation inadequate.",
-     "kn": "2026ರ ಮೊದಲ ಆರು ತಿಂಗಳಲ್ಲಿ ಫೇಸ್‌ಬುಕ್ ಮತ್ತು ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್‌ನಲ್ಲಿ 54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಪೋಸ್ಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿದ್ದಕ್ಕೆ ವಿವರಣೆ ಕೇಳಿ ಕೇಂದ್ರ ಸರ್ಕಾರ ಮೆಟಾ ಅಧಿಕಾರಿಗಳನ್ನು ಕರೆಸಿದೆ. ಕಂಪನಿಯ ಅರ್ಧವಾರ್ಷಿಕ ಪಾರದರ್ಶಕತಾ ವರದಿಯಲ್ಲಿ ಈ ಅಂಕಿ ಇದೆ. ಈ ಕ್ರಮವನ್ನು ಗಂಭೀರವಾಗಿ ಪರಿಗಣಿಸಿರುವ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಮತ್ತು ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಸಚಿವಾಲಯ, ಪೋಸ್ಟ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲು ಮತ್ತು ನಿರ್ಬಂಧಿಸಲು ಕಾರಣ ತಿಳಿಸುವಂತೆ ಕೇಳಿದೆ. ಜುಲೈನಲ್ಲಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರ ಪೋಸ್ಟ್‌ವೊಂದನ್ನು ಕೆಲಕಾಲ ನಿರ್ಬಂಧಿಸಿದ್ದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಮೆಟಾ ಹಿರಿಯ ಅಧಿಕಾರಿಗಳನ್ನು ಈಗಾಗಲೇ ಕರೆಸಲಾಗಿತ್ತು; ತಾಂತ್ರಿಕ ದೋಷ ಎಂದು ಕಂಪನಿ ಹೇಳಿ ಕ್ಷಮೆ ಕೇಳಿದರೂ ಸಚಿವಾಲಯ ಆ ವಿವರಣೆಯನ್ನು ಸಮರ್ಪಕವಲ್ಲ ಎಂದು ಕರೆದಿತ್ತು.",
-     "source": "https://newsonair.gov.in/centre-summons-meta-officials-after-5-44-million-posts-blocked-in-6-months/"
-    },
-    {
      "id": "t-8",
      "en": "Electronics and IT Minister Ashwini Vaishnaw released a consultation paper on online safety aimed at protecting citizens from cyberbullying, financial fraud, impersonation and other online harm, and called for criminal proceedings against those behind online abuse with platforms removing abusive content immediately. He said citizens must have a strong voice to report such incidents, and flagged the rise in digital arrest scams and cyber fraud, citing National Crime Records Bureau data.",
      "kn": "ಇಂಟರ್ನೆಟ್ ಮತ್ತು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ, ನಕಲಿ ಗುರುತು ಸೇರಿ ವಿವಿಧ ರೀತಿಯ ಹಾನಿಯಿಂದ ನಾಗರಿಕರನ್ನು ರಕ್ಷಿಸುವ ಉದ್ದೇಶದ ಒಪ್ಪಂದ ಪತ್ರವನ್ನು (ಕನ್ಸಲ್ಟೇಶನ್ ಪೇಪರ್) ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಮತ್ತು ಐಟಿ ಸಚಿವ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬಿಡುಗಡೆ ಮಾಡಿದರು; ಆನ್‌ಲೈನ್ ದುರುಪಯೋಗದ ಆರೋಪಿಗಳ ವಿರುದ್ಧ ಕ್ರಿಮಿನಲ್ ಕ್ರಮ ಜರುಗಿಸಬೇಕು ಮತ್ತು ಅವಹೇಳನಕಾರಿ ವಿಷಯವನ್ನು ತಕ್ಷಣ ತೆಗೆದುಹಾಕುವಂತೆ ವೇದಿಕೆಗಳಿಗೆ ಸೂಚಿಸಿದರು. ಇಂತಹ ಘಟನೆಗಳನ್ನು ವರದಿ ಮಾಡಲು ನಾಗರಿಕರಿಗೆ ಬಲವಾದ ಧ್ವನಿ ಇರಬೇಕು ಎಂದ ಅವರು, ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಮತ್ತು ಸೈಬರ್ ವಂಚನೆ ಪ್ರಕರಣಗಳ ಹೆಚ್ಚಳದ ಬಗ್ಗೆ ರಾಷ್ಟ್ರೀಯ ಅಪರಾಧ ದಾಖಲೆ ಬ್ಯೂರೋ (ಎನ್‌ಸಿಆರ್‌ಬಿ) ಮಾಹಿತಿ ಉಲ್ಲೇಖಿಸಿ ಕಳವಳ ವ್ಯಕ್ತಪಡಿಸಿದರು.",
      "source": "https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/"
     },
     {
-     "id": "t-6",
-     "en": "India's first Telecom Manufacturing Zone is coming up in Gwalior, Madhya Pradesh, with its ground-breaking ceremony to be held today. Communications Minister Jyotiraditya Scindia said 29 private companies are expected to invest about Rs 5,000 crore and create 17,000 to 18,000 jobs, with firms from all five verticals including equipment, components and optical fibre taking part.",
-     "kn": "ದೇಶದ ಮೊದಲ ದೂರಸಂಪರ್ಕ ಉತ್ಪಾದನಾ ವಲಯ ಮಧ್ಯಪ್ರದೇಶದ ಗ್ವಾಲಿಯರ್‌ನಲ್ಲಿ ಸ್ಥಾಪನೆಯಾಗುತ್ತಿದ್ದು, ಇಂದು ಶಂಕುಸ್ಥಾಪನೆ ನಡೆಯಲಿದೆ. ಸುಮಾರು 5,000 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆಗೆ 29 ಖಾಸಗಿ ಕಂಪನಿಗಳು ಮುಂದೆ ಬಂದಿದ್ದು, 17ರಿಂದ 18 ಸಾವಿರ ಉದ್ಯೋಗ ಸೃಷ್ಟಿಯಾಗಲಿದೆ ಎಂದು ಸಂವಹನ ಸಚಿವ ಜ್ಯೋತಿರಾದಿತ್ಯ ಸಿಂಧಿಯಾ ತಿಳಿಸಿದರು. ಉಪಕರಣ, ಘಟಕಗಳು ಮತ್ತು ಆಪ್ಟಿಕಲ್ ಫೈಬರ್ ಸೇರಿ ಎಲ್ಲ ಐದು ವಿಭಾಗಗಳ ಕಂಪನಿಗಳು ಇದರಲ್ಲಿ ಭಾಗಿಯಾಗಿವೆ.",
-     "source": "https://newsonair.gov.in/indias-1st-telecom-manufacturing-zone-will-be-established-in-gwalior-madhya-pradesh-jyotiraditya-scindia/"
+     "id": "t-9",
+     "en": "DRDO's Naval Science and Technological Laboratory has completed deep-dive trials of the High Endurance Autonomous Underwater Vehicle in the Arabian Sea during three days of testing this month. The vehicle carried out multiple dives, demonstrating autonomous navigation, guidance and control with an indigenously developed autopilot, and used indigenous sonars built by the Naval Physical and Oceanographic Laboratory to detect targets and map the seabed. Defence Minister Rajnath Singh said the trials strengthen India's indigenous underwater capability.",
+     "kn": "ಡಿಆರ್‌ಡಿಒದ ನೌಕಾ ವಿಜ್ಞಾನ ಮತ್ತು ತಾಂತ್ರಿಕ ಪ್ರಯೋಗಾಲಯ (ಎನ್‌ಎಸ್‌ಟಿಎಲ್) ಈ ತಿಂಗಳ ಮೂರು ದಿನಗಳ ಪ್ರಯೋಗದಲ್ಲಿ ಅರಬ್ಬೀ ಸಮುದ್ರದಲ್ಲಿ ಹೆಚ್ಚು ಸಹಿಷ್ಣು ಸ್ವಾಯತ್ತ ನೀರೊಳಗಿನ ನೌಕೆಯ (ಎಚ್‌ಇಎಯುವಿ) ಆಳದ ಪ್ರಯೋಗಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಳಿಸಿದೆ. ನೌಕೆ ಹಲವು ಬಾರಿ ಆಳಕ್ಕೆ ಇಳಿದು ಸ್ವದೇಶಿ ವಿನ್ಯಾಸದ ಆಟೋಪೈಲಟ್ ಸಹಿತ ಸ್ವಾಯತ್ತ ನ್ಯಾವಿಗೇಷನ್, ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ನಿಯಂತ್ರಣ ಸಾಮರ್ಥ್ಯ ಪ್ರದರ್ಶಿಸಿತು; ನೌಕಾ ಭೌತ ಮತ್ತು ಸಾಗರ ವಿಜ್ಞಾನ ಪ್ರಯೋಗಾಲಯ (ಎನ್‌ಪಿಒಎಲ್) ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಸ್ವದೇಶಿ ಸೋನಾರ್‌ಗಳನ್ನು ಬಳಸಿ ಗುರಿಗಳನ್ನು ಪತ್ತೆ ಮಾಡಿ ಸಮುದ್ರತಳದ ನಕ್ಷೆ ತಯಾರಿಸಿತು. ಈ ಪ್ರಯೋಗಗಳು ಭಾರತದ ಸ್ವದೇಶಿ ನೀರೊಳಗಿನ ಸಾಮರ್ಥ್ಯವನ್ನು ಬಲಪಡಿಸುತ್ತವೆ ಎಂದು ರಕ್ಷಣಾ ಸಚಿವ ರಾಜನಾಥ್ ಸಿಂಗ್ ಹೇಳಿದರು.",
+     "source": "https://newsonair.gov.in/drdo-successfully-completes-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle-in-arabian-sea/"
     }
    ],
    "quiz": [
     {
+     "q": "Which ransomware hit BESCOM's application server?",
+     "options": [
+      "LockBit 3.0",
+      "WannaCry",
+      "REvil",
+      "Conti"
+     ],
+     "answer": 0,
+     "why": "A LockBit 3.0 attack encrypted files including the MySQL database on the Azure-hosted server.",
+     "q_kn": "ಬೆಸ್ಕಾಂ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್‌ಗೆ ಯಾವ ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ ನಡೆಸಿತು?",
+     "options_kn": [
+      "ಲಾಕ್‌ಬಿಟ್ 3.0",
+      "ವಾನಾಕ್ರೈ",
+      "ಆರ್‌ಇವಿಲ್",
+      "ಕಾಂಟಿ"
+     ],
+     "why_kn": "ಅಜೂರ್ ಸರ್ವರ್‌ನಲ್ಲಿ ಮೈಎಸ್‌ಕ್ಯೂಎಲ್ ಡೇಟಾಬೇಸ್ ಸೇರಿ ಫೈಲ್‌ಗಳನ್ನು ಲಾಕ್‌ಬಿಟ್ 3.0 ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿತು."
+    },
+    {
      "q": "What is the outlay of the Central Sector Scheme approved for the One Pensioner, One Portal initiative?",
      "options": [
       "Rs 83 crore",
+      "Rs 38 crore",
       "Rs 830 crore",
-      "Rs 8.3 crore",
-      "Rs 38 crore"
+      "Rs 108 crore"
      ],
      "answer": 0,
-     "why": "The ministry said an Rs 83 crore Central Sector Scheme has been approved for 2026-27 to 2030-31 to build the unified pension platform.",
-     "q_kn": "'ಒಬ್ಬ ಪಿಂಚಣಿದಾರ, ಒಂದು ಪೋರ್ಟಲ್' ಯೋಜನೆಗೆ ಅನುಮೋದನೆ ಪಡೆದ ಕೇಂದ್ರ ಕ್ಷೇತ್ರ ಯೋಜನೆಯ ವೆಚ್ಚ ಎಷ್ಟು?",
+     "why": "The scheme has an outlay of Rs 83 crore to integrate pension services on one platform.",
+     "q_kn": "ಒನ್ ಪೆನ್ಷನರ್, ಒನ್ ಪೋರ್ಟಲ್ ಯೋಜನೆಗೆ ಅನುಮೋದಿತ ಕೇಂದ್ರ ಕ್ಷೇತ್ರ ಯೋಜನೆಯ ಹಣಕಾಸು ಎಷ್ಟು?",
      "options_kn": [
       "83 ಕೋಟಿ ರೂಪಾಯಿ",
+      "38 ಕೋಟಿ ರೂಪಾಯಿ",
       "830 ಕೋಟಿ ರೂಪಾಯಿ",
-      "8.3 ಕೋಟಿ ರೂಪಾಯಿ",
-      "38 ಕೋಟಿ ರೂಪಾಯಿ"
+      "108 ಕೋಟಿ ರೂಪಾಯಿ"
      ],
-     "why_kn": "2026-27ರಿಂದ 2030-31ರವರೆಗೆ 83 ಕೋಟಿ ರೂಪಾಯಿಯ ಕೇಂದ್ರ ಕ್ಷೇತ್ರ ಯೋಜನೆಗೆ ಅನುಮೋದನೆ ದೊರೆತಿದೆ ಎಂದು ಸಚಿವಾಲಯ ತಿಳಿಸಿದೆ."
-    },
-    {
-     "q": "Which DRDO laboratory carried out the deep-dive trials of the High Endurance Autonomous Underwater Vehicle?",
-     "options": [
-      "Naval Science and Technological Laboratory",
-      "Naval Physical and Oceanographic Laboratory",
-      "Defence Research and Development Laboratory",
-      "Gas Turbine Research Establishment"
-     ],
-     "answer": 0,
-     "why": "NSTL carried out the trials in the Arabian Sea over three days; NPOL built the sonars the vehicle used to detect targets and map the seabed.",
-     "q_kn": "ಹೆಚ್ಚು ಸಹಿಷ್ಣು ಸ್ವಾಯತ್ತ ನೀರೊಳಗಿನ ನೌಕೆಯ ಆಳದ ಪ್ರಯೋಗಗಳನ್ನು ಡಿಆರ್‌ಡಿಒದ ಯಾವ ಪ್ರಯೋಗಾಲಯ ನಡೆಸಿತು?",
-     "options_kn": [
-      "ನೌಕಾ ವಿಜ್ಞಾನ ಮತ್ತು ತಾಂತ್ರಿಕ ಪ್ರಯೋಗಾಲಯ (ಎನ್‌ಎಸ್‌ಟಿಎಲ್)",
-      "ನೌಕಾ ಭೌತ ಮತ್ತು ಸಾಗರ ವಿಜ್ಞಾನ ಪ್ರಯೋಗಾಲಯ (ಎನ್‌ಪಿಒಎಲ್)",
-      "ರಕ್ಷಣಾ ಸಂಶೋಧನಾ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಪ್ರಯೋಗಾಲಯ",
-      "ಗ್ಯಾಸ್ ಟರ್ಬೈನ್ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ"
-     ],
-     "why_kn": "ಎನ್‌ಎಸ್‌ಟಿಎಲ್ ಮೂರು ದಿನಗಳ ಪ್ರಯೋಗವನ್ನು ಅರಬ್ಬೀ ಸಮುದ್ರದಲ್ಲಿ ನಡೆಸಿತು; ಗುರಿ ಪತ್ತೆ ಮತ್ತು ಸಮುದ್ರತಳ ನಕ್ಷೆಗೆ ಬಳಸಿದ ಸೋನಾರ್‌ಗಳನ್ನು ಎನ್‌ಪಿಒಎಲ್ ನಿರ್ಮಿಸಿತು."
-    },
-    {
-     "q": "How many Facebook and Instagram posts did Meta say it restricted in the first half of 2026?",
-     "options": [
-      "More than 540,000",
-      "More than 5.4 million",
-      "More than 54 million",
-      "More than 5,400"
-     ],
-     "answer": 1,
-     "why": "Meta's biannual transparency report said over 5.4 million posts were restricted, prompting the IT ministry to summon its officials.",
-     "q_kn": "2026ರ ಮೊದಲ ಆರು ತಿಂಗಳಲ್ಲಿ ಮೆಟಾ ಎಷ್ಟು ಫೇಸ್‌ಬುಕ್ ಮತ್ತು ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿದೆ ಎಂದು ತಿಳಿಸಿದೆ?",
-     "options_kn": [
-      "5.4 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು",
-      "54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು",
-      "5.4 ಕೋಟಿಗೂ ಹೆಚ್ಚು",
-      "5,400ಕ್ಕೂ ಹೆಚ್ಚು"
-     ],
-     "why_kn": "ಅರ್ಧವಾರ್ಷಿಕ ಪಾರದರ್ಶಕತಾ ವರದಿಯಲ್ಲಿ 54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಪೋಸ್ಟ್‌ಗಳ ನಿರ್ಬಂಧ ಉಲ್ಲೇಖವಿದ್ದು, ವಿವರಣೆಗಾಗಿ ಐಟಿ ಸಚಿವಾಲಯ ಅಧಿಕಾರಿಗಳನ್ನು ಕರೆಸಿದೆ."
+     "why_kn": "ಪಿಂಚಣಿ ಸೇವೆಗಳನ್ನು ಒಂದೇ ವೇದಿಕೆಯಲ್ಲಿ ತರಲು ಯೋಜನೆಗೆ 83 ಕೋಟಿ ರೂಪಾಯಿ ಮೀಸಲು."
     },
     {
      "q": "What did the IT Minister release to seek views on protecting citizens from online harm?",
      "options": [
       "A consultation paper on online safety",
-      "A new law on data protection",
-      "A draft Bill on cyber courts",
-      "A white paper on spectrum"
+      "A new IT rules notification",
+      "A draft data bill",
+      "A cybercrime helpline"
      ],
      "answer": 0,
-     "why": "Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and impersonation, and called for criminal proceedings against abusers.",
+     "why": "Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and other harms.",
      "q_kn": "ಆನ್‌ಲೈನ್ ಹಾನಿಯಿಂದ ನಾಗರಿಕರ ರಕ್ಷಣೆ ಬಗ್ಗೆ ಅಭಿಪ್ರಾಯ ಕೇಳಲು ಐಟಿ ಸಚಿವರು ಏನನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದರು?",
      "options_kn": [
-      "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರ (ಕನ್ಸಲ್ಟೇಶನ್ ಪೇಪರ್)",
-      "ಮಾಹಿತಿ ಸಂರಕ್ಷಣೆ ಕುರಿತ ಹೊಸ ಕಾಯ್ದೆ",
-      "ಸೈಬರ್ ನ್ಯಾಯಾಲಯಗಳ ಕರಡು ಮಸೂದೆ",
-      "ಸ್ಪೆಕ್ಟ್ರಮ್ ಕುರಿತ ಶ್ವೈಟ್ ಪೇಪರ್"
+      "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಸಮಾಲೋಚನಾ ಪತ್ರ",
+      "ಹೊಸ ಐಟಿ ನಿಯಮ ಅಧಿಸೂಚನೆ",
+      "ಕರಡು ದತ್ತಾಂಶ ಮಸೂದೆ",
+      "ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿ"
      ],
-     "why_kn": "ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ ಮತ್ತು ನಕಲಿ ಗುರುತು ಸೇರಿ ಆನ್‌ಲೈನ್ ಹಾನಿ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರವನ್ನು ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬಿಡುಗಡೆ ಮಾಡಿ, ದುರುಪಯೋಗದ ಆರೋಪಿಗಳ ವಿರುದ್ಧ ಕ್ರಿಮಿನಲ್ ಕ್ರಮಕ್ಕೆ ಕರೆ ನೀಡಿದರು."
+     "why_kn": "ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ ಸೇರಿ ವಿವಿಧ ಹಾನಿಗಳನ್ನು ಒಳಗೊಂಡ ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಸಮಾಲೋಚನಾ ಪತ್ರ ಬಿಡುಗಡೆ ಮಾಡಲಾಯಿತು."
+    },
+    {
+     "q": "Which DRDO laboratory carried out the deep-dive trials of the High Endurance Autonomous Underwater Vehicle?",
+     "options": [
+      "Naval Science and Technological Laboratory",
+      "Terminal Ballistics Research Laboratory",
+      "Defence Research and Development Laboratory",
+      "Vehicle Research and Development Establishment"
+     ],
+     "answer": 0,
+     "why": "DRDO's Naval Science and Technological Laboratory completed the trials in the Arabian Sea.",
+     "q_kn": "ಹೈ ಎಂಡ್ಯೂರೆನ್ಸ್ ಸ್ವಾಯತ್ತ ಜಲಾಂತರ್ಗಾಮಿ ವಾಹನದ ಆಳ ನೀರಿನ ಪ್ರಯೋಗ ನಡೆಸಿದ ಡಿಆರ್‌ಡಿಒ ಪ್ರಯೋಗಾಲಯ ಯಾವುದು?",
+     "options_kn": [
+      "ನೇವಲ್ ಸೈನ್ಸ್ ಅಂಡ್ ಟೆಕ್ನಾಲಜಿಕಲ್ ಲ್ಯಾಬೊರೇಟರಿ",
+      "ಟರ್ಮಿನಲ್ ಬ್ಯಾಲಿಸ್ಟಿಕ್ಸ್ ರಿಸರ್ಚ್ ಲ್ಯಾಬೊರೇಟರಿ",
+      "ಡಿಫೆನ್ಸ್ ರಿಸರ್ಚ್ ಅಂಡ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಲ್ಯಾಬೊರೇಟರಿ",
+      "ವೆಹಿಕಲ್ ರಿಸರ್ಚ್ ಅಂಡ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಎಸ್ಟಾಬ್ಲಿಷ್‌ಮೆಂಟ್"
+     ],
+     "why_kn": "ಅರೇಬಿಯನ್ ಸಮುದ್ರದಲ್ಲಿ ನೇವಲ್ ಸೈನ್ಸ್ ಅಂಡ್ ಟೆಕ್ನಾಲಜಿಕಲ್ ಲ್ಯಾಬೊರೇಟರಿ ಪ್ರಯೋಗ ಪೂರ್ಣಗೊಳಿಸಿತು."
     }
    ]
   }
