@@ -3,7 +3,7 @@
   "month": "2026-12"
  },
  "generated": "2026-12-28",
- "count": 143,
+ "count": 144,
  "questions": [
   {
    "id": "w01",
@@ -3436,6 +3436,30 @@
    "answer": 2,
    "why_en": "Ashwini Vaishnaw flagged the rise in digital arrest scams and cyber fraud, citing National Crime Records Bureau data.",
    "why_kn": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಮತ್ತು ಸೈಬರ್ ವಂಚನೆ ಹೆಚ್ಚುತ್ತಿರುವುದನ್ನು ಪ್ರಸ್ತಾಪಿಸಿದ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್, ರಾಷ್ಟ್ರೀಯ ಅಪರಾಧ ದಾಖಲೆಗಳ ಬ್ಯೂರೋ ಮಾಹಿತಿ ಉಲ್ಲೇಖಿಸಿದರು."
+  },
+  {
+   "id": "w124",
+   "item_date": "2026-12-28",
+   "item_id": "t-16",
+   "headline_en": "Panel flags import dependence for disability tech",
+   "headline_kn": "ವಿಕಲಾಂಗ ತಂತ್ರಾಂಗಕ್ಕೆ ಆಯಾತ ಅಬ್ಬರಿಕೆ: ಸಮಿತಿ ಎಚ್ಚರಿಕೆ",
+   "q_en": "How many persons with disabilities has the Unique Disability Identity project covered?",
+   "q_kn": "ವಿಶಿಷ್ಟ ಅಂಗವಿಕಲತಾ ಗುರುತು ಯೋಜನೆ ಎಷ್ಟು ಮಂದಿಗೆ ವಿಸ್ತರಿಸಿದೆ?",
+   "options_en": [
+    "6.3 crore",
+    "1.39 crore",
+    "15 lakh",
+    "2.68 crore"
+   ],
+   "options_kn": [
+    "6.3 ಕೋಟಿ",
+    "1.39 ಕೋಟಿ",
+    "15 ಲಕ್ಷ",
+    "2.68 ಕೋಟಿ"
+   ],
+   "answer": 1,
+   "why_en": "The panel noted only 1.39 crore persons with disabilities have been covered by the Unique Disability Identity project, against a Census 2011 count of 2.68 crore.",
+   "why_kn": "2011 ಜನಗಣತೆಯಲ್ಲಿ 2.68 ಕೋಟಿ ಇದ್ದರೂ, ಯುಡಿಡಿ ಯೋಜನೆಯ ಅಡಿಯಂದ 1.39 ಕೋಟಿ ಮಂದಿಗೆ ಮಾತ್ರ ಆಯತ್ತವಾಗಿದ್ದಾರೆ ಎಂದು ಸಮಿತಿ ತಿಳಿಸಿದೆ."
   }
  ]
 }
