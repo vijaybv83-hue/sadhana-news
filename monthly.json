@@ -2,8 +2,8 @@
  "period": {
   "month": "2026-12"
  },
- "generated": "2026-12-27",
- "count": 107,
+ "generated": "2026-12-28",
+ "count": 143,
  "questions": [
   {
    "id": "w01",
@@ -2572,6 +2572,870 @@
    "answer": 1,
    "why_en": "Nagpur hosts the first Test from 21 to 25 January.",
    "why_kn": "ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ ಮೊದಲ ಟೆಸ್ಟ್ ನಡೆಯಲಿದೆ."
+  },
+  {
+   "id": "w88",
+   "item_date": "2026-12-28",
+   "item_id": "ka-33",
+   "headline_en": "No forest clearance for Mekedatu, says Centre",
+   "headline_kn": "ಮೇಕೆದಾಟು ಯೋಜನೆಗೆ ಅರಣ್ಯ ಅನುಮತಿ ಇಲ್ಲ: ಕೇಂದ್ರ",
+   "q_en": "What did the Union Environment Ministry tell the Lok Sabha about forest clearance for the Mekedatu project?",
+   "q_kn": "ಮೇಕೆದಾಟು ಯೋಜನೆಗೆ ಅರಣ್ಯ ಅನುಮತಿ ಬಗ್ಗೆ ಕೇಂದ್ರ ಪರಿಸರ ಸಚಿವಾಲಯ ಲೋಕಸಭೆಗೆ ಏನು ತಿಳಿಸಿತು?",
+   "options_en": [
+    "Clearance has been rejected permanently",
+    "The project does not need forest clearance",
+    "Clearance has been granted with conditions",
+    "No proposal for forest clearance is under consideration"
+   ],
+   "options_kn": [
+    "ಅನುಮತಿ ಶಾಶ್ವತವಾಗಿ ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+    "ಯೋಜನೆಗೆ ಅರಣ್ಯ ಅನುಮತಿ ಅಗತ್ಯವಿಲ್ಲ",
+    "ಷರತ್ತುಗಳೊಂದಿಗೆ ಅನುಮತಿ ನೀಡಲಾಗಿದೆ",
+    "ಅರಣ್ಯ ಅನುಮತಿಗೆ ಯಾವುದೇ ಪ್ರಸ್ತಾವನೆ ಪರಿಶೀಲನೆಯಲ್ಲಿಲ್ಲ"
+   ],
+   "answer": 3,
+   "why_en": "Minister of State Kirti Vardhan Singh said no forest clearance proposal is under consideration, and the wildlife board's approval is only for survey and investigation.",
+   "why_kn": "ಅರಣ್ಯ ಅನುಮತಿಗೆ ಯಾವುದೇ ಪ್ರಸ್ತಾವನೆ ಪರಿಶೀಲನೆಯಲ್ಲಿಲ್ಲ ಎಂದೂ, ವನ್ಯಜೀವಿ ಮಂಡಳಿಯ ಒಪ್ಪಿಗೆ ಕೇವಲ ಸಮೀಕ್ಷೆ ಮತ್ತು ತನಿಖೆಗೆ ಸೀಮಿತ ಎಂದೂ ಸಚಿವ ಕೀರ್ತಿ ವರ್ಧನ್ ಸಿಂಗ್ ಹೇಳಿದರು."
+  },
+  {
+   "id": "w89",
+   "item_date": "2026-12-28",
+   "item_id": "ka-32",
+   "headline_en": "CM seeks all-party delegation on drought relief",
+   "headline_kn": "ಬರ ಪರಿಹಾರಕ್ಕೆ ಸರ್ವಪಕ್ಷ ನಿಯೋಗ: ಸಿಎಂ ಪತ್ರ",
+   "q_en": "How many of Karnataka's taluks have been declared drought-affected?",
+   "q_kn": "ಕರ್ನಾಟಕದ ಎಷ್ಟು ತಾಲೂಕುಗಳನ್ನು ಬರಪೀಡಿತ ಎಂದು ಘೋಷಿಸಲಾಗಿದೆ?",
+   "options_en": [
+    "180 of 240",
+    "240 of 240",
+    "226 of 240",
+    "112 of 240"
+   ],
+   "options_kn": [
+    "240ರಲ್ಲಿ 180",
+    "240ರಲ್ಲಿ 240",
+    "240ರಲ್ಲಿ 226",
+    "240ರಲ್ಲಿ 112"
+   ],
+   "answer": 2,
+   "why_en": "Chief Minister D K Shivakumar's letter to R Ashoka said 226 of 240 taluks are drought-affected and the state has sought Rs 22,400.58 crore.",
+   "why_kn": "240 ತಾಲೂಕುಗಳಲ್ಲಿ 226 ಬರಪೀಡಿತ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಅವರ ಪತ್ರ ತಿಳಿಸಿದೆ; ರಾಜ್ಯ 22,400.58 ಕೋಟಿ ರೂಪಾಯಿ ನೆರವು ಕೋರಿದೆ."
+  },
+  {
+   "id": "w90",
+   "item_date": "2026-12-28",
+   "item_id": "ka-30",
+   "headline_en": "Special-needs children to be enrolled for 2027-28",
+   "headline_kn": "2027-28ಕ್ಕೆ ವಿಶೇಷ ಅಗತ್ಯ ಮಕ್ಕಳ ದಾಖಲೆ",
+   "q_en": "For which academic year must children with special needs be identified and enrolled under the new guidelines?",
+   "q_kn": "ಹೊಸ ಮಾರ್ಗಸೂಚಿಗಳ ಅಡಿಯಲ್ಲಿ ವಿಶೇಷ ಅಗತ್ಯವಿರುವ ಮಕ್ಕಳನ್ನು ಯಾವ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಗುರುತಿಸಿ ದಾಖಲಿಸಬೇಕು?",
+   "options_en": [
+    "2027-28",
+    "2025-26",
+    "2026-27",
+    "2028-29"
+   ],
+   "options_kn": [
+    "2027-28",
+    "2025-26",
+    "2026-27",
+    "2028-29"
+   ],
+   "answer": 0,
+   "why_en": "The Department of School Education and Literacy asked authorities to identify children aged six to 18 with special needs and enrol them for 2027-28.",
+   "why_kn": "ಆರು ರಿಂದ 18 ವರ್ಷದ ವಿಶೇಷ ಅಗತ್ಯ ಮಕ್ಕಳನ್ನು ಗುರುತಿಸಿ 2027-28 ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ದಾಖಲಿಸುವಂತೆ ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆ ಸೂಚಿಸಿದೆ."
+  },
+  {
+   "id": "w91",
+   "item_date": "2026-12-28",
+   "item_id": "ka-29",
+   "headline_en": "Tiger hunt continues in Kodagu",
+   "headline_kn": "ಕೊಡಗಿನಲ್ಲಿ ಹುಲಿ ಶೋಧ ಮುಂದುವರಿಕೆ",
+   "q_en": "In which district is the forest department searching for the tiger that killed a man at Begur?",
+   "q_kn": "ಬೇಗೂರಿನಲ್ಲಿ ಮನುಷ್ಯನನ್ನು ಬಲಿ ತೆಗೆದುಕೊಂಡ ಹುಲಿಯನ್ನು ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿ ಹುಡುಕಲಾಗುತ್ತಿದೆ?",
+   "options_en": [
+    "Chikkamagaluru",
+    "Kodagu",
+    "Hassan",
+    "Mysuru"
+   ],
+   "options_kn": [
+    "ಚಿಕ್ಕಮಗಳೂರು",
+    "ಕೊಡಗು",
+    "ಹಾಸನ",
+    "ಮೈಸೂರು"
+   ],
+   "answer": 1,
+   "why_en": "The killing took place at Begur in Ponnampet taluk of Kodagu district, and teams are using drones and cages at five locations.",
+   "why_kn": "ಕೊಡಗು ಜಿಲ್ಲೆಯ ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರಿನಲ್ಲಿ ಈ ಘಟನೆ ನಡೆದಿದ್ದು, ಐದು ಸ್ಥಳಗಳಲ್ಲಿ ಬೋನುಗಳನ್ನು ಇಡಲಾಗಿದೆ."
+  },
+  {
+   "id": "w92",
+   "item_date": "2026-12-28",
+   "item_id": "ka-27",
+   "headline_en": "Two-stanza cap on Vande Mataram draws case threat",
+   "headline_kn": "ವಂದೇ ಮಾತರಂ ಎರಡು ಸ್ತಾನಗಳ ಮಿತಿ: ಪ್ರಕರಣದ ಎಚ್ಚರಿಕೆ",
+   "q_en": "Whose presence at an event exempts it from Karnataka's two-stanza cap on Vande Mataram?",
+   "q_kn": "ಯಾರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ವಂದೇ ಮಾತರಂನ ಎರಡು ಸ್ತಾನಗಳ ಮಿತಿ ಅನ್ವಯವಾಗುವುದಿಲ್ಲ?",
+   "options_en": [
+    "Any Union Minister",
+    "The Chief Minister and the Governor",
+    "The President, Vice-President, Prime Minister or Governor",
+    "Only the President"
+   ],
+   "options_kn": [
+    "ಯಾವುದೇ ಕೇಂದ್ರ ಸಚಿವ",
+    "ಮುಖ್ಯಮಂತ್ರಿ ಮತ್ತು ರಾಜ್ಯಪಾಲ",
+    "ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು",
+    "ಕೇವಲ ರಾಷ್ಟ್ರಪತಿ"
+   ],
+   "answer": 2,
+   "why_en": "Minister Shivaraj Tangadagi said only events attended by the President, Vice-President, Prime Minister or Governor are exempt from the 8 September directive.",
+   "why_kn": "ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ಸೆಪ್ಟೆಂಬರ್ 8ರ ಆದೇಶ ಅನ್ವಯವಾಗುವುದಿಲ್ಲ ಎಂದು ಸಚಿವ ಶಿವರಾಜ್ ತಂಗಡಗಿ ಹೇಳಿದರು."
+  },
+  {
+   "id": "w93",
+   "item_date": "2026-12-28",
+   "item_id": "ka-28",
+   "headline_en": "Karnataka financially strong, says Deputy CM",
+   "headline_kn": "ಕರ್ನಾಟಕ ಆರ್ಥಿಕವಾಗಿ ಸದೃಢ: ಉಪಮುಖ್ಯಮಂತ್ರಿ",
+   "q_en": "Which project did Deputy Chief Minister G Parameshwara cite as evidence that Karnataka can still fund large work?",
+   "q_kn": "ರಾಜ್ಯ ದೊಡ್ಡ ಕಾಮಗಾರಿಗಳಿಗೆ ಹಣ ಒದಗಿಸಬಲ್ಲದು ಎಂಬುದಕ್ಕೆ ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ ಪರಮೇಶ್ವರ ಯಾವ ಯೋಜನೆಯನ್ನು ಉದಾಹರಿಸಿದರು?",
+   "options_en": [
+    "The Rs 52,000 crore guarantee schemes",
+    "The Mekedatu project",
+    "The Rs 24,000 crore Yettinahole drinking water project",
+    "The Rs 2,125 crore drought relief payout"
+   ],
+   "options_kn": [
+    "52,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಖಾತರಿ ಯೋಜನೆಗಳು",
+    "ಮೇಕೆದಾಟು ಯೋಜನೆ",
+    "24,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಯತ್ತಿನಹೊಳೆ ಕುಡಿಯುವ ನೀರಿನ ಯೋಜನೆ",
+    "2,125 ಕೋಟಿ ರೂಪಾಯಿಯ ಬರ ಪರಿಹಾರ"
+   ],
+   "answer": 2,
+   "why_en": "He cited the Rs 24,000 crore Yettinahole drinking water project while rejecting claims that the state is heading towards bankruptcy.",
+   "why_kn": "ರಾಜ್ಯ ದಿವಾಳಿಯಾಗುತ್ತಿದೆ ಎಂಬ ಆರೋಪ ತಳ್ಳಿಹಾಕಿದ ಅವರು, 24,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಯತ್ತಿನಹೊಳೆ ಯೋಜನೆಯನ್ನು ಉದಾಹರಿಸಿದರು."
+  },
+  {
+   "id": "w94",
+   "item_date": "2026-12-28",
+   "item_id": "n-47",
+   "headline_en": "Parliament approves three GST amendment bills",
+   "headline_kn": "ಮೂರು ಜಿಎಸ್ಟಿ ತಿದ್ದುಪಡಿ ಮಸೂದೆಗಳಿಗೆ ಸಂಸತ್ ಒಪ್ಪಿಗೆ",
+   "q_en": "From when do the changes to the CGST and UT GST laws take effect?",
+   "q_kn": "ಸಿಜಿಎಸ್ಟಿ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶ ಜಿಎಸ್ಟಿ ಕಾಯ್ದೆಗಳ ಬದಲಾವಣೆಗಳು ಯಾವಾಗಿನಿಂದ ಜಾರಿಗೆ ಬರುತ್ತವೆ?",
+   "options_en": [
+    "1 April 2027",
+    "1 April 2026",
+    "1 January 2027",
+    "They take effect immediately"
+   ],
+   "options_kn": [
+    "2027ರ ಏಪ್ರಿಲ್ 1",
+    "2026ರ ಏಪ್ರಿಲ್ 1",
+    "2027ರ ಜನವರಿ 1",
+    "ತಕ್ಷಣ ಜಾರಿಗೆ ಬರುತ್ತವೆ"
+   ],
+   "answer": 0,
+   "why_en": "The CGST and UT GST changes apply from 1 April 2027, while the IGST change applies from 1 January.",
+   "why_kn": "ಸಿಜಿಎಸ್ಟಿ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶ ಕಾಯ್ದೆಗಳ ಬದಲಾವಣೆ 2027ರ ಏಪ್ರಿಲ್ 1ರಿಂದ, ಐಜಿಎಸ್ಟಿ ಬದಲಾವಣೆ ಜನವರಿ 1ರಿಂದ ಜಾರಿಯಾಗಲಿದೆ."
+  },
+  {
+   "id": "w95",
+   "item_date": "2026-12-28",
+   "item_id": "n-46",
+   "headline_en": "Three soldiers killed in Kupwara avalanche",
+   "headline_kn": "ಕುಪ್ವಾರದಲ್ಲಿ ಹಿಮಪಾತ: ಮೂವರು ಸೇನಾ ಸಿಬ್ಬಂದಿ ಸಾವು",
+   "q_en": "In which sector did the avalanche that killed three Army personnel occur?",
+   "q_kn": "ಮೂವರು ಸೇನಾ ಸಿಬ್ಬಂದಿಯನ್ನು ಬಲಿ ತೆಗೆದುಕೊಂಡ ಹಿಮಪಾತ ಯಾವ ಕ್ಷೇತ್ರದಲ್ಲಿ ಸಂಭವಿಸಿತು?",
+   "options_en": [
+    "Sonamarg in Ganderbal",
+    "Gulmarg in Baramulla",
+    "Machil sector in Kupwara",
+    "Pahalgam in Anantnag"
+   ],
+   "options_kn": [
+    "ಗಾಂದರ್ಬಲ್ನ ಸೋನಮಾರ್ಗ್",
+    "ಬಾರಾಮುಲ್ಲಾದ ಗುಲ್ಮಾರ್ಗ್",
+    "ಕುಪ್ವಾರ ಜಿಲ್ಲೆಯ ಮಾಚಿಲ್ ಕ್ಷೇತ್ರ",
+    "ಅನಂತನಾಗ್ನ ಪಹಲ್ಗಾಮ್"
+   ],
+   "answer": 2,
+   "why_en": "The avalanche swept through a forward area in the Machil sector along the Line of Control in Kupwara district.",
+   "why_kn": "ನಿಯಂತ್ರಣ ರೇಖೆಗೆ ಸಮೀಪವಿರುವ ಕುಪ್ವಾರ ಜಿಲ್ಲೆಯ ಮಾಚಿಲ್ ಕ್ಷೇತ್ರದ ಮುಂಚೂಣಿ ಪ್ರದೇಶದಲ್ಲಿ ಹಿಮಪಾತ ಸಂಭವಿಸಿತು."
+  },
+  {
+   "id": "w96",
+   "item_date": "2026-12-28",
+   "item_id": "n-45",
+   "headline_en": "NTA proposes common aptitude test for admissions",
+   "headline_kn": "ಪ್ರವೇಶಕ್ಕೆ ಸಾಮಾನ್ಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ ಪ್ರಸ್ತಾವ: ಎನ್‌ಟಿಎ",
+   "q_en": "Who heads the high-powered task force considering the proposed common aptitude test?",
+   "q_kn": "ಪ್ರಸ್ತಾವಿತ ಸಾಮಾನ್ಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿರುವ ಉನ್ನತಾಧಿಕಾರ ಸಮಿತಿಯ ಮುಖ್ಯಸ್ಥರು ಯಾರು?",
+   "options_en": [
+    "S Ramadorai",
+    "Nandan Nilekani",
+    "Kris Gopalakrishnan",
+    "Anand Mahindra"
+   ],
+   "options_kn": [
+    "ಎಸ್ ರಾಮದೊರೈ",
+    "ನಂದನ್ ನಿಲೇಕಣಿ",
+    "ಕ್ರಿಸ್ ಗೋಪಾಲಕೃಷ್ಣನ್",
+    "ಆನಂದ್ ಮಹೀಂದ್ರಾ"
+   ],
+   "answer": 1,
+   "why_en": "The proposal is before a high-powered task force on examination reforms headed by Infosys co-founder Nandan Nilekani.",
+   "why_kn": "ಇನ್ಫೋಸಿಸ್ ಸಹ ಸಂಸ್ಥಾಪಕ ನಂದನ್ ನಿಲೇಕಣಿ ನೇತೃತ್ವದ ಪರೀಕ್ಷಾ ಸುಧಾರಣಾ ಉನ್ನತಾಧಿಕಾರ ಸಮಿತಿ ಈ ಪ್ರಸ್ತಾವ ಪರಿಶೀಲಿಸುತ್ತಿದೆ."
+  },
+  {
+   "id": "w97",
+   "item_date": "2026-12-28",
+   "item_id": "n-44",
+   "headline_en": "Vaishno Devi yatra resumes after three days",
+   "headline_kn": "ಮೂರು ದಿನಗಳ ಬಳಿಕ ವೈಷ್ಣೋ ದೇವಿ ಯಾತ್ರೆ ಪುನರಾರಂಭ",
+   "q_en": "For how many days was the Vaishno Devi pilgrimage suspended?",
+   "q_kn": "ವೈಷ್ಣೋ ದೇವಿ ಯಾತ್ರೆಯನ್ನು ಎಷ್ಟು ದಿನ ಸ್ಥಗಿತಗೊಳಿಸಲಾಗಿತ್ತು?",
+   "options_en": [
+    "Three",
+    "Seven",
+    "Five",
+    "Two"
+   ],
+   "options_kn": [
+    "ಮೂರು",
+    "ಏಳು",
+    "ಐದು",
+    "ಎರಡು"
+   ],
+   "answer": 0,
+   "why_en": "The yatra was stopped on Friday evening and resumed on Monday, a suspension of three days because of bad weather.",
+   "why_kn": "ಶುಕ್ರವಾರ ಸಂಜೆ ಯಾತ್ರೆ ಸ್ಥಗಿತಗೊಂಡು ಸೋಮವಾರ ಪುನರಾರಂಭವಾಯಿತು, ಅಂದರೆ ಮೂರು ದಿನಗಳ ವಿರಾಮ."
+  },
+  {
+   "id": "w98",
+   "item_date": "2026-12-28",
+   "item_id": "n-43",
+   "headline_en": "SC warns Chief Secretaries on trafficking plan",
+   "headline_kn": "ಜಾಲರಿ ಯೋಜನೆ: ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳಿಗೆ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯ ಎಚ್ಚರಿಕೆ",
+   "q_en": "Which states and Union Territory had notified recognised welfare institutions under the trafficking Victim Protection Plan?",
+   "q_kn": "ಜಾಲರಿ ಬಲಿಪಶು ರಕ್ಷಣಾ ಯೋಜನೆಯಡಿ ಗುರುತಿಸಲಾದ ಕಲ್ಯಾಣ ಸಂಸ್ಥೆಗಳನ್ನು ಯಾವ ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳು ಅಧಿಸೂಚಿಸಿದ್ದವು?",
+   "options_en": [
+    "Andhra Pradesh, Arunachal Pradesh, Kerala and Puducherry",
+    "None of them",
+    "All southern states",
+    "Kerala alone"
+   ],
+   "options_kn": [
+    "ಆಂಧ್ರಪ್ರದೇಶ, ಅರುಣಾಚಲ ಪ್ರದೇಶ, ಕೇರಳ ಮತ್ತು ಪುದುಚೇರಿ",
+    "ಯಾವುವೂ ಇಲ್ಲ",
+    "ಎಲ್ಲ ದಕ್ಷಿಣ ರಾಜ್ಯಗಳು",
+    "ಕೇವಲ ಕೇರಳ"
+   ],
+   "answer": 0,
+   "why_en": "The court recorded that only Andhra Pradesh, Arunachal Pradesh, Kerala and Puducherry had notified recognised welfare institutions.",
+   "why_kn": "ಆಂಧ್ರಪ್ರದೇಶ, ಅರುಣಾಚಲ ಪ್ರದೇಶ, ಕೇರಳ ಮತ್ತು ಪುದುಚೇರಿ ಮಾತ್ರ ಅಧಿಸೂಚಿಸಿವೆ ಎಂದು ನ್ಯಾಯಾಲಯ ದಾಖಲಿಸಿದೆ."
+  },
+  {
+   "id": "w99",
+   "item_date": "2026-12-28",
+   "item_id": "n-42",
+   "headline_en": "UGC-NET December answer keys out",
+   "headline_kn": "ಯುಜಿಸಿ-ನೆಟ್ ಡಿಸೆಂಬರ್ ಉತ್ತರ ಕೀಲಿಗಳು ಬಿಡುಗಡೆ",
+   "q_en": "Till what date can the UGC-NET December 2026 provisional answer keys be challenged?",
+   "q_kn": "ಯುಜಿಸಿ-ನೆಟ್ ಡಿಸೆಂಬರ್ 2026ರ ತಾತ್ಕಾಲಿಕ ಉತ್ತರ ಕೀಲಿಗಳನ್ನು ಯಾವ ದಿನಾಂಕದವರೆಗೆ ಪ್ರಶ್ನಿಸಬಹುದು?",
+   "options_en": [
+    "28 December",
+    "5 January",
+    "31 December",
+    "29 December"
+   ],
+   "options_kn": [
+    "ಡಿಸೆಂಬರ್ 28",
+    "ಜನವರಿ 5",
+    "ಡಿಸೆಂಬರ್ 31",
+    "ಡಿಸೆಂಬರ್ 29"
+   ],
+   "answer": 3,
+   "why_en": "The National Testing Agency released the provisional answer keys and the challenge window is open till 29 December.",
+   "why_kn": "ತಾತ್ಕಾಲಿಕ ಉತ್ತರ ಕೀಲಿಗಳನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿರುವ ಎನ್‌ಟಿಎ, ಅವನ್ನು ಪ್ರಶ್ನಿಸುವ ಅವಕಾಶವನ್ನು ಡಿಸೆಂಬರ್ 29ರವರೆಗೆ ನೀಡಿದೆ."
+  },
+  {
+   "id": "w100",
+   "item_date": "2026-12-28",
+   "item_id": "w-40",
+   "headline_en": "India urges restraint after US strikes on Cuba",
+   "headline_kn": "ಕ್ಯೂಬಾ ದಾಳಿ ಬಳಿಕ ಭಾರತದ ಸಂಯಮ ಕರೆ",
+   "q_en": "What did India call for after the US strikes on Cuba?",
+   "q_kn": "ಅಮೆರಿಕದ ದಾಳಿಯ ಬಳಿಕ ಭಾರತ ಏನು ಕರೆ ನೀಡಿತು?",
+   "options_en": [
+    "Support for the strikes",
+    "Withdrawal of its ambassador from Washington",
+    "An emergency UN Security Council vote",
+    "Restraint and respect for sovereignty and territorial integrity"
+   ],
+   "options_kn": [
+    "ದಾಳಿಗೆ ಬೆಂಬಲ",
+    "ವಾಷಿಂಗ್ಟನ್ನಿಂದ ರಾಯಭಾರಿ ಹಿಂಪಡೆಯುವುದು",
+    "ವಿಶ್ವಸಂಸ್ಥೆ ಭದ್ರತಾ ಮಂಡಳಿಯ ತುರ್ತು ಮತದಾನ",
+    "ಸಂಯಮ ಮತ್ತು ಸಾರ್ವಭೌಮತೆ ಹಾಗೂ ಪ್ರಾದೇಶಿಕ ಸಮಗ್ರತೆಯ ಗೌರವ"
+   ],
+   "answer": 3,
+   "why_en": "The Ministry of External Affairs called for restraint, respect for sovereignty and territorial integrity and a return to dialogue and diplomacy.",
+   "why_kn": "ಸಂಯಮ, ಸಾರ್ವಭೌಮತೆ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಸಮಗ್ರತೆಯ ಗೌರವ ಹಾಗೂ ಸಂಭಾಷಣೆ ಮತ್ತು ಕೂಟನೀತಿಯ ಮಾರ್ಗಕ್ಕೆ ಮರಳುವಂತೆ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಕರೆ ನೀಡಿತು."
+  },
+  {
+   "id": "w101",
+   "item_date": "2026-12-28",
+   "item_id": "w-39",
+   "headline_en": "Cuba condemns US strike as aggression",
+   "headline_kn": "ಅಮೆರಿಕ ದಾಳಿಯನ್ನು ಕ್ಯೂಬಾ ಖಂಡನೆ",
+   "q_en": "How did Cuba's foreign ministry describe the US strike?",
+   "q_kn": "ಅಮೆರಿಕದ ದಾಳಿಯನ್ನು ಕ್ಯೂಬಾದ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಹೇಗೆ ವಿವರಿಸಿತು?",
+   "options_en": [
+    "A misunderstanding between the two countries",
+    "An unjustified act of aggression and a violation of international law",
+    "A limited and lawful action",
+    "A response to a Cuban request"
+   ],
+   "options_kn": [
+    "ಎರಡು ದೇಶಗಳ ನಡುವಿನ ತಪ್ಪು ಗ್ರಹಿಕೆ",
+    "ಅನ್ಯಾಯದ ಆಕ್ರಮಣ ಮತ್ತು ಅಂತಾರಾಷ್ಟ್ರೀಯ ಕಾನೂನಿನ ಉಲ್ಲಂಘನೆ",
+    "ಸೀಮಿತ ಮತ್ತು ಕಾನೂನುಬದ್ಧ ಕ್ರಮ",
+    "ಕ್ಯೂಬಾದ ಕೋರಿಕೆಗೆ ಪ್ರತಿಕ್ರಿಯೆ"
+   ],
+   "answer": 1,
+   "why_en": "Cuba's foreign ministry called it an unjustified act of aggression and a flagrant violation of international law and the UN Charter.",
+   "why_kn": "ಅನ್ಯಾಯದ ಆಕ್ರಮಣ ಮತ್ತು ಅಂತಾರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಹಾಗೂ ವಿಶ್ವಸಂಸ್ಥೆ ಸನದಿಯ ಸ್ಪಷ್ಟ ಉಲ್ಲಂಘನೆ ಎಂದು ಕ್ಯೂಬಾ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಕರೆದಿದೆ."
+  },
+  {
+   "id": "w102",
+   "item_date": "2026-12-28",
+   "item_id": "w-37",
+   "headline_en": "US strikes Havana military sites, says Trump",
+   "headline_kn": "ಹವಾನಾ ಸೇನಾ ನೆಲೆಗಳ ಮೇಲೆ ಅಮೆರಿಕ ದಾಳಿ: ಟ್ರಂಪ್",
+   "q_en": "Which two facilities did Trump say were destroyed in Havana?",
+   "q_kn": "ಹವಾನಾದಲ್ಲಿ ಯಾವ ಎರಡು ಸೌಲಭ್ಯಗಳನ್ನು ನಾಶಪಡಿಸಲಾಗಿದೆ ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು?",
+   "options_en": [
+    "An airport and an oil refinery",
+    "A military facility and a naval shipyard",
+    "A missile silo and a port terminal",
+    "A naval base and a hospital"
+   ],
+   "options_kn": [
+    "ವಿಮಾನ ನಿಲ್ದಾಣ ಮತ್ತು ತೈಲ ಸಂಸ್ಕರಣಾಗಾರ",
+    "ಸೇನಾ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆ",
+    "ಕ್ಷಿಪಣಿ ಸಿಲೋ ಮತ್ತು ಬಂದರಿನ ಟರ್ಮಿನಲ್",
+    "ನೌಕಾ ನೆಲೆ ಮತ್ತು ಆಸ್ಪತ್ರೆ"
+   ],
+   "answer": 1,
+   "why_en": "Trump said the strike destroyed the military facility and naval shipyard in the port of Havana.",
+   "why_kn": "ಹವಾನಾ ಬಂದರಿನಲ್ಲಿರುವ ಸೇನಾ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆಯನ್ನು ನಾಶಪಡಿಸಲಾಗಿದೆ ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು."
+  },
+  {
+   "id": "w103",
+   "item_date": "2026-12-28",
+   "item_id": "w-38",
+   "headline_en": "India advises caution in Bangladesh",
+   "headline_kn": "ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿ ಭಾರತದ ಎಚ್ಚರಿಕೆ ಸಲಹೆ",
+   "q_en": "What does India's advisory ask students in Bangladesh to do if the situation worsens?",
+   "q_kn": "ಪರಿಸ್ಥಿತಿ ಬಿಗಡಾಯಿಸಿದರೆ ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಭಾರತದ ಸಲಹೆ ಏನು ಹೇಳಿದೆ?",
+   "options_en": [
+    "To move to the capital",
+    "To register with the high commission",
+    "Not to leave their hostel or campus premises",
+    "To return to India immediately"
+   ],
+   "options_kn": [
+    "ರಾಜಧಾನಿಗೆ ತೆರಳಿ",
+    "ರಾಯಭಾರ ಕಚೇರಿಯಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿ",
+    "ಹಾಸ್ಟೆಲ್ ಅಥವಾ ಕ್ಯಾಂಪಸ್ ಆವರಣ ಬಿಡಬೇಡಿ",
+    "ತಕ್ಷಣ ಭಾರತಕ್ಕೆ ಮರಳಿ"
+   ],
+   "answer": 2,
+   "why_en": "The MEA advisory asks Indian students not to leave their hostel or campus premises if the situation worsens.",
+   "why_kn": "ಪರಿಸ್ಥಿತಿ ಬಿಗಡಾಯಿಸಿದರೆ ವಿದ್ಯಾರ್ಥಿಗಳು ಹಾಸ್ಟೆಲ್ ಅಥವಾ ಕ್ಯಾಂಪಸ್ ಆವರಣ ಬಿಡಬಾರದು ಎಂದು ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯದ ಸಲಹೆ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w104",
+   "item_date": "2026-12-28",
+   "item_id": "w-36",
+   "headline_en": "Trump calls Taiwan part of China",
+   "headline_kn": "ತೈವಾನ್ ಚೀನಾದ ಭಾಗ: ಟ್ರಂಪ್ ಹೇಳಿಕೆ",
+   "q_en": "How did Taiwan's foreign ministry respond to Trump's post?",
+   "q_kn": "ಟ್ರಂಪ್ ಅವರ ಪೋಸ್ಟ್‌ಗೆ ತೈವಾನ್ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಹೇಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಿತು?",
+   "options_en": [
+    "It said Taiwan and China are not subordinate to each other",
+    "It offered talks with Beijing",
+    "It accepted the statement",
+    "It declined to comment"
+   ],
+   "options_kn": [
+    "ತೈವಾನ್ ಮತ್ತು ಚೀನಾ ಒಂದಕ್ಕೊಂದು ಅಧೀನವಲ್ಲ ಎಂದಿತು",
+    "ಬೀಜಿಂಗ್ ಜೊತೆ ಮಾತುಕತೆಗೆ ಮುಂದಾಯಿತು",
+    "ಹೇಳಿಕೆಯನ್ನು ಒಪ್ಪಿಕೊಂಡಿತು",
+    "ಪ್ರತಿಕ್ರಿಯೆ ನೀಡಲಿಲ್ಲ"
+   ],
+   "answer": 0,
+   "why_en": "Taiwan's foreign ministry said the island and China are not subordinate to each other and that Taiwan is Taiwan.",
+   "why_kn": "ತೈವಾನ್ ಮತ್ತು ಚೀನಾ ಒಂದಕ್ಕೊಂದು ಅಧೀನವಲ್ಲ, ತೈವಾನ್ ಎಂಬುದು ತೈವಾನ್ ಎಂದು ದ್ವೀಪದ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಹೇಳಿತು."
+  },
+  {
+   "id": "w105",
+   "item_date": "2026-12-28",
+   "item_id": "w-33",
+   "headline_en": "Hasina denied entry at Benapole",
+   "headline_kn": "ಬೆನಾಪೋಲ್‌ನಲ್ಲಿ ಹಸೀನಾಗೆ ಪ್ರವೇಶ ನಿರಾಕರಣೆ",
+   "q_en": "At which border point was Sheikh Hasina stopped from entering Bangladesh?",
+   "q_kn": "ಶೇಖ್ ಹಸೀನಾ ಅವರನ್ನು ಯಾವ ಗಡಿ ಬಿಂದುವಿನಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರವೇಶಿಸದಂತೆ ತಡೆಯಲಾಯಿತು?",
+   "options_en": [
+    "Hili",
+    "Benapole, opposite Petrapole in West Bengal",
+    "Gede, opposite Darshana",
+    "Sonamasjid"
+   ],
+   "options_kn": [
+    "ಹಿಲಿ",
+    "ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಪೆಟ್ರಾಪೋಲ್ ಎದುರಿನ ಬೆನಾಪೋಲ್",
+    "ದರ್ಶನ ಎದುರಿನ ಗೇಡೆ",
+    "ಸೋನಾಮಸ್ಜಿದ್"
+   ],
+   "answer": 1,
+   "why_en": "Sheikh Hasina was not allowed to cross at Benapole, opposite Petrapole in West Bengal, and said she would keep trying.",
+   "why_kn": "ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಪೆಟ್ರಾಪೋಲ್ ಎದುರಿನ ಬೆನಾಪೋಲ್‌ನಲ್ಲಿ ಪ್ರವೇಶ ನಿರಾಕರಿಸಲಾಯಿತು; ಮತ್ತೆ ಪ್ರಯತ್ನಿಸುವುದಾಗಿ ಹಸೀನಾ ಹೇಳಿದರು."
+  },
+  {
+   "id": "w106",
+   "item_date": "2026-12-28",
+   "item_id": "b-1",
+   "headline_en": "Sensex, Nifty close higher; gold ends at Rs 1,24,745",
+   "headline_kn": "ಸೆನ್ಸೆಕ್ಸ್, ನಿಫ್ಟಿ ಏರಿಕೆ; ಚಿನ್ನ 1,24,745ಕ್ಕೆ ಮುಕ್ತಾಯ",
+   "q_en": "By how much did the Nifty rise on Monday, 28 December?",
+   "q_kn": "ಸೋಮವಾರ ಡಿಸೆಂಬರ್ 28ರಂದು ನಿಫ್ಟಿ ಎಷ್ಟು ಅಂಕ ಏರಿಕೆಯಾಯಿತು?",
+   "options_en": [
+    "110.25 points or 0.41 per cent",
+    "339.88 points or 0.41 per cent",
+    "414.65 points or 0.66 per cent",
+    "110.25 points or 0.44 per cent"
+   ],
+   "options_kn": [
+    "110.25 ಅಂಕ ಅಥವಾ ಶೇ.0.41",
+    "339.88 ಅಂಕ ಅಥವಾ ಶೇ.0.41",
+    "414.65 ಅಂಕ ಅಥವಾ ಶೇ.0.66",
+    "110.25 ಅಂಕ ಅಥವಾ ಶೇ.0.44"
+   ],
+   "answer": 3,
+   "why_en": "The Nifty closed at 25,390.65, up 110.25 points or 0.44 per cent, while the Sensex rose 339.88 points.",
+   "why_kn": "ನಿಫ್ಟಿ 25,390.65ಕ್ಕೆ, 110.25 ಅಂಕ ಅಥವಾ ಶೇ.0.44 ಏರಿಕೆಯೊಂದಿಗೆ ಮುಕ್ತಾಯವಾಯಿತು; ಸೆನ್ಸೆಕ್ಸ್ 339.88 ಅಂಕ ಏರಿತು."
+  },
+  {
+   "id": "w107",
+   "item_date": "2026-12-28",
+   "item_id": "b-13",
+   "headline_en": "Industrial output growth slows to 2.8% in November",
+   "headline_kn": "ನವೆಂಬರ್ನಲ್ಲಿ ಕೈಗಾರಿಕಾ ಬೆಳವಣಿಗೆ ಶೇ.2.8ಕ್ಕೆ ಇಳಿಕೆ",
+   "q_en": "What was India's industrial output growth in November?",
+   "q_kn": "ನವೆಂಬರ್ನಲ್ಲಿ ಭಾರತದ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನಾ ಬೆಳವಣಿಗೆ ಎಷ್ಟು?",
+   "options_en": [
+    "7.1 per cent",
+    "4.7 per cent",
+    "14.2 per cent",
+    "2.8 per cent"
+   ],
+   "options_kn": [
+    "ಶೇ.7.1",
+    "ಶೇ.4.7",
+    "ಶೇ.14.2",
+    "ಶೇ.2.8"
+   ],
+   "answer": 3,
+   "why_en": "Industrial output growth slipped to 2.8 per cent in November from 14.2 per cent in October, with mining contracting 4.7 per cent.",
+   "why_kn": "ಅಕ್ಟೋಬರ್ನ ಶೇ.14.2ರಿಂದ ನವೆಂಬರ್ನಲ್ಲಿ ಬೆಳವಣಿಗೆ ಶೇ.2.8ಕ್ಕೆ ಇಳಿದಿದೆ; ಗಣಿಗಾರಿಕೆ ಶೇ.4.7 ಕುಸಿದಿದೆ."
+  },
+  {
+   "id": "w108",
+   "item_date": "2026-12-28",
+   "item_id": "b-11",
+   "headline_en": "Trade deals opened doors for farmers, MSMEs: Shah",
+   "headline_kn": "ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳಿಂದ ರೈತ, ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ: ಶಾ",
+   "q_en": "With which three partners did Amit Shah say recent trade agreements help Indian farmers and MSMEs?",
+   "q_kn": "ಇತ್ತೀಚಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ಯಾವ ಮೂರು ಪಾಲುದಾರರೊಂದಿಗೆ ರೈತರು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ಕಲ್ಪಿಸಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದರು?",
+   "options_en": [
+    "The UAE, Singapore and Japan",
+    "Canada, the United States and the European Union",
+    "Japan, Australia and the United Kingdom",
+    "China, Russia and Brazil"
+   ],
+   "options_kn": [
+    "ಯುಎಇ, ಸಿಂಗಾಪುರ ಮತ್ತು ಜಪಾನ್",
+    "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ",
+    "ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಬ್ರಿಟನ್",
+    "ಚೀನಾ, ರಷ್ಯಾ ಮತ್ತು ಬ್ರೆಜಿಲ್"
+   ],
+   "answer": 1,
+   "why_en": "Amit Shah said the recent trade agreements with Canada, the United States and the European Union have created opportunities for farmers and MSMEs.",
+   "why_kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದೊಂದಿಗಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ರೈತರು ಮತ್ತು ಸಣ್ಣ ಹಾಗೂ ಮಧ್ಯಮ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ನೀಡಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದರು."
+  },
+  {
+   "id": "w109",
+   "item_date": "2026-12-28",
+   "item_id": "b-8",
+   "headline_en": "Transmission network to cross 6.4 lakh circuit km by 2032",
+   "headline_kn": "2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಮೀ ಸಾಮರ್ಥ್ಯ",
+   "q_en": "What transformation capacity does the government plan to reach by March 2032?",
+   "q_kn": "ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ ಎಷ್ಟು ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯವನ್ನು ತಲುಪಲು ಸರ್ಕಾರ ಯೋಜಿಸಿದೆ?",
+   "options_en": [
+    "About 1,545 gigavolt-amperes",
+    "Above 23,000 megavolt-amperes",
+    "Above 6.4 lakh gigavolt-amperes",
+    "Above 23,000 gigavolt-amperes"
+   ],
+   "options_kn": [
+    "ಸುಮಾರು 1,545 ಗಿಗಾವೋಲ್ಟ್ ಆಂಪಿಯರ್",
+    "23,000 ಮೆಗಾವೋಲ್ಟ್ ಆಂಪಿಯರ್‌ಗಿಂತ ಹೆಚ್ಚು",
+    "6.4 ಲಕ್ಷ ಗಿಗಾವೋಲ್ಟ್ ಆಂಪಿಯರ್‌ಗಿಂತ ಹೆಚ್ಚು",
+    "23,000 ಗಿಗಾವೋಲ್ಟ್ ಆಂಪಿಯರ್‌ಗಿಂತ ಹೆಚ್ಚು"
+   ],
+   "answer": 3,
+   "why_en": "The National Electricity Plan targets more than 6.4 lakh circuit kilometres and above 23,000 GVA of transformation capacity by March 2032.",
+   "why_kn": "ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಮತ್ತು 23,000 ಜಿವಿಎಗಿಂತ ಹೆಚ್ಚು ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ಗುರಿಯಾಗಿದೆ."
+  },
+  {
+   "id": "w110",
+   "item_date": "2026-12-28",
+   "item_id": "b-4",
+   "headline_en": "FPIs put Rs 30,684 crore into equities in December",
+   "headline_kn": "ಡಿಸೆಂಬರ್ನಲ್ಲಿ ಷೇರುಗಳಿಗೆ 30,684 ಕೋಟಿ ಎಫ್‌ಪಿಐ ಹೂಡಿಕೆ",
+   "q_en": "How much did foreign portfolio investors put into Indian equities in December so far?",
+   "q_kn": "ಡಿಸೆಂಬರ್ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೊ ಹೂಡಿಕೆದಾರರು ಷೇರುಗಳಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿದ್ದಾರೆ?",
+   "options_en": [
+    "Rs 10,227 crore",
+    "Rs 30,684 crore",
+    "Rs 6,934 crore",
+    "Rs 20,457 crore"
+   ],
+   "options_kn": [
+    "10,227 ಕೋಟಿ ರೂಪಾಯಿ",
+    "30,684 ಕೋಟಿ ರೂಪಾಯಿ",
+    "6,934 ಕೋಟಿ ರೂಪಾಯಿ",
+    "20,457 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 1,
+   "why_en": "FPIs invested Rs 30,684 crore in equities, of which Rs 20,457 crore came through exchanges and Rs 10,227 crore through the primary market.",
+   "why_kn": "ಒಟ್ಟು 30,684 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆಯಲ್ಲಿ 20,457 ಕೋಟಿ ವಿನಿಮಯ ಕೇಂದ್ರಗಳ ಮೂಲಕ ಮತ್ತು 10,227 ಕೋಟಿ ಪ್ರಾಥಮಿಕ ಮಾರುಕಟ್ಟೆಯ ಮೂಲಕ ಬಂದಿದೆ."
+  },
+  {
+   "id": "w111",
+   "item_date": "2026-12-28",
+   "item_id": "b-12",
+   "headline_en": "Job market split in two in 2026: report",
+   "headline_kn": "2026ರ ಉದ್ಯೋಗ ಮಾರುಕಟ್ಟೆ ಎರಡು ಭಾಗ: ವರದಿ",
+   "q_en": "What employment growth did Nasscom project for the wider technology sector in FY26?",
+   "q_kn": "ಎಫ್‌ವೈ26ರಲ್ಲಿ ವಿಸ್ತೃತ ತಂತ್ರಜ್ಞಾನ ಕ್ಷೇತ್ರಕ್ಕೆ ನಾಸ್ಕಾಮ್ ಎಷ್ಟು ಉದ್ಯೋಗ ಬೆಳವಣಿಗೆ ಅಂದಾಜಿಸಿದೆ?",
+   "options_en": [
+    "No change from last year",
+    "A decline of 2.3 per cent",
+    "About 5 per cent, or 3 lakh additions",
+    "About 2.3 per cent, or 1.35 lakh net additions"
+   ],
+   "options_kn": [
+    "ಕಳೆದ ವರ್ಷಕ್ಕೆ ಹೋಲಿಸಿದರೆ ಬದಲಾವಣೆ ಇಲ್ಲ",
+    "ಶೇ.2.3 ಕುಸಿತ",
+    "ಸುಮಾರು ಶೇ.5, ಅಂದರೆ 3 ಲಕ್ಷ ಸೇರ್ಪಡೆ",
+    "ಸುಮಾರು ಶೇ.2.3, ಅಂದರೆ 1.35 ಲಕ್ಷ ನಿವ್ವಳ ಸೇರ್ಪಡೆ"
+   ],
+   "answer": 3,
+   "why_en": "Nasscom projected about 2.3 per cent employment growth and 1.35 lakh net job additions in the wider technology sector in FY26.",
+   "why_kn": "ಎಫ್‌ವೈ26ರಲ್ಲಿ ಸುಮಾರು ಶೇ.2.3 ಉದ್ಯೋಗ ಬೆಳವಣಿಗೆ ಮತ್ತು 1.35 ಲಕ್ಷ ನಿವ್ವಳ ಉದ್ಯೋಗ ಸೇರ್ಪಡೆ ಎಂದು ನಾಸ್ಕಾಮ್ ಅಂದಾಜಿಸಿದೆ."
+  },
+  {
+   "id": "w112",
+   "item_date": "2026-12-28",
+   "item_id": "s-12",
+   "headline_en": "India sweep Sri Lanka 3-0 with 17-run win",
+   "headline_kn": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧ 17 ರನ್ ಗೆಲುವು; ಭಾರತ 3-0 ಸ್ವೀಪ್",
+   "q_en": "By how many runs did India beat Sri Lanka in the third T20 in Pune?",
+   "q_kn": "ಪುಣೆಯಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು?",
+   "options_en": [
+    "24 runs",
+    "17 runs",
+    "9 runs",
+    "30 runs"
+   ],
+   "options_kn": [
+    "24 ರನ್",
+    "17 ರನ್",
+    "9 ರನ್",
+    "30 ರನ್"
+   ],
+   "answer": 1,
+   "why_en": "India beat Sri Lanka by 17 runs in Pune to complete a 3-0 series sweep, with Vaibhav Sooryavanshi making 66 off 25 balls.",
+   "why_kn": "ಪುಣೆಯಲ್ಲಿ 17 ರನ್‌ಗಳಿಂದ ಗೆದ್ದ ಭಾರತ 3-0 ಸರಣಿ ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಮಾಡಿತು; ವೈಭವ್ ಸೂರ್ಯವಂಶಿ 25 ಎಸೆತಗಳಲ್ಲಿ 66 ರನ್ ಮಾಡಿದರು."
+  },
+  {
+   "id": "w113",
+   "item_date": "2026-12-28",
+   "item_id": "s-11",
+   "headline_en": "New Zealand bowl Australia out for 228 at MCG",
+   "headline_kn": "ಎಂಸಿಜಿಯಲ್ಲಿ ಆಸ್ಟ್ರೇಲಿಯಾ 228ಕ್ಕೆ ಆಲೌಟ್",
+   "q_en": "Who took 4-14 for New Zealand on day two of the third Test at the MCG?",
+   "q_kn": "ಎಂಸಿಜಿಯಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಟೆಸ್ಟ್‌ನ ಎರಡನೇ ದಿನ ನ್ಯೂಜಿಲೆಂಡ್‌ಗಾಗಿ 4-14 ವಿಕೆಟ್ ಪಡೆದವರು ಯಾರು?",
+   "options_en": [
+    "Matt Henry",
+    "Kyle Jamieson",
+    "Rachin Ravindra",
+    "Glenn Phillips"
+   ],
+   "options_kn": [
+    "ಮ್ಯಾಟ್ ಹೆನ್ರಿ",
+    "ಕೈಲ್ ಜೇಮಿಸನ್",
+    "ರಚಿನ್ ರವೀಂದ್ರ",
+    "ಗ್ಲೆನ್ ಫಿಲಿಪ್ಸ್"
+   ],
+   "answer": 2,
+   "why_en": "Rachin Ravindra finished with 4-14 and Kyle Jamieson took 3-66 as New Zealand bowled Australia out for 228.",
+   "why_kn": "ರಚಿನ್ ರವೀಂದ್ರ 4-14 ಮತ್ತು ಕೈಲ್ ಜೇಮಿಸನ್ 3-66 ವಿಕೆಟ್ ಪಡೆದರು; ಆಸ್ಟ್ರೇಲಿಯಾ 228ಕ್ಕೆ ಆಲೌಟ್ ಆಯಿತು."
+  },
+  {
+   "id": "w114",
+   "item_date": "2026-12-28",
+   "item_id": "s-9",
+   "headline_en": "India take 2-0 lead with 30-run win",
+   "headline_kn": "30 ರನ್ ಗೆಲುವಿನೊಂದಿಗೆ ಭಾರತ 2-0 ಮುನ್ನಡೆ",
+   "q_en": "Who was player of the match in the second T20 at Cuttack?",
+   "q_kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಪಂದ್ಯದ ಪಂದ್ಯಶ್ರೇಷ್ಠ ಯಾರು?",
+   "options_en": [
+    "Shreyas Iyer",
+    "Tilak Varma",
+    "Ishan Kishan",
+    "Dasun Shanaka"
+   ],
+   "options_kn": [
+    "ಶ್ರೇಯಸ್ ಅಯ್ಯರ್",
+    "ತಿಲಕ್ ವರ್ಮಾ",
+    "ಇಶಾನ್ ಕಿಶನ್",
+    "ದಸುನ್ ಶನಕ"
+   ],
+   "answer": 2,
+   "why_en": "Ishan Kishan made 82 off 54 balls and took the player of the match award in India's 30-run win at Cuttack.",
+   "why_kn": "ಇಶಾನ್ ಕಿಶನ್ 54 ಎಸೆತಗಳಲ್ಲಿ 82 ರನ್ ಮಾಡಿ ಪಂದ್ಯಶ್ರೇಷ್ಠ ಪ್ರಶಸ್ತಿ ಪಡೆದರು; ಭಾರತ 30 ರನ್‌ಗಳಿಂದ ಗೆದ್ದಿತು."
+  },
+  {
+   "id": "w115",
+   "item_date": "2026-12-28",
+   "item_id": "s-10",
+   "headline_en": "Australia to tour India for five Tests",
+   "headline_kn": "ಐದು ಟೆಸ್ಟ್‌ಗಳಿಗೆ ಆಸ್ಟ್ರೇಲಿಯಾ ಭಾರತ ಪ್ರವಾಸ",
+   "q_en": "Where does the five-Test Border-Gavaskar Trophy series begin in January?",
+   "q_kn": "ಜನವರಿಯಲ್ಲಿ ಆರಂಭವಾಗುವ ಐದು ಟೆಸ್ಟ್‌ಗಳ ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಸರಣಿ ಎಲ್ಲಿಂದ ಆರಂಭವಾಗುತ್ತದೆ?",
+   "options_en": [
+    "Nagpur",
+    "Chennai",
+    "Guwahati",
+    "Ahmedabad"
+   ],
+   "options_kn": [
+    "ನಾಗಪುರ",
+    "ಚೆನ್ನೈ",
+    "ಗುವಾಹಟಿ",
+    "ಅಹಮದಾಬಾದ್"
+   ],
+   "answer": 0,
+   "why_en": "Nagpur hosts the first Test from 21 to 25 January, followed by Chennai, Guwahati, Ranchi and Ahmedabad.",
+   "why_kn": "ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ ಮೊದಲ ಟೆಸ್ಟ್; ಬಳಿಕ ಚೆನ್ನೈ, ಗುವಾಹಟಿ, ರಾಂಚಿ ಮತ್ತು ಅಹಮದಾಬಾದ್."
+  },
+  {
+   "id": "w116",
+   "item_date": "2026-12-28",
+   "item_id": "s-7",
+   "headline_en": "Rohit climbs to fourth in ODI rankings",
+   "headline_kn": "ಏಕದಿನ ರ್ಯಾಂಕಿಂಗ್‌ನಲ್ಲಿ ರೋಹಿತ್ ನಾಲ್ಕನೇ ಸ್ಥಾನ",
+   "q_en": "To which position did Rohit Sharma climb in the ICC men's ODI batting rankings?",
+   "q_kn": "ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ರ್ಯಾಂಕಿಂಗ್‌ನಲ್ಲಿ ರೋಹಿತ್ ಶರ್ಮಾ ಎಷ್ಟನೇ ಸ್ಥಾನಕ್ಕೆ ಏರಿದರು?",
+   "options_en": [
+    "Tenth",
+    "Fourth",
+    "Second",
+    "Sixth"
+   ],
+   "options_kn": [
+    "ಹತ್ತನೇ",
+    "ನಾಲ್ಕನೇ",
+    "ಎರಡನೇ",
+    "ಆರನೇ"
+   ],
+   "answer": 1,
+   "why_en": "Rohit Sharma climbed two places to fourth after his two centuries against Sri Lanka, with Shubman Gill and Virat Kohli holding the top two positions.",
+   "why_kn": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧದ ಎರಡು ಶತಕಗಳ ಬಳಿಕ ರೋಹಿತ್ ಶರ್ಮಾ ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದರು."
+  },
+  {
+   "id": "w117",
+   "item_date": "2026-12-28",
+   "item_id": "s-8",
+   "headline_en": "India top Asian Youth Archery medal table",
+   "headline_kn": "ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿಯಲ್ಲಿ ಭಾರತ ಅಗ್ರ",
+   "q_en": "How many gold medals did India win at the Asian Youth Archery Championships in Sharjah?",
+   "q_kn": "ಶಾರ್ಜಾದಲ್ಲಿ ನಡೆದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಚಿನ್ನದ ಪದಕ ಗೆದ್ದಿತು?",
+   "options_en": [
+    "10",
+    "7",
+    "19",
+    "5"
+   ],
+   "options_kn": [
+    "10",
+    "7",
+    "19",
+    "5"
+   ],
+   "answer": 0,
+   "why_en": "India won a record 19 medals in all, including 10 golds, seven silver and two bronze, its first top finish at the event.",
+   "why_kn": "ಒಟ್ಟು 19 ಪದಕಗಳಲ್ಲಿ 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ ಮತ್ತು ಎರಡು ಕಂಚು ಸೇರಿವೆ; ಇದು ಭಾರತದ ಮೊದಲ ಅಗ್ರಸ್ಥಾನ."
+  },
+  {
+   "id": "w118",
+   "item_date": "2026-12-28",
+   "item_id": "t-15",
+   "headline_en": "Tech job openings pause at 1,32,000",
+   "headline_kn": "ತಂತ್ರಜ್ಞಾನ ಉದ್ಯೋಗಾವಕಾಶಗಳು 1,32,000ಕ್ಕೆ ಸ್ಥಿರ",
+   "q_en": "At what level do active tech job openings in India stand for January 2027?",
+   "q_kn": "ಜನವರಿ 2027ಕ್ಕೆ ಭಾರತದಲ್ಲಿ ಸಕ್ರಿಯ ತಂತ್ರಜ್ಞಾನ ಉದ್ಯೋಗಾವಕಾಶಗಳು ಎಷ್ಟಿವೆ?",
+   "options_en": [
+    "76,000",
+    "1,32,000",
+    "1,34,000",
+    "19,000"
+   ],
+   "options_kn": [
+    "76,000",
+    "1,32,000",
+    "1,34,000",
+    "19,000"
+   ],
+   "answer": 1,
+   "why_en": "Active tech openings stand at 1,32,000 for January 2027, a 1 per cent dip from December's 1,34,000, per an Xpheno report.",
+   "why_kn": "ಎಕ್ಸ್‌ಫೆನೊ ವರದಿ ಪ್ರಕಾರ ಜನವರಿ 2027ಕ್ಕೆ 1,32,000 ಅವಕಾಶಗಳಿವೆ; ಡಿಸೆಂಬರ್‌ನ 1,34,000ಕ್ಕಿಂತ ಶೇ.1 ಕಡಿಮೆ."
+  },
+  {
+   "id": "w119",
+   "item_date": "2026-12-28",
+   "item_id": "t-14",
+   "headline_en": "IT Ministry asks Meta to fix automated takedowns",
+   "headline_kn": "ಸ್ವಯಂಚಾಲಿತ ಪೋಸ್ಟ್ ತೆಗೆಯುವಿಕೆ ಸರಿಪಡಿಸಲು ಮೆಟಾಗೆ ಸೂಚನೆ",
+   "q_en": "How many items did Meta say it restricted in India between January and June 2026?",
+   "q_kn": "2026ರ ಜನವರಿಯಿಂದ ಜೂನ್‌ವರೆಗೆ ಭಾರತದಲ್ಲಿ ಮೆಟಾ ಎಷ್ಟು ವಿಷಯಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿತು ಎಂದು ತಿಳಿಸಿದೆ?",
+   "options_en": [
+    "More than 5.4 million",
+    "28,000",
+    "41,400",
+    "About 5 lakh"
+   ],
+   "options_kn": [
+    "54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು",
+    "28,000",
+    "41,400",
+    "ಸುಮಾರು 5 ಲಕ್ಷ"
+   ],
+   "answer": 0,
+   "why_en": "Meta's transparency report showed more than 5.4 million items restricted in India between January and June 2026, against 41,400 in the previous six months.",
+   "why_kn": "2026ರ ಜನವರಿಯಿಂದ ಜೂನ್‌ವರೆಗೆ 54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ವಿಷಯಗಳನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ ಎಂದು ಮೆಟಾದ ಪಾರದರ್ಶಕತಾ ವರದಿ ತಿಳಿಸಿದೆ; ಹಿಂದಿನ ಆರು ತಿಂಗಳಲ್ಲಿ ಇದು 41,400 ಆಗಿತ್ತು."
+  },
+  {
+   "id": "w120",
+   "item_date": "2026-12-28",
+   "item_id": "t-13",
+   "headline_en": "CERT-In flags actively exploited Apple flaw",
+   "headline_kn": "ಆಪಲ್ ದೋಷ ಸಕ್ರಿಯ ದುರುಪಯೋಗ: ಸಿಇಆರ್ಟಿ-ಇನ್ ಎಚ್ಚರಿಕೆ",
+   "q_en": "What CVE identifier did CERT-In give the Apple flaw it warned about?",
+   "q_kn": "ಸಿಇಆರ್ಟಿ-ಇನ್ ಎಚ್ಚರಿಸಿದ ಆಪಲ್ ದೋಷಕ್ಕೆ ನೀಡಿದ ಸಿವಿಇ ಗುರುತು ಯಾವುದು?",
+   "options_en": [
+    "CVE-2025-145459",
+    "CVE-2026-145495",
+    "CVE-2026-154459",
+    "CVE-2026-145459"
+   ],
+   "options_kn": [
+    "CVE-2025-145459",
+    "CVE-2026-145495",
+    "CVE-2026-154459",
+    "CVE-2026-145459"
+   ],
+   "answer": 3,
+   "why_en": "CERT-In listed the flaw as CVE-2026-145459 and said an attacker could exploit it by persuading a user to visit a malicious site.",
+   "why_kn": "ದೋಷವನ್ನು CVE-2026-145459 ಎಂದು ಪಟ್ಟಿ ಮಾಡಿರುವ ಸಿಇಆರ್ಟಿ-ಇನ್, ದುರುದ್ದೇಶಪೂರಿತ ತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿಸಿ ದಾಳಿ ನಡೆಸಬಹುದು ಎಂದು ಎಚ್ಚರಿಸಿದೆ."
+  },
+  {
+   "id": "w121",
+   "item_date": "2026-12-28",
+   "item_id": "t-12",
+   "headline_en": "Banks report cyber attacks in December",
+   "headline_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಬ್ಯಾಂಕುಗಳಿಗೆ ಸೈಬರ್ ದಾಳಿ",
+   "q_en": "How much did Bank of Maharashtra say fraudsters siphoned off by manipulating its online banking system?",
+   "q_kn": "ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆ ಕುಶಲತೆಯಿಂದ ವಂಚಕರು ಎಷ್ಟು ಹಣ ದೋಚಿದ್ದಾರೆ ಎಂದು ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ ಹೇಳಿದೆ?",
+   "options_en": [
+    "Rs 92.54 crore",
+    "Rs 9.25 crore",
+    "Rs 925 crore",
+    "Rs 52.94 crore"
+   ],
+   "options_kn": [
+    "92.54 ಕೋಟಿ ರೂಪಾಯಿ",
+    "9.25 ಕೋಟಿ ರೂಪಾಯಿ",
+    "925 ಕೋಟಿ ರೂಪಾಯಿ",
+    "52.94 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 0,
+   "why_en": "Bank of Maharashtra said fraudsters siphoned off Rs 92.54 crore by manipulating its online banking system.",
+   "why_kn": "ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆಯನ್ನು ಕುಶಲತೆಯಿಂದ ಬಳಸಿ 92.54 ಕೋಟಿ ರೂಪಾಯಿ ದೋಚಲಾಗಿದೆ ಎಂದು ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w122",
+   "item_date": "2026-12-28",
+   "item_id": "t-11",
+   "headline_en": "LockBit ransomware hits BESCOM server",
+   "headline_kn": "ಬೆಸ್ಕಾಂ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ",
+   "q_en": "Which ransomware variant hit BESCOM's application server?",
+   "q_kn": "ಬೆಸ್ಕಾಂನ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್‌ಗೆ ಯಾವ ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ ನಡೆಸಿತು?",
+   "options_en": [
+    "BlackCat",
+    "LockBit 3.0",
+    "Conti",
+    "WannaCry"
+   ],
+   "options_kn": [
+    "ಬ್ಲ್ಯಾಕ್‌ಕ್ಯಾಟ್",
+    "ಲಾಕ್‌ಬಿಟ್ 3.0",
+    "ಕಾಂಟಿ",
+    "ವಾನಾಕ್ರೈ"
+   ],
+   "answer": 1,
+   "why_en": "BESCOM reported a LockBit 3.0 ransomware attack on its SRTPV and DSPV application server hosted on Microsoft Azure.",
+   "why_kn": "ಮೈಕ್ರೋಸಾಫ್ಟ್ ಅಜೂರ್‌ನಲ್ಲಿರುವ ತನ್ನ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ 3.0 ದಾಳಿ ನಡೆದಿದೆ ಎಂದು ಬೆಸ್ಕಾಂ ದೂರು ನೀಡಿದೆ."
+  },
+  {
+   "id": "w123",
+   "item_date": "2026-12-28",
+   "item_id": "t-8",
+   "headline_en": "Vaishnaw releases online safety consultation paper",
+   "headline_kn": "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಸಲಹಾ ಪತ್ರ ಬಿಡುಗಡೆ: ವೈಷ್ಣವ್",
+   "q_en": "Which data did the minister cite while flagging the rise in digital arrest scams?",
+   "q_kn": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ವಂಚನೆಗಳ ಹೆಚ್ಚಳವನ್ನು ಪ್ರಸ್ತಾಪಿಸುವಾಗ ಸಚಿವರು ಯಾವ ಮಾಹಿತಿಯನ್ನು ಉಲ್ಲೇಖಿಸಿದರು?",
+   "options_en": [
+    "CERT-In data",
+    "Reserve Bank of India data",
+    "National Crime Records Bureau data",
+    "TRAI data"
+   ],
+   "options_kn": [
+    "ಸಿಇಆರ್ಟಿ-ಇನ್ ಮಾಹಿತಿ",
+    "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಮಾಹಿತಿ",
+    "ರಾಷ್ಟ್ರೀಯ ಅಪರಾಧ ದಾಖಲೆಗಳ ಬ್ಯೂರೋ ಮಾಹಿತಿ",
+    "ಟ್ರಾಯ್ ಮಾಹಿತಿ"
+   ],
+   "answer": 2,
+   "why_en": "Ashwini Vaishnaw flagged the rise in digital arrest scams and cyber fraud, citing National Crime Records Bureau data.",
+   "why_kn": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಮತ್ತು ಸೈಬರ್ ವಂಚನೆ ಹೆಚ್ಚುತ್ತಿರುವುದನ್ನು ಪ್ರಸ್ತಾಪಿಸಿದ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್, ರಾಷ್ಟ್ರೀಯ ಅಪರಾಧ ದಾಖಲೆಗಳ ಬ್ಯೂರೋ ಮಾಹಿತಿ ಉಲ್ಲೇಖಿಸಿದರು."
   }
  ]
 }
