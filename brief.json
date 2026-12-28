@@ -1,713 +1,725 @@
 {
- "date": "2026-12-28",
- "sections": [
-  {
-   "id": "karnataka",
-   "name": "Karnataka",
-   "name_kn": "ಕರ್ನಾಟಕ",
-   "items": [
+  "date": "2026-12-28",
+  "sections": [
     {
-     "id": "ka-32",
-     "en": "Chief Minister D K Shivakumar wrote to Leader of the Opposition R Ashoka on Monday, asking him to join an all-party delegation to Prime Minister Narendra Modi to seek immediate drought relief for Karnataka. In the letter he said 226 of the state's 240 taluks have been declared drought-affected and the government has submitted a memorandum to the Centre seeking Rs 22,400.58 crore. The state has already paid Rs 2,125 crore as interim relief, at Rs 5,000 each to 42.5 lakh drought-hit farmers, and has asked the Prime Minister to release funds under the National Disaster Response Fund guidelines.",
-     "kn": "ರಾಜ್ಯಕ್ಕೆ ತಕ್ಷಣ ಬರ ಪರಿಹಾರ ಕೋರಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರನ್ನು ಭೇಟಿಯಾಗುವ ಸರ್ವಪಕ್ಷ ನಿಯೋಗದಲ್ಲಿ ಸೇರುವಂತೆ ವಿಧಾನಸಭೆಯ ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕ ಆರ್ ಅಶೋಕ ಅವರಿಗೆ ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಸೋಮವಾರ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ. ರಾಜ್ಯದ 240 ತಾಲೂಕುಗಳಲ್ಲಿ 226 ಬರಪೀಡಿತ ಎಂದು ಘೋಷಿಸಲಾಗಿದ್ದು, ಕೇಂದ್ರಕ್ಕೆ 22,400.58 ಕೋಟಿ ರೂಪಾಯಿ ನೆರವು ಕೋರಿ ಮನವಿ ಸಲ್ಲಿಸಲಾಗಿದೆ ಎಂದು ಪತ್ರದಲ್ಲಿ ತಿಳಿಸಿದ್ದಾರೆ. ಈಗಾಗಲೇ 2,125 ಕೋಟಿ ರೂಪಾಯಿ ಮಧ್ಯಂತರ ಪರಿಹಾರವನ್ನು 42.5 ಲಕ್ಷ ಬರಪೀಡಿತ ರೈತರಿಗೆ ತಲಾ 5,000 ರೂಪಾಯಿ ನೀಡಿ ವಿತರಿಸಲಾಗಿದೆ. ರಾಷ್ಟ್ರೀಯ ವಿಪತ್ತು ಪರಿಹಾರ ನಿಧಿ ಮಾರ್ಗಸೂಚಿಗಳನ್ವಯ ಪರಿಹಾರ ಬಿಡುಗಡೆ ಮಾಡುವಂತೆ ಪ್ರಧಾನಿಗೆ ಈಗಾಗಲೇ ಪತ್ರ ಬರೆಯಲಾಗಿದೆ ಎಂದು ಅವರು ಹೇಳಿದ್ದಾರೆ.",
-     "source": "https://www.deccanherald.com/india/karnataka/karnataka-cm-shivakumar-urges-lop-ashoka-to-join-all-party-delegation-to-pm-modi-for-drought-relief-4269851"
+      "id": "karnataka",
+      "name": "Karnataka",
+      "name_kn": "ಕರ್ನಾಟಕ",
+      "items": [
+        {
+          "id": "ka-32",
+          "en": "Chief Minister D K Shivakumar wrote to Leader of the Opposition R Ashoka on Monday, asking him to join an all-party delegation to Prime Minister Narendra Modi to seek immediate drought relief for Karnataka. In the letter he said 226 of the state's 240 taluks have been declared drought-affected and the government has submitted a memorandum to the Centre seeking Rs 22,400.58 crore. The state has already paid Rs 2,125 crore as interim relief, at Rs 5,000 each to 42.5 lakh drought-hit farmers, and has asked the Prime Minister to release funds under the National Disaster Response Fund guidelines.",
+          "kn": "ರಾಜ್ಯಕ್ಕೆ ತಕ್ಷಣ ಬರ ಪರಿಹಾರ ಕೋರಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರನ್ನು ಭೇಟಿಯಾಗುವ ಸರ್ವಪಕ್ಷ ನಿಯೋಗದಲ್ಲಿ ಸೇರುವಂತೆ ವಿಧಾನಸಭೆಯ ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕ ಆರ್ ಅಶೋಕ ಅವರಿಗೆ ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಸೋಮವಾರ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ. ರಾಜ್ಯದ 240 ತಾಲೂಕುಗಳಲ್ಲಿ 226 ಬರಪೀಡಿತ ಎಂದು ಘೋಷಿಸಲಾಗಿದ್ದು, ಕೇಂದ್ರಕ್ಕೆ 22,400.58 ಕೋಟಿ ರೂಪಾಯಿ ನೆರವು ಕೋರಿ ಮನವಿ ಸಲ್ಲಿಸಲಾಗಿದೆ ಎಂದು ಪತ್ರದಲ್ಲಿ ತಿಳಿಸಿದ್ದಾರೆ. ಈಗಾಗಲೇ 2,125 ಕೋಟಿ ರೂಪಾಯಿ ಮಧ್ಯಂತರ ಪರಿಹಾರವನ್ನು 42.5 ಲಕ್ಷ ಬರಪೀಡಿತ ರೈತರಿಗೆ ತಲಾ 5,000 ರೂಪಾಯಿ ನೀಡಿ ವಿತರಿಸಲಾಗಿದೆ. ರಾಷ್ಟ್ರೀಯ ವಿಪತ್ತು ಪರಿಹಾರ ನಿಧಿ ಮಾರ್ಗಸೂಚಿಗಳನ್ವಯ ಪರಿಹಾರ ಬಿಡುಗಡೆ ಮಾಡುವಂತೆ ಪ್ರಧಾನಿಗೆ ಈಗಾಗಲೇ ಪತ್ರ ಬರೆಯಲಾಗಿದೆ ಎಂದು ಅವರು ಹೇಳಿದ್ದಾರೆ.",
+          "source": "https://www.deccanherald.com/india/karnataka/karnataka-cm-shivakumar-urges-lop-ashoka-to-join-all-party-delegation-to-pm-modi-for-drought-relief-4269851"
+        },
+        {
+          "id": "ka-31",
+          "en": "The Karnataka government has introduced a one-time settlement scheme that waives interest on loans given by seven corporations under the Backward Classes Welfare Department, provided the borrower repays the principal. It covers loans taken between 14 May 2013 and 31 March 2021, and beneficiaries must repay the full principal within six months. The amount fixed under the scheme is final and cannot be revised or discounted. Details are at www.karnataka.gov.in/dbcdc or on the helpline 080-23156006.",
+          "kn": "ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆಯ ಅಡಿಯ ಏಳು ನಿಗಮಗಳು ನೀಡಿದ ಸಾಲಗಳ ಮೇಲಿನ ಬಡ್ಡಿಯನ್ನು ಮನ್ನಾ ಮಾಡುವ ಒನ್ ಟೈಮ್ ಸೆಟಲ್‌ಮೆಂಟ್ (ಒಟಿಎಸ್) ಯೋಜನೆಯನ್ನು ರಾಜ್ಯ ಸರ್ಕಾರ ಜಾರಿಗೆ ತಂದಿದೆ; ಅಸಲು ಮೊತ್ತವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆರಲು ಷರತ್ತು ಇದೆ. ಮೇ 14, 2013ರಿಂದ ಮಾರ್ಚ್ 31, 2021ರ ನಡುವೆ ಪಡೆದ ಸಾಲಗಳು ಈ ಯೋಜನೆಯ ವ್ಯಾಪ್ತಿಗೆ ಬರುತ್ತವೆ; ಫಲಾನುಭವಿಗಳು ಆರು ತಿಂಗಳ ಒಳಗೆ ನಿಗದಿತ ಅಸಲನ್ನು ಪೂರ್ಣವಾಗಿ ತೆರಬೇಕು. ಯೋಜನೆಯಡಿ ನಿಗದಿಯಾದ ಮೊತ್ತ ಅಂತಿಮವಾಗಿದ್ದು, ಅದನ್ನು ಪರಿಷ್ಕರಿಸಲಾಗುವುದಿಲ್ಲ ಅಥವಾ ರಿಯಾಯಿತಿ ನೀಡಲಾಗುವುದಿಲ್ಲ. ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗೆ www.karnataka.gov.in/dbcdc ಅಥವಾ 080-23156006 ಸಹಾಯವಾಣಿ ಸಂಪರ್ಕಿಸಬಹುದು.",
+          "source": "https://www.deccanherald.com/india/karnataka/karnataka-govt-rolls-out-one-time-loan-settlement-scheme-4269384"
+        },
+        {
+          "id": "ka-30",
+          "en": "The Department of School Education and Literacy has told authorities to identify children aged six to 18 with special needs across Karnataka and enrol them in schools for the 2027-28 academic year. Its new guidelines, framed on the Project Approval Board's June recommendations, provide for home-based education for children with severe and profound disabilities, a transport and escort allowance to help them reach school, and barrier-free infrastructure. Schools must prepare an individual education plan for each child under the Right to Education Act, 2009 and the Rights of Persons With Disabilities Act, 2016, and upload details on UDISE+ and SATS. The department also asked for Braille textbooks, large-print and audio books and sign-language support, with assessment camps to identify what each child needs.",
+          "kn": "ವಿಶೇಷ ಅಗತ್ಯವುಳ್ಳ 6ರಿಂದ 18 ವರ್ಷದ ಮಕ್ಕಳನ್ನು ಗುರುತಿಸಿ 2027-28 ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ಶಾಲೆಗಳಿಗೆ ದಾಖಲಿಸುವಂತೆ ಶಾಲಾ ಶಿಕ್ಷಣ ಮತ್ತು ಸಾಕ್ಷರತಾ ಇಲಾಖೆ ಅಧಿಕಾರಿಗಳಿಗೆ ಸೂಚಿಸಿದೆ. ಪ್ರಾಜೆಕ್ಟ್ ಅನುಮೋದನಾ ಮಂಡಳಿಯ ಜೂನ್ ಶಿಫಾರಸುಗಳ ಆಧಾರದಲ್ಲಿ ರೂಪಿಸಿರುವ ಹೊಸ ಮಾರ್ಗಸೂಚಿಗಳಲ್ಲಿ, ತೀವ್ರ ಮತ್ತು ಅತಿ ತೀವ್ರ ಅಂಗವೈಕಲ್ಯವಿರುವ ಮಕ್ಕಳಿಗೆ ಮನೆಯಲ್ಲೇ ಶಿಕ್ಷಣ, ಶಾಲೆಗೆ ತಲುಪಲು ಸಾರಿಗೆ ಮತ್ತು ಸಹಾಯಕ ಭತ್ಯೆ ಹಾಗೂ ಶಾಲೆಗಳಲ್ಲಿ ಅಡೆತಡೆರಹಿತ ಮೂಲಸೌಕರ್ಯ ಒದಗಿಸುವ ಅಂಶಗಳಿವೆ. ಶಿಕ್ಷಣ ಹಕ್ಕು ಕಾಯ್ದೆ 2009 ಮತ್ತು ವಿಕಲಚೇತನರ ಹಕ್ಕುಗಳ ಕಾಯ್ದೆ 2016ರ ಅನ್ವಯ ಪ್ರತಿ ಮಗುವಿಗೂ ಪ್ರತ್ಯೇಕ ಶಿಕ್ಷಣ ಯೋಜನೆ ಸಿದ್ಧಪಡಿಸಬೇಕು ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ಯುಡೈಸ್+ ಹಾಗೂ ಸ್ಯಾಟ್ಸ್ ತಾಣಗಳಲ್ಲಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು ಎಂದು ಶಾಲೆಗಳಿಗೆ ಸೂಚಿಸಲಾಗಿದೆ. ಬ್ರೇಲ್ ಪಠ್ಯಪುಸ್ತಕಗಳು, ದೊಡ್ಡ ಅಕ್ಷರದ ಮತ್ತು ಧ್ವನಿ ಪುಸ್ತಕಗಳು ಹಾಗೂ ಸಂಜ್ಞಾ ಭಾಷಾ ಬೆಂಬಲ ಒದಗಿಸಬೇಕು; ಮಕ್ಕಳ ಅಗತ್ಯ ಗುರುತಿಸಲು ಮೌಲ್ಯಮಾಪನ ಶಿಬಿರ ನಡೆಸಬೇಕು ಎಂದು ಇಲಾಖೆ ತಿಳಿಸಿದೆ.",
+          "source": "https://www.deccanherald.com/india/karnataka/karnataka-govt-issues-norms-for-education-of-kids-with-special-needs-4269411"
+        },
+        {
+          "id": "ka-29",
+          "en": "The search for a tiger that killed a man at Begur in Ponnampet taluk of Kodagu district continued on Sunday, with forest department teams using drones and modern equipment and cages placed at five locations, but no trace of the animal so far. Principal Chief Conservator of Forests (Wildlife) Kumar Pushkar visited the spot, and police asked people not to move around unnecessarily. With the tiger still at large, farmers are unable to harvest ripe coffee berries. Residents and political parties have criticised the delay, and the BJP Yuva Morcha has called a protest at Gonikoppal at 10 am on 28 December. False messages about tiger and elephant movements kept forest staff under pressure, including a video that officials said was not filmed at Aanekadu near Kushalnagar.",
+          "kn": "ಕೊಡಗು ಜಿಲ್ಲೆಯ ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರಿನಲ್ಲಿ ಮನುಷ್ಯನನ್ನು ಕೊಂದ ಹುಲಿಯ ಹುಡುಕಾಟ ಭಾನುವಾರವೂ ಮುಂದುವರಿಯಿತು. ಅರಣ್ಯ ಇಲಾಖೆಯ ತಂಡಗಳು ಡ್ರೋನ್ ಮತ್ತು ಆಧುನಿಕ ಉಪಕರಣಗಳನ್ನು ಬಳಸಿ ಶೋಧ ನಡೆಸಿದವು; ಐದು ಸ್ಥಳಗಳಲ್ಲಿ ಬೋನುಗಳನ್ನಿಡಲಾಗಿದೆ, ಆದರೆ ಹುಲಿಯ ಜಾಡು ಇನ್ನೂ ಸಿಕ್ಕಿಲ್ಲ. ಪ್ರಧಾನ ಮುಖ್ಯ ಅರಣ್ಯ ಸಂರಕ್ಷಣಾಧಿಕಾರಿ (ವನ್ಯಜೀವಿ) ಕುಮಾರ ಪುಷ್ಕರ್ ಸ್ಥಳಕ್ಕೆ ಭೇಟಿ ನೀಡಿದರು. ಜನರು ಅನಗತ್ಯವಾಗಿ ಓಡಾಡಬೇಡಿ ಎಂದು ಪೊಲೀಸರು ಸೂಚಿಸಿದ್ದಾರೆ. ಹುಲಿ ಸಿಗದ ಕಾರಣ ಕಾಫಿ ಬೆಳೆಗಾರರು ಮಾಗಿದ ಕಾಫಿ ಕಾಯಿಗಳನ್ನು ಕೊಯ್ಲು ಮಾಡಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ. ಪತ್ತೆ ತಡವಾದ ಬಗ್ಗೆ ಸ್ಥಳೀಯರು ಮತ್ತು ರಾಜಕೀಯ ಪಕ್ಷಗಳು ಆಕ್ಷೇಪ ವ್ಯಕ್ತಪಡಿಸಿದ್ದು, ಡಿಸೆಂಬರ್ 28ರ ಬೆಳಗ್ಗೆ 10ಕ್ಕೆ ಗೋಣಿಕೊಪ್ಪಲಿನಲ್ಲಿ ಬಿಜೆಪಿ ಯುವ ಮೋರ್ಚಾ ಪ್ರತಿಭಟನೆ ನಡೆಸಲಿದೆ. ಹುಲಿ ಮತ್ತು ಆನೆಗಳ ಚಲನವಲನದ ಬಗ್ಗೆ ಸುಳ್ಳು ಸಂದೇಶಗಳು ಹರಿದಾಡುತ್ತಿದ್ದು, ಕುಶಾಲನಗರದ ಆನೆಕಾಡಿನಲ್ಲಿ ಆನೆ ದಾಳಿ ಎಂದು ಹರಿದ ವೀಡಿಯೊ ಆ ಸ್ಥಳದ್ದಲ್ಲ ಎಂದು ಅರಣ್ಯ ಇಲಾಖೆ ಸ್ಪಷ್ಟಪಡಿಸಿದೆ.",
+          "source": "https://www.deccanherald.com/india/karnataka/mangaluru/kodagu-search-for-tiger-continues-after-attack-as-locals-slam-delay-bjp-yuva-morcha-to-stage-protest-on-dec-28-4269195"
+        },
+        {
+          "id": "ka-27",
+          "en": "Kannada and Culture Minister Shivaraj Tangadagi warned on Sunday that police cases will be filed against anyone who sings more than the first two stanzas of Vande Mataram at official state events. Speaking in Koppal, he said the state's 8 September directive caps the national song at two stanzas for standard government functions and binds organisers and attendees alike, and that only events attended by the President, the Vice-President, the Prime Minister or the Governor are exempt. That order has been challenged in the Karnataka High Court. The dispute follows a programme in Gangavathi where MLA G Janardhana Reddy insisted on the full song, and objections by MP Jagadish Shettar in Belagavi and MP Basavaraj Bommai in Gadag to abridged versions.",
+          "kn": "ರಾಜ್ಯದ ಅಧಿಕೃತ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ವಂದೇ ಮಾತರಂನ ಮೊದಲ ಎರಡು ಪಾದಗಳಿಗಿಂತ ಹೆಚ್ಚು ಹಾಡಿದವರ ವಿರುದ್ಧ ಪೊಲೀಸ್ ಪ್ರಕರಣ ದಾಖಲಿಸಲಾಗುವುದು ಎಂದು ಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಸಚಿವ ಶಿವರಾಜ ತಂಗಡಗಿ ಭಾನುವಾರ ಎಚ್ಚರಿಕೆ ನೀಡಿದರು. ಕೊಪ್ಪಳದಲ್ಲಿ ಮಾತನಾಡಿದ ಅವರು, ಸೆಪ್ಟೆಂಬರ್ 8ರ ಸರ್ಕಾರದ ಆದೇಶದ ಪ್ರಕಾರ ಸಾಮಾನ್ಯ ಸರ್ಕಾರಿ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ರಾಷ್ಟ್ರಗೀತೆಯನ್ನು ಎರಡು ಪಾದಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಲಾಗಿದ್ದು, ಅದು ಆಯೋಜಕರು ಮತ್ತು ಭಾಗವಹಿಸುವವರಿಗೂ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂದರು. ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ವಿನಾಯಿತಿ ಇದೆ. ಈ ಆದೇಶವನ್ನು ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್‌ನಲ್ಲಿ ಪ್ರಶ್ನಿಸಲಾಗಿದೆ. ಗಂಗಾವತಿಯಲ್ಲಿ ಶಾಸಕ ಜಿ ಜನಾರ್ಧನ ರೆಡ್ಡಿ ಪೂರ್ಣ ಗೀತೆ ಹಾಡಿಸುವಂತೆ ಒತ್ತಾಯಿಸಿದ ಘಟನೆ, ಬೆಳಗಾವಿಯಲ್ಲಿ ಸಂಕ್ಷಿಪ್ತ ಆವೃತ್ತಿಗೆ ಸಂಸದ ಜಗದೀಶ ಶೆಟ್ಟರ್ ಆಕ್ಷೇಪ ಮತ್ತು ಗದಗದಲ್ಲಿ ಸಂಸದ ಬಸವರಾಜ ಬೊಮ್ಮಾಯಿ ಟೀಕೆಯ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಈ ವಿವಾದ ತೀವ್ರಗೊಂಡಿದೆ.",
+          "source": "https://www.deccanherald.com/india/karnataka/criminal-cases-for-singing-vande-mataram-beyond-two-stanzas-at-official-events-warns-karnataka-minister-tangadagi-4269011"
+        },
+        {
+          "id": "ka-28",
+          "en": "Deputy Chief Minister G Parameshwara rejected the Opposition's claims that Karnataka is heading towards financial bankruptcy, saying the state remains financially strong. Speaking at a student felicitation event in Mandya on Sunday, he said the government spends Rs 52,000 crore a year on the five guarantee schemes promised in its election manifesto, and cited the Rs 24,000 crore Yettinahole drinking water project as evidence that the state can still fund large development work. He also accused the Union government of step-motherly treatment and of denying Karnataka its rightful share of funds.",
+          "kn": "ಕರ್ನಾಟಕ ದಿವಾಳಿಯ ಅಂಚಿನಲ್ಲಿದೆ ಎಂಬ ವಿರೋಧ ಪಕ್ಷಗಳ ಆರೋಪವನ್ನು ತಳ್ಳಿಹಾಕಿದ ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ ಪರಮೇಶ್ವರ, ರಾಜ್ಯ ಆರ್ಥಿಕವಾಗಿ ಸದೃಢವಾಗಿದೆ ಎಂದು ಹೇಳಿದರು. ಭಾನುವಾರ ಮಂಡ್ಯದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳ ಸನ್ಮಾನ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಮಾತನಾಡಿದ ಅವರು, ಚುನಾವಣಾ ಪ್ರಣಾಳಿಕೆಯಲ್ಲಿ ಭರವಸೆ ನೀಡಿದ ಐದು ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳಿಗೆ ವರ್ಷಕ್ಕೆ 52,000 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚ ಮಾಡಲಾಗುತ್ತಿದೆ ಎಂದರು; 24,000 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚದ ಯೆಟ್ಟಿನಹೊಳೆ ಕುಡಿಯುವ ನೀರಿನ ಯೋಜನೆಯನ್ನು ಉದಾಹರಣೆಯಾಗಿ ನೀಡಿ, ರಾಜ್ಯ ದಿವಾಳಿಯಾಗಿದ್ದರೆ ಇಷ್ಟು ದೊಡ್ಡ ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿ ಸಾಧ್ಯವಾಗುತ್ತಿರಲಿಲ್ಲ ಎಂದು ಪ್ರಶ್ನಿಸಿದರು. ಕೇಂದ್ರ ಸರ್ಕಾರ ಕರ್ನಾಟಕಕ್ಕೆ ಮಲತಾಯಿ ಧೋರಣೆ ತೋರುತ್ತಿದ್ದು, ರಾಜ್ಯದ ನ್ಯಾಯಯುತ ಪಾಲನ್ನು ನೀಡುತ್ತಿಲ್ಲ ಎಂದು ಅವರು ಆರೋಪಿಸಿದರು.",
+          "source": "https://www.deccanherald.com/india/karnataka/mysuru/karnataka-remains-financially-strong-deputy-cm-parameshwara-hits-back-at-bankruptcy-claims-4269094"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Under the state directive, how many stanzas of Vande Mataram may be sung at a standard official Karnataka event?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "The full song"
+          ],
+          "answer": 0,
+          "why": "The 8 September directive caps the national song at two stanzas, and only events attended by the President, Vice-President, Prime Minister or Governor are exempt.",
+          "q_kn": "ರಾಜ್ಯದ ಆದೇಶದ ಪ್ರಕಾರ ಸಾಮಾನ್ಯ ಅಧಿಕೃತ ಕರ್ನಾಟಕ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ವಂದೇ ಮಾತರಂನ ಎಷ್ಟು ಪಾದಗಳನ್ನು ಹಾಡಬಹುದು?",
+          "options_kn": [
+            "ಎರಡು",
+            "ಒಂದು",
+            "ಮೂರು",
+            "ಪೂರ್ಣ ಗೀತೆ"
+          ],
+          "why_kn": "ಸೆಪ್ಟೆಂಬರ್ 8ರ ಆದೇಶ ರಾಷ್ಟ್ರಗೀತೆಯನ್ನು ಎರಡು ಪಾದಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಿದೆ; ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ವಿನಾಯಿತಿ."
+        },
+        {
+          "q": "How much does Karnataka spend a year on its five guarantee schemes, according to Deputy Chief Minister G Parameshwara?",
+          "options": [
+            "Rs 52,000 crore",
+            "Rs 24,000 crore",
+            "Rs 19,200 crore",
+            "Rs 30,000 crore"
+          ],
+          "answer": 0,
+          "why": "Parameshwara said the state spends Rs 52,000 crore a year on the five guarantees and cited the Rs 24,000 crore Yettinahole project as proof of its financial strength.",
+          "q_kn": "ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ ಪರಮೇಶ್ವರ ಅವರ ಪ್ರಕಾರ ರಾಜ್ಯದ ಐದು ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ಎಷ್ಟು ವೆಚ್ಚವಾಗುತ್ತಿದೆ?",
+          "options_kn": [
+            "52,000 ಕೋಟಿ ರೂಪಾಯಿ",
+            "24,000 ಕೋಟಿ ರೂಪಾಯಿ",
+            "19,200 ಕೋಟಿ ರೂಪಾಯಿ",
+            "30,000 ಕೋಟಿ ರೂಪಾಯಿ"
+          ],
+          "why_kn": "ಐದು ಗ್ಯಾರಂಟಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ 52,000 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಗುತ್ತಿದೆ ಎಂದು ಪರಮೇಶ್ವರ ಹೇಳಿದ್ದು, 24,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಯೆಟ್ಟಿನಹೊಳೆ ಯೋಜನೆಯನ್ನು ಆರ್ಥಿಕ ಸದೃಢತೆಯ ಉದಾಹರಣೆಯಾಗಿ ನೀಡಿದರು."
+        },
+        {
+          "q": "Where is the forest department searching for the tiger that killed a man in Kodagu?",
+          "options": [
+            "Begur in Ponnampet taluk",
+            "Kushalnagar in Somwarpet taluk",
+            "Gonikoppal in Mysuru district",
+            "Aanekadu in Hassan district"
+          ],
+          "answer": 0,
+          "why": "The operation is at Begur in Ponnampet taluk of Kodagu, with drones in use and cages placed at five locations.",
+          "q_kn": "ಕೊಡಗಿನಲ್ಲಿ ಮನುಷ್ಯನನ್ನು ಕೊಂದ ಹುಲಿಯನ್ನು ಅರಣ್ಯ ಇಲಾಖೆ ಎಲ್ಲಿ ಹುಡುಕುತ್ತಿದೆ?",
+          "options_kn": [
+            "ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರು",
+            "ಸೋಮವಾರಪೇಟೆ ತಾಲೂಕಿನ ಕುಶಾಲನಗರ",
+            "ಮೈಸೂರು ಜಿಲ್ಲೆಯ ಗೋಣಿಕೊಪ್ಪಲು",
+            "ಹಾಸನ ಜಿಲ್ಲೆಯ ಆನೆಕಾಡು"
+          ],
+          "why_kn": "ಕೊಡಗಿನ ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರಿನಲ್ಲಿ ಶೋಧ ನಡೆಯುತ್ತಿದ್ದು, ಡ್ರೋನ್ ಬಳಸಲಾಗುತ್ತಿದೆ ಮತ್ತು ಐದು ಸ್ಥಳಗಳಲ್ಲಿ ಬೋನುಗಳಿವೆ."
+        },
+        {
+          "q": "Which children must Karnataka's new guidelines help enrol in school for the 2027-28 academic year?",
+          "options": [
+            "Children aged six to 18 with special needs",
+            "Children aged three to six",
+            "Only children with vision impairment",
+            "Children in classes 9 to 12"
+          ],
+          "answer": 0,
+          "why": "The department asked authorities to identify children aged six to 18 with special needs and enrol them for 2027-28, with Braille, large-print and audio books, sign-language support, transport allowance and home-based education for severe disabilities.",
+          "q_kn": "2027-28 ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ಯಾವ ಮಕ್ಕಳನ್ನು ಶಾಲೆಗೆ ದಾಖಲಿಸಲು ಕರ್ನಾಟಕದ ಹೊಸ ಮಾರ್ಗಸೂಚಿಗಳು ಸಹಾಯ ಮಾಡುತ್ತವೆ?",
+          "options_kn": [
+            "ವಿಶೇಷ ಅಗತ್ಯವುಳ್ಳ 6ರಿಂದ 18 ವರ್ಷದ ಮಕ್ಕಳು",
+            "3ರಿಂದ 6 ವರ್ಷದ ಮಕ್ಕಳು",
+            "ದೃಷ್ಟಿ ವೈಕಲ್ಯವಿರುವ ಮಕ್ಕಳು ಮಾತ್ರ",
+            "9ರಿಂದ 12ನೇ ತರಗತಿಯ ಮಕ್ಕಳು"
+          ],
+          "why_kn": "ವಿಶೇಷ ಅಗತ್ಯವುಳ್ಳ 6ರಿಂದ 18 ವರ್ಷದ ಮಕ್ಕಳನ್ನು ಗುರುತಿಸಿ 2027-28 ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ದಾಖಲಿಸುವಂತೆ ಇಲಾಖೆ ಸೂಚಿಸಿದೆ; ಬ್ರೇಲ್, ದೊಡ್ಡ ಅಕ್ಷರ ಮತ್ತು ಧ್ವನಿ ಪುಸ್ತಕ, ಸಂಜ್ಞಾ ಭಾಷಾ ಬೆಂಬಲ, ಸಾರಿಗೆ ಭತ್ಯೆ ಮತ್ತು ತೀವ್ರ ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ಮನೆ ಶಿಕ್ಷಣ ಒದಗಿಸಲಾಗುತ್ತದೆ."
+        }
+      ]
     },
     {
-     "id": "ka-31",
-     "en": "The Karnataka government has introduced a one-time settlement scheme that waives interest on loans given by seven corporations under the Backward Classes Welfare Department, provided the borrower repays the principal. It covers loans taken between 14 May 2013 and 31 March 2021, and beneficiaries must repay the full principal within six months. The amount fixed under the scheme is final and cannot be revised or discounted. Details are at www.karnataka.gov.in/dbcdc or on the helpline 080-23156006.",
-     "kn": "ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆಯ ಅಡಿಯ ಏಳು ನಿಗಮಗಳು ನೀಡಿದ ಸಾಲಗಳ ಮೇಲಿನ ಬಡ್ಡಿಯನ್ನು ಮನ್ನಾ ಮಾಡುವ ಒನ್ ಟೈಮ್ ಸೆಟಲ್‌ಮೆಂಟ್ (ಒಟಿಎಸ್) ಯೋಜನೆಯನ್ನು ರಾಜ್ಯ ಸರ್ಕಾರ ಜಾರಿಗೆ ತಂದಿದೆ; ಅಸಲು ಮೊತ್ತವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆರಲು ಷರತ್ತು ಇದೆ. ಮೇ 14, 2013ರಿಂದ ಮಾರ್ಚ್ 31, 2021ರ ನಡುವೆ ಪಡೆದ ಸಾಲಗಳು ಈ ಯೋಜನೆಯ ವ್ಯಾಪ್ತಿಗೆ ಬರುತ್ತವೆ; ಫಲಾನುಭವಿಗಳು ಆರು ತಿಂಗಳ ಒಳಗೆ ನಿಗದಿತ ಅಸಲನ್ನು ಪೂರ್ಣವಾಗಿ ತೆರಬೇಕು. ಯೋಜನೆಯಡಿ ನಿಗದಿಯಾದ ಮೊತ್ತ ಅಂತಿಮವಾಗಿದ್ದು, ಅದನ್ನು ಪರಿಷ್ಕರಿಸಲಾಗುವುದಿಲ್ಲ ಅಥವಾ ರಿಯಾಯಿತಿ ನೀಡಲಾಗುವುದಿಲ್ಲ. ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗೆ www.karnataka.gov.in/dbcdc ಅಥವಾ 080-23156006 ಸಹಾಯವಾಣಿ ಸಂಪರ್ಕಿಸಬಹುದು.",
-     "source": "https://www.deccanherald.com/india/karnataka/karnataka-govt-rolls-out-one-time-loan-settlement-scheme-4269384"
+      "id": "national",
+      "name": "National",
+      "name_kn": "ರಾಷ್ಟ್ರೀಯ",
+      "items": [
+        {
+          "id": "n-46",
+          "en": "Three Army personnel were killed and a fourth was still missing after an avalanche swept through a forward area in the Machil sector along the Line of Control in north Kashmir's Kupwara district. The avalanche struck on Sunday and trapped four soldiers under heavy snow; the bodies of three were recovered in a search and rescue operation and efforts continued to find the fourth. It came amid a series of avalanches in Kashmir's higher reaches after three days of intense snowfall and rain.",
+          "kn": "ಉತ್ತರ ಕಾಶ್ಮೀರದ ಕುಪ್ವಾರ ಜಿಲ್ಲೆಯ ನಿಯಂತ್ರಣ ರೇಖೆಯ ಉದ್ದಕ್ಕೂ ಮಚಿಲ್ ಕ್ಷೇತ್ರದ ಮುಂಚೂಣಿ ಪ್ರದೇಶದಲ್ಲಿ ಹಿಮ ಕುಸಿತ ಸಂಭವಿಸಿ ಮೂವರು ಸೇನಾ ಸಿಬ್ಬಂದಿ ಮೃತಪಟ್ಟಿದ್ದು, ನಾಲ್ಕನೆಯವರಿಗಾಗಿ ಹುಡುಕಾಟ ಮುಂದುವರಿದಿದೆ. ಭಾನುವಾರ ಸಂಭವಿಸಿದ ಹಿಮ ಕುಸಿತದಲ್ಲಿ ನಾಲ್ವರು ಸೈನಿಕರು ಭಾರೀ ಹಿಮದಡಿ ಸಿಲುಕಿದ್ದರು; ರಕ್ಷಣಾ ಕಾರ್ಯಾಚರಣೆಯಲ್ಲಿ ಮೂವರ ಮೃತದೇಹಗಳು ಪತ್ತೆಯಾದವು. ಮೂರು ದಿನಗಳ ತೀವ್ರ ಹಿಮಪಾತ ಮತ್ತು ಮಳೆಯ ಬಳಿಕ ಕಾಶ್ಮೀರದ ಎತ್ತರ ಪ್ರದೇಶಗಳಲ್ಲಿ ಸರಣಿ ಹಿಮ ಕುಸಿತಗಳು ಸಂಭವಿಸುತ್ತಿರುವ ನಡುವೆ ಈ ಘಟನೆ ನಡೆದಿದೆ.",
+          "source": "https://www.deccanherald.com/india/jammu-and-kashmir/three-army-soldiers-killed-in-kashmir-avalanche-one-missing-4269968"
+        },
+        {
+          "id": "n-45",
+          "en": "The National Testing Agency has proposed a common aptitude test for college admissions, modelled on the SAT and the GRE, to cut the number of entrance examinations students sit and give more weight to Class 12 board marks. The proposal is before a high-powered task force on examination reforms headed by Infosys co-founder Nandan Nilekani. The undergraduate test would assess reasoning, critical thinking, quantitative aptitude, reading and writing alongside board marks, students could take the computer-based test more than once a year, and institutions would consider their best score.",
+          "kn": "ವಿದ್ಯಾರ್ಥಿಗಳು ಬರೆಯುವ ಪ್ರವೇಶ ಪರೀಕ್ಷೆಗಳ ಸಂಖ್ಯೆ ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು 12ನೇ ತರಗತಿಯ ಬೋರ್ಡ್ ಅಂಕಗಳಿಗೆ ಹೆಚ್ಚಿನ ಮಹತ್ವ ನೀಡಲು, ಎಸ್‌ಎಟಿ ಮತ್ತು ಜಿಆರ್‌ಇ ಮಾದರಿಯ ಸಾಮಾನ್ಯ ಆಪ್ಟಿಟ್ಯೂಡ್ ಪರೀಕ್ಷೆಯನ್ನು ಕಾಲೇಜು ಪ್ರವೇಶಕ್ಕೆ ಪ್ರಸ್ತಾಪಿಸಿದೆ ಎಂದು ರಾಷ್ಟ್ರೀಯ ಪರೀಕ್ಷಾ ಸಂಸ್ಥೆ (ಎನ್‌ಟಿಎ) ತಿಳಿಸಿದೆ. ಇನ್ಫೋಸಿಸ್ ಸಹಸಂಸ್ಥಾಪಕ ನಂದನ್ ನಿಲೇಕಣಿ ನೇತೃತ್ವದ ಪರೀಕ್ಷಾ ಸುಧಾರಣೆಗಳ ಉನ್ನತಾಧಿಕಾರ ಸಮಿತಿಯ ಮುಂದೆ ಈ ಪ್ರಸ್ತಾವ ಇದೆ. ಪದವಿಪೂರ್ವ ಪರೀಕ್ಷೆಯಲ್ಲಿ ತಾರ್ಕಿಕ ಚಿಂತನೆ, ವಿಮರ್ಶಾತ್ಮಕ ಚಿಂತನೆ, ಪರಿಮಾಣಾತ್ಮಕ ಸಾಮರ್ಥ್ಯ, ಓದು ಮತ್ತು ಬರವಣಿಗೆಯನ್ನು ಬೋರ್ಡ್ ಅಂಕಗಳ ಜೊತೆಗೆ ಮೌಲ್ಯಮಾಪನ ಮಾಡಲಾಗುತ್ತದೆ; ವಿದ್ಯಾರ್ಥಿಗಳು ವರ್ಷಕ್ಕೆ ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಬಾರಿ ಕಂಪ್ಯೂಟರ್ ಆಧಾರಿತ ಪರೀಕ್ಷೆ ಬರೆಯಬಹುದು ಮತ್ತು ಸಂಸ್ಥೆಗಳು ಅವರ ಅತ್ಯುತ್ತಮ ಅಂಕವನ್ನು ಪರಿಗಣಿಸುತ್ತವೆ.",
+          "source": "https://www.deccanherald.com/education/nta-proposes-common-aptitude-test-for-college-admissions-here-is-what-it-means-for-students-4269634"
+        },
+        {
+          "id": "n-44",
+          "en": "The pilgrimage to the Mata Vaishno Devi shrine atop the Trikuta Hills in Jammu and Kashmir's Reasi district resumed on Monday after a three-day suspension because of bad weather. The yatra had been stopped on Friday evening as a precaution after heavy rain and forecasts of wet weather until 27 December. Its resumption brought relief to thousands of pilgrims stranded in Katra, the base camp, where long queues formed and there was a rush outside the RFID registration centres.",
+          "kn": "ಜಮ್ಮು-ಕಾಶ್ಮೀರದ ರಿಯಾಸಿ ಜಿಲ್ಲೆಯ ತ್ರಿಕೂಟ ಬೆಟ್ಟದ ಮೇಲಿನ ಮಾತಾ ವೈಷ್ಣೋದೇವಿ ದೇವಸ್ಥಾನದ ಯಾತ್ರೆ, ಹವಾಮಾನ ವೈಪರೀತ್ಯದಿಂದ ಮೂರು ದಿನ ಸ್ಥಗಿತಗೊಂಡಿದ್ದ ಬಳಿಕ ಸೋಮವಾರ ಪುನರಾರಂಭವಾಯಿತು. ಭಾರೀ ಮಳೆ ಮತ್ತು ಡಿಸೆಂಬರ್ 27ರವರೆಗೆ ಮಳೆ ಮುಂದುವರಿಯುವ ಮುನ್ಸೂಚನೆ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಶುಕ್ರವಾರ ಸಂಜೆ ಮುನ್ನೆಚ್ಚರಿಕೆಯಾಗಿ ಯಾತ್ರೆಯನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಲಾಗಿತ್ತು. ಯಾತ್ರೆ ಪುನರಾರಂಭವಾದುದರಿಂದ ಬೇಸ್ ಕ್ಯಾಂಪ್ ಕಟ್ರಾದಲ್ಲಿ ಸಿಲುಕಿದ್ದ ಸಾವಿರಾರು ಯಾತ್ರಿಕರಿಗೆ ನೆಮ್ಮದಿ ದೊರೆತಿದ್ದು, ಅಲ್ಲಿ ಉದ್ದ ಸಾಲುಗಳು ಕಂಡುಬಂದವು ಮತ್ತು ಆರ್‌ಎಫ್‌ಐಡಿ ನೋಂದಣಿ ಕೇಂದ್ರಗಳ ಹೊರಗೆ ಜನಸಂದಣಿ ಉಂಟಾಯಿತು.",
+          "source": "https://www.deccanherald.com/india/jammu-and-kashmir/mata-vaishno-devi-pilgrimage-resumes-after-3-day-suspension-due-to-inclement-weather-4269594"
+        },
+        {
+          "id": "n-43",
+          "en": "The Supreme Court has warned that Chief Secretaries of states and Union Territories could face contempt proceedings for failing to carry out its directions on protecting victims of human trafficking. A bench of Justices J B Pardiwala and R Mahadevan, monitoring its 29 May 2026 judgment on a petition by Prajwala that set out a Victim Protection Plan for rescue, rehabilitation and reintegration, said repeated directions had not turned into action on the ground. In its 14 December order the bench said states must give reasons for non-compliance and warned that contempt notices would follow if they did not respond by the next hearing. Only Andhra Pradesh, Arunachal Pradesh, Kerala and Puducherry had notified recognised welfare institutions, 14 states and Union Territories gave no information on doing so, and five had not complied.",
+          "kn": "ಮಾನವ ಕಳ್ಳಸಾಗಣೆ ಬಲಿಪಶುಗಳ ರಕ್ಷಣೆಗೆ ಸಂಬಂಧಿಸಿದ ತನ್ನ ನಿರ್ದೇಶನಗಳನ್ನು ಜಾರಿಗೊಳಿಸದಿದ್ದರೆ ರಾಜ್ಯಗಳು ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ವಿರುದ್ಧ ನ್ಯಾಯಾಲಯದ ಅವಮಾನ (ಕಂಟೆಂಪ್ಟ್) ಕ್ರಮ ತೆಗೆದುಕೊಳ್ಳಬಹುದು ಎಂದು ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ. ರಕ್ಷಣೆ, ಪುನರ್ವಸತಿ ಮತ್ತು ಮರುಸಂಯೋಜನೆಗೆ ಬಲಿಪಶು ರಕ್ಷಣಾ ಯೋಜನೆ ರೂಪಿಸಿದ್ದ ಮೇ 29, 2026ರ ತೀರ್ಪಿನ ಜಾರಿ ಪರಿಶೀಲನೆ ನಡೆಸುತ್ತಿರುವ ನ್ಯಾಯಮೂರ್ತಿ ಜೆ ಬಿ ಪರ್ದಿವಾಲಾ ಮತ್ತು ಆರ್ ಮಹಾದೇವನ್ ಅವರ ಪೀಠ, ಪದೇ ಪದೇ ನೀಡಿದ ನಿರ್ದೇಶನಗಳು ನೆಲದ ಮಟ್ಟದಲ್ಲಿ ಕ್ರಿಯೆಯಾಗಿ ಪರಿಣಮಿಸಿಲ್ಲ ಎಂದು ಅಸಮಾಧಾನ ವ್ಯಕ್ತಪಡಿಸಿತು. ಡಿಸೆಂಬರ್ 14ರ ಆದೇಶದಲ್ಲಿ, ಪಾಲನೆ ಮಾಡದಿರುವುದಕ್ಕೆ ಕಾರಣ ನೀಡಬೇಕು ಎಂದೂ, ಮುಂದಿನ ವಿಚಾರಣೆಗೆ ಮೊದಲು ಪ್ರತಿಕ್ರಿಯಿಸದಿದ್ದರೆ ಕಂಟೆಂಪ್ಟ್ ನೋಟಿಸ್ ಜಾರಿಯಾಗುತ್ತದೆ ಎಂದೂ ಪೀಠ ಹೇಳಿತು. ಮಾನ್ಯತೆ ಪಡೆದ ಕಲ್ಯಾಣ ಸಂಸ್ಥೆಗಳನ್ನು ಅಧಿಸೂಚಿಸಿದ್ದು ಆಂಧ್ರಪ್ರದೇಶ, ಅರುಣಾಚಲ ಪ್ರದೇಶ, ಕೇರಳ ಮತ್ತು ಪುದುಚೇರಿ ಮಾತ್ರ; 14 ರಾಜ್ಯಗಳು ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳು ಈ ಬಗ್ಗೆ ಮಾಹಿತಿ ನೀಡಿಲ್ಲ, ಐದು ಪ್ರದೇಶಗಳು ಅನುಪಾಲನೆ ಮಾಡಿಲ್ಲ.",
+          "source": "https://www.deccanherald.com/india/supreme-court-warns-chief-secretaries-of-contempt-over-human-trafficking-plan-4269556"
+        },
+        {
+          "id": "n-41",
+          "en": "The India Meteorological Department has issued a red warning for heavy to extremely heavy rain and snowfall over Jammu and Kashmir and Ladakh for the next two days under a western disturbance. Its director general, Dr Mrityunjay Mahapatra, said scattered rain is expected over Uttarakhand, Himachal Pradesh, Punjab, Haryana and western Uttar Pradesh. Dense fog is forecast over the northeastern states, Sikkim, West Bengal, Jharkhand, Odisha and Delhi till Tuesday, with a severe cold day in Himachal Pradesh and a cold day in Uttarakhand on Monday, cold wave conditions over Saurashtra and Kutch, and advice to fishermen to stay out of the Arabian Sea till Tuesday.",
+          "kn": "ಪಶ್ಚಿಮ ಚಂಡಮಾರುತದ ಪ್ರಭಾವದಿಂದ ಮುಂದಿನ ಎರಡು ದಿನ ಜಮ್ಮು-ಕಾಶ್ಮೀರ ಮತ್ತು ಲಡಾಖ್‌ನಲ್ಲಿ ಭಾರೀಯಿಂದ ಅತಿ ಭಾರೀ ಮಳೆ ಹಾಗೂ ಹಿಮಪಾತ ಸಾಧ್ಯತೆ ಇರುವುದರಿಂದ ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆ ಕೆಂಪು ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ. ಉತ್ತರಾಖಂಡ, ಹಿಮಾಚಲ ಪ್ರದೇಶ, ಪಂಜಾಬ್, ಹರಿಯಾಣ ಮತ್ತು ಪಶ್ಚಿಮ ಉತ್ತರ ಪ್ರದೇಶಗಳಲ್ಲಿ ಅಲ್ಲಲ್ಲಿ ಮಳೆ ಸಾಧ್ಯತೆ ಇದೆ ಎಂದು ಇಲಾಖೆಯ ಮಹಾನಿರ್ದೇಶಕ ಡಾ. ಮೃತ್ಯುಂಜಯ ಮಹಾಪಾತ್ರ ತಿಳಿಸಿದರು. ಈಶಾನ್ಯ ರಾಜ್ಯಗಳು, ಸಿಕ್ಕಿಂ, ಪಶ್ಚಿಮ ಬಂಗಾಳ, ಜಾರ್ಖಂಡ್, ಒಡಿಶಾ ಮತ್ತು ದೆಹಲಿಯಲ್ಲಿ ಮಂಗಳವಾರದವರೆಗೆ ದಟ್ಟ ಮಂಜು; ಸೋಮವಾರ ಹಿಮಾಚಲದಲ್ಲಿ ತೀವ್ರ ಶೀತದಿನ ಮತ್ತು ಉತ್ತರಾಖಂಡದಲ್ಲಿ ಶೀತದಿನ; ಸೌರಾಷ್ಟ್ರ ಮತ್ತು ಕಚ್‌ನಲ್ಲಿ ಶೀತ ಅಲೆ ಇರಲಿದೆ. ಮಂಗಳವಾರದವರೆಗೆ ಮೀನುಗಾರರು ಅರಬ್ಬೀ ಸಮುದ್ರಕ್ಕೆ ತೆರಳಬೇಡಿ ಎಂದು ಸೂಚಿಸಲಾಗಿದೆ.",
+          "source": "https://newsonair.gov.in/imd-issues-red-alert-for-extremely-heavy-rainfall-snowfall-in-jk-ladakh-for-next-two-days/"
+        },
+        {
+          "id": "n-42",
+          "en": "The National Testing Agency has released the provisional answer keys for the UGC-NET December 2026 examination. Candidates can see their answer keys, question papers and recorded responses on the official UGC-NET portal, and the window to challenge the keys is open till 29 December.",
+          "kn": "ಯುಜಿಸಿ-ನೆಟ್ ಡಿಸೆಂಬರ್ 2026 ಪರೀಕ್ಷೆಯ ತಾತ್ಕಾಲಿಕ ಉತ್ತರ ಕೀಲಿಗಳನ್ನು ರಾಷ್ಟ್ರೀಯ ಪರೀಕ್ಷಾ ಸಂಸ್ಥೆ (ಎನ್‌ಟಿಎ) ಬಿಡುಗಡೆ ಮಾಡಿದೆ. ಅಭ್ಯರ್ಥಿಗಳು ತಮ್ಮ ಉತ್ತರ ಕೀಲಿಗಳು, ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಮತ್ತು ದಾಖಲಾದ ಉತ್ತರಗಳನ್ನು ಅಧಿಕೃತ ಯುಜಿಸಿ-ನೆಟ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಡಬಹುದು. ಕೀಲಿಗಳಿಗೆ ಆಕ್ಷೇಪ ಸಲ್ಲಿಸುವ ಅವಕಾಶ ಡಿಸೆಂಬರ್ 29ರವರೆಗೆ ಇದೆ.",
+          "source": "https://newsonair.gov.in/nta-releases-provisional-answer-keys-for-ugc-net-december-2026/"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "For which two regions has the IMD issued a red warning for the next two days?",
+          "options": [
+            "Jammu and Kashmir, and Ladakh",
+            "Himachal Pradesh and Uttarakhand",
+            "Sikkim and West Bengal",
+            "Saurashtra and Kutch"
+          ],
+          "answer": 0,
+          "why": "The red warning is for heavy to extremely heavy rain and snowfall over Jammu and Kashmir and Ladakh under a western disturbance.",
+          "q_kn": "ಮುಂದಿನ ಎರಡು ದಿನಗಳಿಗೆ ಹವಾಮಾನ ಇಲಾಖೆ ಯಾವ ಎರಡು ಪ್ರದೇಶಗಳಿಗೆ ಕೆಂಪು ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ?",
+          "options_kn": [
+            "ಜಮ್ಮು-ಕಾಶ್ಮೀರ ಮತ್ತು ಲಡಾಖ್",
+            "ಹಿಮಾಚಲ ಪ್ರದೇಶ ಮತ್ತು ಉತ್ತರಾಖಂಡ",
+            "ಸಿಕ್ಕಿಂ ಮತ್ತು ಪಶ್ಚಿಮ ಬಂಗಾಳ",
+            "ಸೌರಾಷ್ಟ್ರ ಮತ್ತು ಕಚ್"
+          ],
+          "why_kn": "ಪಶ್ಚಿಮ ಚಂಡಮಾರುತದಿಂದ ಜಮ್ಮು-ಕಾಶ್ಮೀರ ಮತ್ತು ಲಡಾಖ್‌ನಲ್ಲಿ ಭಾರೀಯಿಂದ ಅತಿ ಭಾರೀ ಮಳೆ ಹಾಗೂ ಹಿಮಪಾತ ಸಾಧ್ಯತೆಗೆ ಕೆಂಪು ಎಚ್ಚರಿಕೆ ನೀಡಲಾಗಿದೆ."
+        },
+        {
+          "q": "Till what date can candidates challenge the UGC-NET December 2026 provisional answer keys?",
+          "options": [
+            "29 December",
+            "31 December",
+            "27 December",
+            "5 January"
+          ],
+          "answer": 0,
+          "why": "The NTA said the answer key challenge window remains open till 29 December.",
+          "q_kn": "ಯುಜಿಸಿ-ನೆಟ್ ಡಿಸೆಂಬರ್ 2026ರ ತಾತ್ಕಾಲಿಕ ಉತ್ತರ ಕೀಲಿಗಳಿಗೆ ಯಾವ ದಿನಾಂಕದವರೆಗೆ ಆಕ್ಷೇಪ ಸಲ್ಲಿಸಬಹುದು?",
+          "options_kn": [
+            "ಡಿಸೆಂಬರ್ 29",
+            "ಡಿಸೆಂಬರ್ 31",
+            "ಡಿಸೆಂಬರ್ 27",
+            "ಜನವರಿ 5"
+          ],
+          "why_kn": "ಉತ್ತರ ಕೀಲಿಗಳಿಗೆ ಆಕ್ಷೇಪ ಸಲ್ಲಿಸುವ ಅವಕಾಶ ಡಿಸೆಂಬರ್ 29ರವರೆಗೆ ಇದೆ ಎಂದು ಎನ್‌ಟಿಎ ತಿಳಿಸಿದೆ."
+        },
+        {
+          "q": "What did the Supreme Court warn Chief Secretaries about, in its order on protecting trafficking victims?",
+          "options": [
+            "Contempt proceedings if its directions are not carried out",
+            "Loss of central funds for their states",
+            "A CBI inquiry into their departments",
+            "Immediate transfer from their posts"
+          ],
+          "answer": 0,
+          "why": "The bench warned that contempt notices would follow if states and Union Territories did not respond on implementing its Victim Protection Plan by the next hearing.",
+          "q_kn": "ಕಳ್ಳಸಾಗಣೆ ಬಲಿಪಶುಗಳ ರಕ್ಷಣೆಗೆ ಸಂಬಂಧಿಸಿದ ತನ್ನ ಆದೇಶದಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳಿಗೆ ಯಾವ ಎಚ್ಚರಿಕೆ ನೀಡಿತು?",
+          "options_kn": [
+            "ನಿರ್ದೇಶನಗಳನ್ನು ಜಾರಿಗೊಳಿಸದಿದ್ದರೆ ಅವಮಾನ (ಕಂಟೆಂಪ್ಟ್) ಕ್ರಮ",
+            "ರಾಜ್ಯಗಳಿಗೆ ಕೇಂದ್ರ ನಿಧಿ ಕಡಿತ",
+            "ಇಲಾಖೆಗಳ ಮೇಲೆ ಸಿಬಿಐ ತನಿಖೆ",
+            "ಕೂಡಲೇ ವರ್ಗಾವಣೆ"
+          ],
+          "why_kn": "ಮುಂದಿನ ವಿಚಾರಣೆಗೆ ಮೊದಲು ಬಲಿಪಶು ರಕ್ಷಣಾ ಯೋಜನೆಯ ಜಾರಿ ಬಗ್ಗೆ ಪ್ರತಿಕ್ರಿಯಿಸದಿದ್ದರೆ ಕಂಟೆಂಪ್ಟ್ ನೋಟಿಸ್ ಜಾರಿಯಾಗುತ್ತದೆ ಎಂದು ಪೀಠ ಎಚ್ಚರಿಸಿತು."
+        },
+        {
+          "q": "After how many days of suspension did the Mata Vaishno Devi pilgrimage resume?",
+          "options": [
+            "Three days",
+            "One day",
+            "Five days",
+            "Seven days"
+          ],
+          "answer": 0,
+          "why": "The yatra was stopped on Friday evening as a precaution over heavy rain and resumed on Monday morning after the weather improved.",
+          "q_kn": "ಎಷ್ಟು ದಿನಗಳ ಸ್ಥಗಿತದ ನಂತರ ಮಾತಾ ವೈಷ್ಣೋದೇವಿ ಯಾತ್ರೆ ಪುನರಾರಂಭವಾಯಿತು?",
+          "options_kn": [
+            "ಮೂರು ದಿನ",
+            "ಒಂದು ದಿನ",
+            "ಐದು ದಿನ",
+            "ಏಳು ದಿನ"
+          ],
+          "why_kn": "ಭಾರೀ ಮಳೆಯ ಮುನ್ನೆಚ್ಚರಿಕೆಯಿಂದ ಶುಕ್ರವಾರ ಸಂಜೆ ಯಾತ್ರೆ ಸ್ಥಗಿತಗೊಳಿಸಲಾಗಿತ್ತು; ಹವಾಮಾನ ಸುಧಾರಿಸಿದ ಬಳಿಕ ಸೋಮವಾರ ಬೆಳಗ್ಗೆ ಪುನರಾರಂಭವಾಯಿತು."
+        }
+      ]
     },
     {
-     "id": "ka-30",
-     "en": "The Department of School Education and Literacy has told authorities to identify children aged six to 18 with special needs across Karnataka and enrol them in schools for the 2027-28 academic year. Its new guidelines, framed on the Project Approval Board's June recommendations, provide for home-based education for children with severe and profound disabilities, a transport and escort allowance to help them reach school, and barrier-free infrastructure. Schools must prepare an individual education plan for each child under the Right to Education Act, 2009 and the Rights of Persons With Disabilities Act, 2016, and upload details on UDISE+ and SATS. The department also asked for Braille textbooks, large-print and audio books and sign-language support, with assessment camps to identify what each child needs.",
-     "kn": "ವಿಶೇಷ ಅಗತ್ಯವುಳ್ಳ 6ರಿಂದ 18 ವರ್ಷದ ಮಕ್ಕಳನ್ನು ಗುರುತಿಸಿ 2027-28 ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ಶಾಲೆಗಳಿಗೆ ದಾಖಲಿಸುವಂತೆ ಶಾಲಾ ಶಿಕ್ಷಣ ಮತ್ತು ಸಾಕ್ಷರತಾ ಇಲಾಖೆ ಅಧಿಕಾರಿಗಳಿಗೆ ಸೂಚಿಸಿದೆ. ಪ್ರಾಜೆಕ್ಟ್ ಅನುಮೋದನಾ ಮಂಡಳಿಯ ಜೂನ್ ಶಿಫಾರಸುಗಳ ಆಧಾರದಲ್ಲಿ ರೂಪಿಸಿರುವ ಹೊಸ ಮಾರ್ಗಸೂಚಿಗಳಲ್ಲಿ, ತೀವ್ರ ಮತ್ತು ಅತಿ ತೀವ್ರ ಅಂಗವೈಕಲ್ಯವಿರುವ ಮಕ್ಕಳಿಗೆ ಮನೆಯಲ್ಲೇ ಶಿಕ್ಷಣ, ಶಾಲೆಗೆ ತಲುಪಲು ಸಾರಿಗೆ ಮತ್ತು ಸಹಾಯಕ ಭತ್ಯೆ ಹಾಗೂ ಶಾಲೆಗಳಲ್ಲಿ ಅಡೆತಡೆರಹಿತ ಮೂಲಸೌಕರ್ಯ ಒದಗಿಸುವ ಅಂಶಗಳಿವೆ. ಶಿಕ್ಷಣ ಹಕ್ಕು ಕಾಯ್ದೆ 2009 ಮತ್ತು ವಿಕಲಚೇತನರ ಹಕ್ಕುಗಳ ಕಾಯ್ದೆ 2016ರ ಅನ್ವಯ ಪ್ರತಿ ಮಗುವಿಗೂ ಪ್ರತ್ಯೇಕ ಶಿಕ್ಷಣ ಯೋಜನೆ ಸಿದ್ಧಪಡಿಸಬೇಕು ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ಯುಡೈಸ್+ ಹಾಗೂ ಸ್ಯಾಟ್ಸ್ ತಾಣಗಳಲ್ಲಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು ಎಂದು ಶಾಲೆಗಳಿಗೆ ಸೂಚಿಸಲಾಗಿದೆ. ಬ್ರೇಲ್ ಪಠ್ಯಪುಸ್ತಕಗಳು, ದೊಡ್ಡ ಅಕ್ಷರದ ಮತ್ತು ಧ್ವನಿ ಪುಸ್ತಕಗಳು ಹಾಗೂ ಸಂಜ್ಞಾ ಭಾಷಾ ಬೆಂಬಲ ಒದಗಿಸಬೇಕು; ಮಕ್ಕಳ ಅಗತ್ಯ ಗುರುತಿಸಲು ಮೌಲ್ಯಮಾಪನ ಶಿಬಿರ ನಡೆಸಬೇಕು ಎಂದು ಇಲಾಖೆ ತಿಳಿಸಿದೆ.",
-     "source": "https://www.deccanherald.com/india/karnataka/karnataka-govt-issues-norms-for-education-of-kids-with-special-needs-4269411"
+      "id": "world",
+      "name": "World",
+      "name_kn": "ವಿಶ್ವ",
+      "items": [
+        {
+          "id": "w-37",
+          "en": "US President Donald Trump said on Monday that the US military had launched a precision strike against Cuba, destroying a military facility and naval shipyard in the port of Havana. In a statement posted on Truth Social, he said the Southern Command struck to eliminate what he called a significant offensive drone and missile programme, that the site was where the Cuban government had been building and testing attack drones that could threaten the United States, and that the strike was completely successful with all offensive weapons eliminated. He warned that a much more powerful and severe attack would follow if Cuba made any offensive move against the United States. The Kremlin called the strike an unprovoked act of aggression, with aide Yuri Ushakov saying it could affect US-Russia relations to some degree.",
+          "kn": "ಸೋಮವಾರ ಅಮೆರಿಕ ಸೇನೆ ಕ್ಯೂಬಾ ವಿರುದ್ಧ ನಿಖರ ದಾಳಿ ನಡೆಸಿದೆ ಎಂದು ಅಮೆರಿಕ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ಹೇಳಿದರು; ಹವಾನಾ ಬಂದರಿನಲ್ಲಿನ ಮಿಲಿಟರಿ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆ ಧ್ವಂಸಗೊಂಡಿತು. ಟ್ರುತ್ ಸೋಶಿಯಲ್‌ನಲ್ಲಿ ಪ್ರಕಟಿಸಿದ ಹೇಳಿಕೆಯಲ್ಲಿ, ಕ್ಯೂಬಾದ ಗಮನಾರ್ಹ ಆಕ್ರಮಣಕಾರಿ ಡ್ರೋನ್ ಮತ್ತು ಕ್ಷಿಪಣಿ ಕಾರ್ಯಕ್ರಮ ನಾಶಪಡಿಸಲು ದಕ್ಷಿಣ ಕಮಾಂಡ್ ದಾಳಿ ನಡೆಸಿತು ಎಂದೂ, ಅಮೆರಿಕಕ್ಕೆ ಅಪಾಯವೊಡ್ಡಬಲ್ಲ ದಾಳಿ ಡ್ರೋನ್‌ಗಳನ್ನು ಅಲ್ಲೇ ತಯಾರಿಸಿ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತಿತ್ತು ಎಂದೂ, ದಾಳಿ ಸಂಪೂರ್ಣ ಯಶಸ್ವಿಯಾಗಿದ್ದು ಎಲ್ಲ ಆಕ್ರಮಣಕಾರಿ ಶಸ್ತ್ರಾಸ್ತ್ರಗಳು ನಾಶವಾದವು ಎಂದೂ ತಿಳಿಸಿದರು. ಕ್ಯೂಬಾ ಅಮೆರಿಕದ ವಿರುದ್ಧ ಯಾವುದೇ ಆಕ್ರಮಣಕಾರಿ ಕ್ರಮ ಕೈಗೊಂಡರೆ ಇನ್ನೂ ಬಲಿಷ್ಠ ಮತ್ತು ತೀವ್ರ ದಾಳಿ ನಡೆಸಲಾಗುವುದು ಎಂದು ಅವರು ಎಚ್ಚರಿಕೆ ನೀಡಿದರು. ಈ ದಾಳಿಯನ್ನು ಕ್ರೆಮ್ಲಿನ್ 'ಪ್ರಚೋದನೆ ಇಲ್ಲದ ಆಕ್ರಮಣ' ಎಂದು ಖಂಡಿಸಿದ್ದು, ಇದು ಅಮೆರಿಕ-ರಷ್ಯಾ ಸಂಬಂಧಗಳ ಮೇಲೆ ಸ್ವಲ್ಪ ಮಟ್ಟಿಗೆ ಪರಿಣಾಮ ಬೀರಬಹುದು ಎಂದು ಕ್ರೆಮ್ಲಿನ್ ಸಲಹೆಗಾರ ಯೂರಿ ಉಷಾಕೊವ್ ಹೇಳಿದರು.",
+          "source": "https://www.deccanherald.com/world/us-military-launched-precision-strike-against-cuba-trump-4269742"
+        },
+        {
+          "id": "w-38",
+          "en": "India advised its citizens in Bangladesh on Monday to exercise utmost caution, restrict their movements and avoid areas where protests and demonstrations are taking place, citing the evolving security situation there. The Ministry of External Affairs advisory, which also covers students, asks Indian students not to leave their hostel or campus premises if the situation worsens, and urges people to stay alert to their surroundings. It follows unrest around former prime minister Sheikh Hasina's planned return, with protests in Benapole and other parts of Bangladesh.",
+          "kn": "ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿನ ಬದಲಾಗುತ್ತಿರುವ ಭದ್ರತಾ ಪರಿಸ್ಥಿತಿ ಹಿನ್ನೆಲೆಯಲ್ಲಿ, ಅಲ್ಲಿರುವ ಭಾರತೀಯರಿಗೆ ಅತ್ಯಂತ ಜಾಗರೂಕರಾಗಿರಲು, ತಮ್ಮ ಸಂಚಾರವನ್ನು ಮಿತಿಗೊಳಿಸಲು ಮತ್ತು ಪ್ರತಿಭಟನೆ ಹಾಗೂ ಪ್ರದರ್ಶನಗಳು ನಡೆಯುವ ಪ್ರದೇಶಗಳನ್ನು ತಪ್ಪಿಸಲು ಭಾರತ ಸೋಮವಾರ ಸೂಚನೆ ನೀಡಿದೆ. ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಈ ಸಲಹೆಯು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೂ ಅನ್ವಯಿಸುತ್ತದೆ; ಪರಿಸ್ಥಿತಿ ಹದಗೆಟ್ಟರೆ ಭಾರತೀಯ ವಿದ್ಯಾರ್ಥಿಗಳು ಹಾಸ್ಟೆಲ್ ಅಥವಾ ಕ್ಯಾಂಪಸ್ ಆವರಣದಿಂದ ಹೊರಬರಬಾರದು ಎಂದು ಸೂಚಿಸಲಾಗಿದೆ. ಪದಚ್ಯುತ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ ಅವರ ಮರಳುವಿಕೆ ಕುರಿತು ಬೆನಾಪೋಲ್ ಮತ್ತು ಇತರ ಕಡೆಗಳಲ್ಲಿ ಪ್ರತಿಭಟನೆಗಳು ನಡೆಯುತ್ತಿರುವ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಈ ಸಲಹೆ ಬಂದಿದೆ.",
+          "source": "https://www.deccanherald.com/world/asia/india-advises-citizens-in-bangladesh-to-restrict-movement-avoid-protest-sites-amid-unrest-4269709"
+        },
+        {
+          "id": "w-36",
+          "en": "US President Donald Trump referred to Taiwan as part of China in a social media post on Sunday, a statement seemingly at odds with long-standing American policy on the island and Beijing. He made the reference in a Truth Social post criticising a bill meant to keep advanced AI chips from China, saying almost all chips are made in China (Taiwan), and that the bill, which becomes law after 10 days without his signature, would do serious damage to China-US relations. Taiwan's foreign ministry said the island and China are not subordinate to each other, that Taiwan is Taiwan, and called its partnership with Washington the most vital deterrent against China disrupting regional peace.",
+          "kn": "ಭಾನುವಾರ ಸಾಮಾಜಿಕ ಜಾಲತಾಣದ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಅಮೆರಿಕ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ತೈವಾನ್ ಅನ್ನು ಚೀನಾದ ಭಾಗ ಎಂದು ಉಲ್ಲೇಖಿಸಿದ್ದು, ದ್ವೀಪ ಮತ್ತು ಬೀಜಿಂಗ್ ಬಗ್ಗೆ ಅಮೆರಿಕದ ದೀರ್ಘಕಾಲದ ನೀತಿಗೆ ವಿರುದ್ಧವಾಗಿ ಕಾಣುತ್ತದೆ. ಚೀನಾಕ್ಕೆ ಸುಧಾರಿತ ಎಐ ಚಿಪ್‌ಗಳು ಹೋಗದಂತೆ ತಡೆಯುವ ಮಸೂದೆಯನ್ನು ಟೀಕಿಸಿ ಅವರು ಟ್ರುತ್ ಸೋಶಿಯಲ್ ಪೋಸ್ಟ್ ಮಾಡಿದ್ದರು; 'ಬಹುತೇಕ ಎಲ್ಲ ಚಿಪ್‌ಗಳು ಚೀನಾದಲ್ಲೇ (ತೈವಾನ್!) ತಯಾರಾಗುತ್ತವೆ' ಎಂದು ಬರೆದಿದ್ದರು. ಅಧ್ಯಕ್ಷರ ಸಹಿ ಇಲ್ಲದೆಯೂ 10 ದಿನಗಳ ನಂತರ ಕಾನೂನಾಗುವ ಈ ಮಸೂದೆ ಚೀನಾ-ಅಮೆರಿಕ ಸಂಬಂಧಗಳಿಗೆ ಗಂಭೀರ ಹಾನಿ ಮಾಡುತ್ತದೆ ಎಂದು ಅವರು ಹೇಳಿದ್ದರು. ತೈವಾನ್ ಮತ್ತು ಚೀನಾ ಒಂದಕ್ಕೊಂದು ಅಧೀನವಲ್ಲ, 'ತೈವಾನ್ ಎಂದರೆ ತೈವಾನ್' ಎಂದು ತೈವಾನ್ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ತಿಳಿಸಿದ್ದು, ಪ್ರಾದೇಶಿಕ ಶಾಂತಿ ಭಂಗಿಸುವ ಚೀನಾದ ಬೆದರಿಕೆಗೆ ವಾಷಿಂಗ್ಟನ್ ಜೊತೆಗಿನ ಪಾಲುದಾರಿಕೆಯೇ ಅತ್ಯಂತ ಮುಖ್ಯ ಪ್ರತಿರೋಧ ಎಂದು ಹೇಳಿದೆ.",
+          "source": "https://www.deccanherald.com/world/us/trump-calls-taiwan-part-of-china-in-social-media-post-4269621"
+        },
+        {
+          "id": "w-35",
+          "en": "West Bengal Police have busted a plot to assassinate Sheikh Hasina as she returns to Bangladesh, arresting three suspects, Riaz Sahaji, Ajaruddin Mondal and another associate, in a raid on Basakpara Road in Bongaon, according to reports. Two firearms, of 7.65 mm and 9 mm, with 15 live rounds were recovered. Photographs of the weapons and of an Awami League gathering at Petrapole were found on their phones and are said to have been shared with Sajan Mandal, a Benapole-based BNP supporter who allegedly offered Sahaji substantial money to kill Hasina. Interrogation pointed to cross-border arms and drug smuggling using lorry transport as cover, and security near the border has been stepped up.",
+          "kn": "ಶೇಖ್ ಹಸೀನಾ ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳುತ್ತಿರುವ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಅವರ ಹತ್ಯೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಂಚನ್ನು ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪೊಲೀಸರು ಭೇದಿಸಿದ್ದು, ಬೊಂಗಾಂವ್‌ನ ಬಸಕ್ಪಾರಾ ರಸ್ತೆಯಲ್ಲಿ ದಾಳಿ ನಡೆಸಿ ರಿಯಾಜ್ ಸಹಾಜಿ, ಅಜರುದ್ದೀನ್ ಮೊಂಡಾಲ್ ಮತ್ತು ಇನ್ನೋರ್ವ ಸಹಚರ ಸೇರಿ ಮೂವರನ್ನು ಬಂಧಿಸಿದ್ದಾರೆ ಎಂದು ವರದಿಗಳು ತಿಳಿಸಿವೆ. 7.65 ಎಂಎಂ ಮತ್ತು 9 ಎಂಎಂ ಎರಡು ಶಸ್ತ್ರಾಸ್ತ್ರಗಳು ಹಾಗೂ 15 ಜೀವಂತ ಗುಂಡುಗಳನ್ನು ವಶಪಡಿಸಿಕೊಳ್ಳಲಾಗಿದೆ. ಅವರ ಮೊಬೈಲ್‌ಗಳಲ್ಲಿ ಶಸ್ತ್ರಾಸ್ತ್ರಗಳ ಹಾಗೂ ಪೆಟ್ರಾಪೋಲ್‌ನಲ್ಲಿ ಅವಾಮಿ ಲೀಗ್ ಸಮಾವೇಶದ ಫೋಟೋಗಳು ಪತ್ತೆಯಾಗಿದ್ದು, ಅವು ಬೆನಾಪೋಲ್ ಮೂಲದ ಬಿಎನ್‌ಪಿ ಬೆಂಬಲಿಗ ಸಾಜನ್ ಮಂಡಾಲ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿತ್ತು ಎನ್ನಲಾಗಿದೆ; ಹಸೀನಾ ಹತ್ಯೆಗೆ ಸಹಾಜಿಗೆ ಗಣನೀಯ ಹಣ ನೀಡುವ ಪ್ರಸ್ತಾಪ ಮಾಡಲಾಗಿತ್ತು ಎಂದು ವರದಿ ಹೇಳಿದೆ. ಲಾರಿ ಸಾಗಣೆಯ ಮುಖವಾಡದಲ್ಲಿ ಗಡಿಯಾಚೆಗಿನ ಶಸ್ತ್ರಾಸ್ತ್ರ ಮತ್ತು ಮಾದಕ ದ್ರವ್ಯ ಕಳ್ಳಸಾಗಣೆಯಲ್ಲಿ ಒಳಗೊಂಡಿರುವ ಶಂಕೆ ವಿಚಾರಣೆಯಲ್ಲಿ ವ್ಯಕ್ತವಾಗಿದೆ; ಗಡಿ ಬಳಿ ಭದ್ರತೆ ಹೆಚ್ಚಿಸಲಾಗಿದೆ.",
+          "source": "https://www.deccanherald.com/india/west-bengal/west-bengal-police-bust-plot-to-assassinate-sheikh-hasina-report-4269593"
+        },
+        {
+          "id": "w-34",
+          "en": "US Vice President JD Vance and Treasury Secretary Scott Bessent sent a letter to Iran's leadership three weeks ago seeking direct talks to move beyond what the letter called the current status quo of neither peace nor war, but the effort appears to have fizzled, senior administration officials said on Sunday. The letter, dated 5 December, was addressed to the Islamic Republic of Iran rather than to any individual leader, reflecting the administration's uncertainty about who in Tehran can speak for the state nearly 10 months after it attacked Iran. Attacks on ships in the Strait of Hormuz have continued, and Iran's top nuclear official has again said its stockpile of nuclear fuel will never be shipped out of the country.",
+          "kn": "ಶಾಂತಿ ಇಲ್ಲ, ಯುದ್ಧವೂ ಇಲ್ಲ ಎಂಬ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿಯನ್ನು ಮೀರಿ ನೇರ ಮಾತುಕತೆ ನಡೆಸಲು ಅಮೆರಿಕದ ಉಪಾಧ್ಯಕ್ಷ ಜೆ.ಡಿ. ವಾನ್ಸ್ ಮತ್ತು ಖಜಾನೆ ಸಚಿವ ಸ್ಕಾಟ್ ಬೆಸೆಂಟ್ ಮೂರು ವಾರಗಳ ಹಿಂದೆ ಇರಾನ್ ನಾಯಕತ್ವಕ್ಕೆ ಪತ್ರ ಬರೆದಿದ್ದರು; ಆದರೆ ಆ ಪ್ರಯತ್ನ ಕೈಗೂಡಿಲ್ಲ ಎಂದು ಹಿರಿಯ ಆಡಳಿತ ಅಧಿಕಾರಿಗಳು ಭಾನುವಾರ ತಿಳಿಸಿದರು. ಡಿಸೆಂಬರ್ 5ರಂದು ಬರೆದ ಈ ಪತ್ರ ಯಾವುದೇ ವ್ಯಕ್ತಿಗಲ್ಲದೆ 'ಇಸ್ಲಾಮಿಕ್ ರಿಪಬ್ಲಿಕ್ ಆಫ್ ಇರಾನ್' ಎಂದೇ ಸಂಬೋಧಿಸಲಾಗಿತ್ತು; ಇರಾನ್ ಮೇಲೆ ದಾಳಿ ನಡೆಸಿ ಸುಮಾರು 10 ತಿಂಗಳಾದರೂ ಟೆಹ್ರಾನ್‌ನಲ್ಲಿ ಯಾರು ರಾಜ್ಯದ ಪರವಾಗಿ ಮಾತನಾಡಬಲ್ಲರು ಎಂಬ ಅನಿಶ್ಚಿತತೆ ಇದಕ್ಕೆ ಕಾರಣ. ಹೋರ್ಮುಝ ಜಲಸಂಧಿಯಲ್ಲಿ ಹಡಗುಗಳ ಮೇಲಿನ ದಾಳಿಗಳು ಮುಂದುವರಿದಿವೆ; ತಮ್ಮ ಪರಮಾಣು ಇಂಧನದ ನಿಲುವಳಿಯನ್ನು ಎಂದಿಗೂ ದೇಶದಿಂದ ಹೊರಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ ಎಂದು ಇರಾನ್‌ನ ಪರಮಾಣು ವಿಭಾಗದ ಮುಖ್ಯಸ್ಥ ಮತ್ತೊಮ್ಮೆ ಹೇಳಿದ್ದಾರೆ.",
+          "source": "https://www.deccanherald.com/world/us/jd-vance-and-scott-bessent-sent-letter-to-irans-leaders-seeking-direct-talks-4269546"
+        },
+        {
+          "id": "w-33",
+          "en": "Former Bangladesh prime minister Sheikh Hasina was not allowed to cross into Bangladesh at the Benapole border on Monday and said she would keep trying to return, after hours of drama at the Petrapole land port in West Bengal ended in an about-turn. She had arrived in Kolkata in the morning and travelled to Petrapole, making her first public appearance in 28 months, and demanded the withdrawal of the ban on her Awami League before entering the terminal; over an hour later she said the authorities had locked the gates. At least nine people were killed in three days of unrest in Bangladesh, two of them shot dead on Monday near the Kalna bridge on the road from Gopalganj, Hasina's home district, to the border, and soldiers patrolled Jashore and the road to Benapole. India advised its nationals there to exercise utmost caution. Her son Sajeeb Wazed has said she is unlikely to attempt another return until the government in Bangladesh changes.",
+          "kn": "ಪದಚ್ಯುತ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ ಸೋಮವಾರ ಬೆನಾಪೋಲ್ ಗಡಿಯಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರವೇಶಿಸಲು ಅವಕಾಶ ಸಿಗದಿದ್ದು, ತಾವು ದೇಶಕ್ಕೆ ಮರಳಲು ಪುನಃ ಪುನಃ ಪ್ರಯತ್ನಿಸುವುದಾಗಿ ಹೇಳಿದರು. ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಪೆಟ್ರಾಪೋಲ್ ಭೂ ಬಂದರಿನಲ್ಲಿ ಗಂಟೆಗಳ ಕಾಲ ನಡೆದ ಘಟನೆ ಅಂತಿಮವಾಗಿ ಹಿಂದೆ ಸರಿಯುವುದರಲ್ಲಿ ಕೊನೆಗೊಂಡಿತು. ಬೆಳಗ್ಗೆ ಕೋಲ್ಕತ್ತಾಗೆ ಆಗಮಿಸಿ ಪೆಟ್ರಾಪೋಲ್‌ಗೆ ತೆರಳಿದ ಅವರು 28 ತಿಂಗಳ ಬಳಿಕ ಮೊದಲ ಬಾರಿಗೆ ಸಾರ್ವಜನಿಕವಾಗಿ ಕಾಣಿಸಿಕೊಂಡರು; ಟರ್ಮಿನಲ್ ಪ್ರವೇಶಿಸುವ ಮೊದಲು ಅವಾಮಿ ಲೀಗ್ ನಿಷೇಧ ಹಿಂಪಡೆಯುವಂತೆ ಒತ್ತಾಯಿಸಿದರು. ಒಂದು ಗಂಟೆಗೂ ಹೆಚ್ಚು ಕಾಲದ ಬಳಿಕ ಅಧಿಕಾರಿಗಳು ಗೇಟ್‌ಗಳನ್ನು ಮುಚ್ಚಿದ್ದಾರೆ ಎಂದು ಅವರು ಹೇಳಿದರು. ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿ ಮೂರು ದಿನಗಳ ಹಿಂಸಾಚಾರದಲ್ಲಿ ಕನಿಷ್ಠ ಒಂಬತ್ತು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದು, ಸೋಮವಾರ ಹಸೀನಾ ಅವರ ತವರು ಜಿಲ್ಲೆ ಗೋಪಾಲಗಂಜ್‌ನಿಂದ ಗಡಿಗೆ ಹೋಗುವ ಕಲ್ನಾ ಸೇತುವೆ ಬಳಿ ಇಬ್ಬರನ್ನು ಗುಂಡಿಕ್ಕಿ ಕೊಲ್ಲಲಾಯಿತು. ಜಶೋರ್ ಮತ್ತು ಬೆನಾಪೋಲ್‌ಗೆ ಹೋಗುವ ಹೆದ್ದಾರಿಯಲ್ಲಿ ಸೈನಿಕರು ಗಸ್ತು ನಡೆಸಿದರು; ಅಲ್ಲಿರುವ ಭಾರತೀಯರಿಗೆ ಭಾರತವು ಅತ್ಯಂತ ಜಾಗರೂಕತೆ ವಹಿಸುವಂತೆ ಸೂಚಿಸಿತು. ಬಾಂಗ್ಲಾದೇಶದ ಸರ್ಕಾರ ಬದಲಾಗುವವರೆಗೆ ಅವರು ಮತ್ತೊಮ್ಮೆ ಮರಳುವ ಪ್ರಯತ್ನ ಮಾಡುವ ಸಾಧ್ಯತೆ ಕಡಿಮೆ ಎಂದು ಅವರ ಪುತ್ರ ಸಜೀಬ್ ವಾಜೆದ್ ಹೇಳಿದ್ದಾರೆ.",
+          "source": "https://www.deccanherald.com/world/asia/sheikh-hasina-denied-entry-into-bangladesh-vows-to-try-again-and-again-to-return-home-4269748"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What happened when Sheikh Hasina tried to cross into Bangladesh on Monday?",
+          "options": [
+            "She was not allowed to enter and said she would keep trying",
+            "She crossed into Bangladesh after a short delay",
+            "She was arrested at the border by Indian police",
+            "She cancelled the trip and returned to Delhi"
+          ],
+          "answer": 0,
+          "why": "Hasina was not allowed through the Benapole crossing, said the authorities had locked the gates, and vowed to try again to return home.",
+          "q_kn": "ಸೋಮವಾರ ಶೇಖ್ ಹಸೀನಾ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರವೇಶಿಸಲು ಪ್ರಯತ್ನಿಸಿದಾಗ ಏನಾಯಿತು?",
+          "options_kn": [
+            "ಪ್ರವೇಶಿಸಲು ಅವಕಾಶ ಸಿಗಲಿಲ್ಲ; ಪುನಃ ಪ್ರಯತ್ನಿಸುವುದಾಗಿ ಹೇಳಿದರು",
+            "ಸ್ವಲ್ಪ ತಡವಾಗಿ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರವೇಶಿಸಿದರು",
+            "ಗಡಿಯಲ್ಲಿ ಭಾರತೀಯ ಪೊಲೀಸರು ಅವರನ್ನು ಬಂಧಿಸಿದರು",
+            "ಪ್ರಯಾಣ ರದ್ದು ಮಾಡಿ ದೆಹಲಿಗೆ ಮರಳಿದರು"
+          ],
+          "why_kn": "ಬೆನಾಪೋಲ್ ಗಡಿಯಲ್ಲಿ ಪ್ರವೇಶ ನಿರಾಕರಿಸಲಾಯಿತು, ಅಧಿಕಾರಿಗಳು ಗೇಟ್ ಮುಚ್ಚಿದ್ದಾರೆ ಎಂದು ಹಸೀನಾ ಹೇಳಿದರು ಮತ್ತು ಮರಳಲು ಪುನಃ ಪ್ರಯತ್ನಿಸುವುದಾಗಿ ಹೇಳಿದರು."
+        },
+        {
+          "q": "What did Donald Trump say about Taiwan in a social media post?",
+          "options": [
+            "He referred to Taiwan as part of China",
+            "He said the US would defend Taiwan militarily",
+            "He called for Taiwan to join the United Nations",
+            "He said Taiwan should build its own chips elsewhere"
+          ],
+          "answer": 0,
+          "why": "In a Truth Social post criticising an AI chip bill, Trump wrote that almost all chips are made in China (Taiwan); Taiwan's foreign ministry said the island and China are not subordinate to each other.",
+          "q_kn": "ಸಾಮಾಜಿಕ ಜಾಲತಾಣದ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ತೈವಾನ್ ಬಗ್ಗೆ ಏನು ಹೇಳಿದರು?",
+          "options_kn": [
+            "ತೈವಾನ್ ಚೀನಾದ ಭಾಗ ಎಂದು ಉಲ್ಲೇಖಿಸಿದರು",
+            "ತೈವಾನ್‌ಗೆ ಮಿಲಿಟರಿ ರಕ್ಷಣೆ ನೀಡುವುದಾಗಿ ಹೇಳಿದರು",
+            "ತೈವಾನ್ ವಿಶ್ವಸಂಸ್ಥೆ ಸೇರಬೇಕೆಂದು ಕರೆ ನೀಡಿದರು",
+            "ತೈವಾನ್ ಬೇರೆಡೆ ಚಿಪ್ ತಯಾರಿಸಬೇಕೆಂದರು"
+          ],
+          "why_kn": "ಎಐ ಚಿಪ್ ಮಸೂದೆಯನ್ನು ಟೀಕಿಸಿ ಟ್ರಂಪ್ ಬರೆದ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಬಹುತೇಕ ಎಲ್ಲ ಚಿಪ್‌ಗಳು ಚೀನಾದಲ್ಲೇ (ತೈವಾನ್) ತಯಾರಾಗುತ್ತವೆ ಎಂದಿದ್ದರು; ತೈವಾನ್ ಮತ್ತು ಚೀನಾ ಒಂದಕ್ಕೊಂದು ಅಧೀನವಲ್ಲ ಎಂದು ತೈವಾನ್ ಹೇಳಿತು."
+        },
+        {
+          "q": "What did Trump say the US military struck in Havana?",
+          "options": [
+            "A military facility and naval shipyard",
+            "A sugar refinery and port terminal",
+            "An airbase and radar station",
+            "A presidential palace and barracks"
+          ],
+          "answer": 0,
+          "why": "Trump said the precision strike destroyed the military facility and naval shipyard in the port of Havana, where he said attack drones were being built and tested.",
+          "q_kn": "ಹವಾನಾದಲ್ಲಿ ಅಮೆರಿಕ ಸೇನೆ ಏನನ್ನು ದಾಳಿ ಮಾಡಿ ನಾಶಪಡಿಸಿತು ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು?",
+          "options_kn": [
+            "ಮಿಲಿಟರಿ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆ",
+            "ಸಕ್ಕರೆ ಕಾರ್ಖಾನೆ ಮತ್ತು ಬಂದರು ಟರ್ಮಿನಲ್",
+            "ವಾಯುನೆಲೆ ಮತ್ತು ರಾಡಾರ್ ಕೇಂದ್ರ",
+            "ಅಧ್ಯಕ್ಷ ಭವನ ಮತ್ತು ಸೈನ್ಯ ಬ್ಯಾರಕ್ಸ್"
+          ],
+          "why_kn": "ಹವಾನಾ ಬಂದರಿನಲ್ಲಿನ ಮಿಲಿಟರಿ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆಯನ್ನು ನಿಖರ ದಾಳಿಯಲ್ಲಿ ಧ್ವಂಸಗೊಳಿಸಲಾಗಿದೆ ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು."
+        },
+        {
+          "q": "Who does India's advisory for Bangladesh cover?",
+          "options": [
+            "All Indian nationals, including students",
+            "Only government officials",
+            "Only tourists",
+            "Only workers on project sites"
+          ],
+          "answer": 0,
+          "why": "The MEA advisory covers all Indian nationals including students, asking them to restrict movement, avoid protest sites and not leave hostels if the situation worsens.",
+          "q_kn": "ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಭಾರತದ ಸಲಹೆ ಯಾರಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ?",
+          "options_kn": [
+            "ವಿದ್ಯಾರ್ಥಿಗಳೂ ಸೇರಿ ಎಲ್ಲ ಭಾರತೀಯರು",
+            "ಸರ್ಕಾರಿ ಅಧಿಕಾರಿಗಳು ಮಾತ್ರ",
+            "ಪ್ರವಾಸಿಗರು ಮಾತ್ರ",
+            "ಯೋಜನಾ ಸ್ಥಳಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುವವರು ಮಾತ್ರ"
+          ],
+          "why_kn": "ವಿದ್ಯಾರ್ಥಿಗಳೂ ಸೇರಿ ಎಲ್ಲ ಭಾರತೀಯರಿಗೆ ಸಂಚಾರ ಮಿತಿಗೊಳಿಸಿ, ಪ್ರತಿಭಟನಾ ಸ್ಥಳಗಳನ್ನು ತಪ್ಪಿಸಿ, ಪರಿಸ್ಥಿತಿ ಹದಗೆಟ್ಟರೆ ಹಾಸ್ಟೆಲ್ ಬಿಡಬೇಡಿ ಎಂದು ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಸೂಚಿಸಿದೆ."
+        }
+      ]
     },
     {
-     "id": "ka-29",
-     "en": "The search for a tiger that killed a man at Begur in Ponnampet taluk of Kodagu district continued on Sunday, with forest department teams using drones and modern equipment and cages placed at five locations, but no trace of the animal so far. Principal Chief Conservator of Forests (Wildlife) Kumar Pushkar visited the spot, and police asked people not to move around unnecessarily. With the tiger still at large, farmers are unable to harvest ripe coffee berries. Residents and political parties have criticised the delay, and the BJP Yuva Morcha has called a protest at Gonikoppal at 10 am on 28 December. False messages about tiger and elephant movements kept forest staff under pressure, including a video that officials said was not filmed at Aanekadu near Kushalnagar.",
-     "kn": "ಕೊಡಗು ಜಿಲ್ಲೆಯ ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರಿನಲ್ಲಿ ಮನುಷ್ಯನನ್ನು ಕೊಂದ ಹುಲಿಯ ಹುಡುಕಾಟ ಭಾನುವಾರವೂ ಮುಂದುವರಿಯಿತು. ಅರಣ್ಯ ಇಲಾಖೆಯ ತಂಡಗಳು ಡ್ರೋನ್ ಮತ್ತು ಆಧುನಿಕ ಉಪಕರಣಗಳನ್ನು ಬಳಸಿ ಶೋಧ ನಡೆಸಿದವು; ಐದು ಸ್ಥಳಗಳಲ್ಲಿ ಬೋನುಗಳನ್ನಿಡಲಾಗಿದೆ, ಆದರೆ ಹುಲಿಯ ಜಾಡು ಇನ್ನೂ ಸಿಕ್ಕಿಲ್ಲ. ಪ್ರಧಾನ ಮುಖ್ಯ ಅರಣ್ಯ ಸಂರಕ್ಷಣಾಧಿಕಾರಿ (ವನ್ಯಜೀವಿ) ಕುಮಾರ ಪುಷ್ಕರ್ ಸ್ಥಳಕ್ಕೆ ಭೇಟಿ ನೀಡಿದರು. ಜನರು ಅನಗತ್ಯವಾಗಿ ಓಡಾಡಬೇಡಿ ಎಂದು ಪೊಲೀಸರು ಸೂಚಿಸಿದ್ದಾರೆ. ಹುಲಿ ಸಿಗದ ಕಾರಣ ಕಾಫಿ ಬೆಳೆಗಾರರು ಮಾಗಿದ ಕಾಫಿ ಕಾಯಿಗಳನ್ನು ಕೊಯ್ಲು ಮಾಡಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ. ಪತ್ತೆ ತಡವಾದ ಬಗ್ಗೆ ಸ್ಥಳೀಯರು ಮತ್ತು ರಾಜಕೀಯ ಪಕ್ಷಗಳು ಆಕ್ಷೇಪ ವ್ಯಕ್ತಪಡಿಸಿದ್ದು, ಡಿಸೆಂಬರ್ 28ರ ಬೆಳಗ್ಗೆ 10ಕ್ಕೆ ಗೋಣಿಕೊಪ್ಪಲಿನಲ್ಲಿ ಬಿಜೆಪಿ ಯುವ ಮೋರ್ಚಾ ಪ್ರತಿಭಟನೆ ನಡೆಸಲಿದೆ. ಹುಲಿ ಮತ್ತು ಆನೆಗಳ ಚಲನವಲನದ ಬಗ್ಗೆ ಸುಳ್ಳು ಸಂದೇಶಗಳು ಹರಿದಾಡುತ್ತಿದ್ದು, ಕುಶಾಲನಗರದ ಆನೆಕಾಡಿನಲ್ಲಿ ಆನೆ ದಾಳಿ ಎಂದು ಹರಿದ ವೀಡಿಯೊ ಆ ಸ್ಥಳದ್ದಲ್ಲ ಎಂದು ಅರಣ್ಯ ಇಲಾಖೆ ಸ್ಪಷ್ಟಪಡಿಸಿದೆ.",
-     "source": "https://www.deccanherald.com/india/karnataka/mangaluru/kodagu-search-for-tiger-continues-after-attack-as-locals-slam-delay-bjp-yuva-morcha-to-stage-protest-on-dec-28-4269195"
+      "id": "business",
+      "name": "Business",
+      "name_kn": "ವ್ಯಾಪಾರ",
+      "items": [
+        {
+          "id": "b-1",
+          "en": "Indian equity markets closed higher on Monday, 28 December. The BSE Sensex ended at 82,519.08, up 339.88 points or 0.41 per cent, and the NSE Nifty at 25,390.65, up 110.25 points or 0.44 per cent. The NSE Bank Nifty closed at 63,391.75, up 414.65 points or 0.66 per cent. The RBI reference rate was 93.3745 to the dollar, weaker than Thursday's 92.83. IBJA's morning rate for 999 purity gold was Rs 1,24,728 per 10 grams; its evening closing rate, which this brief normally carries, had not been published as of 5 pm.",
+          "kn": "ಸೋಮವಾರ, ಡಿಸೆಂಬರ್ 28ರಂದು ಭಾರತೀಯ ಷೇರು ಮಾರುಕಟ್ಟೆಗಳು ಏರಿಕೆಯೊಂದಿಗೆ ಮುಕ್ತಾಯವಾದವು. ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ 82,519.08ಕ್ಕೆ (339.88 ಅಂಕ ಅಥವಾ ಶೇ.0.41 ಏರಿಕೆ) ಮತ್ತು ಎನ್‌ಎಸ್‌ಇ ನಿಫ್ಟಿ 25,390.65ಕ್ಕೆ (110.25 ಅಂಕ ಅಥವಾ ಶೇ.0.44 ಏರಿಕೆ) ಮುಕ್ತಾಯವಾದವು. ಎನ್‌ಎಸ್‌ಇ ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ 63,391.75ಕ್ಕೆ (414.65 ಅಂಕ ಅಥವಾ ಶೇ.0.66 ಏರಿಕೆ) ಮುಕ್ತಾಯವಾಯಿತು. ಆರ್‌ಬಿಐ ಉಲ್ಲೇಖ ದರ ಡಾಲರ್‌ಗೆ 93.3745 ಆಗಿದ್ದು, ಗುರುವಾರದ 92.83ಕ್ಕಿಂತ ದುರ್ಬಲವಾಗಿದೆ. ಐಬಿಜೆಎ 999 ಪರಿಶುದ್ಧತೆಯ ಚಿನ್ನದ ಬೆಳಗ್ಗಿನ ದರ ಪ್ರತಿ 10 ಗ್ರಾಂಗೆ 1,24,728 ರೂಪಾಯಿ; ಈ ವರದಿ ಸಾಮಾನ್ಯವಾಗಿ ನೀಡುವ ಸಂಜೆಯ ಮುಕ್ತಾಯ ದರ ಸಂಜೆ 5 ಗಂಟೆಯವರೆಗೂ ಪ್ರಕಟವಾಗಿರಲಿಲ್ಲ.",
+          "source": "https://www.nseindia.com/market-data/live-market-indices"
+        },
+        {
+          "id": "b-13",
+          "en": "India's industrial output growth slowed to 2.8 per cent in November from 14.2 per cent in October, pulled down by manufacturing and mining, official data showed on Monday. Mining and quarrying contracted 4.7 per cent, manufacturing grew 2.8 per cent, electricity and gas supply 9.8 per cent and water supply and waste management 5.1 per cent. Thirteen of 23 manufacturing industry groups recorded positive growth, led by motor vehicles at 8.8 per cent and electrical equipment at 15.3 per cent. For April to November industrial production grew 7.1 per cent against 4.1 per cent a year earlier, and the October figure was revised up from the 13.2 per cent provisional estimate.",
+          "kn": "ದೇಶದ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನಾ ಬೆಳವಣಿಗೆ ನವೆಂಬರ್‌ನಲ್ಲಿ ಶೇ.2.8ಕ್ಕೆ ಇಳಿದಿದೆ; ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಇದು ಶೇ.14.2 ಆಗಿತ್ತು. ತಯಾರಿಕೆ ಮತ್ತು ಗಣಿಗಾರಿಕೆ ಕ್ಷೇತ್ರಗಳ ಕಳಪೆ ಸಾಧನೆಯಿಂದ ಈ ಇಳಿಕೆ ಉಂಟಾಗಿದೆ ಎಂದು ಸೋಮವಾರ ಬಿಡುಗಡೆಯಾದ ಅಧಿಕೃತ ಅಂಕಿಅಂಶಗಳು ತಿಳಿಸಿವೆ. ಗಣಿಗಾರಿಕೆ ಮತ್ತು ಕ್ವಾರಿ ಚಟುವಟಿಕೆ ಶೇ.4.7 ಕುಸಿದರೆ, ತಯಾರಿಕೆ ಶೇ.2.8, ವಿದ್ಯುತ್ ಮತ್ತು ಅನಿಲ ಪೂರೈಕೆ ಶೇ.9.8 ಹಾಗೂ ನೀರು ಮತ್ತು ತ್ಯಾಜ್ಯ ನಿರ್ವಹಣೆ ಶೇ.5.1 ಬೆಳವಣಿಗೆ ದಾಖಲಿಸಿದೆ. 23 ತಯಾರಿಕಾ ಗುಂಪುಗಳಲ್ಲಿ 13 ಸಕಾರಾತ್ಮಕ ಬೆಳವಣಿಗೆ ಕಂಡಿವೆ; ಮೋಟಾರು ವಾಹನಗಳು ಶೇ.8.8, ವಿದ್ಯುತ್ ಉಪಕರಣಗಳು ಶೇ.15.3 ಬೆಳೆದಿವೆ. ಏಪ್ರಿಲ್‌ನಿಂದ ನವೆಂಬರ್‌ವರೆಗೆ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನೆ ಶೇ.7.1 ಬೆಳೆದಿದ್ದು, ಕಳೆದ ವರ್ಷ ಇದೇ ಅವಧಿಯಲ್ಲಿ ಶೇ.4.1 ಆಗಿತ್ತು. ಅಕ್ಟೋಬರ್‌ನ ಶೇ.13.2ರ ತಾತ್ಕಾಲಿಕ ಅಂದಾಜನ್ನು ಶೇ.14.2ಕ್ಕೆ ಪರಿಷ್ಕರಿಸಲಾಗಿದೆ.",
+          "source": "https://www.deccanherald.com/business/indias-industrial-production-growth-slips-to-28-in-november-govt-data-shows-4270018"
+        },
+        {
+          "id": "b-11",
+          "en": "Union Home and Cooperation Minister Amit Shah said the recent trade agreements with Canada, the United States and the European Union have created opportunities for Indian farmers and micro, small and medium enterprises. Speaking at the foundation stone-laying ceremony for an academic building costing over Rs 200 crore on the Gujarat College campus in Ahmedabad, he recalled the college's role in the Navnirman Movement and the Quit India Movement.",
+          "kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದೊಂದಿಗೆ ಇತ್ತೀಚೆಗೆ ಮಾಡಿಕೊಂಡ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ಭಾರತದ ರೈತರು ಮತ್ತು ಸೂಕ್ಷ್ಮ, ಕಿರು ಹಾಗೂ ಮಧ್ಯಮ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶಗಳನ್ನು ಸೃಷ್ಟಿಸಿವೆ ಎಂದು ಕೇಂದ್ರ ಗೃಹ ಮತ್ತು ಸಹಕಾರ ಸಚಿವ ಅಮಿತ್ ಶಾ ಹೇಳಿದರು. ಅಹಮದಾಬಾದ್‌ನ ಗುಜರಾತ್ ಕಾಲೇಜು ಆವರಣದಲ್ಲಿ 200 ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ವೆಚ್ಚದ ಶೈಕ್ಷಣಿಕ ಕಟ್ಟಡದ ಶಿಲಾನ್ಯಾಸ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಮಾತನಾಡಿ, ನವನಿರ್ಮಾಣ ಚಳವಳಿ ಮತ್ತು ಭಾರತ ಛೋಡೋ ಚಳವಳಿಯಲ್ಲಿ ಕಾಲೇಜಿನ ಪಾತ್ರವನ್ನು ಅವರು ಸ್ಮರಿಸಿದರು.",
+          "source": "https://newsonair.gov.in/amit-shah-says-recent-trade-agreements-open-new-opportunities-for-farmers-and-msmes/"
+        },
+        {
+          "id": "b-8",
+          "en": "The government plans to expand the power transmission network to more than 6.4 lakh circuit kilometres and raise transformation capacity above 23,000 gigavolt-amperes by March 2032 under the National Electricity Plan, Power Minister Manohar Lal told the Lok Sabha. The present network at 220 kV and above is 5.14 lakh circuit kilometres with about 1,545 GVA of transformation capacity, and has grown more than 76 per cent since April 2014.",
+          "kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್‌ಗಳಿಗೂ ಹೆಚ್ಚಿಸಿ, ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯವನ್ನು 23,000 ಗಿಗಾವೋಲ್ಟ್-ಆಂಪಿಯರ್‌ಗಳಿಗೂ ಮೇಲಕ್ಕೆತ್ತಲು ಸರ್ಕಾರ ಯೋಜಿಸಿದೆ ಎಂದು ವಿದ್ಯುತ್ ಸಚಿವ ಮನೋಹರ್ ಲಾಲ್ ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದರು. ಸದ್ಯ 220 ಕೆವಿ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಮಟ್ಟದ ಜಾಲ 5.14 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಇದ್ದು, ಸುಮಾರು 1,545 ಜಿವಿಎ ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿದೆ; 2014ರ ಏಪ್ರಿಲ್ ನಂತರ ಈ ಜಾಲ ಶೇ.76ಕ್ಕೂ ಹೆಚ್ಚು ಬೆಳೆದಿದೆ.",
+          "source": "https://newsonair.gov.in/india-to-expand-power-transmission-network-to-over-6-4-lakh-circuit-kilometres-by-march-2032/"
+        },
+        {
+          "id": "b-4",
+          "en": "Foreign portfolio investors have put Rs 30,684 crore into Indian equities in December so far, of which Rs 20,457 crore came through purchases on stock exchanges and Rs 10,227 crore through the primary market. The debt market, however, saw an outflow of Rs 6,934 crore.",
+          "kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೊ ಹೂಡಿಕೆದಾರರು ಭಾರತೀಯ ಷೇರುಗಳಲ್ಲಿ 30,684 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿದ್ದಾರೆ; ಅದರಲ್ಲಿ 20,457 ಕೋಟಿ ರೂಪಾಯಿ ಷೇರು ಮಾರುಕಟ್ಟೆಯ ಖರೀದಿಗಳಿಂದ, 10,227 ಕೋಟಿ ರೂಪಾಯಿ ಪ್ರಾಥಮಿಕ ಮಾರುಕಟ್ಟೆಯಿಂದ ಬಂದಿದೆ. ಆದರೆ ಸಾಲಪತ್ರ ಮಾರುಕಟ್ಟೆಯಿಂದ 6,934 ಕೋಟಿ ರೂಪಾಯಿ ಹೊರಹೋಗಿದೆ.",
+          "source": "https://newsonair.gov.in/fpis-invest-%e2%82%b930684-crore-in-indian-equities-in-december/"
+        },
+        {
+          "id": "b-12",
+          "en": "India's job market split in two in 2026 rather than shrinking: overall white-collar hiring stayed positive, helped by non-IT sectors, Tier-II cities, manufacturing and AI-specific demand, while mid-level employees faced role redesign and hiring freezes instead of announced mass layoffs. Naukri's year-end review found IT and software services hiring broadly flat but a significant rise in AI and machine learning roles within the sector, and Nasscom projected about 2.3 per cent employment growth and 1.35 lakh net job additions in the wider technology sector in FY26.",
+          "kn": "2026ರಲ್ಲಿ ಭಾರತದ ಉದ್ಯೋಗ ಮಾರುಕಟ್ಟೆ ಕುಗ್ಗಲಿಲ್ಲ, ಬದಲಿಗೆ ಎರಡು ಭಾಗವಾಯಿತು: ಐಟಿ ರಹಿತ ಕ್ಷೇತ್ರಗಳು, ಎರಡನೇ ಹಂತದ ನಗರಗಳು, ತಯಾರಿಕೆ ಮತ್ತು ಎಐ ಕ್ಷೇತ್ರದ ಬೇಡಿಕೆಯಿಂದ ಒಟ್ಟಾರೆ ಬಿಳಿ ಕಾಲರ್ ನೇಮಕಾತಿ ಸಕಾರಾತ್ಮಕವಾಗಿ ಉಳಿಯಿತು. ಆದರೆ ಮಧ್ಯಮ ಹಂತದ ಉದ್ಯೋಗಿಗಳಿಗೆ ಸಾಮೂಹಿಕ ಕೆಲಸ ಕಡಿತ ಘೋಷಣೆಯ ಬದಲು ಪಾತ್ರ ಮರು ವಿನ್ಯಾಸ ಮತ್ತು ನೇಮಕಾತಿ ಸ್ಥಗಿತ ಎದುರಾಯಿತು. ಐಟಿ ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ಸೇವೆಗಳ ನೇಮಕಾತಿ ಸ್ಥೂಲವಾಗಿ ಸ್ಥಿರವಾಗಿದ್ದರೂ ಕ್ಷೇತ್ರದೊಳಗೆ ಎಐ ಮತ್ತು ಯಂತ್ರ ಕಲಿಕೆ ಹುದ್ದೆಗಳ ನೇಮಕಾತಿ ಗಣನೀಯವಾಗಿ ಹೆಚ್ಚಿದೆ ಎಂದು ನೌಕ್ರಿಯ ವರ್ಷಾಂತ್ಯ ವಿಮರ್ಶೆ ತಿಳಿಸಿದೆ. 2026-27ರ ಹಣಕಾಸು ವರ್ಷದಲ್ಲಿ ವಿಶಾಲ ತಂತ್ರಜ್ಞಾನ ಕ್ಷೇತ್ರದಲ್ಲಿ ಸುಮಾರು ಶೇ 2.3ರಷ್ಟು ಉದ್ಯೋಗ ಬೆಳವಣಿಗೆ ಮತ್ತು 1.35 ಲಕ್ಷ ನಿವ್ವಳ ಹುದ್ದೆಗಳ ಸೇರ್ಪಡೆ ನಿರೀಕ್ಷೆ ಇದೆ ಎಂದು ನಾಸ್ಕಾಮ್ ಅಂದಾಜಿಸಿದೆ.",
+          "source": "https://www.deccanherald.com/business/how-ai-hiring-shifts-silent-layoffs-reshaped-indias-2026-job-market-4269735"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why is there no closing line for the markets today, Monday 28 December?",
+          "options": [
+            "Today's session has not closed yet; the last close was Thursday 24 December",
+            "The exchanges are shut for the weekend",
+            "A trading holiday was declared",
+            "Systems were shut for maintenance"
+          ],
+          "answer": 0,
+          "why": "The markets reopened on Monday after the weekend, and the levels are added after the 3.30 pm close; the last session was Thursday.",
+          "q_kn": "ಇಂದು ಸೋಮವಾರ ಡಿಸೆಂಬರ್ 28ಕ್ಕೆ ಮಾರುಕಟ್ಟೆ ಮುಕ್ತಾಯ ದರ ಏಕೆ ಇಲ್ಲ?",
+          "options_kn": [
+            "ಇಂದಿನ ವಹಿವಾಟು ಇನ್ನೂ ಮುಗಿದಿಲ್ಲ; ಕೊನೆಯ ಮುಕ್ತಾಯ ಗುರುವಾರದ್ದು",
+            "ವಾರಾಂತ್ಯದ ರಜೆಯಿಂದ ವಿನಿಮಯ ಕೇಂದ್ರಗಳು ಬಂದ್",
+            "ವಹಿವಾಟು ರಜೆ ಘೋಷಿಸಲಾಗಿದೆ",
+            "ನಿರ್ವಹಣೆಗಾಗಿ ವ್ಯವಸ್ಥೆ ಸ್ಥಗಿತ"
+          ],
+          "why_kn": "ವಾರಾಂತ್ಯದ ಬಳಿಕ ಸೋಮವಾರ ಮಾರುಕಟ್ಟೆ ತೆರೆದಿದ್ದು, ಮಧ್ಯಾಹ್ನ 3.30ರ ಮುಕ್ತಾಯದ ನಂತರ ದರ ಸೇರಿಸಲಾಗುತ್ತದೆ; ಕೊನೆಯ ವಹಿವಾಟು ಗುರುವಾರ ನಡೆದಿತ್ತು."
+        },
+        {
+          "q": "With which three partners did Amit Shah say recent trade agreements help farmers and MSMEs?",
+          "options": [
+            "Canada, the United States and the European Union",
+            "Japan, Australia and Brazil",
+            "China, Russia and Iran",
+            "Britain, UAE and Singapore"
+          ],
+          "answer": 0,
+          "why": "He named Canada, the United States and the European Union.",
+          "q_kn": "ಇತ್ತೀಚಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ರೈತರು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ನೀಡಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದ ಮೂರು ಪಾಲುದಾರರು ಯಾರು?",
+          "options_kn": [
+            "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ",
+            "ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಬ್ರೆಜಿಲ್",
+            "ಚೀನಾ, ರಷ್ಯಾ ಮತ್ತು ಇರಾನ್",
+            "ಬ್ರಿಟನ್, ಯುಎಇ ಮತ್ತು ಸಿಂಗಾಪುರ"
+          ],
+          "why_kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ ಎಂದು ಅವರು ಹೆಸರಿಸಿದರು."
+        },
+        {
+          "q": "By when does the government plan to take the transmission network past 6.4 lakh circuit kilometres?",
+          "options": [
+            "March 2032",
+            "March 2030",
+            "March 2035",
+            "December 2029"
+          ],
+          "answer": 0,
+          "why": "The National Electricity Plan targets more than 6.4 lakh circuit kilometres and 23,000 GVA by March 2032.",
+          "q_kn": "ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ.ಗೆ ಏರಿಸುವ ಗುರಿ ಯಾವಾಗ?",
+          "options_kn": [
+            "ಮಾರ್ಚ್ 2032",
+            "ಮಾರ್ಚ್ 2030",
+            "ಮಾರ್ಚ್ 2035",
+            "ಡಿಸೆಂಬರ್ 2029"
+          ],
+          "why_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ. ಮತ್ತು 23,000 ಜಿವಿಎ ಗುರಿ."
+        },
+        {
+          "q": "How much have foreign portfolio investors put into Indian equities in December so far?",
+          "options": [
+            "Rs 30,684 crore",
+            "Rs 20,457 crore",
+            "Rs 13,000 crore",
+            "Rs 3,068 crore"
+          ],
+          "answer": 0,
+          "why": "FPIs put in Rs 30,684 crore in December so far, of which Rs 20,457 crore came through stock purchases.",
+          "q_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೋ ಹೂಡಿಕೆದಾರರು ಭಾರತೀಯ ಷೇರುಗಳಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿದ್ದಾರೆ?",
+          "options_kn": [
+            "30,684 ಕೋಟಿ ರೂಪಾಯಿ",
+            "20,457 ಕೋಟಿ ರೂಪಾಯಿ",
+            "13,000 ಕೋಟಿ ರೂಪಾಯಿ",
+            "3,068 ಕೋಟಿ ರೂಪಾಯಿ"
+          ],
+          "why_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ 30,684 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆಯಾಗಿದ್ದು, ಅದರಲ್ಲಿ 20,457 ಕೋಟಿ ರೂಪಾಯಿ ಷೇರು ಖರೀದಿಯಿಂದ ಬಂದಿದೆ."
+        }
+      ]
     },
     {
-     "id": "ka-27",
-     "en": "Kannada and Culture Minister Shivaraj Tangadagi warned on Sunday that police cases will be filed against anyone who sings more than the first two stanzas of Vande Mataram at official state events. Speaking in Koppal, he said the state's 8 September directive caps the national song at two stanzas for standard government functions and binds organisers and attendees alike, and that only events attended by the President, the Vice-President, the Prime Minister or the Governor are exempt. That order has been challenged in the Karnataka High Court. The dispute follows a programme in Gangavathi where MLA G Janardhana Reddy insisted on the full song, and objections by MP Jagadish Shettar in Belagavi and MP Basavaraj Bommai in Gadag to abridged versions.",
-     "kn": "ರಾಜ್ಯದ ಅಧಿಕೃತ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ವಂದೇ ಮಾತರಂನ ಮೊದಲ ಎರಡು ಪಾದಗಳಿಗಿಂತ ಹೆಚ್ಚು ಹಾಡಿದವರ ವಿರುದ್ಧ ಪೊಲೀಸ್ ಪ್ರಕರಣ ದಾಖಲಿಸಲಾಗುವುದು ಎಂದು ಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಸಚಿವ ಶಿವರಾಜ ತಂಗಡಗಿ ಭಾನುವಾರ ಎಚ್ಚರಿಕೆ ನೀಡಿದರು. ಕೊಪ್ಪಳದಲ್ಲಿ ಮಾತನಾಡಿದ ಅವರು, ಸೆಪ್ಟೆಂಬರ್ 8ರ ಸರ್ಕಾರದ ಆದೇಶದ ಪ್ರಕಾರ ಸಾಮಾನ್ಯ ಸರ್ಕಾರಿ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ರಾಷ್ಟ್ರಗೀತೆಯನ್ನು ಎರಡು ಪಾದಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಲಾಗಿದ್ದು, ಅದು ಆಯೋಜಕರು ಮತ್ತು ಭಾಗವಹಿಸುವವರಿಗೂ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂದರು. ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ವಿನಾಯಿತಿ ಇದೆ. ಈ ಆದೇಶವನ್ನು ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್‌ನಲ್ಲಿ ಪ್ರಶ್ನಿಸಲಾಗಿದೆ. ಗಂಗಾವತಿಯಲ್ಲಿ ಶಾಸಕ ಜಿ ಜನಾರ್ಧನ ರೆಡ್ಡಿ ಪೂರ್ಣ ಗೀತೆ ಹಾಡಿಸುವಂತೆ ಒತ್ತಾಯಿಸಿದ ಘಟನೆ, ಬೆಳಗಾವಿಯಲ್ಲಿ ಸಂಕ್ಷಿಪ್ತ ಆವೃತ್ತಿಗೆ ಸಂಸದ ಜಗದೀಶ ಶೆಟ್ಟರ್ ಆಕ್ಷೇಪ ಮತ್ತು ಗದಗದಲ್ಲಿ ಸಂಸದ ಬಸವರಾಜ ಬೊಮ್ಮಾಯಿ ಟೀಕೆಯ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಈ ವಿವಾದ ತೀವ್ರಗೊಂಡಿದೆ.",
-     "source": "https://www.deccanherald.com/india/karnataka/criminal-cases-for-singing-vande-mataram-beyond-two-stanzas-at-official-events-warns-karnataka-minister-tangadagi-4269011"
+      "id": "sports",
+      "name": "Sports",
+      "name_kn": "ಕ್ರೀಡೆ",
+      "items": [
+        {
+          "id": "s-12",
+          "en": "India beat Sri Lanka by 17 runs in the third Twenty20 international in Pune to complete a 3-0 series sweep. Vaibhav Sooryavanshi made 66 off 25 balls, captain Shreyas Iyer 51 and vice-captain Tilak Varma 54 as India reached 259 for 6, their fifth highest total, and Sri Lanka were all out for 242 in 19.4 overs. Mohammed Siraj took 2 for 35 with early strikes, while Dasun Shanaka fought alone for Sri Lanka with 78 off 29 balls. The match produced 39 sixes, the most in any contest between two full member nations.",
+          "kn": "ಪುಣೆಯಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು 17 ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿ ಸರಣಿಯನ್ನು 3-0 ಅಂತರದಿಂದ ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಮಾಡಿತು. ವೈಭವ್ ಸೂರ್ಯವಂಶಿ 25 ಎಸೆತಗಳಲ್ಲಿ 66 ರನ್, ನಾಯಕ ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ 51 ಮತ್ತು ಉಪನಾಯಕ ತಿಲಕ್ ವರ್ಮ 54 ರನ್ ಗಳಿಸಿದ್ದರಿಂದ ಭಾರತ 6 ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 259 ರನ್ ಗಳಿಸಿತು; ಇದು ಅವರ ಐದನೇ ಅತ್ಯಧಿಕ ಮೊತ್ತ. ಶ್ರೀಲಂಕಾ 19.4 ಓವರ್‌ಗಳಲ್ಲಿ 242ಕ್ಕೆ ಆಲೌಟ್ ಆಯಿತು. ಆರಂಭದಲ್ಲೇ ಎರಡು ವಿಕೆಟ್ ಪಡೆದ ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ 2/35 ಕೊಟ್ಟರು; ಶ್ರೀಲಂಕಾ ಪರವಾಗಿ ದಸುನ್ ಶಾನಕ 29 ಎಸೆತಗಳಲ್ಲಿ 78 ರನ್ ಬಾರಿಸಿ ಒಬ್ಬಂಟಿಯಾಗಿ ಹೋರಾಡಿದರು. ಈ ಪಂದ್ಯದಲ್ಲಿ ಒಟ್ಟು 39 ಸಿಕ್ಸರ್ ಬಿದ್ದವು; ಪೂರ್ಣ ಸದಸ್ಯ ರಾಷ್ಟ್ರಗಳ ನಡುವಿನ ಪಂದ್ಯವೊಂದರಲ್ಲಿ ಇದು ಗರಿಷ್ಠ.",
+          "source": "https://www.deccanherald.com/sports/cricket/sooryavanshi-siraj-star-as-india-complete-3-0-sweep-of-sri-lanka-win-3rd-t20i-by-17-runs-4269367"
+        },
+        {
+          "id": "s-11",
+          "en": "New Zealand bowled Australia out for 228 in their first innings after lunch on day two of the third Test at the Melbourne Cricket Ground. Australia lost their last three wickets for 33 runs after resuming on 195 for seven; Rachin Ravindra finished with 4-14 and Kyle Jamieson took 3-66, while captain Pat Cummins top-scored with 58. Glenn Phillips took a one-handed catch at leg gully to remove Steve Smith for 27.",
+          "kn": "ಮೆಲ್ಬರ್ನ್ ಕ್ರಿಕೆಟ್ ಮೈದಾನದಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಮೂರನೇ ಟೆಸ್ಟ್‌ನ ಎರಡನೇ ದಿನ ಮಧ್ಯಾಹ್ನದ ನಂತರ ಆಸ್ಟ್ರೇಲಿಯಾ ತನ್ನ ಮೊದಲ ಇನ್ನಿಂಗ್ಸ್‌ನಲ್ಲಿ 228 ರನ್‌ಗಳಿಗೆ ಆಲೌಟ್ ಆಯಿತು. 195ಕ್ಕೆ ಏಳು ವಿಕೆಟ್ ಎಂದು ಮರುಪ್ರಾರಂಭಿಸಿದ ಆಸ್ಟ್ರೇಲಿಯಾ ಕೊನೆಯ ಮೂರು ವಿಕೆಟ್‌ಗಳನ್ನು 33 ರನ್‌ಗಳಿಗೆ ಕಳೆದುಕೊಂಡಿತು; ರಚಿನ್ ರವೀಂದ್ರ 4-14, ಕೈಲ್ ಜೇಮಿಸನ್ 3-66 ಪಡೆದರು. ನಾಯಕ ಪ್ಯಾಟ್ ಕಮಿನ್ಸ್ 58 ರನ್ ಮಾಡಿದರು. ಸ್ಟೀವ್ ಸ್ಮಿತ್ ಅವರನ್ನು 27 ರನ್‌ಗೆ ಔಟ್ ಮಾಡಲು ಗ್ಲೆನ್ ಫಿಲಿಪ್ಸ್ ಲೆಗ್ ಗಲ್ಲಿ ಬಳಿ ಒನ್-ಹ್ಯಾಂಡ್ ಕ್ಯಾಚ್ ಹಿಡಿದರು.",
+          "source": "https://www.deccanherald.com/sports/cricket/australia-bowled-out-for-228-in-first-innings-of-boxing-day-test-against-new-zealand-4268816"
+        },
+        {
+          "id": "s-9",
+          "en": "India beat Sri Lanka by 30 runs in the second Twenty20 international at Cuttack to take an unassailable 2-0 lead in the three-match series. Put in to bat, India made 191 for eight with Ishan Kishan making 82 off 54 balls and taking the player of the match award; Sri Lanka, chasing 192, finished on 161 for seven. The third and final match is in Pune on Sunday at 7 pm.",
+          "kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಅಂತರರಾಷ್ಟ್ರೀಯ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು 30 ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿ ಮೂರು ಪಂದ್ಯಗಳ ಸರಣಿಯಲ್ಲಿ 2-0 ಮುನ್ನಡೆ ಸಾಧಿಸಿತು. ಮೊದಲು ಬ್ಯಾಟಿಂಗ್ ಮಾಡಿದ ಭಾರತ 8 ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 191 ರನ್ ಗಳಿಸಿತು; ಇಶಾನ್ ಕಿಶನ್ 54 ಎಸೆತಗಳಲ್ಲಿ 82 ರನ್ ಬಾರಿಸಿ ಪಂದ್ಯಶ್ರೇಷ್ಠರಾದರು. 192 ರನ್ ಗುರಿ ಬೆನ್ನಟ್ಟಿದ ಶ್ರೀಲಂಕಾ 20 ಓವರ್‌ಗಳಲ್ಲಿ 7 ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 161 ರನ್‌ಗಳಿಗೆ ಸೀಮಿತವಾಯಿತು. ಮೂರನೇ ಮತ್ತು ಅಂತಿಮ ಪಂದ್ಯ ಭಾನುವಾರ ಸಂಜೆ 7 ಗಂಟೆಗೆ ಪುಣೆಯ ಮಹಾರಾಷ್ಟ್ರ ಕ್ರಿಕೆಟ್ ಅಸೋಸಿಯೇಷನ್ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆಯಲಿದೆ.",
+          "source": "https://newsonair.gov.in/india-to-take-on-sri-lanka-in-2nd-t20-international-in-cuttack-tomorrow/"
+        },
+        {
+          "id": "s-10",
+          "en": "Australia will tour India for a five-Test Border-Gavaskar Trophy series starting next month, with Nagpur hosting the first Test from 21 to 25 January, followed by Chennai from 29 January to 2 February, Guwahati from 11 to 15 February, Ranchi from 19 to 23 February and Ahmedabad from 27 February to 3 March. Australian opener Travis Head said he has always enjoyed his battles with Mohammed Siraj and called the Indian pacer a fierce competitor on the field.",
+          "kn": "ಆಸ್ಟ್ರೇಲಿಯಾ ಮುಂದಿನ ತಿಂಗಳಿನಿಂದ ಐದು ಟೆಸ್ಟ್ ಪಂದ್ಯಗಳ ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿ ಸರಣಿಗಾಗಿ ಭಾರತ ಪ್ರವಾಸ ಮಾಡಲಿದೆ. ಮೊದಲ ಟೆಸ್ಟ್ ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ, ನಂತರ ಜನವರಿ 29ರಿಂದ ಫೆಬ್ರವರಿ 2ರವರೆಗೆ ಚೆನ್ನೈ, ಫೆಬ್ರವರಿ 11ರಿಂದ 15ರವರೆಗೆ ಗುವಾಹಟಿ, ಫೆಬ್ರವರಿ 19ರಿಂದ 23ರವರೆಗೆ ರಾಂಚಿ ಮತ್ತು ಫೆಬ್ರವರಿ 27ರಿಂದ ಮಾರ್ಚ್ 3ರವರೆಗೆ ಅಹಮದಾಬಾದ್‌ನಲ್ಲಿ ಪಂದ್ಯ ನಡೆಯಲಿದೆ. ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ ಜೊತೆಗಿನ ಹೋರಾಟವನ್ನು ಯಾವಾಗಲೂ ಆನಂದಿಸಿದ್ದೇನೆ ಎಂದು ಆಸ್ಟ್ರೇಲಿಯಾದ ಆರಂಭಿಕ ಬ್ಯಾಟರ್ ಟ್ರಾವಿಸ್ ಹೆಡ್ ಹೇಳಿದ್ದು, ಅವರನ್ನು ಮೈದಾನದಲ್ಲಿ ಉಗ್ರ ಪ್ರತಿಸ್ಪರ್ಧಿ ಎಂದು ಬಣ್ಣಿಸಿದರು.",
+          "source": "https://www.deccanherald.com/sports/cricket/ive-always-enjoyed-battles-with-mohammed-siraj-travis-head-4268099"
+        },
+        {
+          "id": "s-7",
+          "en": "Rohit Sharma has climbed two places to fourth in the ICC men's ODI batting rankings after his two centuries in the home series against Sri Lanka, which India won 2-1. Captain Shubman Gill and Virat Kohli hold the top two positions. Jasprit Bumrah rose 19 places to 24th in the bowling rankings and Ravindra Jadeja 41 places to 42nd.",
+          "kn": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧದ ಸ್ವದೇಶಿ ಸರಣಿಯಲ್ಲಿ ಎರಡು ಶತಕ ಬಾರಿಸಿದ ನಂತರ ರೋಹಿತ್ ಶರ್ಮಾ ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದಿದ್ದಾರೆ; ಭಾರತ ಆ ಸರಣಿಯನ್ನು 2-1ಕ್ಕೆ ಗೆದ್ದಿತ್ತು. ನಾಯಕ ಶುಭಮನ್ ಗಿಲ್ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಮೊದಲ ಎರಡು ಸ್ಥಾನಗಳಲ್ಲಿದ್ದಾರೆ. ಬೌಲಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ಜಸ್‌ಪ್ರೀತ್ ಬುಮ್ರಾ 19 ಸ್ಥಾನ ಏರಿ 24ನೇ ಸ್ಥಾನಕ್ಕೆ, ರವೀಂದ್ರ ಜಡೇಜಾ 41 ಸ್ಥಾನ ಏರಿ 42ನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದಿದ್ದಾರೆ.",
+          "source": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/"
+        },
+        {
+          "id": "s-8",
+          "en": "India finished on top of the medal table at the Asian Youth Archery Championships in Sharjah for the first time, with a record 19 medals: 10 gold, seven silver and two bronze. The 10 golds were half of the 20 titles on offer and beat India's previous best of seven in 2024, with a clean sweep of all five Compound under-18 golds.",
+          "kn": "ಶಾರ್ಜಾದಲ್ಲಿ ನಡೆದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಮೊದಲ ಬಾರಿಗೆ ಪದಕ ಪಟ್ಟಿಯಲ್ಲಿ ಅಗ್ರಸ್ಥಾನ ಪಡೆಯಿತು; ಒಟ್ಟು 19 ಪದಕಗಳು: 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು. 20 ಪ್ರಶಸ್ತಿಗಳಲ್ಲಿ 10 ಚಿನ್ನ ಗೆದ್ದಿದ್ದು, 2024ರ ಏಳು ಚಿನ್ನದ ಹಿಂದಿನ ದಾಖಲೆಯನ್ನು ಮೀರಿಸಿತು; ಕಾಂಪೌಂಡ್ ಅಂಡರ್-18 ವಿಭಾಗದ ಐದೂ ಚಿನ್ನಗಳನ್ನು ಗೆದ್ದು ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಮಾಡಿತು.",
+          "source": "https://newsonair.gov.in/india-win-19-medals-including-10-gold-to-top-medals-tally-at-asian-youth-archery-championships-in-sharjah/"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "By what margin did India beat Sri Lanka in the second T20I at Cuttack?",
+          "options": [
+            "30 runs",
+            "5 wickets",
+            "154 runs",
+            "7 wickets"
+          ],
+          "answer": 0,
+          "why": "India won by 30 runs to take a 2-0 lead, with Ishan Kishan making 82 off 54 balls.",
+          "q_kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು?",
+          "options_kn": [
+            "30 ರನ್",
+            "5 ವಿಕೆಟ್",
+            "154 ರನ್",
+            "7 ವಿಕೆಟ್"
+          ],
+          "why_kn": "ಭಾರತ 30 ರನ್‌ಗಳಿಂದ ಗೆದ್ದು 2-0 ಮುನ್ನಡೆ ಪಡೆಯಿತು; ಇಶಾನ್ ಕಿಶನ್ 54 ಎಸೆತಗಳಲ್ಲಿ 82 ರನ್ ಮಾಡಿದರು."
+        },
+        {
+          "q": "Where will the first Test of the Border-Gavaskar Trophy be played?",
+          "options": [
+            "Nagpur",
+            "Chennai",
+            "Guwahati",
+            "Ranchi"
+          ],
+          "answer": 0,
+          "why": "Nagpur hosts the first Test from 21 to 25 January.",
+          "q_kn": "ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿಯ ಮೊದಲ ಟೆಸ್ಟ್ ಎಲ್ಲಿ ನಡೆಯಲಿದೆ?",
+          "options_kn": [
+            "ನಾಗಪುರ",
+            "ಚೆನ್ನೈ",
+            "ಗುವಾಹಟಿ",
+            "ರಾಂಚಿ"
+          ],
+          "why_kn": "ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ ಮೊದಲ ಟೆಸ್ಟ್."
+        },
+        {
+          "q": "Who has climbed to fourth in the ICC men's ODI batting rankings?",
+          "options": [
+            "Rohit Sharma",
+            "Shubman Gill",
+            "Virat Kohli",
+            "Ishan Kishan"
+          ],
+          "answer": 0,
+          "why": "Rohit Sharma climbed two places to fourth after his two centuries against Sri Lanka.",
+          "q_kn": "ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಏರಿದವರು ಯಾರು?",
+          "options_kn": [
+            "ರೋಹಿತ್ ಶರ್ಮಾ",
+            "ಶುಬ್‌ಮನ್ ಗಿಲ್",
+            "ವಿರಾಟ್ ಕೊಹ್ಲಿ",
+            "ಇಶಾನ್ ಕಿಶನ್"
+          ],
+          "why_kn": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧದ ಎರಡು ಶತಕಗಳ ನಂತರ ರೋಹಿತ್ ಶರ್ಮಾ ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದರು."
+        },
+        {
+          "q": "How many medals did India win at the Asian Youth Archery Championships in Sharjah?",
+          "options": [
+            "19",
+            "10",
+            "7",
+            "23"
+          ],
+          "answer": 0,
+          "why": "India topped the medal table with a record 19 medals: 10 gold, seven silver and two bronze.",
+          "q_kn": "ಶಾರ್ಜಾದಲ್ಲಿ ನಡೆದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಪದಕ ಗೆದ್ದಿತು?",
+          "options_kn": [
+            "19",
+            "10",
+            "7",
+            "23"
+          ],
+          "why_kn": "ಭಾರತ 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು ಸೇರಿ ದಾಖಲೆಯ 19 ಪದಕಗಳೊಂದಿಗೆ ಪದಕ ಪಟ್ಟಿಯಲ್ಲಿ ಮುಂಚೂಣಿಯಲ್ಲಿತ್ತು."
+        }
+      ]
     },
     {
-     "id": "ka-28",
-     "en": "Deputy Chief Minister G Parameshwara rejected the Opposition's claims that Karnataka is heading towards financial bankruptcy, saying the state remains financially strong. Speaking at a student felicitation event in Mandya on Sunday, he said the government spends Rs 52,000 crore a year on the five guarantee schemes promised in its election manifesto, and cited the Rs 24,000 crore Yettinahole drinking water project as evidence that the state can still fund large development work. He also accused the Union government of step-motherly treatment and of denying Karnataka its rightful share of funds.",
-     "kn": "ಕರ್ನಾಟಕ ದಿವಾಳಿಯ ಅಂಚಿನಲ್ಲಿದೆ ಎಂಬ ವಿರೋಧ ಪಕ್ಷಗಳ ಆರೋಪವನ್ನು ತಳ್ಳಿಹಾಕಿದ ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ ಪರಮೇಶ್ವರ, ರಾಜ್ಯ ಆರ್ಥಿಕವಾಗಿ ಸದೃಢವಾಗಿದೆ ಎಂದು ಹೇಳಿದರು. ಭಾನುವಾರ ಮಂಡ್ಯದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳ ಸನ್ಮಾನ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಮಾತನಾಡಿದ ಅವರು, ಚುನಾವಣಾ ಪ್ರಣಾಳಿಕೆಯಲ್ಲಿ ಭರವಸೆ ನೀಡಿದ ಐದು ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳಿಗೆ ವರ್ಷಕ್ಕೆ 52,000 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚ ಮಾಡಲಾಗುತ್ತಿದೆ ಎಂದರು; 24,000 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚದ ಯೆಟ್ಟಿನಹೊಳೆ ಕುಡಿಯುವ ನೀರಿನ ಯೋಜನೆಯನ್ನು ಉದಾಹರಣೆಯಾಗಿ ನೀಡಿ, ರಾಜ್ಯ ದಿವಾಳಿಯಾಗಿದ್ದರೆ ಇಷ್ಟು ದೊಡ್ಡ ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿ ಸಾಧ್ಯವಾಗುತ್ತಿರಲಿಲ್ಲ ಎಂದು ಪ್ರಶ್ನಿಸಿದರು. ಕೇಂದ್ರ ಸರ್ಕಾರ ಕರ್ನಾಟಕಕ್ಕೆ ಮಲತಾಯಿ ಧೋರಣೆ ತೋರುತ್ತಿದ್ದು, ರಾಜ್ಯದ ನ್ಯಾಯಯುತ ಪಾಲನ್ನು ನೀಡುತ್ತಿಲ್ಲ ಎಂದು ಅವರು ಆರೋಪಿಸಿದರು.",
-     "source": "https://www.deccanherald.com/india/karnataka/mysuru/karnataka-remains-financially-strong-deputy-cm-parameshwara-hits-back-at-bankruptcy-claims-4269094"
+      "id": "technology",
+      "name": "Technology",
+      "name_kn": "ತಂತ್ರಜ್ಞಾನ",
+      "items": [
+        {
+          "id": "t-14",
+          "en": "The IT Ministry has formally asked Meta to fix the automated systems that remove posts on Facebook and Instagram, after summoning the company over large-scale takedowns. Ministry sources said Meta will be given a time frame to act, and that the ministry is unhappy with the language used and the volume of takedowns done automatically. Meta's transparency report showed it restricted more than 5.4 million items in India between January and June 2026, against 41,400 in the preceding six months, and the company attributed the rise to its obligations under the amended IT rules.",
+          "kn": "ಫೇಸ್‌ಬುಕ್ ಮತ್ತು ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್‌ನಲ್ಲಿ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೆಗೆಯುವ ವ್ಯವಸ್ಥೆಯನ್ನು ಸರಿಪಡಿಸುವಂತೆ ಕೇಂದ್ರ ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಸಚಿವಾಲಯ ಮೆಟಾ ಕಂಪನಿಗೆ ಔಪಚಾರಿಕವಾಗಿ ಸೂಚಿಸಿದೆ. ದೊಡ್ಡ ಪ್ರಮಾಣದಲ್ಲಿ ಪೋಸ್ಟ್‌ಗಳನ್ನು ತೆಗೆದಿರುವ ಬಗ್ಗೆ ಕಂಪನಿಯನ್ನು ಕರೆಸಿ ವಿಚಾರಣೆ ನಡೆಸಿದ ಬಳಿಕ ಈ ಸೂಚನೆ ಬಂದಿದೆ. ಕ್ರಮಕ್ಕೆ ನಿರ್ದಿಷ್ಟ ಗಡುವು ನೀಡಲಾಗುವುದು ಎಂದು ಸಚಿವಾಲಯದ ಮೂಲಗಳು ತಿಳಿಸಿವೆ; ಬಳಸುತ್ತಿರುವ ಭಾಷೆ ಮತ್ತು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೆಗೆಯುತ್ತಿರುವ ಪ್ರಮಾಣದ ಬಗ್ಗೆ ಸಚಿವಾಲಯ ಅಸಮಾಧಾನ ವ್ಯಕ್ತಪಡಿಸಿದೆ. 2026ರ ಜನವರಿಯಿಂದ ಜೂನ್‌ವರೆಗೆ ಭಾರತದಲ್ಲಿ 54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ವಿಷಯಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿರುವುದಾಗಿ ಮೆಟಾದ ಪಾರದರ್ಶಕತಾ ವರದಿ ತಿಳಿಸಿದೆ; ಹಿಂದಿನ ಆರು ತಿಂಗಳಲ್ಲಿ ಈ ಸಂಖ್ಯೆ 41,400 ಆಗಿತ್ತು. ತಿದ್ದುಪಡಿ ಮಾಡಿದ ಐಟಿ ನಿಯಮಗಳ ಅಡಿಯಲ್ಲಿ ತನಗಿರುವ ಕರ್ತವ್ಯದಿಂದಾಗಿ ಈ ಹೆಚ್ಚಳ ಎಂದು ಕಂಪನಿ ಹೇಳಿದೆ.",
+          "source": "https://www.deccanherald.com/india/govt-asks-meta-to-fix-its-automated-content-takedowns-from-facebook-instagram-report-4269976"
+        },
+        {
+          "id": "t-13",
+          "en": "India's cyber security agency CERT-In warned on Monday that a vulnerability in Apple products is being actively exploited, and asked users of iPhones, iPads, Macs and other devices to install the latest software. It is its second high-severity advisory on Apple products in a week. The advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, so devices updated only to 27.3, the version named in the 21 December advisory, need a newer update. CERT-In listed the flaw as CVE-2026-145459 and said an attacker could exploit it by persuading a user to visit a malicious site.",
+          "kn": "ಆ್ಯಪಲ್ ಉತ್ಪನ್ನಗಳಲ್ಲಿನ ದುರ್ಬಲತೆಯನ್ನು ಸಕ್ರಿಯವಾಗಿ ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳಲಾಗುತ್ತಿದೆ ಎಂದು ಭಾರತದ ಸೈಬರ್ ಭದ್ರತಾ ಸಂಸ್ಥೆ ಸಿಇಆರ್‌ಟಿ-ಇನ್ ಸೋಮವಾರ ಎಚ್ಚರಿಕೆ ನೀಡಿದ್ದು, ಐಫೋನ್, ಐಪ್ಯಾಡ್, ಮ್ಯಾಕ್ ಸೇರಿ ಎಲ್ಲ ಸಾಧನಗಳ ಬಳಕೆದಾರರು ಇತ್ತೀಚಿನ ಸಾಫ್ಟ್‌ವೇರ್ ನವೀಕರಣ ಸ್ಥಾಪಿಸುವಂತೆ ಸೂಚಿಸಿದೆ. ಆ್ಯಪಲ್ ಉತ್ಪನ್ನಗಳ ಬಗ್ಗೆ ಒಂದು ವಾರದಲ್ಲಿ ಇದು ಎರಡನೇ ಹೆಚ್ಚಿನ ತೀವ್ರತೆಯ ಸಲಹೆಯಾಗಿದೆ. ಐಒಎಸ್ ಮತ್ತು ಐಪ್ಯಾಡ್‌ಒಎಸ್ 27.3.1ಕ್ಕಿಂತ ಹಳೆಯ ಆವೃತ್ತಿ ಇರುವ ಐಫೋನ್ ಮತ್ತು ಐಪ್ಯಾಡ್‌ಗಳಿಗೆ ಈ ಸಲಹೆ ಅನ್ವಯಿಸುತ್ತದೆ; ಡಿಸೆಂಬರ್ 21ರ ಸಲಹೆಯಲ್ಲಿ ಸೂಚಿಸಿದ್ದ 27.3 ಆವೃತ್ತಿಗೆ ಮಾತ್ರ ನವೀಕರಿಸಿದ ಸಾಧನಗಳಿಗೆ ಇನ್ನೂ ಹೊಸ ನವೀಕರಣ ಬೇಕು. ಈ ದುರ್ಬಲತೆಯನ್ನು ಸಿವಿಇ-2026-145459 ಎಂದು ಗುರುತಿಸಲಾಗಿದ್ದು, ಬಳಕೆದಾರರನ್ನು ಮೋಸದ ತಾಣಕ್ಕೆ ಕಳುಹಿಸುವ ಮೂಲಕ ದಾಳಿಕೋರರು ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳಬಹುದು ಎಂದು ಸಿಇಆರ್‌ಟಿ-ಇನ್ ತಿಳಿಸಿದೆ.",
+          "source": "https://www.deccanherald.com/technology/apple-flaw-being-actively-exploited-says-cert-in-second-high-severity-alert-in-a-week-4269804"
+        },
+        {
+          "id": "t-12",
+          "en": "Several Indian banks have reported cyber attacks in December, including suspicious activity in banking systems, exposure of customer data, unauthorised transactions and temporary shutdowns of digital services. The latest were Axis Bank and Mumbai-based Saraswat Bank: Saraswat suspended banking services on Sunday as a precaution and said no customer account was affected, while Axis told the NSE and BSE it had detected an incident but its operations were unaffected. Bank of India suspended several digital services days earlier after a suspected attack attempt, and Bank of Maharashtra, Kotak Mahindra Bank, Indian Bank, Punjab & Sind Bank and CSB Bank also reported breaches this month. Bank of Maharashtra said fraudsters siphoned off Rs 92.54 crore by manipulating its online banking system.",
+          "kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಹಲವು ಭಾರತೀಯ ಬ್ಯಾಂಕುಗಳು ಸೈಬರ್ ದಾಳಿಗಳನ್ನು ವರದಿ ಮಾಡಿವೆ; ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆಗಳಲ್ಲಿ ಅನುಮಾನಾಸ್ಪದ ಚಟುವಟಿಕೆ, ಗ್ರಾಹಕರ ಮಾಹಿತಿ ಸೋರಿಕೆ, ಅನಧಿಕೃತ ವಹಿವಾಟುಗಳು ಮತ್ತು ಡಿಜಿಟಲ್ ಸೇವೆಗಳ ತಾತ್ಕಾಲಿಕ ಸ್ಥಗಿತ ಇವುಗಳಲ್ಲಿ ಸೇರಿವೆ. ಇತ್ತೀಚಿನವು ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್ ಮತ್ತು ಮುಂಬೈ ಮೂಲದ ಸಾರಸ್ವತ್ ಬ್ಯಾಂಕ್: ಸಾರಸ್ವತ್ ಭಾನುವಾರ ಮುನ್ನೆಚ್ಚರಿಕೆಯಾಗಿ ಬ್ಯಾಂಕಿಂಗ್ ಸೇವೆಗಳನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಿ, ಯಾವುದೇ ಗ್ರಾಹಕರ ಖಾತೆಗೆ ಹಾನಿಯಾಗಿಲ್ಲ ಎಂದು ತಿಳಿಸಿತು; ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್ ತನಗೆ ಸೈಬರ್ ಘಟನೆ ಪತ್ತೆಯಾಗಿದೆ ಎಂದು ಎನ್‌ಎಸ್‌ಇ ಮತ್ತು ಬಿಎಸ್‌ಇಗೆ ಮಾಹಿತಿ ನೀಡಿದರೂ ತನ್ನ ಕಾರ್ಯಾಚರಣೆಗಳಿಗೆ ಧಕ್ಕೆಯಾಗಿಲ್ಲ ಎಂದು ಹೇಳಿತು. ಕೆಲವು ದಿನಗಳ ಮೊದಲು ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ ಅನುಮಾನಾಸ್ಪದ ದಾಳಿಯ ಪ್ರಯತ್ನದ ಬಳಿಕ ಹಲವು ಡಿಜಿಟಲ್ ಸೇವೆಗಳನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಿತ್ತು. ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ, ಕೋಟಕ್ ಮಹೀಂದ್ರಾ ಬ್ಯಾಂಕ್, ಇಂಡಿಯನ್ ಬ್ಯಾಂಕ್, ಪಂಜಾಬ್ ಆ್ಯಂಡ್ ಸಿಂಧ್ ಬ್ಯಾಂಕ್ ಮತ್ತು ಸಿಎಸ್‌ಬಿ ಬ್ಯಾಂಕ್ ಕೂಡ ಈ ತಿಂಗಳು ಉಲ್ಲಂಘನೆಗಳನ್ನು ವರದಿ ಮಾಡಿವೆ. ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆಯನ್ನು ಬದಲಾಯಿಸಿ 92.54 ಕೋಟಿ ರೂಪಾಯಿ ದೋಚಲಾಗಿದೆ ಎಂದು ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ ತಿಳಿಸಿತ್ತು.",
+          "source": "https://www.deccanherald.com/business/companies/from-axis-bank-to-sbi-several-indian-banks-face-cyber-attack-in-december-4269610"
+        },
+        {
+          "id": "t-11",
+          "en": "Bengaluru Electricity Supply Company has reported a LockBit 3.0 ransomware attack on its SRTPV and DSPV application server hosted on Microsoft Azure, which made its web application and website inaccessible. According to the complaint filed by a BESCOM official, the attack on 24 December encrypted all files on the server including its MySQL 8.0 database, changed file extensions to LockBit and left a ransom note on the server desktop; the disruption was detected around 3.30 pm and an FIR has been filed.",
+          "kn": "ಮೈಕ್ರೋಸಾಫ್ಟ್ ಅಜೂರ್‌ನಲ್ಲಿ ಹೋಸ್ಟ್ ಮಾಡಲಾಗಿದ್ದ ತನ್ನ ಎಸ್‌ಆರ್‌ಟಿಪಿವಿ ಮತ್ತು ಡಿಎಸ್‌ಪಿವಿ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ 3.0 ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ ನಡೆದಿದೆ ಎಂದು ಬೆಂಗಳೂರು ವಿದ್ಯುತ್ ಸರಬರಾಜು ಕಂಪನಿ (ಬೆಸ್ಕಾಂ) ವರದಿ ಮಾಡಿದೆ; ಇದರಿಂದ ಅದರ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್ ಮತ್ತು ವೆಬ್‌ಸೈಟ್ ಪ್ರವೇಶಿಸಲಾಗದಂತಾಗಿದೆ. ಡಿಸೆಂಬರ್ 24ರಂದು ನಡೆದ ದಾಳಿಯಲ್ಲಿ ಸರ್ವರ್‌ನ ಎಲ್ಲ ಫೈಲ್‌ಗಳು, ಅದರಲ್ಲಿ ಪ್ರಮುಖ ಮೈಎಸ್‌ಕ್ಯೂಎಲ್ 8.0 ಡೇಟಾಬೇಸ್ ಕೂಡ, ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿವೆ; ಫೈಲ್ ವಿಸ್ತರಣೆಗಳನ್ನು 'ಲಾಕ್‌ಬಿಟ್' ಎಂದು ಬದಲಿಸಿ ಸರ್ವರ್ ಡೆಸ್ಕ್‌ಟಾಪ್‌ನಲ್ಲಿ ಸಂಚಿಕೆ ಪತ್ರ ಬಿಡಲಾಗಿದೆ ಎಂದು ಬೆಸ್ಕಾಂ ಅಧಿಕಾರಿಯ ದೂರಿನಲ್ಲಿ ತಿಳಿಸಲಾಗಿದೆ. ಮಧ್ಯಾಹ್ನ 3.30ರ ಸುಮಾರಿಗೆ ಅಡಚಣೆ ಪತ್ತೆಯಾಗಿದ್ದು ಎಫ್‌ಐಆರ್ ದಾಖಲಾಗಿದೆ.",
+          "source": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-power-utilitys-server-hit-by-lockbit-30-ransomware-attack-fir-filed-4268484"
+        },
+        {
+          "id": "t-8",
+          "en": "Electronics and IT Minister Ashwini Vaishnaw released a consultation paper on online safety aimed at protecting citizens from cyberbullying, financial fraud, impersonation and other online harm, and called for criminal proceedings against those behind online abuse with platforms removing abusive content immediately. He said citizens must have a strong voice to report such incidents, and flagged the rise in digital arrest scams and cyber fraud, citing National Crime Records Bureau data.",
+          "kn": "ಇಂಟರ್ನೆಟ್ ಮತ್ತು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ, ನಕಲಿ ಗುರುತು ಸೇರಿ ವಿವಿಧ ರೀತಿಯ ಹಾನಿಯಿಂದ ನಾಗರಿಕರನ್ನು ರಕ್ಷಿಸುವ ಉದ್ದೇಶದ ಒಪ್ಪಂದ ಪತ್ರವನ್ನು (ಕನ್ಸಲ್ಟೇಶನ್ ಪೇಪರ್) ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಮತ್ತು ಐಟಿ ಸಚಿವ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬಿಡುಗಡೆ ಮಾಡಿದರು; ಆನ್‌ಲೈನ್ ದುರುಪಯೋಗದ ಆರೋಪಿಗಳ ವಿರುದ್ಧ ಕ್ರಿಮಿನಲ್ ಕ್ರಮ ಜರುಗಿಸಬೇಕು ಮತ್ತು ಅವಹೇಳನಕಾರಿ ವಿಷಯವನ್ನು ತಕ್ಷಣ ತೆಗೆದುಹಾಕುವಂತೆ ವೇದಿಕೆಗಳಿಗೆ ಸೂಚಿಸಿದರು. ಇಂತಹ ಘಟನೆಗಳನ್ನು ವರದಿ ಮಾಡಲು ನಾಗರಿಕರಿಗೆ ಬಲವಾದ ಧ್ವನಿ ಇರಬೇಕು ಎಂದ ಅವರು, ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಮತ್ತು ಸೈಬರ್ ವಂಚನೆ ಪ್ರಕರಣಗಳ ಹೆಚ್ಚಳದ ಬಗ್ಗೆ ರಾಷ್ಟ್ರೀಯ ಅಪರಾಧ ದಾಖಲೆ ಬ್ಯೂರೋ (ಎನ್‌ಸಿಆರ್‌ಬಿ) ಮಾಹಿತಿ ಉಲ್ಲೇಖಿಸಿ ಕಳವಳ ವ್ಯಕ್ತಪಡಿಸಿದರು.",
+          "source": "https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which ransomware hit BESCOM's application server?",
+          "options": [
+            "LockBit 3.0",
+            "WannaCry",
+            "REvil",
+            "Conti"
+          ],
+          "answer": 0,
+          "why": "A LockBit 3.0 attack encrypted files including the MySQL database on the Azure-hosted server.",
+          "q_kn": "ಬೆಸ್ಕಾಂ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್‌ಗೆ ಯಾವ ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ ನಡೆಸಿತು?",
+          "options_kn": [
+            "ಲಾಕ್‌ಬಿಟ್ 3.0",
+            "ವಾನಾಕ್ರೈ",
+            "ಆರ್‌ಇವಿಲ್",
+            "ಕಾಂಟಿ"
+          ],
+          "why_kn": "ಅಜೂರ್ ಸರ್ವರ್‌ನಲ್ಲಿ ಮೈಎಸ್‌ಕ್ಯೂಎಲ್ ಡೇಟಾಬೇಸ್ ಸೇರಿ ಫೈಲ್‌ಗಳನ್ನು ಲಾಕ್‌ಬಿಟ್ 3.0 ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿತು."
+        },
+        {
+          "q": "What did the IT Minister release to seek views on protecting citizens from online harm?",
+          "options": [
+            "A consultation paper on online safety",
+            "A new IT rules notification",
+            "A draft data bill",
+            "A cybercrime helpline"
+          ],
+          "answer": 0,
+          "why": "Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and other harms.",
+          "q_kn": "ಆನ್‌ಲೈನ್ ಹಾನಿಯಿಂದ ನಾಗರಿಕರ ರಕ್ಷಣೆ ಬಗ್ಗೆ ಅಭಿಪ್ರಾಯ ಕೇಳಲು ಐಟಿ ಸಚಿವರು ಏನನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದರು?",
+          "options_kn": [
+            "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಸಮಾಲೋಚನಾ ಪತ್ರ",
+            "ಹೊಸ ಐಟಿ ನಿಯಮ ಅಧಿಸೂಚನೆ",
+            "ಕರಡು ದತ್ತಾಂಶ ಮಸೂದೆ",
+            "ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿ"
+          ],
+          "why_kn": "ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ ಸೇರಿ ವಿವಿಧ ಹಾನಿಗಳನ್ನು ಒಳಗೊಂಡ ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಸಮಾಲೋಚನಾ ಪತ್ರ ಬಿಡುಗಡೆ ಮಾಡಲಾಯಿತು."
+        },
+        {
+          "q": "Which bank said fraudsters siphoned off Rs 92.54 crore by manipulating its online banking system?",
+          "options": [
+            "Bank of Maharashtra",
+            "Axis Bank",
+            "Saraswat Bank",
+            "CSB Bank"
+          ],
+          "answer": 0,
+          "why": "Bank of Maharashtra reported the Rs 92.54 crore fraud as several banks, including Axis and Saraswat, disclosed cyber incidents in December.",
+          "q_kn": "ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆಯನ್ನು ಬದಲಾಯಿಸಿ 92.54 ಕೋಟಿ ರೂಪಾಯಿ ದೋಚಲಾಗಿದೆ ಎಂದು ಯಾವ ಬ್ಯಾಂಕ್ ತಿಳಿಸಿತು?",
+          "options_kn": [
+            "ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ",
+            "ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್",
+            "ಸಾರಸ್ವತ್ ಬ್ಯಾಂಕ್",
+            "ಸಿಎಸ್‌ಬಿ ಬ್ಯಾಂಕ್"
+          ],
+          "why_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಆಕ್ಸಿಸ್ ಮತ್ತು ಸಾರಸ್ವತ್ ಸೇರಿ ಹಲವು ಬ್ಯಾಂಕುಗಳು ಸೈಬರ್ ಘಟನೆಗಳನ್ನು ಬಹಿರಂಗಪಡಿಸಿದ ಸಂದರ್ಭದಲ್ಲಿ ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ 92.54 ಕೋಟಿ ರೂಪಾಯಿ ವಂಚನೆ ವರದಿ ಮಾಡಿತ್ತು."
+        },
+        {
+          "q": "Which version of iOS fixes the Apple flaw CERT-In warned about on Monday?",
+          "options": [
+            "27.3.1",
+            "27.3",
+            "26.4",
+            "28.0"
+          ],
+          "answer": 0,
+          "why": "The advisory covers iPhones and iPads older than iOS and iPadOS 27.3.1, so devices on 27.3 from the earlier advisory need a newer update.",
+          "q_kn": "ಸೋಮವಾರ ಸಿಇಆರ್‌ಟಿ-ಇನ್ ಎಚ್ಚರಿಕೆ ನೀಡಿದ ಆ್ಯಪಲ್ ದುರ್ಬಲತೆಯನ್ನು ಸರಿಪಡಿಸುವ ಐಒಎಸ್ ಆವೃತ್ತಿ ಯಾವುದು?",
+          "options_kn": [
+            "27.3.1",
+            "27.3",
+            "26.4",
+            "28.0"
+          ],
+          "why_kn": "ಐಒಎಸ್ ಮತ್ತು ಐಪ್ಯಾಡ್‌ಒಎಸ್ 27.3.1ಕ್ಕಿಂತ ಹಳೆಯ ಸಾಧನಗಳಿಗೆ ಸಲಹೆ ಅನ್ವಯಿಸುತ್ತದೆ; 27.3ರಲ್ಲಿರುವ ಸಾಧನಗಳಿಗೆ ಹೊಸ ನವೀಕರಣ ಬೇಕು."
+        }
+      ]
     }
-   ],
-   "quiz": [
-    {
-     "q": "Under the state directive, how many stanzas of Vande Mataram may be sung at a standard official Karnataka event?",
-     "options": [
-      "Two",
-      "One",
-      "Three",
-      "The full song"
-     ],
-     "answer": 0,
-     "why": "The 8 September directive caps the national song at two stanzas, and only events attended by the President, Vice-President, Prime Minister or Governor are exempt.",
-     "q_kn": "ರಾಜ್ಯದ ಆದೇಶದ ಪ್ರಕಾರ ಸಾಮಾನ್ಯ ಅಧಿಕೃತ ಕರ್ನಾಟಕ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ವಂದೇ ಮಾತರಂನ ಎಷ್ಟು ಪಾದಗಳನ್ನು ಹಾಡಬಹುದು?",
-     "options_kn": [
-      "ಎರಡು",
-      "ಒಂದು",
-      "ಮೂರು",
-      "ಪೂರ್ಣ ಗೀತೆ"
-     ],
-     "why_kn": "ಸೆಪ್ಟೆಂಬರ್ 8ರ ಆದೇಶ ರಾಷ್ಟ್ರಗೀತೆಯನ್ನು ಎರಡು ಪಾದಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಿದೆ; ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ವಿನಾಯಿತಿ."
-    },
-    {
-     "q": "How much does Karnataka spend a year on its five guarantee schemes, according to Deputy Chief Minister G Parameshwara?",
-     "options": [
-      "Rs 52,000 crore",
-      "Rs 24,000 crore",
-      "Rs 19,200 crore",
-      "Rs 30,000 crore"
-     ],
-     "answer": 0,
-     "why": "Parameshwara said the state spends Rs 52,000 crore a year on the five guarantees and cited the Rs 24,000 crore Yettinahole project as proof of its financial strength.",
-     "q_kn": "ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ ಪರಮೇಶ್ವರ ಅವರ ಪ್ರಕಾರ ರಾಜ್ಯದ ಐದು ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ಎಷ್ಟು ವೆಚ್ಚವಾಗುತ್ತಿದೆ?",
-     "options_kn": [
-      "52,000 ಕೋಟಿ ರೂಪಾಯಿ",
-      "24,000 ಕೋಟಿ ರೂಪಾಯಿ",
-      "19,200 ಕೋಟಿ ರೂಪಾಯಿ",
-      "30,000 ಕೋಟಿ ರೂಪಾಯಿ"
-     ],
-     "why_kn": "ಐದು ಗ್ಯಾರಂಟಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ 52,000 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಗುತ್ತಿದೆ ಎಂದು ಪರಮೇಶ್ವರ ಹೇಳಿದ್ದು, 24,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಯೆಟ್ಟಿನಹೊಳೆ ಯೋಜನೆಯನ್ನು ಆರ್ಥಿಕ ಸದೃಢತೆಯ ಉದಾಹರಣೆಯಾಗಿ ನೀಡಿದರು."
-    },
-    {
-     "q": "Where is the forest department searching for the tiger that killed a man in Kodagu?",
-     "options": [
-      "Begur in Ponnampet taluk",
-      "Kushalnagar in Somwarpet taluk",
-      "Gonikoppal in Mysuru district",
-      "Aanekadu in Hassan district"
-     ],
-     "answer": 0,
-     "why": "The operation is at Begur in Ponnampet taluk of Kodagu, with drones in use and cages placed at five locations.",
-     "q_kn": "ಕೊಡಗಿನಲ್ಲಿ ಮನುಷ್ಯನನ್ನು ಕೊಂದ ಹುಲಿಯನ್ನು ಅರಣ್ಯ ಇಲಾಖೆ ಎಲ್ಲಿ ಹುಡುಕುತ್ತಿದೆ?",
-     "options_kn": [
-      "ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರು",
-      "ಸೋಮವಾರಪೇಟೆ ತಾಲೂಕಿನ ಕುಶಾಲನಗರ",
-      "ಮೈಸೂರು ಜಿಲ್ಲೆಯ ಗೋಣಿಕೊಪ್ಪಲು",
-      "ಹಾಸನ ಜಿಲ್ಲೆಯ ಆನೆಕಾಡು"
-     ],
-     "why_kn": "ಕೊಡಗಿನ ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರಿನಲ್ಲಿ ಶೋಧ ನಡೆಯುತ್ತಿದ್ದು, ಡ್ರೋನ್ ಬಳಸಲಾಗುತ್ತಿದೆ ಮತ್ತು ಐದು ಸ್ಥಳಗಳಲ್ಲಿ ಬೋನುಗಳಿವೆ."
-    },
-    {
-     "q": "Which children must Karnataka's new guidelines help enrol in school for the 2027-28 academic year?",
-     "options": [
-      "Children aged six to 18 with special needs",
-      "Children aged three to six",
-      "Only children with vision impairment",
-      "Children in classes 9 to 12"
-     ],
-     "answer": 0,
-     "why": "The department asked authorities to identify children aged six to 18 with special needs and enrol them for 2027-28, with Braille, large-print and audio books, sign-language support, transport allowance and home-based education for severe disabilities.",
-     "q_kn": "2027-28 ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ಯಾವ ಮಕ್ಕಳನ್ನು ಶಾಲೆಗೆ ದಾಖಲಿಸಲು ಕರ್ನಾಟಕದ ಹೊಸ ಮಾರ್ಗಸೂಚಿಗಳು ಸಹಾಯ ಮಾಡುತ್ತವೆ?",
-     "options_kn": [
-      "ವಿಶೇಷ ಅಗತ್ಯವುಳ್ಳ 6ರಿಂದ 18 ವರ್ಷದ ಮಕ್ಕಳು",
-      "3ರಿಂದ 6 ವರ್ಷದ ಮಕ್ಕಳು",
-      "ದೃಷ್ಟಿ ವೈಕಲ್ಯವಿರುವ ಮಕ್ಕಳು ಮಾತ್ರ",
-      "9ರಿಂದ 12ನೇ ತರಗತಿಯ ಮಕ್ಕಳು"
-     ],
-     "why_kn": "ವಿಶೇಷ ಅಗತ್ಯವುಳ್ಳ 6ರಿಂದ 18 ವರ್ಷದ ಮಕ್ಕಳನ್ನು ಗುರುತಿಸಿ 2027-28 ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ದಾಖಲಿಸುವಂತೆ ಇಲಾಖೆ ಸೂಚಿಸಿದೆ; ಬ್ರೇಲ್, ದೊಡ್ಡ ಅಕ್ಷರ ಮತ್ತು ಧ್ವನಿ ಪುಸ್ತಕ, ಸಂಜ್ಞಾ ಭಾಷಾ ಬೆಂಬಲ, ಸಾರಿಗೆ ಭತ್ಯೆ ಮತ್ತು ತೀವ್ರ ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ಮನೆ ಶಿಕ್ಷಣ ಒದಗಿಸಲಾಗುತ್ತದೆ."
-    }
-   ]
-  },
-  {
-   "id": "national",
-   "name": "National",
-   "name_kn": "ರಾಷ್ಟ್ರೀಯ",
-   "items": [
-    {
-     "id": "n-46",
-     "en": "Three Army personnel were killed and a fourth was still missing after an avalanche swept through a forward area in the Machil sector along the Line of Control in north Kashmir's Kupwara district. The avalanche struck on Sunday and trapped four soldiers under heavy snow; the bodies of three were recovered in a search and rescue operation and efforts continued to find the fourth. It came amid a series of avalanches in Kashmir's higher reaches after three days of intense snowfall and rain.",
-     "kn": "ಉತ್ತರ ಕಾಶ್ಮೀರದ ಕುಪ್ವಾರ ಜಿಲ್ಲೆಯ ನಿಯಂತ್ರಣ ರೇಖೆಯ ಉದ್ದಕ್ಕೂ ಮಚಿಲ್ ಕ್ಷೇತ್ರದ ಮುಂಚೂಣಿ ಪ್ರದೇಶದಲ್ಲಿ ಹಿಮ ಕುಸಿತ ಸಂಭವಿಸಿ ಮೂವರು ಸೇನಾ ಸಿಬ್ಬಂದಿ ಮೃತಪಟ್ಟಿದ್ದು, ನಾಲ್ಕನೆಯವರಿಗಾಗಿ ಹುಡುಕಾಟ ಮುಂದುವರಿದಿದೆ. ಭಾನುವಾರ ಸಂಭವಿಸಿದ ಹಿಮ ಕುಸಿತದಲ್ಲಿ ನಾಲ್ವರು ಸೈನಿಕರು ಭಾರೀ ಹಿಮದಡಿ ಸಿಲುಕಿದ್ದರು; ರಕ್ಷಣಾ ಕಾರ್ಯಾಚರಣೆಯಲ್ಲಿ ಮೂವರ ಮೃತದೇಹಗಳು ಪತ್ತೆಯಾದವು. ಮೂರು ದಿನಗಳ ತೀವ್ರ ಹಿಮಪಾತ ಮತ್ತು ಮಳೆಯ ಬಳಿಕ ಕಾಶ್ಮೀರದ ಎತ್ತರ ಪ್ರದೇಶಗಳಲ್ಲಿ ಸರಣಿ ಹಿಮ ಕುಸಿತಗಳು ಸಂಭವಿಸುತ್ತಿರುವ ನಡುವೆ ಈ ಘಟನೆ ನಡೆದಿದೆ.",
-     "source": "https://www.deccanherald.com/india/jammu-and-kashmir/three-army-soldiers-killed-in-kashmir-avalanche-one-missing-4269968"
-    },
-    {
-     "id": "n-45",
-     "en": "The National Testing Agency has proposed a common aptitude test for college admissions, modelled on the SAT and the GRE, to cut the number of entrance examinations students sit and give more weight to Class 12 board marks. The proposal is before a high-powered task force on examination reforms headed by Infosys co-founder Nandan Nilekani. The undergraduate test would assess reasoning, critical thinking, quantitative aptitude, reading and writing alongside board marks, students could take the computer-based test more than once a year, and institutions would consider their best score.",
-     "kn": "ವಿದ್ಯಾರ್ಥಿಗಳು ಬರೆಯುವ ಪ್ರವೇಶ ಪರೀಕ್ಷೆಗಳ ಸಂಖ್ಯೆ ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು 12ನೇ ತರಗತಿಯ ಬೋರ್ಡ್ ಅಂಕಗಳಿಗೆ ಹೆಚ್ಚಿನ ಮಹತ್ವ ನೀಡಲು, ಎಸ್‌ಎಟಿ ಮತ್ತು ಜಿಆರ್‌ಇ ಮಾದರಿಯ ಸಾಮಾನ್ಯ ಆಪ್ಟಿಟ್ಯೂಡ್ ಪರೀಕ್ಷೆಯನ್ನು ಕಾಲೇಜು ಪ್ರವೇಶಕ್ಕೆ ಪ್ರಸ್ತಾಪಿಸಿದೆ ಎಂದು ರಾಷ್ಟ್ರೀಯ ಪರೀಕ್ಷಾ ಸಂಸ್ಥೆ (ಎನ್‌ಟಿಎ) ತಿಳಿಸಿದೆ. ಇನ್ಫೋಸಿಸ್ ಸಹಸಂಸ್ಥಾಪಕ ನಂದನ್ ನಿಲೇಕಣಿ ನೇತೃತ್ವದ ಪರೀಕ್ಷಾ ಸುಧಾರಣೆಗಳ ಉನ್ನತಾಧಿಕಾರ ಸಮಿತಿಯ ಮುಂದೆ ಈ ಪ್ರಸ್ತಾವ ಇದೆ. ಪದವಿಪೂರ್ವ ಪರೀಕ್ಷೆಯಲ್ಲಿ ತಾರ್ಕಿಕ ಚಿಂತನೆ, ವಿಮರ್ಶಾತ್ಮಕ ಚಿಂತನೆ, ಪರಿಮಾಣಾತ್ಮಕ ಸಾಮರ್ಥ್ಯ, ಓದು ಮತ್ತು ಬರವಣಿಗೆಯನ್ನು ಬೋರ್ಡ್ ಅಂಕಗಳ ಜೊತೆಗೆ ಮೌಲ್ಯಮಾಪನ ಮಾಡಲಾಗುತ್ತದೆ; ವಿದ್ಯಾರ್ಥಿಗಳು ವರ್ಷಕ್ಕೆ ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಬಾರಿ ಕಂಪ್ಯೂಟರ್ ಆಧಾರಿತ ಪರೀಕ್ಷೆ ಬರೆಯಬಹುದು ಮತ್ತು ಸಂಸ್ಥೆಗಳು ಅವರ ಅತ್ಯುತ್ತಮ ಅಂಕವನ್ನು ಪರಿಗಣಿಸುತ್ತವೆ.",
-     "source": "https://www.deccanherald.com/education/nta-proposes-common-aptitude-test-for-college-admissions-here-is-what-it-means-for-students-4269634"
-    },
-    {
-     "id": "n-44",
-     "en": "The pilgrimage to the Mata Vaishno Devi shrine atop the Trikuta Hills in Jammu and Kashmir's Reasi district resumed on Monday after a three-day suspension because of bad weather. The yatra had been stopped on Friday evening as a precaution after heavy rain and forecasts of wet weather until 27 December. Its resumption brought relief to thousands of pilgrims stranded in Katra, the base camp, where long queues formed and there was a rush outside the RFID registration centres.",
-     "kn": "ಜಮ್ಮು-ಕಾಶ್ಮೀರದ ರಿಯಾಸಿ ಜಿಲ್ಲೆಯ ತ್ರಿಕೂಟ ಬೆಟ್ಟದ ಮೇಲಿನ ಮಾತಾ ವೈಷ್ಣೋದೇವಿ ದೇವಸ್ಥಾನದ ಯಾತ್ರೆ, ಹವಾಮಾನ ವೈಪರೀತ್ಯದಿಂದ ಮೂರು ದಿನ ಸ್ಥಗಿತಗೊಂಡಿದ್ದ ಬಳಿಕ ಸೋಮವಾರ ಪುನರಾರಂಭವಾಯಿತು. ಭಾರೀ ಮಳೆ ಮತ್ತು ಡಿಸೆಂಬರ್ 27ರವರೆಗೆ ಮಳೆ ಮುಂದುವರಿಯುವ ಮುನ್ಸೂಚನೆ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಶುಕ್ರವಾರ ಸಂಜೆ ಮುನ್ನೆಚ್ಚರಿಕೆಯಾಗಿ ಯಾತ್ರೆಯನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಲಾಗಿತ್ತು. ಯಾತ್ರೆ ಪುನರಾರಂಭವಾದುದರಿಂದ ಬೇಸ್ ಕ್ಯಾಂಪ್ ಕಟ್ರಾದಲ್ಲಿ ಸಿಲುಕಿದ್ದ ಸಾವಿರಾರು ಯಾತ್ರಿಕರಿಗೆ ನೆಮ್ಮದಿ ದೊರೆತಿದ್ದು, ಅಲ್ಲಿ ಉದ್ದ ಸಾಲುಗಳು ಕಂಡುಬಂದವು ಮತ್ತು ಆರ್‌ಎಫ್‌ಐಡಿ ನೋಂದಣಿ ಕೇಂದ್ರಗಳ ಹೊರಗೆ ಜನಸಂದಣಿ ಉಂಟಾಯಿತು.",
-     "source": "https://www.deccanherald.com/india/jammu-and-kashmir/mata-vaishno-devi-pilgrimage-resumes-after-3-day-suspension-due-to-inclement-weather-4269594"
-    },
-    {
-     "id": "n-43",
-     "en": "The Supreme Court has warned that Chief Secretaries of states and Union Territories could face contempt proceedings for failing to carry out its directions on protecting victims of human trafficking. A bench of Justices J B Pardiwala and R Mahadevan, monitoring its 29 May 2026 judgment on a petition by Prajwala that set out a Victim Protection Plan for rescue, rehabilitation and reintegration, said repeated directions had not turned into action on the ground. In its 14 December order the bench said states must give reasons for non-compliance and warned that contempt notices would follow if they did not respond by the next hearing. Only Andhra Pradesh, Arunachal Pradesh, Kerala and Puducherry had notified recognised welfare institutions, 14 states and Union Territories gave no information on doing so, and five had not complied.",
-     "kn": "ಮಾನವ ಕಳ್ಳಸಾಗಣೆ ಬಲಿಪಶುಗಳ ರಕ್ಷಣೆಗೆ ಸಂಬಂಧಿಸಿದ ತನ್ನ ನಿರ್ದೇಶನಗಳನ್ನು ಜಾರಿಗೊಳಿಸದಿದ್ದರೆ ರಾಜ್ಯಗಳು ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ವಿರುದ್ಧ ನ್ಯಾಯಾಲಯದ ಅವಮಾನ (ಕಂಟೆಂಪ್ಟ್) ಕ್ರಮ ತೆಗೆದುಕೊಳ್ಳಬಹುದು ಎಂದು ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ. ರಕ್ಷಣೆ, ಪುನರ್ವಸತಿ ಮತ್ತು ಮರುಸಂಯೋಜನೆಗೆ ಬಲಿಪಶು ರಕ್ಷಣಾ ಯೋಜನೆ ರೂಪಿಸಿದ್ದ ಮೇ 29, 2026ರ ತೀರ್ಪಿನ ಜಾರಿ ಪರಿಶೀಲನೆ ನಡೆಸುತ್ತಿರುವ ನ್ಯಾಯಮೂರ್ತಿ ಜೆ ಬಿ ಪರ್ದಿವಾಲಾ ಮತ್ತು ಆರ್ ಮಹಾದೇವನ್ ಅವರ ಪೀಠ, ಪದೇ ಪದೇ ನೀಡಿದ ನಿರ್ದೇಶನಗಳು ನೆಲದ ಮಟ್ಟದಲ್ಲಿ ಕ್ರಿಯೆಯಾಗಿ ಪರಿಣಮಿಸಿಲ್ಲ ಎಂದು ಅಸಮಾಧಾನ ವ್ಯಕ್ತಪಡಿಸಿತು. ಡಿಸೆಂಬರ್ 14ರ ಆದೇಶದಲ್ಲಿ, ಪಾಲನೆ ಮಾಡದಿರುವುದಕ್ಕೆ ಕಾರಣ ನೀಡಬೇಕು ಎಂದೂ, ಮುಂದಿನ ವಿಚಾರಣೆಗೆ ಮೊದಲು ಪ್ರತಿಕ್ರಿಯಿಸದಿದ್ದರೆ ಕಂಟೆಂಪ್ಟ್ ನೋಟಿಸ್ ಜಾರಿಯಾಗುತ್ತದೆ ಎಂದೂ ಪೀಠ ಹೇಳಿತು. ಮಾನ್ಯತೆ ಪಡೆದ ಕಲ್ಯಾಣ ಸಂಸ್ಥೆಗಳನ್ನು ಅಧಿಸೂಚಿಸಿದ್ದು ಆಂಧ್ರಪ್ರದೇಶ, ಅರುಣಾಚಲ ಪ್ರದೇಶ, ಕೇರಳ ಮತ್ತು ಪುದುಚೇರಿ ಮಾತ್ರ; 14 ರಾಜ್ಯಗಳು ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳು ಈ ಬಗ್ಗೆ ಮಾಹಿತಿ ನೀಡಿಲ್ಲ, ಐದು ಪ್ರದೇಶಗಳು ಅನುಪಾಲನೆ ಮಾಡಿಲ್ಲ.",
-     "source": "https://www.deccanherald.com/india/supreme-court-warns-chief-secretaries-of-contempt-over-human-trafficking-plan-4269556"
-    },
-    {
-     "id": "n-41",
-     "en": "The India Meteorological Department has issued a red warning for heavy to extremely heavy rain and snowfall over Jammu and Kashmir and Ladakh for the next two days under a western disturbance. Its director general, Dr Mrityunjay Mahapatra, said scattered rain is expected over Uttarakhand, Himachal Pradesh, Punjab, Haryana and western Uttar Pradesh. Dense fog is forecast over the northeastern states, Sikkim, West Bengal, Jharkhand, Odisha and Delhi till Tuesday, with a severe cold day in Himachal Pradesh and a cold day in Uttarakhand on Monday, cold wave conditions over Saurashtra and Kutch, and advice to fishermen to stay out of the Arabian Sea till Tuesday.",
-     "kn": "ಪಶ್ಚಿಮ ಚಂಡಮಾರುತದ ಪ್ರಭಾವದಿಂದ ಮುಂದಿನ ಎರಡು ದಿನ ಜಮ್ಮು-ಕಾಶ್ಮೀರ ಮತ್ತು ಲಡಾಖ್‌ನಲ್ಲಿ ಭಾರೀಯಿಂದ ಅತಿ ಭಾರೀ ಮಳೆ ಹಾಗೂ ಹಿಮಪಾತ ಸಾಧ್ಯತೆ ಇರುವುದರಿಂದ ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆ ಕೆಂಪು ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ. ಉತ್ತರಾಖಂಡ, ಹಿಮಾಚಲ ಪ್ರದೇಶ, ಪಂಜಾಬ್, ಹರಿಯಾಣ ಮತ್ತು ಪಶ್ಚಿಮ ಉತ್ತರ ಪ್ರದೇಶಗಳಲ್ಲಿ ಅಲ್ಲಲ್ಲಿ ಮಳೆ ಸಾಧ್ಯತೆ ಇದೆ ಎಂದು ಇಲಾಖೆಯ ಮಹಾನಿರ್ದೇಶಕ ಡಾ. ಮೃತ್ಯುಂಜಯ ಮಹಾಪಾತ್ರ ತಿಳಿಸಿದರು. ಈಶಾನ್ಯ ರಾಜ್ಯಗಳು, ಸಿಕ್ಕಿಂ, ಪಶ್ಚಿಮ ಬಂಗಾಳ, ಜಾರ್ಖಂಡ್, ಒಡಿಶಾ ಮತ್ತು ದೆಹಲಿಯಲ್ಲಿ ಮಂಗಳವಾರದವರೆಗೆ ದಟ್ಟ ಮಂಜು; ಸೋಮವಾರ ಹಿಮಾಚಲದಲ್ಲಿ ತೀವ್ರ ಶೀತದಿನ ಮತ್ತು ಉತ್ತರಾಖಂಡದಲ್ಲಿ ಶೀತದಿನ; ಸೌರಾಷ್ಟ್ರ ಮತ್ತು ಕಚ್‌ನಲ್ಲಿ ಶೀತ ಅಲೆ ಇರಲಿದೆ. ಮಂಗಳವಾರದವರೆಗೆ ಮೀನುಗಾರರು ಅರಬ್ಬೀ ಸಮುದ್ರಕ್ಕೆ ತೆರಳಬೇಡಿ ಎಂದು ಸೂಚಿಸಲಾಗಿದೆ.",
-     "source": "https://newsonair.gov.in/imd-issues-red-alert-for-extremely-heavy-rainfall-snowfall-in-jk-ladakh-for-next-two-days/"
-    },
-    {
-     "id": "n-42",
-     "en": "The National Testing Agency has released the provisional answer keys for the UGC-NET December 2026 examination. Candidates can see their answer keys, question papers and recorded responses on the official UGC-NET portal, and the window to challenge the keys is open till 29 December.",
-     "kn": "ಯುಜಿಸಿ-ನೆಟ್ ಡಿಸೆಂಬರ್ 2026 ಪರೀಕ್ಷೆಯ ತಾತ್ಕಾಲಿಕ ಉತ್ತರ ಕೀಲಿಗಳನ್ನು ರಾಷ್ಟ್ರೀಯ ಪರೀಕ್ಷಾ ಸಂಸ್ಥೆ (ಎನ್‌ಟಿಎ) ಬಿಡುಗಡೆ ಮಾಡಿದೆ. ಅಭ್ಯರ್ಥಿಗಳು ತಮ್ಮ ಉತ್ತರ ಕೀಲಿಗಳು, ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಮತ್ತು ದಾಖಲಾದ ಉತ್ತರಗಳನ್ನು ಅಧಿಕೃತ ಯುಜಿಸಿ-ನೆಟ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಡಬಹುದು. ಕೀಲಿಗಳಿಗೆ ಆಕ್ಷೇಪ ಸಲ್ಲಿಸುವ ಅವಕಾಶ ಡಿಸೆಂಬರ್ 29ರವರೆಗೆ ಇದೆ.",
-     "source": "https://newsonair.gov.in/nta-releases-provisional-answer-keys-for-ugc-net-december-2026/"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "For which two regions has the IMD issued a red warning for the next two days?",
-     "options": [
-      "Jammu and Kashmir, and Ladakh",
-      "Himachal Pradesh and Uttarakhand",
-      "Sikkim and West Bengal",
-      "Saurashtra and Kutch"
-     ],
-     "answer": 0,
-     "why": "The red warning is for heavy to extremely heavy rain and snowfall over Jammu and Kashmir and Ladakh under a western disturbance.",
-     "q_kn": "ಮುಂದಿನ ಎರಡು ದಿನಗಳಿಗೆ ಹವಾಮಾನ ಇಲಾಖೆ ಯಾವ ಎರಡು ಪ್ರದೇಶಗಳಿಗೆ ಕೆಂಪು ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ?",
-     "options_kn": [
-      "ಜಮ್ಮು-ಕಾಶ್ಮೀರ ಮತ್ತು ಲಡಾಖ್",
-      "ಹಿಮಾಚಲ ಪ್ರದೇಶ ಮತ್ತು ಉತ್ತರಾಖಂಡ",
-      "ಸಿಕ್ಕಿಂ ಮತ್ತು ಪಶ್ಚಿಮ ಬಂಗಾಳ",
-      "ಸೌರಾಷ್ಟ್ರ ಮತ್ತು ಕಚ್"
-     ],
-     "why_kn": "ಪಶ್ಚಿಮ ಚಂಡಮಾರುತದಿಂದ ಜಮ್ಮು-ಕಾಶ್ಮೀರ ಮತ್ತು ಲಡಾಖ್‌ನಲ್ಲಿ ಭಾರೀಯಿಂದ ಅತಿ ಭಾರೀ ಮಳೆ ಹಾಗೂ ಹಿಮಪಾತ ಸಾಧ್ಯತೆಗೆ ಕೆಂಪು ಎಚ್ಚರಿಕೆ ನೀಡಲಾಗಿದೆ."
-    },
-    {
-     "q": "Till what date can candidates challenge the UGC-NET December 2026 provisional answer keys?",
-     "options": [
-      "29 December",
-      "31 December",
-      "27 December",
-      "5 January"
-     ],
-     "answer": 0,
-     "why": "The NTA said the answer key challenge window remains open till 29 December.",
-     "q_kn": "ಯುಜಿಸಿ-ನೆಟ್ ಡಿಸೆಂಬರ್ 2026ರ ತಾತ್ಕಾಲಿಕ ಉತ್ತರ ಕೀಲಿಗಳಿಗೆ ಯಾವ ದಿನಾಂಕದವರೆಗೆ ಆಕ್ಷೇಪ ಸಲ್ಲಿಸಬಹುದು?",
-     "options_kn": [
-      "ಡಿಸೆಂಬರ್ 29",
-      "ಡಿಸೆಂಬರ್ 31",
-      "ಡಿಸೆಂಬರ್ 27",
-      "ಜನವರಿ 5"
-     ],
-     "why_kn": "ಉತ್ತರ ಕೀಲಿಗಳಿಗೆ ಆಕ್ಷೇಪ ಸಲ್ಲಿಸುವ ಅವಕಾಶ ಡಿಸೆಂಬರ್ 29ರವರೆಗೆ ಇದೆ ಎಂದು ಎನ್‌ಟಿಎ ತಿಳಿಸಿದೆ."
-    },
-    {
-     "q": "What did the Supreme Court warn Chief Secretaries about, in its order on protecting trafficking victims?",
-     "options": [
-      "Contempt proceedings if its directions are not carried out",
-      "Loss of central funds for their states",
-      "A CBI inquiry into their departments",
-      "Immediate transfer from their posts"
-     ],
-     "answer": 0,
-     "why": "The bench warned that contempt notices would follow if states and Union Territories did not respond on implementing its Victim Protection Plan by the next hearing.",
-     "q_kn": "ಕಳ್ಳಸಾಗಣೆ ಬಲಿಪಶುಗಳ ರಕ್ಷಣೆಗೆ ಸಂಬಂಧಿಸಿದ ತನ್ನ ಆದೇಶದಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳಿಗೆ ಯಾವ ಎಚ್ಚರಿಕೆ ನೀಡಿತು?",
-     "options_kn": [
-      "ನಿರ್ದೇಶನಗಳನ್ನು ಜಾರಿಗೊಳಿಸದಿದ್ದರೆ ಅವಮಾನ (ಕಂಟೆಂಪ್ಟ್) ಕ್ರಮ",
-      "ರಾಜ್ಯಗಳಿಗೆ ಕೇಂದ್ರ ನಿಧಿ ಕಡಿತ",
-      "ಇಲಾಖೆಗಳ ಮೇಲೆ ಸಿಬಿಐ ತನಿಖೆ",
-      "ಕೂಡಲೇ ವರ್ಗಾವಣೆ"
-     ],
-     "why_kn": "ಮುಂದಿನ ವಿಚಾರಣೆಗೆ ಮೊದಲು ಬಲಿಪಶು ರಕ್ಷಣಾ ಯೋಜನೆಯ ಜಾರಿ ಬಗ್ಗೆ ಪ್ರತಿಕ್ರಿಯಿಸದಿದ್ದರೆ ಕಂಟೆಂಪ್ಟ್ ನೋಟಿಸ್ ಜಾರಿಯಾಗುತ್ತದೆ ಎಂದು ಪೀಠ ಎಚ್ಚರಿಸಿತು."
-    },
-    {
-     "q": "After how many days of suspension did the Mata Vaishno Devi pilgrimage resume?",
-     "options": [
-      "Three days",
-      "One day",
-      "Five days",
-      "Seven days"
-     ],
-     "answer": 0,
-     "why": "The yatra was stopped on Friday evening as a precaution over heavy rain and resumed on Monday morning after the weather improved.",
-     "q_kn": "ಎಷ್ಟು ದಿನಗಳ ಸ್ಥಗಿತದ ನಂತರ ಮಾತಾ ವೈಷ್ಣೋದೇವಿ ಯಾತ್ರೆ ಪುನರಾರಂಭವಾಯಿತು?",
-     "options_kn": [
-      "ಮೂರು ದಿನ",
-      "ಒಂದು ದಿನ",
-      "ಐದು ದಿನ",
-      "ಏಳು ದಿನ"
-     ],
-     "why_kn": "ಭಾರೀ ಮಳೆಯ ಮುನ್ನೆಚ್ಚರಿಕೆಯಿಂದ ಶುಕ್ರವಾರ ಸಂಜೆ ಯಾತ್ರೆ ಸ್ಥಗಿತಗೊಳಿಸಲಾಗಿತ್ತು; ಹವಾಮಾನ ಸುಧಾರಿಸಿದ ಬಳಿಕ ಸೋಮವಾರ ಬೆಳಗ್ಗೆ ಪುನರಾರಂಭವಾಯಿತು."
-    }
-   ]
-  },
-  {
-   "id": "world",
-   "name": "World",
-   "name_kn": "ವಿಶ್ವ",
-   "items": [
-    {
-     "id": "w-37",
-     "en": "US President Donald Trump said on Monday that the US military had launched a precision strike against Cuba, destroying a military facility and naval shipyard in the port of Havana. In a statement posted on Truth Social, he said the Southern Command struck to eliminate what he called a significant offensive drone and missile programme, that the site was where the Cuban government had been building and testing attack drones that could threaten the United States, and that the strike was completely successful with all offensive weapons eliminated. He warned that a much more powerful and severe attack would follow if Cuba made any offensive move against the United States. The Kremlin called the strike an unprovoked act of aggression, with aide Yuri Ushakov saying it could affect US-Russia relations to some degree.",
-     "kn": "ಸೋಮವಾರ ಅಮೆರಿಕ ಸೇನೆ ಕ್ಯೂಬಾ ವಿರುದ್ಧ ನಿಖರ ದಾಳಿ ನಡೆಸಿದೆ ಎಂದು ಅಮೆರಿಕ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ಹೇಳಿದರು; ಹವಾನಾ ಬಂದರಿನಲ್ಲಿನ ಮಿಲಿಟರಿ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆ ಧ್ವಂಸಗೊಂಡಿತು. ಟ್ರುತ್ ಸೋಶಿಯಲ್‌ನಲ್ಲಿ ಪ್ರಕಟಿಸಿದ ಹೇಳಿಕೆಯಲ್ಲಿ, ಕ್ಯೂಬಾದ ಗಮನಾರ್ಹ ಆಕ್ರಮಣಕಾರಿ ಡ್ರೋನ್ ಮತ್ತು ಕ್ಷಿಪಣಿ ಕಾರ್ಯಕ್ರಮ ನಾಶಪಡಿಸಲು ದಕ್ಷಿಣ ಕಮಾಂಡ್ ದಾಳಿ ನಡೆಸಿತು ಎಂದೂ, ಅಮೆರಿಕಕ್ಕೆ ಅಪಾಯವೊಡ್ಡಬಲ್ಲ ದಾಳಿ ಡ್ರೋನ್‌ಗಳನ್ನು ಅಲ್ಲೇ ತಯಾರಿಸಿ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತಿತ್ತು ಎಂದೂ, ದಾಳಿ ಸಂಪೂರ್ಣ ಯಶಸ್ವಿಯಾಗಿದ್ದು ಎಲ್ಲ ಆಕ್ರಮಣಕಾರಿ ಶಸ್ತ್ರಾಸ್ತ್ರಗಳು ನಾಶವಾದವು ಎಂದೂ ತಿಳಿಸಿದರು. ಕ್ಯೂಬಾ ಅಮೆರಿಕದ ವಿರುದ್ಧ ಯಾವುದೇ ಆಕ್ರಮಣಕಾರಿ ಕ್ರಮ ಕೈಗೊಂಡರೆ ಇನ್ನೂ ಬಲಿಷ್ಠ ಮತ್ತು ತೀವ್ರ ದಾಳಿ ನಡೆಸಲಾಗುವುದು ಎಂದು ಅವರು ಎಚ್ಚರಿಕೆ ನೀಡಿದರು. ಈ ದಾಳಿಯನ್ನು ಕ್ರೆಮ್ಲಿನ್ 'ಪ್ರಚೋದನೆ ಇಲ್ಲದ ಆಕ್ರಮಣ' ಎಂದು ಖಂಡಿಸಿದ್ದು, ಇದು ಅಮೆರಿಕ-ರಷ್ಯಾ ಸಂಬಂಧಗಳ ಮೇಲೆ ಸ್ವಲ್ಪ ಮಟ್ಟಿಗೆ ಪರಿಣಾಮ ಬೀರಬಹುದು ಎಂದು ಕ್ರೆಮ್ಲಿನ್ ಸಲಹೆಗಾರ ಯೂರಿ ಉಷಾಕೊವ್ ಹೇಳಿದರು.",
-     "source": "https://www.deccanherald.com/world/us-military-launched-precision-strike-against-cuba-trump-4269742"
-    },
-    {
-     "id": "w-38",
-     "en": "India advised its citizens in Bangladesh on Monday to exercise utmost caution, restrict their movements and avoid areas where protests and demonstrations are taking place, citing the evolving security situation there. The Ministry of External Affairs advisory, which also covers students, asks Indian students not to leave their hostel or campus premises if the situation worsens, and urges people to stay alert to their surroundings. It follows unrest around former prime minister Sheikh Hasina's planned return, with protests in Benapole and other parts of Bangladesh.",
-     "kn": "ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿನ ಬದಲಾಗುತ್ತಿರುವ ಭದ್ರತಾ ಪರಿಸ್ಥಿತಿ ಹಿನ್ನೆಲೆಯಲ್ಲಿ, ಅಲ್ಲಿರುವ ಭಾರತೀಯರಿಗೆ ಅತ್ಯಂತ ಜಾಗರೂಕರಾಗಿರಲು, ತಮ್ಮ ಸಂಚಾರವನ್ನು ಮಿತಿಗೊಳಿಸಲು ಮತ್ತು ಪ್ರತಿಭಟನೆ ಹಾಗೂ ಪ್ರದರ್ಶನಗಳು ನಡೆಯುವ ಪ್ರದೇಶಗಳನ್ನು ತಪ್ಪಿಸಲು ಭಾರತ ಸೋಮವಾರ ಸೂಚನೆ ನೀಡಿದೆ. ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಈ ಸಲಹೆಯು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೂ ಅನ್ವಯಿಸುತ್ತದೆ; ಪರಿಸ್ಥಿತಿ ಹದಗೆಟ್ಟರೆ ಭಾರತೀಯ ವಿದ್ಯಾರ್ಥಿಗಳು ಹಾಸ್ಟೆಲ್ ಅಥವಾ ಕ್ಯಾಂಪಸ್ ಆವರಣದಿಂದ ಹೊರಬರಬಾರದು ಎಂದು ಸೂಚಿಸಲಾಗಿದೆ. ಪದಚ್ಯುತ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ ಅವರ ಮರಳುವಿಕೆ ಕುರಿತು ಬೆನಾಪೋಲ್ ಮತ್ತು ಇತರ ಕಡೆಗಳಲ್ಲಿ ಪ್ರತಿಭಟನೆಗಳು ನಡೆಯುತ್ತಿರುವ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಈ ಸಲಹೆ ಬಂದಿದೆ.",
-     "source": "https://www.deccanherald.com/world/asia/india-advises-citizens-in-bangladesh-to-restrict-movement-avoid-protest-sites-amid-unrest-4269709"
-    },
-    {
-     "id": "w-36",
-     "en": "US President Donald Trump referred to Taiwan as part of China in a social media post on Sunday, a statement seemingly at odds with long-standing American policy on the island and Beijing. He made the reference in a Truth Social post criticising a bill meant to keep advanced AI chips from China, saying almost all chips are made in China (Taiwan), and that the bill, which becomes law after 10 days without his signature, would do serious damage to China-US relations. Taiwan's foreign ministry said the island and China are not subordinate to each other, that Taiwan is Taiwan, and called its partnership with Washington the most vital deterrent against China disrupting regional peace.",
-     "kn": "ಭಾನುವಾರ ಸಾಮಾಜಿಕ ಜಾಲತಾಣದ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಅಮೆರಿಕ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ತೈವಾನ್ ಅನ್ನು ಚೀನಾದ ಭಾಗ ಎಂದು ಉಲ್ಲೇಖಿಸಿದ್ದು, ದ್ವೀಪ ಮತ್ತು ಬೀಜಿಂಗ್ ಬಗ್ಗೆ ಅಮೆರಿಕದ ದೀರ್ಘಕಾಲದ ನೀತಿಗೆ ವಿರುದ್ಧವಾಗಿ ಕಾಣುತ್ತದೆ. ಚೀನಾಕ್ಕೆ ಸುಧಾರಿತ ಎಐ ಚಿಪ್‌ಗಳು ಹೋಗದಂತೆ ತಡೆಯುವ ಮಸೂದೆಯನ್ನು ಟೀಕಿಸಿ ಅವರು ಟ್ರುತ್ ಸೋಶಿಯಲ್ ಪೋಸ್ಟ್ ಮಾಡಿದ್ದರು; 'ಬಹುತೇಕ ಎಲ್ಲ ಚಿಪ್‌ಗಳು ಚೀನಾದಲ್ಲೇ (ತೈವಾನ್!) ತಯಾರಾಗುತ್ತವೆ' ಎಂದು ಬರೆದಿದ್ದರು. ಅಧ್ಯಕ್ಷರ ಸಹಿ ಇಲ್ಲದೆಯೂ 10 ದಿನಗಳ ನಂತರ ಕಾನೂನಾಗುವ ಈ ಮಸೂದೆ ಚೀನಾ-ಅಮೆರಿಕ ಸಂಬಂಧಗಳಿಗೆ ಗಂಭೀರ ಹಾನಿ ಮಾಡುತ್ತದೆ ಎಂದು ಅವರು ಹೇಳಿದ್ದರು. ತೈವಾನ್ ಮತ್ತು ಚೀನಾ ಒಂದಕ್ಕೊಂದು ಅಧೀನವಲ್ಲ, 'ತೈವಾನ್ ಎಂದರೆ ತೈವಾನ್' ಎಂದು ತೈವಾನ್ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ತಿಳಿಸಿದ್ದು, ಪ್ರಾದೇಶಿಕ ಶಾಂತಿ ಭಂಗಿಸುವ ಚೀನಾದ ಬೆದರಿಕೆಗೆ ವಾಷಿಂಗ್ಟನ್ ಜೊತೆಗಿನ ಪಾಲುದಾರಿಕೆಯೇ ಅತ್ಯಂತ ಮುಖ್ಯ ಪ್ರತಿರೋಧ ಎಂದು ಹೇಳಿದೆ.",
-     "source": "https://www.deccanherald.com/world/us/trump-calls-taiwan-part-of-china-in-social-media-post-4269621"
-    },
-    {
-     "id": "w-35",
-     "en": "West Bengal Police have busted a plot to assassinate Sheikh Hasina as she returns to Bangladesh, arresting three suspects, Riaz Sahaji, Ajaruddin Mondal and another associate, in a raid on Basakpara Road in Bongaon, according to reports. Two firearms, of 7.65 mm and 9 mm, with 15 live rounds were recovered. Photographs of the weapons and of an Awami League gathering at Petrapole were found on their phones and are said to have been shared with Sajan Mandal, a Benapole-based BNP supporter who allegedly offered Sahaji substantial money to kill Hasina. Interrogation pointed to cross-border arms and drug smuggling using lorry transport as cover, and security near the border has been stepped up.",
-     "kn": "ಶೇಖ್ ಹಸೀನಾ ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳುತ್ತಿರುವ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಅವರ ಹತ್ಯೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಂಚನ್ನು ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪೊಲೀಸರು ಭೇದಿಸಿದ್ದು, ಬೊಂಗಾಂವ್‌ನ ಬಸಕ್ಪಾರಾ ರಸ್ತೆಯಲ್ಲಿ ದಾಳಿ ನಡೆಸಿ ರಿಯಾಜ್ ಸಹಾಜಿ, ಅಜರುದ್ದೀನ್ ಮೊಂಡಾಲ್ ಮತ್ತು ಇನ್ನೋರ್ವ ಸಹಚರ ಸೇರಿ ಮೂವರನ್ನು ಬಂಧಿಸಿದ್ದಾರೆ ಎಂದು ವರದಿಗಳು ತಿಳಿಸಿವೆ. 7.65 ಎಂಎಂ ಮತ್ತು 9 ಎಂಎಂ ಎರಡು ಶಸ್ತ್ರಾಸ್ತ್ರಗಳು ಹಾಗೂ 15 ಜೀವಂತ ಗುಂಡುಗಳನ್ನು ವಶಪಡಿಸಿಕೊಳ್ಳಲಾಗಿದೆ. ಅವರ ಮೊಬೈಲ್‌ಗಳಲ್ಲಿ ಶಸ್ತ್ರಾಸ್ತ್ರಗಳ ಹಾಗೂ ಪೆಟ್ರಾಪೋಲ್‌ನಲ್ಲಿ ಅವಾಮಿ ಲೀಗ್ ಸಮಾವೇಶದ ಫೋಟೋಗಳು ಪತ್ತೆಯಾಗಿದ್ದು, ಅವು ಬೆನಾಪೋಲ್ ಮೂಲದ ಬಿಎನ್‌ಪಿ ಬೆಂಬಲಿಗ ಸಾಜನ್ ಮಂಡಾಲ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿತ್ತು ಎನ್ನಲಾಗಿದೆ; ಹಸೀನಾ ಹತ್ಯೆಗೆ ಸಹಾಜಿಗೆ ಗಣನೀಯ ಹಣ ನೀಡುವ ಪ್ರಸ್ತಾಪ ಮಾಡಲಾಗಿತ್ತು ಎಂದು ವರದಿ ಹೇಳಿದೆ. ಲಾರಿ ಸಾಗಣೆಯ ಮುಖವಾಡದಲ್ಲಿ ಗಡಿಯಾಚೆಗಿನ ಶಸ್ತ್ರಾಸ್ತ್ರ ಮತ್ತು ಮಾದಕ ದ್ರವ್ಯ ಕಳ್ಳಸಾಗಣೆಯಲ್ಲಿ ಒಳಗೊಂಡಿರುವ ಶಂಕೆ ವಿಚಾರಣೆಯಲ್ಲಿ ವ್ಯಕ್ತವಾಗಿದೆ; ಗಡಿ ಬಳಿ ಭದ್ರತೆ ಹೆಚ್ಚಿಸಲಾಗಿದೆ.",
-     "source": "https://www.deccanherald.com/india/west-bengal/west-bengal-police-bust-plot-to-assassinate-sheikh-hasina-report-4269593"
-    },
-    {
-     "id": "w-34",
-     "en": "US Vice President JD Vance and Treasury Secretary Scott Bessent sent a letter to Iran's leadership three weeks ago seeking direct talks to move beyond what the letter called the current status quo of neither peace nor war, but the effort appears to have fizzled, senior administration officials said on Sunday. The letter, dated 5 December, was addressed to the Islamic Republic of Iran rather than to any individual leader, reflecting the administration's uncertainty about who in Tehran can speak for the state nearly 10 months after it attacked Iran. Attacks on ships in the Strait of Hormuz have continued, and Iran's top nuclear official has again said its stockpile of nuclear fuel will never be shipped out of the country.",
-     "kn": "ಶಾಂತಿ ಇಲ್ಲ, ಯುದ್ಧವೂ ಇಲ್ಲ ಎಂಬ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿಯನ್ನು ಮೀರಿ ನೇರ ಮಾತುಕತೆ ನಡೆಸಲು ಅಮೆರಿಕದ ಉಪಾಧ್ಯಕ್ಷ ಜೆ.ಡಿ. ವಾನ್ಸ್ ಮತ್ತು ಖಜಾನೆ ಸಚಿವ ಸ್ಕಾಟ್ ಬೆಸೆಂಟ್ ಮೂರು ವಾರಗಳ ಹಿಂದೆ ಇರಾನ್ ನಾಯಕತ್ವಕ್ಕೆ ಪತ್ರ ಬರೆದಿದ್ದರು; ಆದರೆ ಆ ಪ್ರಯತ್ನ ಕೈಗೂಡಿಲ್ಲ ಎಂದು ಹಿರಿಯ ಆಡಳಿತ ಅಧಿಕಾರಿಗಳು ಭಾನುವಾರ ತಿಳಿಸಿದರು. ಡಿಸೆಂಬರ್ 5ರಂದು ಬರೆದ ಈ ಪತ್ರ ಯಾವುದೇ ವ್ಯಕ್ತಿಗಲ್ಲದೆ 'ಇಸ್ಲಾಮಿಕ್ ರಿಪಬ್ಲಿಕ್ ಆಫ್ ಇರಾನ್' ಎಂದೇ ಸಂಬೋಧಿಸಲಾಗಿತ್ತು; ಇರಾನ್ ಮೇಲೆ ದಾಳಿ ನಡೆಸಿ ಸುಮಾರು 10 ತಿಂಗಳಾದರೂ ಟೆಹ್ರಾನ್‌ನಲ್ಲಿ ಯಾರು ರಾಜ್ಯದ ಪರವಾಗಿ ಮಾತನಾಡಬಲ್ಲರು ಎಂಬ ಅನಿಶ್ಚಿತತೆ ಇದಕ್ಕೆ ಕಾರಣ. ಹೋರ್ಮುಝ ಜಲಸಂಧಿಯಲ್ಲಿ ಹಡಗುಗಳ ಮೇಲಿನ ದಾಳಿಗಳು ಮುಂದುವರಿದಿವೆ; ತಮ್ಮ ಪರಮಾಣು ಇಂಧನದ ನಿಲುವಳಿಯನ್ನು ಎಂದಿಗೂ ದೇಶದಿಂದ ಹೊರಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ ಎಂದು ಇರಾನ್‌ನ ಪರಮಾಣು ವಿಭಾಗದ ಮುಖ್ಯಸ್ಥ ಮತ್ತೊಮ್ಮೆ ಹೇಳಿದ್ದಾರೆ.",
-     "source": "https://www.deccanherald.com/world/us/jd-vance-and-scott-bessent-sent-letter-to-irans-leaders-seeking-direct-talks-4269546"
-    },
-    {
-     "id": "w-33",
-     "en": "Former Bangladesh prime minister Sheikh Hasina was not allowed to cross into Bangladesh at the Benapole border on Monday and said she would keep trying to return, after hours of drama at the Petrapole land port in West Bengal ended in an about-turn. She had arrived in Kolkata in the morning and travelled to Petrapole, making her first public appearance in 28 months, and demanded the withdrawal of the ban on her Awami League before entering the terminal; over an hour later she said the authorities had locked the gates. At least nine people were killed in three days of unrest in Bangladesh, two of them shot dead on Monday near the Kalna bridge on the road from Gopalganj, Hasina's home district, to the border, and soldiers patrolled Jashore and the road to Benapole. India advised its nationals there to exercise utmost caution. Her son Sajeeb Wazed has said she is unlikely to attempt another return until the government in Bangladesh changes.",
-     "kn": "ಪದಚ್ಯುತ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ ಸೋಮವಾರ ಬೆನಾಪೋಲ್ ಗಡಿಯಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರವೇಶಿಸಲು ಅವಕಾಶ ಸಿಗದಿದ್ದು, ತಾವು ದೇಶಕ್ಕೆ ಮರಳಲು ಪುನಃ ಪುನಃ ಪ್ರಯತ್ನಿಸುವುದಾಗಿ ಹೇಳಿದರು. ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಪೆಟ್ರಾಪೋಲ್ ಭೂ ಬಂದರಿನಲ್ಲಿ ಗಂಟೆಗಳ ಕಾಲ ನಡೆದ ಘಟನೆ ಅಂತಿಮವಾಗಿ ಹಿಂದೆ ಸರಿಯುವುದರಲ್ಲಿ ಕೊನೆಗೊಂಡಿತು. ಬೆಳಗ್ಗೆ ಕೋಲ್ಕತ್ತಾಗೆ ಆಗಮಿಸಿ ಪೆಟ್ರಾಪೋಲ್‌ಗೆ ತೆರಳಿದ ಅವರು 28 ತಿಂಗಳ ಬಳಿಕ ಮೊದಲ ಬಾರಿಗೆ ಸಾರ್ವಜನಿಕವಾಗಿ ಕಾಣಿಸಿಕೊಂಡರು; ಟರ್ಮಿನಲ್ ಪ್ರವೇಶಿಸುವ ಮೊದಲು ಅವಾಮಿ ಲೀಗ್ ನಿಷೇಧ ಹಿಂಪಡೆಯುವಂತೆ ಒತ್ತಾಯಿಸಿದರು. ಒಂದು ಗಂಟೆಗೂ ಹೆಚ್ಚು ಕಾಲದ ಬಳಿಕ ಅಧಿಕಾರಿಗಳು ಗೇಟ್‌ಗಳನ್ನು ಮುಚ್ಚಿದ್ದಾರೆ ಎಂದು ಅವರು ಹೇಳಿದರು. ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿ ಮೂರು ದಿನಗಳ ಹಿಂಸಾಚಾರದಲ್ಲಿ ಕನಿಷ್ಠ ಒಂಬತ್ತು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದು, ಸೋಮವಾರ ಹಸೀನಾ ಅವರ ತವರು ಜಿಲ್ಲೆ ಗೋಪಾಲಗಂಜ್‌ನಿಂದ ಗಡಿಗೆ ಹೋಗುವ ಕಲ್ನಾ ಸೇತುವೆ ಬಳಿ ಇಬ್ಬರನ್ನು ಗುಂಡಿಕ್ಕಿ ಕೊಲ್ಲಲಾಯಿತು. ಜಶೋರ್ ಮತ್ತು ಬೆನಾಪೋಲ್‌ಗೆ ಹೋಗುವ ಹೆದ್ದಾರಿಯಲ್ಲಿ ಸೈನಿಕರು ಗಸ್ತು ನಡೆಸಿದರು; ಅಲ್ಲಿರುವ ಭಾರತೀಯರಿಗೆ ಭಾರತವು ಅತ್ಯಂತ ಜಾಗರೂಕತೆ ವಹಿಸುವಂತೆ ಸೂಚಿಸಿತು. ಬಾಂಗ್ಲಾದೇಶದ ಸರ್ಕಾರ ಬದಲಾಗುವವರೆಗೆ ಅವರು ಮತ್ತೊಮ್ಮೆ ಮರಳುವ ಪ್ರಯತ್ನ ಮಾಡುವ ಸಾಧ್ಯತೆ ಕಡಿಮೆ ಎಂದು ಅವರ ಪುತ್ರ ಸಜೀಬ್ ವಾಜೆದ್ ಹೇಳಿದ್ದಾರೆ.",
-     "source": "https://www.deccanherald.com/world/asia/sheikh-hasina-denied-entry-into-bangladesh-vows-to-try-again-and-again-to-return-home-4269748"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What happened when Sheikh Hasina tried to cross into Bangladesh on Monday?",
-     "options": [
-      "She was not allowed to enter and said she would keep trying",
-      "She crossed into Bangladesh after a short delay",
-      "She was arrested at the border by Indian police",
-      "She cancelled the trip and returned to Delhi"
-     ],
-     "answer": 0,
-     "why": "Hasina was not allowed through the Benapole crossing, said the authorities had locked the gates, and vowed to try again to return home.",
-     "q_kn": "ಸೋಮವಾರ ಶೇಖ್ ಹಸೀನಾ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರವೇಶಿಸಲು ಪ್ರಯತ್ನಿಸಿದಾಗ ಏನಾಯಿತು?",
-     "options_kn": [
-      "ಪ್ರವೇಶಿಸಲು ಅವಕಾಶ ಸಿಗಲಿಲ್ಲ; ಪುನಃ ಪ್ರಯತ್ನಿಸುವುದಾಗಿ ಹೇಳಿದರು",
-      "ಸ್ವಲ್ಪ ತಡವಾಗಿ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರವೇಶಿಸಿದರು",
-      "ಗಡಿಯಲ್ಲಿ ಭಾರತೀಯ ಪೊಲೀಸರು ಅವರನ್ನು ಬಂಧಿಸಿದರು",
-      "ಪ್ರಯಾಣ ರದ್ದು ಮಾಡಿ ದೆಹಲಿಗೆ ಮರಳಿದರು"
-     ],
-     "why_kn": "ಬೆನಾಪೋಲ್ ಗಡಿಯಲ್ಲಿ ಪ್ರವೇಶ ನಿರಾಕರಿಸಲಾಯಿತು, ಅಧಿಕಾರಿಗಳು ಗೇಟ್ ಮುಚ್ಚಿದ್ದಾರೆ ಎಂದು ಹಸೀನಾ ಹೇಳಿದರು ಮತ್ತು ಮರಳಲು ಪುನಃ ಪ್ರಯತ್ನಿಸುವುದಾಗಿ ಹೇಳಿದರು."
-    },
-    {
-     "q": "What did Donald Trump say about Taiwan in a social media post?",
-     "options": [
-      "He referred to Taiwan as part of China",
-      "He said the US would defend Taiwan militarily",
-      "He called for Taiwan to join the United Nations",
-      "He said Taiwan should build its own chips elsewhere"
-     ],
-     "answer": 0,
-     "why": "In a Truth Social post criticising an AI chip bill, Trump wrote that almost all chips are made in China (Taiwan); Taiwan's foreign ministry said the island and China are not subordinate to each other.",
-     "q_kn": "ಸಾಮಾಜಿಕ ಜಾಲತಾಣದ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ತೈವಾನ್ ಬಗ್ಗೆ ಏನು ಹೇಳಿದರು?",
-     "options_kn": [
-      "ತೈವಾನ್ ಚೀನಾದ ಭಾಗ ಎಂದು ಉಲ್ಲೇಖಿಸಿದರು",
-      "ತೈವಾನ್‌ಗೆ ಮಿಲಿಟರಿ ರಕ್ಷಣೆ ನೀಡುವುದಾಗಿ ಹೇಳಿದರು",
-      "ತೈವಾನ್ ವಿಶ್ವಸಂಸ್ಥೆ ಸೇರಬೇಕೆಂದು ಕರೆ ನೀಡಿದರು",
-      "ತೈವಾನ್ ಬೇರೆಡೆ ಚಿಪ್ ತಯಾರಿಸಬೇಕೆಂದರು"
-     ],
-     "why_kn": "ಎಐ ಚಿಪ್ ಮಸೂದೆಯನ್ನು ಟೀಕಿಸಿ ಟ್ರಂಪ್ ಬರೆದ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಬಹುತೇಕ ಎಲ್ಲ ಚಿಪ್‌ಗಳು ಚೀನಾದಲ್ಲೇ (ತೈವಾನ್) ತಯಾರಾಗುತ್ತವೆ ಎಂದಿದ್ದರು; ತೈವಾನ್ ಮತ್ತು ಚೀನಾ ಒಂದಕ್ಕೊಂದು ಅಧೀನವಲ್ಲ ಎಂದು ತೈವಾನ್ ಹೇಳಿತು."
-    },
-    {
-     "q": "What did Trump say the US military struck in Havana?",
-     "options": [
-      "A military facility and naval shipyard",
-      "A sugar refinery and port terminal",
-      "An airbase and radar station",
-      "A presidential palace and barracks"
-     ],
-     "answer": 0,
-     "why": "Trump said the precision strike destroyed the military facility and naval shipyard in the port of Havana, where he said attack drones were being built and tested.",
-     "q_kn": "ಹವಾನಾದಲ್ಲಿ ಅಮೆರಿಕ ಸೇನೆ ಏನನ್ನು ದಾಳಿ ಮಾಡಿ ನಾಶಪಡಿಸಿತು ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು?",
-     "options_kn": [
-      "ಮಿಲಿಟರಿ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆ",
-      "ಸಕ್ಕರೆ ಕಾರ್ಖಾನೆ ಮತ್ತು ಬಂದರು ಟರ್ಮಿನಲ್",
-      "ವಾಯುನೆಲೆ ಮತ್ತು ರಾಡಾರ್ ಕೇಂದ್ರ",
-      "ಅಧ್ಯಕ್ಷ ಭವನ ಮತ್ತು ಸೈನ್ಯ ಬ್ಯಾರಕ್ಸ್"
-     ],
-     "why_kn": "ಹವಾನಾ ಬಂದರಿನಲ್ಲಿನ ಮಿಲಿಟರಿ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆಯನ್ನು ನಿಖರ ದಾಳಿಯಲ್ಲಿ ಧ್ವಂಸಗೊಳಿಸಲಾಗಿದೆ ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು."
-    },
-    {
-     "q": "Who does India's advisory for Bangladesh cover?",
-     "options": [
-      "All Indian nationals, including students",
-      "Only government officials",
-      "Only tourists",
-      "Only workers on project sites"
-     ],
-     "answer": 0,
-     "why": "The MEA advisory covers all Indian nationals including students, asking them to restrict movement, avoid protest sites and not leave hostels if the situation worsens.",
-     "q_kn": "ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಭಾರತದ ಸಲಹೆ ಯಾರಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ?",
-     "options_kn": [
-      "ವಿದ್ಯಾರ್ಥಿಗಳೂ ಸೇರಿ ಎಲ್ಲ ಭಾರತೀಯರು",
-      "ಸರ್ಕಾರಿ ಅಧಿಕಾರಿಗಳು ಮಾತ್ರ",
-      "ಪ್ರವಾಸಿಗರು ಮಾತ್ರ",
-      "ಯೋಜನಾ ಸ್ಥಳಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುವವರು ಮಾತ್ರ"
-     ],
-     "why_kn": "ವಿದ್ಯಾರ್ಥಿಗಳೂ ಸೇರಿ ಎಲ್ಲ ಭಾರತೀಯರಿಗೆ ಸಂಚಾರ ಮಿತಿಗೊಳಿಸಿ, ಪ್ರತಿಭಟನಾ ಸ್ಥಳಗಳನ್ನು ತಪ್ಪಿಸಿ, ಪರಿಸ್ಥಿತಿ ಹದಗೆಟ್ಟರೆ ಹಾಸ್ಟೆಲ್ ಬಿಡಬೇಡಿ ಎಂದು ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಸೂಚಿಸಿದೆ."
-    }
-   ]
-  },
-  {
-   "id": "business",
-   "name": "Business",
-   "name_kn": "ವ್ಯಾಪಾರ",
-   "items": [
-    {
-     "id": "b-1",
-     "en": "Indian equity markets closed higher on Monday, 28 December. The BSE Sensex ended at 82,519.08, up 339.88 points or 0.41 per cent, and the NSE Nifty at 25,390.65, up 110.25 points or 0.44 per cent. The NSE Bank Nifty closed at 63,391.75, up 414.65 points or 0.66 per cent. The RBI reference rate was 93.3745 to the dollar, weaker than Thursday's 92.83. IBJA's morning rate for 999 purity gold was Rs 1,24,728 per 10 grams; its evening closing rate, which this brief normally carries, had not been published when this line was written.",
-     "kn": "ಸೋಮವಾರ, ಡಿಸೆಂಬರ್ 28ರಂದು ಭಾರತೀಯ ಷೇರು ಮಾರುಕಟ್ಟೆಗಳು ಏರಿಕೆಯೊಂದಿಗೆ ಮುಕ್ತಾಯವಾದವು. ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ 82,519.08ಕ್ಕೆ (339.88 ಅಂಕ ಅಥವಾ ಶೇ.0.41 ಏರಿಕೆ) ಮತ್ತು ಎನ್‌ಎಸ್‌ಇ ನಿಫ್ಟಿ 25,390.65ಕ್ಕೆ (110.25 ಅಂಕ ಅಥವಾ ಶೇ.0.44 ಏರಿಕೆ) ಮುಕ್ತಾಯವಾದವು. ಎನ್‌ಎಸ್‌ಇ ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ 63,391.75ಕ್ಕೆ (414.65 ಅಂಕ ಅಥವಾ ಶೇ.0.66 ಏರಿಕೆ) ಮುಕ್ತಾಯವಾಯಿತು. ಆರ್‌ಬಿಐ ಉಲ್ಲೇಖ ದರ ಡಾಲರ್‌ಗೆ 93.3745 ಆಗಿದ್ದು, ಗುರುವಾರದ 92.83ಕ್ಕಿಂತ ದುರ್ಬಲವಾಗಿದೆ. ಐಬಿಜೆಎ 999 ಪರಿಶುದ್ಧತೆಯ ಚಿನ್ನದ ಬೆಳಗ್ಗಿನ ದರ ಪ್ರತಿ 10 ಗ್ರಾಂಗೆ 1,24,728 ರೂಪಾಯಿ; ಈ ವರದಿ ಸಾಮಾನ್ಯವಾಗಿ ನೀಡುವ ಸಂಜೆಯ ಮುಕ್ತಾಯ ದರ ಇದನ್ನು ಬರೆಯುವ ವೇಳೆಗೆ ಪ್ರಕಟವಾಗಿರಲಿಲ್ಲ.",
-     "source": "https://www.nseindia.com/market-data/live-market-indices"
-    },
-    {
-     "id": "b-11",
-     "en": "Union Home and Cooperation Minister Amit Shah said the recent trade agreements with Canada, the United States and the European Union have created opportunities for Indian farmers and micro, small and medium enterprises. Speaking at the foundation stone-laying ceremony for an academic building costing over Rs 200 crore on the Gujarat College campus in Ahmedabad, he recalled the college's role in the Navnirman Movement and the Quit India Movement.",
-     "kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದೊಂದಿಗೆ ಇತ್ತೀಚೆಗೆ ಮಾಡಿಕೊಂಡ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ಭಾರತದ ರೈತರು ಮತ್ತು ಸೂಕ್ಷ್ಮ, ಕಿರು ಹಾಗೂ ಮಧ್ಯಮ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶಗಳನ್ನು ಸೃಷ್ಟಿಸಿವೆ ಎಂದು ಕೇಂದ್ರ ಗೃಹ ಮತ್ತು ಸಹಕಾರ ಸಚಿವ ಅಮಿತ್ ಶಾ ಹೇಳಿದರು. ಅಹಮದಾಬಾದ್‌ನ ಗುಜರಾತ್ ಕಾಲೇಜು ಆವರಣದಲ್ಲಿ 200 ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ವೆಚ್ಚದ ಶೈಕ್ಷಣಿಕ ಕಟ್ಟಡದ ಶಿಲಾನ್ಯಾಸ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಮಾತನಾಡಿ, ನವನಿರ್ಮಾಣ ಚಳವಳಿ ಮತ್ತು ಭಾರತ ಛೋಡೋ ಚಳವಳಿಯಲ್ಲಿ ಕಾಲೇಜಿನ ಪಾತ್ರವನ್ನು ಅವರು ಸ್ಮರಿಸಿದರು.",
-     "source": "https://newsonair.gov.in/amit-shah-says-recent-trade-agreements-open-new-opportunities-for-farmers-and-msmes/"
-    },
-    {
-     "id": "b-8",
-     "en": "The government plans to expand the power transmission network to more than 6.4 lakh circuit kilometres and raise transformation capacity above 23,000 gigavolt-amperes by March 2032 under the National Electricity Plan, Power Minister Manohar Lal told the Lok Sabha. The present network at 220 kV and above is 5.14 lakh circuit kilometres with about 1,545 GVA of transformation capacity, and has grown more than 76 per cent since April 2014.",
-     "kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್‌ಗಳಿಗೂ ಹೆಚ್ಚಿಸಿ, ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯವನ್ನು 23,000 ಗಿಗಾವೋಲ್ಟ್-ಆಂಪಿಯರ್‌ಗಳಿಗೂ ಮೇಲಕ್ಕೆತ್ತಲು ಸರ್ಕಾರ ಯೋಜಿಸಿದೆ ಎಂದು ವಿದ್ಯುತ್ ಸಚಿವ ಮನೋಹರ್ ಲಾಲ್ ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದರು. ಸದ್ಯ 220 ಕೆವಿ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಮಟ್ಟದ ಜಾಲ 5.14 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಇದ್ದು, ಸುಮಾರು 1,545 ಜಿವಿಎ ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿದೆ; 2014ರ ಏಪ್ರಿಲ್ ನಂತರ ಈ ಜಾಲ ಶೇ.76ಕ್ಕೂ ಹೆಚ್ಚು ಬೆಳೆದಿದೆ.",
-     "source": "https://newsonair.gov.in/india-to-expand-power-transmission-network-to-over-6-4-lakh-circuit-kilometres-by-march-2032/"
-    },
-    {
-     "id": "b-4",
-     "en": "Foreign portfolio investors have put Rs 30,684 crore into Indian equities in December so far, of which Rs 20,457 crore came through purchases on stock exchanges and Rs 10,227 crore through the primary market. The debt market, however, saw an outflow of Rs 6,934 crore.",
-     "kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೊ ಹೂಡಿಕೆದಾರರು ಭಾರತೀಯ ಷೇರುಗಳಲ್ಲಿ 30,684 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿದ್ದಾರೆ; ಅದರಲ್ಲಿ 20,457 ಕೋಟಿ ರೂಪಾಯಿ ಷೇರು ಮಾರುಕಟ್ಟೆಯ ಖರೀದಿಗಳಿಂದ, 10,227 ಕೋಟಿ ರೂಪಾಯಿ ಪ್ರಾಥಮಿಕ ಮಾರುಕಟ್ಟೆಯಿಂದ ಬಂದಿದೆ. ಆದರೆ ಸಾಲಪತ್ರ ಮಾರುಕಟ್ಟೆಯಿಂದ 6,934 ಕೋಟಿ ರೂಪಾಯಿ ಹೊರಹೋಗಿದೆ.",
-     "source": "https://newsonair.gov.in/fpis-invest-%e2%82%b930684-crore-in-indian-equities-in-december/"
-    },
-    {
-     "id": "b-12",
-     "en": "India's job market split in two in 2026 rather than shrinking: overall white-collar hiring stayed positive, helped by non-IT sectors, Tier-II cities, manufacturing and AI-specific demand, while mid-level employees faced role redesign and hiring freezes instead of announced mass layoffs. Naukri's year-end review found IT and software services hiring broadly flat but a significant rise in AI and machine learning roles within the sector, and Nasscom projected about 2.3 per cent employment growth and 1.35 lakh net job additions in the wider technology sector in FY26.",
-     "kn": "2026ರಲ್ಲಿ ಭಾರತದ ಉದ್ಯೋಗ ಮಾರುಕಟ್ಟೆ ಕುಗ್ಗಲಿಲ್ಲ, ಬದಲಿಗೆ ಎರಡು ಭಾಗವಾಯಿತು: ಐಟಿ ರಹಿತ ಕ್ಷೇತ್ರಗಳು, ಎರಡನೇ ಹಂತದ ನಗರಗಳು, ತಯಾರಿಕೆ ಮತ್ತು ಎಐ ಕ್ಷೇತ್ರದ ಬೇಡಿಕೆಯಿಂದ ಒಟ್ಟಾರೆ ಬಿಳಿ ಕಾಲರ್ ನೇಮಕಾತಿ ಸಕಾರಾತ್ಮಕವಾಗಿ ಉಳಿಯಿತು. ಆದರೆ ಮಧ್ಯಮ ಹಂತದ ಉದ್ಯೋಗಿಗಳಿಗೆ ಸಾಮೂಹಿಕ ಕೆಲಸ ಕಡಿತ ಘೋಷಣೆಯ ಬದಲು ಪಾತ್ರ ಮರು ವಿನ್ಯಾಸ ಮತ್ತು ನೇಮಕಾತಿ ಸ್ಥಗಿತ ಎದುರಾಯಿತು. ಐಟಿ ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ಸೇವೆಗಳ ನೇಮಕಾತಿ ಸ್ಥೂಲವಾಗಿ ಸ್ಥಿರವಾಗಿದ್ದರೂ ಕ್ಷೇತ್ರದೊಳಗೆ ಎಐ ಮತ್ತು ಯಂತ್ರ ಕಲಿಕೆ ಹುದ್ದೆಗಳ ನೇಮಕಾತಿ ಗಣನೀಯವಾಗಿ ಹೆಚ್ಚಿದೆ ಎಂದು ನೌಕ್ರಿಯ ವರ್ಷಾಂತ್ಯ ವಿಮರ್ಶೆ ತಿಳಿಸಿದೆ. 2026-27ರ ಹಣಕಾಸು ವರ್ಷದಲ್ಲಿ ವಿಶಾಲ ತಂತ್ರಜ್ಞಾನ ಕ್ಷೇತ್ರದಲ್ಲಿ ಸುಮಾರು ಶೇ 2.3ರಷ್ಟು ಉದ್ಯೋಗ ಬೆಳವಣಿಗೆ ಮತ್ತು 1.35 ಲಕ್ಷ ನಿವ್ವಳ ಹುದ್ದೆಗಳ ಸೇರ್ಪಡೆ ನಿರೀಕ್ಷೆ ಇದೆ ಎಂದು ನಾಸ್ಕಾಮ್ ಅಂದಾಜಿಸಿದೆ.",
-     "source": "https://www.deccanherald.com/business/how-ai-hiring-shifts-silent-layoffs-reshaped-indias-2026-job-market-4269735"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Why is there no closing line for the markets today, Monday 28 December?",
-     "options": [
-      "Today's session has not closed yet; the last close was Thursday 24 December",
-      "The exchanges are shut for the weekend",
-      "A trading holiday was declared",
-      "Systems were shut for maintenance"
-     ],
-     "answer": 0,
-     "why": "The markets reopened on Monday after the weekend, and the levels are added after the 3.30 pm close; the last session was Thursday.",
-     "q_kn": "ಇಂದು ಸೋಮವಾರ ಡಿಸೆಂಬರ್ 28ಕ್ಕೆ ಮಾರುಕಟ್ಟೆ ಮುಕ್ತಾಯ ದರ ಏಕೆ ಇಲ್ಲ?",
-     "options_kn": [
-      "ಇಂದಿನ ವಹಿವಾಟು ಇನ್ನೂ ಮುಗಿದಿಲ್ಲ; ಕೊನೆಯ ಮುಕ್ತಾಯ ಗುರುವಾರದ್ದು",
-      "ವಾರಾಂತ್ಯದ ರಜೆಯಿಂದ ವಿನಿಮಯ ಕೇಂದ್ರಗಳು ಬಂದ್",
-      "ವಹಿವಾಟು ರಜೆ ಘೋಷಿಸಲಾಗಿದೆ",
-      "ನಿರ್ವಹಣೆಗಾಗಿ ವ್ಯವಸ್ಥೆ ಸ್ಥಗಿತ"
-     ],
-     "why_kn": "ವಾರಾಂತ್ಯದ ಬಳಿಕ ಸೋಮವಾರ ಮಾರುಕಟ್ಟೆ ತೆರೆದಿದ್ದು, ಮಧ್ಯಾಹ್ನ 3.30ರ ಮುಕ್ತಾಯದ ನಂತರ ದರ ಸೇರಿಸಲಾಗುತ್ತದೆ; ಕೊನೆಯ ವಹಿವಾಟು ಗುರುವಾರ ನಡೆದಿತ್ತು."
-    },
-    {
-     "q": "With which three partners did Amit Shah say recent trade agreements help farmers and MSMEs?",
-     "options": [
-      "Canada, the United States and the European Union",
-      "Japan, Australia and Brazil",
-      "China, Russia and Iran",
-      "Britain, UAE and Singapore"
-     ],
-     "answer": 0,
-     "why": "He named Canada, the United States and the European Union.",
-     "q_kn": "ಇತ್ತೀಚಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ರೈತರು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ನೀಡಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದ ಮೂರು ಪಾಲುದಾರರು ಯಾರು?",
-     "options_kn": [
-      "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ",
-      "ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಬ್ರೆಜಿಲ್",
-      "ಚೀನಾ, ರಷ್ಯಾ ಮತ್ತು ಇರಾನ್",
-      "ಬ್ರಿಟನ್, ಯುಎಇ ಮತ್ತು ಸಿಂಗಾಪುರ"
-     ],
-     "why_kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ ಎಂದು ಅವರು ಹೆಸರಿಸಿದರು."
-    },
-    {
-     "q": "By when does the government plan to take the transmission network past 6.4 lakh circuit kilometres?",
-     "options": [
-      "March 2032",
-      "March 2030",
-      "March 2035",
-      "December 2029"
-     ],
-     "answer": 0,
-     "why": "The National Electricity Plan targets more than 6.4 lakh circuit kilometres and 23,000 GVA by March 2032.",
-     "q_kn": "ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ.ಗೆ ಏರಿಸುವ ಗುರಿ ಯಾವಾಗ?",
-     "options_kn": [
-      "ಮಾರ್ಚ್ 2032",
-      "ಮಾರ್ಚ್ 2030",
-      "ಮಾರ್ಚ್ 2035",
-      "ಡಿಸೆಂಬರ್ 2029"
-     ],
-     "why_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ. ಮತ್ತು 23,000 ಜಿವಿಎ ಗುರಿ."
-    },
-    {
-     "q": "How much have foreign portfolio investors put into Indian equities in December so far?",
-     "options": [
-      "Rs 30,684 crore",
-      "Rs 20,457 crore",
-      "Rs 13,000 crore",
-      "Rs 3,068 crore"
-     ],
-     "answer": 0,
-     "why": "FPIs put in Rs 30,684 crore in December so far, of which Rs 20,457 crore came through stock purchases.",
-     "q_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೋ ಹೂಡಿಕೆದಾರರು ಭಾರತೀಯ ಷೇರುಗಳಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿದ್ದಾರೆ?",
-     "options_kn": [
-      "30,684 ಕೋಟಿ ರೂಪಾಯಿ",
-      "20,457 ಕೋಟಿ ರೂಪಾಯಿ",
-      "13,000 ಕೋಟಿ ರೂಪಾಯಿ",
-      "3,068 ಕೋಟಿ ರೂಪಾಯಿ"
-     ],
-     "why_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ 30,684 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆಯಾಗಿದ್ದು, ಅದರಲ್ಲಿ 20,457 ಕೋಟಿ ರೂಪಾಯಿ ಷೇರು ಖರೀದಿಯಿಂದ ಬಂದಿದೆ."
-    }
-   ]
-  },
-  {
-   "id": "sports",
-   "name": "Sports",
-   "name_kn": "ಕ್ರೀಡೆ",
-   "items": [
-    {
-     "id": "s-12",
-     "en": "India beat Sri Lanka by 17 runs in the third Twenty20 international in Pune to complete a 3-0 series sweep. Vaibhav Sooryavanshi made 66 off 25 balls, captain Shreyas Iyer 51 and vice-captain Tilak Varma 54 as India reached 259 for 6, their fifth highest total, and Sri Lanka were all out for 242 in 19.4 overs. Mohammed Siraj took 2 for 35 with early strikes, while Dasun Shanaka fought alone for Sri Lanka with 78 off 29 balls. The match produced 39 sixes, the most in any contest between two full member nations.",
-     "kn": "ಪುಣೆಯಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು 17 ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿ ಸರಣಿಯನ್ನು 3-0 ಅಂತರದಿಂದ ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಮಾಡಿತು. ವೈಭವ್ ಸೂರ್ಯವಂಶಿ 25 ಎಸೆತಗಳಲ್ಲಿ 66 ರನ್, ನಾಯಕ ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ 51 ಮತ್ತು ಉಪನಾಯಕ ತಿಲಕ್ ವರ್ಮ 54 ರನ್ ಗಳಿಸಿದ್ದರಿಂದ ಭಾರತ 6 ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 259 ರನ್ ಗಳಿಸಿತು; ಇದು ಅವರ ಐದನೇ ಅತ್ಯಧಿಕ ಮೊತ್ತ. ಶ್ರೀಲಂಕಾ 19.4 ಓವರ್‌ಗಳಲ್ಲಿ 242ಕ್ಕೆ ಆಲೌಟ್ ಆಯಿತು. ಆರಂಭದಲ್ಲೇ ಎರಡು ವಿಕೆಟ್ ಪಡೆದ ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ 2/35 ಕೊಟ್ಟರು; ಶ್ರೀಲಂಕಾ ಪರವಾಗಿ ದಸುನ್ ಶಾನಕ 29 ಎಸೆತಗಳಲ್ಲಿ 78 ರನ್ ಬಾರಿಸಿ ಒಬ್ಬಂಟಿಯಾಗಿ ಹೋರಾಡಿದರು. ಈ ಪಂದ್ಯದಲ್ಲಿ ಒಟ್ಟು 39 ಸಿಕ್ಸರ್ ಬಿದ್ದವು; ಪೂರ್ಣ ಸದಸ್ಯ ರಾಷ್ಟ್ರಗಳ ನಡುವಿನ ಪಂದ್ಯವೊಂದರಲ್ಲಿ ಇದು ಗರಿಷ್ಠ.",
-     "source": "https://www.deccanherald.com/sports/cricket/sooryavanshi-siraj-star-as-india-complete-3-0-sweep-of-sri-lanka-win-3rd-t20i-by-17-runs-4269367"
-    },
-    {
-     "id": "s-11",
-     "en": "New Zealand bowled Australia out for 228 in their first innings after lunch on day two of the third Test at the Melbourne Cricket Ground. Australia lost their last three wickets for 33 runs after resuming on 195 for seven; Rachin Ravindra finished with 4-14 and Kyle Jamieson took 3-66, while captain Pat Cummins top-scored with 58. Glenn Phillips took a one-handed catch at leg gully to remove Steve Smith for 27.",
-     "kn": "ಮೆಲ್ಬರ್ನ್ ಕ್ರಿಕೆಟ್ ಮೈದಾನದಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಮೂರನೇ ಟೆಸ್ಟ್‌ನ ಎರಡನೇ ದಿನ ಮಧ್ಯಾಹ್ನದ ನಂತರ ಆಸ್ಟ್ರೇಲಿಯಾ ತನ್ನ ಮೊದಲ ಇನ್ನಿಂಗ್ಸ್‌ನಲ್ಲಿ 228 ರನ್‌ಗಳಿಗೆ ಆಲೌಟ್ ಆಯಿತು. 195ಕ್ಕೆ ಏಳು ವಿಕೆಟ್ ಎಂದು ಮರುಪ್ರಾರಂಭಿಸಿದ ಆಸ್ಟ್ರೇಲಿಯಾ ಕೊನೆಯ ಮೂರು ವಿಕೆಟ್‌ಗಳನ್ನು 33 ರನ್‌ಗಳಿಗೆ ಕಳೆದುಕೊಂಡಿತು; ರಚಿನ್ ರವೀಂದ್ರ 4-14, ಕೈಲ್ ಜೇಮಿಸನ್ 3-66 ಪಡೆದರು. ನಾಯಕ ಪ್ಯಾಟ್ ಕಮಿನ್ಸ್ 58 ರನ್ ಮಾಡಿದರು. ಸ್ಟೀವ್ ಸ್ಮಿತ್ ಅವರನ್ನು 27 ರನ್‌ಗೆ ಔಟ್ ಮಾಡಲು ಗ್ಲೆನ್ ಫಿಲಿಪ್ಸ್ ಲೆಗ್ ಗಲ್ಲಿ ಬಳಿ ಒನ್-ಹ್ಯಾಂಡ್ ಕ್ಯಾಚ್ ಹಿಡಿದರು.",
-     "source": "https://www.deccanherald.com/sports/cricket/australia-bowled-out-for-228-in-first-innings-of-boxing-day-test-against-new-zealand-4268816"
-    },
-    {
-     "id": "s-9",
-     "en": "India beat Sri Lanka by 30 runs in the second Twenty20 international at Cuttack to take an unassailable 2-0 lead in the three-match series. Put in to bat, India made 191 for eight with Ishan Kishan making 82 off 54 balls and taking the player of the match award; Sri Lanka, chasing 192, finished on 161 for seven. The third and final match is in Pune on Sunday at 7 pm.",
-     "kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಅಂತರರಾಷ್ಟ್ರೀಯ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು 30 ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿ ಮೂರು ಪಂದ್ಯಗಳ ಸರಣಿಯಲ್ಲಿ 2-0 ಮುನ್ನಡೆ ಸಾಧಿಸಿತು. ಮೊದಲು ಬ್ಯಾಟಿಂಗ್ ಮಾಡಿದ ಭಾರತ 8 ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 191 ರನ್ ಗಳಿಸಿತು; ಇಶಾನ್ ಕಿಶನ್ 54 ಎಸೆತಗಳಲ್ಲಿ 82 ರನ್ ಬಾರಿಸಿ ಪಂದ್ಯಶ್ರೇಷ್ಠರಾದರು. 192 ರನ್ ಗುರಿ ಬೆನ್ನಟ್ಟಿದ ಶ್ರೀಲಂಕಾ 20 ಓವರ್‌ಗಳಲ್ಲಿ 7 ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 161 ರನ್‌ಗಳಿಗೆ ಸೀಮಿತವಾಯಿತು. ಮೂರನೇ ಮತ್ತು ಅಂತಿಮ ಪಂದ್ಯ ಭಾನುವಾರ ಸಂಜೆ 7 ಗಂಟೆಗೆ ಪುಣೆಯ ಮಹಾರಾಷ್ಟ್ರ ಕ್ರಿಕೆಟ್ ಅಸೋಸಿಯೇಷನ್ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆಯಲಿದೆ.",
-     "source": "https://newsonair.gov.in/india-to-take-on-sri-lanka-in-2nd-t20-international-in-cuttack-tomorrow/"
-    },
-    {
-     "id": "s-10",
-     "en": "Australia will tour India for a five-Test Border-Gavaskar Trophy series starting next month, with Nagpur hosting the first Test from 21 to 25 January, followed by Chennai from 29 January to 2 February, Guwahati from 11 to 15 February, Ranchi from 19 to 23 February and Ahmedabad from 27 February to 3 March. Australian opener Travis Head said he has always enjoyed his battles with Mohammed Siraj and called the Indian pacer a fierce competitor on the field.",
-     "kn": "ಆಸ್ಟ್ರೇಲಿಯಾ ಮುಂದಿನ ತಿಂಗಳಿನಿಂದ ಐದು ಟೆಸ್ಟ್ ಪಂದ್ಯಗಳ ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿ ಸರಣಿಗಾಗಿ ಭಾರತ ಪ್ರವಾಸ ಮಾಡಲಿದೆ. ಮೊದಲ ಟೆಸ್ಟ್ ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ, ನಂತರ ಜನವರಿ 29ರಿಂದ ಫೆಬ್ರವರಿ 2ರವರೆಗೆ ಚೆನ್ನೈ, ಫೆಬ್ರವರಿ 11ರಿಂದ 15ರವರೆಗೆ ಗುವಾಹಟಿ, ಫೆಬ್ರವರಿ 19ರಿಂದ 23ರವರೆಗೆ ರಾಂಚಿ ಮತ್ತು ಫೆಬ್ರವರಿ 27ರಿಂದ ಮಾರ್ಚ್ 3ರವರೆಗೆ ಅಹಮದಾಬಾದ್‌ನಲ್ಲಿ ಪಂದ್ಯ ನಡೆಯಲಿದೆ. ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ ಜೊತೆಗಿನ ಹೋರಾಟವನ್ನು ಯಾವಾಗಲೂ ಆನಂದಿಸಿದ್ದೇನೆ ಎಂದು ಆಸ್ಟ್ರೇಲಿಯಾದ ಆರಂಭಿಕ ಬ್ಯಾಟರ್ ಟ್ರಾವಿಸ್ ಹೆಡ್ ಹೇಳಿದ್ದು, ಅವರನ್ನು ಮೈದಾನದಲ್ಲಿ ಉಗ್ರ ಪ್ರತಿಸ್ಪರ್ಧಿ ಎಂದು ಬಣ್ಣಿಸಿದರು.",
-     "source": "https://www.deccanherald.com/sports/cricket/ive-always-enjoyed-battles-with-mohammed-siraj-travis-head-4268099"
-    },
-    {
-     "id": "s-7",
-     "en": "Rohit Sharma has climbed two places to fourth in the ICC men's ODI batting rankings after his two centuries in the home series against Sri Lanka, which India won 2-1. Captain Shubman Gill and Virat Kohli hold the top two positions. Jasprit Bumrah rose 19 places to 24th in the bowling rankings and Ravindra Jadeja 41 places to 42nd.",
-     "kn": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧದ ಸ್ವದೇಶಿ ಸರಣಿಯಲ್ಲಿ ಎರಡು ಶತಕ ಬಾರಿಸಿದ ನಂತರ ರೋಹಿತ್ ಶರ್ಮಾ ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದಿದ್ದಾರೆ; ಭಾರತ ಆ ಸರಣಿಯನ್ನು 2-1ಕ್ಕೆ ಗೆದ್ದಿತ್ತು. ನಾಯಕ ಶುಭಮನ್ ಗಿಲ್ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಮೊದಲ ಎರಡು ಸ್ಥಾನಗಳಲ್ಲಿದ್ದಾರೆ. ಬೌಲಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ಜಸ್‌ಪ್ರೀತ್ ಬುಮ್ರಾ 19 ಸ್ಥಾನ ಏರಿ 24ನೇ ಸ್ಥಾನಕ್ಕೆ, ರವೀಂದ್ರ ಜಡೇಜಾ 41 ಸ್ಥಾನ ಏರಿ 42ನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದಿದ್ದಾರೆ.",
-     "source": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/"
-    },
-    {
-     "id": "s-8",
-     "en": "India finished on top of the medal table at the Asian Youth Archery Championships in Sharjah for the first time, with a record 19 medals: 10 gold, seven silver and two bronze. The 10 golds were half of the 20 titles on offer and beat India's previous best of seven in 2024, with a clean sweep of all five Compound under-18 golds.",
-     "kn": "ಶಾರ್ಜಾದಲ್ಲಿ ನಡೆದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಮೊದಲ ಬಾರಿಗೆ ಪದಕ ಪಟ್ಟಿಯಲ್ಲಿ ಅಗ್ರಸ್ಥಾನ ಪಡೆಯಿತು; ಒಟ್ಟು 19 ಪದಕಗಳು: 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು. 20 ಪ್ರಶಸ್ತಿಗಳಲ್ಲಿ 10 ಚಿನ್ನ ಗೆದ್ದಿದ್ದು, 2024ರ ಏಳು ಚಿನ್ನದ ಹಿಂದಿನ ದಾಖಲೆಯನ್ನು ಮೀರಿಸಿತು; ಕಾಂಪೌಂಡ್ ಅಂಡರ್-18 ವಿಭಾಗದ ಐದೂ ಚಿನ್ನಗಳನ್ನು ಗೆದ್ದು ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಮಾಡಿತು.",
-     "source": "https://newsonair.gov.in/india-win-19-medals-including-10-gold-to-top-medals-tally-at-asian-youth-archery-championships-in-sharjah/"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "By what margin did India beat Sri Lanka in the second T20I at Cuttack?",
-     "options": [
-      "30 runs",
-      "5 wickets",
-      "154 runs",
-      "7 wickets"
-     ],
-     "answer": 0,
-     "why": "India won by 30 runs to take a 2-0 lead, with Ishan Kishan making 82 off 54 balls.",
-     "q_kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು?",
-     "options_kn": [
-      "30 ರನ್",
-      "5 ವಿಕೆಟ್",
-      "154 ರನ್",
-      "7 ವಿಕೆಟ್"
-     ],
-     "why_kn": "ಭಾರತ 30 ರನ್‌ಗಳಿಂದ ಗೆದ್ದು 2-0 ಮುನ್ನಡೆ ಪಡೆಯಿತು; ಇಶಾನ್ ಕಿಶನ್ 54 ಎಸೆತಗಳಲ್ಲಿ 82 ರನ್ ಮಾಡಿದರು."
-    },
-    {
-     "q": "Where will the first Test of the Border-Gavaskar Trophy be played?",
-     "options": [
-      "Nagpur",
-      "Chennai",
-      "Guwahati",
-      "Ranchi"
-     ],
-     "answer": 0,
-     "why": "Nagpur hosts the first Test from 21 to 25 January.",
-     "q_kn": "ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿಯ ಮೊದಲ ಟೆಸ್ಟ್ ಎಲ್ಲಿ ನಡೆಯಲಿದೆ?",
-     "options_kn": [
-      "ನಾಗಪುರ",
-      "ಚೆನ್ನೈ",
-      "ಗುವಾಹಟಿ",
-      "ರಾಂಚಿ"
-     ],
-     "why_kn": "ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ ಮೊದಲ ಟೆಸ್ಟ್."
-    },
-    {
-     "q": "Who has climbed to fourth in the ICC men's ODI batting rankings?",
-     "options": [
-      "Rohit Sharma",
-      "Shubman Gill",
-      "Virat Kohli",
-      "Ishan Kishan"
-     ],
-     "answer": 0,
-     "why": "Rohit Sharma climbed two places to fourth after his two centuries against Sri Lanka.",
-     "q_kn": "ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಏರಿದವರು ಯಾರು?",
-     "options_kn": [
-      "ರೋಹಿತ್ ಶರ್ಮಾ",
-      "ಶುಬ್‌ಮನ್ ಗಿಲ್",
-      "ವಿರಾಟ್ ಕೊಹ್ಲಿ",
-      "ಇಶಾನ್ ಕಿಶನ್"
-     ],
-     "why_kn": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧದ ಎರಡು ಶತಕಗಳ ನಂತರ ರೋಹಿತ್ ಶರ್ಮಾ ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದರು."
-    },
-    {
-     "q": "How many medals did India win at the Asian Youth Archery Championships in Sharjah?",
-     "options": [
-      "19",
-      "10",
-      "7",
-      "23"
-     ],
-     "answer": 0,
-     "why": "India topped the medal table with a record 19 medals: 10 gold, seven silver and two bronze.",
-     "q_kn": "ಶಾರ್ಜಾದಲ್ಲಿ ನಡೆದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಪದಕ ಗೆದ್ದಿತು?",
-     "options_kn": [
-      "19",
-      "10",
-      "7",
-      "23"
-     ],
-     "why_kn": "ಭಾರತ 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು ಸೇರಿ ದಾಖಲೆಯ 19 ಪದಕಗಳೊಂದಿಗೆ ಪದಕ ಪಟ್ಟಿಯಲ್ಲಿ ಮುಂಚೂಣಿಯಲ್ಲಿತ್ತು."
-    }
-   ]
-  },
-  {
-   "id": "technology",
-   "name": "Technology",
-   "name_kn": "ತಂತ್ರಜ್ಞಾನ",
-   "items": [
-    {
-     "id": "t-13",
-     "en": "India's cyber security agency CERT-In warned on Monday that a vulnerability in Apple products is being actively exploited, and asked users of iPhones, iPads, Macs and other devices to install the latest software. It is its second high-severity advisory on Apple products in a week. The advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, so devices updated only to 27.3, the version named in the 21 December advisory, need a newer update. CERT-In listed the flaw as CVE-2026-145459 and said an attacker could exploit it by persuading a user to visit a malicious site.",
-     "kn": "ಆ್ಯಪಲ್ ಉತ್ಪನ್ನಗಳಲ್ಲಿನ ದುರ್ಬಲತೆಯನ್ನು ಸಕ್ರಿಯವಾಗಿ ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳಲಾಗುತ್ತಿದೆ ಎಂದು ಭಾರತದ ಸೈಬರ್ ಭದ್ರತಾ ಸಂಸ್ಥೆ ಸಿಇಆರ್‌ಟಿ-ಇನ್ ಸೋಮವಾರ ಎಚ್ಚರಿಕೆ ನೀಡಿದ್ದು, ಐಫೋನ್, ಐಪ್ಯಾಡ್, ಮ್ಯಾಕ್ ಸೇರಿ ಎಲ್ಲ ಸಾಧನಗಳ ಬಳಕೆದಾರರು ಇತ್ತೀಚಿನ ಸಾಫ್ಟ್‌ವೇರ್ ನವೀಕರಣ ಸ್ಥಾಪಿಸುವಂತೆ ಸೂಚಿಸಿದೆ. ಆ್ಯಪಲ್ ಉತ್ಪನ್ನಗಳ ಬಗ್ಗೆ ಒಂದು ವಾರದಲ್ಲಿ ಇದು ಎರಡನೇ ಹೆಚ್ಚಿನ ತೀವ್ರತೆಯ ಸಲಹೆಯಾಗಿದೆ. ಐಒಎಸ್ ಮತ್ತು ಐಪ್ಯಾಡ್‌ಒಎಸ್ 27.3.1ಕ್ಕಿಂತ ಹಳೆಯ ಆವೃತ್ತಿ ಇರುವ ಐಫೋನ್ ಮತ್ತು ಐಪ್ಯಾಡ್‌ಗಳಿಗೆ ಈ ಸಲಹೆ ಅನ್ವಯಿಸುತ್ತದೆ; ಡಿಸೆಂಬರ್ 21ರ ಸಲಹೆಯಲ್ಲಿ ಸೂಚಿಸಿದ್ದ 27.3 ಆವೃತ್ತಿಗೆ ಮಾತ್ರ ನವೀಕರಿಸಿದ ಸಾಧನಗಳಿಗೆ ಇನ್ನೂ ಹೊಸ ನವೀಕರಣ ಬೇಕು. ಈ ದುರ್ಬಲತೆಯನ್ನು ಸಿವಿಇ-2026-145459 ಎಂದು ಗುರುತಿಸಲಾಗಿದ್ದು, ಬಳಕೆದಾರರನ್ನು ಮೋಸದ ತಾಣಕ್ಕೆ ಕಳುಹಿಸುವ ಮೂಲಕ ದಾಳಿಕೋರರು ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳಬಹುದು ಎಂದು ಸಿಇಆರ್‌ಟಿ-ಇನ್ ತಿಳಿಸಿದೆ.",
-     "source": "https://www.deccanherald.com/technology/apple-flaw-being-actively-exploited-says-cert-in-second-high-severity-alert-in-a-week-4269804"
-    },
-    {
-     "id": "t-12",
-     "en": "Several Indian banks have reported cyber attacks in December, including suspicious activity in banking systems, exposure of customer data, unauthorised transactions and temporary shutdowns of digital services. The latest were Axis Bank and Mumbai-based Saraswat Bank: Saraswat suspended banking services on Sunday as a precaution and said no customer account was affected, while Axis told the NSE and BSE it had detected an incident but its operations were unaffected. Bank of India suspended several digital services days earlier after a suspected attack attempt, and Bank of Maharashtra, Kotak Mahindra Bank, Indian Bank, Punjab & Sind Bank and CSB Bank also reported breaches this month. Bank of Maharashtra said fraudsters siphoned off Rs 92.54 crore by manipulating its online banking system.",
-     "kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಹಲವು ಭಾರತೀಯ ಬ್ಯಾಂಕುಗಳು ಸೈಬರ್ ದಾಳಿಗಳನ್ನು ವರದಿ ಮಾಡಿವೆ; ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆಗಳಲ್ಲಿ ಅನುಮಾನಾಸ್ಪದ ಚಟುವಟಿಕೆ, ಗ್ರಾಹಕರ ಮಾಹಿತಿ ಸೋರಿಕೆ, ಅನಧಿಕೃತ ವಹಿವಾಟುಗಳು ಮತ್ತು ಡಿಜಿಟಲ್ ಸೇವೆಗಳ ತಾತ್ಕಾಲಿಕ ಸ್ಥಗಿತ ಇವುಗಳಲ್ಲಿ ಸೇರಿವೆ. ಇತ್ತೀಚಿನವು ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್ ಮತ್ತು ಮುಂಬೈ ಮೂಲದ ಸಾರಸ್ವತ್ ಬ್ಯಾಂಕ್: ಸಾರಸ್ವತ್ ಭಾನುವಾರ ಮುನ್ನೆಚ್ಚರಿಕೆಯಾಗಿ ಬ್ಯಾಂಕಿಂಗ್ ಸೇವೆಗಳನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಿ, ಯಾವುದೇ ಗ್ರಾಹಕರ ಖಾತೆಗೆ ಹಾನಿಯಾಗಿಲ್ಲ ಎಂದು ತಿಳಿಸಿತು; ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್ ತನಗೆ ಸೈಬರ್ ಘಟನೆ ಪತ್ತೆಯಾಗಿದೆ ಎಂದು ಎನ್‌ಎಸ್‌ಇ ಮತ್ತು ಬಿಎಸ್‌ಇಗೆ ಮಾಹಿತಿ ನೀಡಿದರೂ ತನ್ನ ಕಾರ್ಯಾಚರಣೆಗಳಿಗೆ ಧಕ್ಕೆಯಾಗಿಲ್ಲ ಎಂದು ಹೇಳಿತು. ಕೆಲವು ದಿನಗಳ ಮೊದಲು ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ ಅನುಮಾನಾಸ್ಪದ ದಾಳಿಯ ಪ್ರಯತ್ನದ ಬಳಿಕ ಹಲವು ಡಿಜಿಟಲ್ ಸೇವೆಗಳನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಿತ್ತು. ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ, ಕೋಟಕ್ ಮಹೀಂದ್ರಾ ಬ್ಯಾಂಕ್, ಇಂಡಿಯನ್ ಬ್ಯಾಂಕ್, ಪಂಜಾಬ್ ಆ್ಯಂಡ್ ಸಿಂಧ್ ಬ್ಯಾಂಕ್ ಮತ್ತು ಸಿಎಸ್‌ಬಿ ಬ್ಯಾಂಕ್ ಕೂಡ ಈ ತಿಂಗಳು ಉಲ್ಲಂಘನೆಗಳನ್ನು ವರದಿ ಮಾಡಿವೆ. ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆಯನ್ನು ಬದಲಾಯಿಸಿ 92.54 ಕೋಟಿ ರೂಪಾಯಿ ದೋಚಲಾಗಿದೆ ಎಂದು ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ ತಿಳಿಸಿತ್ತು.",
-     "source": "https://www.deccanherald.com/business/companies/from-axis-bank-to-sbi-several-indian-banks-face-cyber-attack-in-december-4269610"
-    },
-    {
-     "id": "t-11",
-     "en": "Bengaluru Electricity Supply Company has reported a LockBit 3.0 ransomware attack on its SRTPV and DSPV application server hosted on Microsoft Azure, which made its web application and website inaccessible. According to the complaint filed by a BESCOM official, the attack on 24 December encrypted all files on the server including its MySQL 8.0 database, changed file extensions to LockBit and left a ransom note on the server desktop; the disruption was detected around 3.30 pm and an FIR has been filed.",
-     "kn": "ಮೈಕ್ರೋಸಾಫ್ಟ್ ಅಜೂರ್‌ನಲ್ಲಿ ಹೋಸ್ಟ್ ಮಾಡಲಾಗಿದ್ದ ತನ್ನ ಎಸ್‌ಆರ್‌ಟಿಪಿವಿ ಮತ್ತು ಡಿಎಸ್‌ಪಿವಿ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ 3.0 ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ ನಡೆದಿದೆ ಎಂದು ಬೆಂಗಳೂರು ವಿದ್ಯುತ್ ಸರಬರಾಜು ಕಂಪನಿ (ಬೆಸ್ಕಾಂ) ವರದಿ ಮಾಡಿದೆ; ಇದರಿಂದ ಅದರ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್ ಮತ್ತು ವೆಬ್‌ಸೈಟ್ ಪ್ರವೇಶಿಸಲಾಗದಂತಾಗಿದೆ. ಡಿಸೆಂಬರ್ 24ರಂದು ನಡೆದ ದಾಳಿಯಲ್ಲಿ ಸರ್ವರ್‌ನ ಎಲ್ಲ ಫೈಲ್‌ಗಳು, ಅದರಲ್ಲಿ ಪ್ರಮುಖ ಮೈಎಸ್‌ಕ್ಯೂಎಲ್ 8.0 ಡೇಟಾಬೇಸ್ ಕೂಡ, ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿವೆ; ಫೈಲ್ ವಿಸ್ತರಣೆಗಳನ್ನು 'ಲಾಕ್‌ಬಿಟ್' ಎಂದು ಬದಲಿಸಿ ಸರ್ವರ್ ಡೆಸ್ಕ್‌ಟಾಪ್‌ನಲ್ಲಿ ಸಂಚಿಕೆ ಪತ್ರ ಬಿಡಲಾಗಿದೆ ಎಂದು ಬೆಸ್ಕಾಂ ಅಧಿಕಾರಿಯ ದೂರಿನಲ್ಲಿ ತಿಳಿಸಲಾಗಿದೆ. ಮಧ್ಯಾಹ್ನ 3.30ರ ಸುಮಾರಿಗೆ ಅಡಚಣೆ ಪತ್ತೆಯಾಗಿದ್ದು ಎಫ್‌ಐಆರ್ ದಾಖಲಾಗಿದೆ.",
-     "source": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-power-utilitys-server-hit-by-lockbit-30-ransomware-attack-fir-filed-4268484"
-    },
-    {
-     "id": "t-8",
-     "en": "Electronics and IT Minister Ashwini Vaishnaw released a consultation paper on online safety aimed at protecting citizens from cyberbullying, financial fraud, impersonation and other online harm, and called for criminal proceedings against those behind online abuse with platforms removing abusive content immediately. He said citizens must have a strong voice to report such incidents, and flagged the rise in digital arrest scams and cyber fraud, citing National Crime Records Bureau data.",
-     "kn": "ಇಂಟರ್ನೆಟ್ ಮತ್ತು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ, ನಕಲಿ ಗುರುತು ಸೇರಿ ವಿವಿಧ ರೀತಿಯ ಹಾನಿಯಿಂದ ನಾಗರಿಕರನ್ನು ರಕ್ಷಿಸುವ ಉದ್ದೇಶದ ಒಪ್ಪಂದ ಪತ್ರವನ್ನು (ಕನ್ಸಲ್ಟೇಶನ್ ಪೇಪರ್) ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಮತ್ತು ಐಟಿ ಸಚಿವ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬಿಡುಗಡೆ ಮಾಡಿದರು; ಆನ್‌ಲೈನ್ ದುರುಪಯೋಗದ ಆರೋಪಿಗಳ ವಿರುದ್ಧ ಕ್ರಿಮಿನಲ್ ಕ್ರಮ ಜರುಗಿಸಬೇಕು ಮತ್ತು ಅವಹೇಳನಕಾರಿ ವಿಷಯವನ್ನು ತಕ್ಷಣ ತೆಗೆದುಹಾಕುವಂತೆ ವೇದಿಕೆಗಳಿಗೆ ಸೂಚಿಸಿದರು. ಇಂತಹ ಘಟನೆಗಳನ್ನು ವರದಿ ಮಾಡಲು ನಾಗರಿಕರಿಗೆ ಬಲವಾದ ಧ್ವನಿ ಇರಬೇಕು ಎಂದ ಅವರು, ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಮತ್ತು ಸೈಬರ್ ವಂಚನೆ ಪ್ರಕರಣಗಳ ಹೆಚ್ಚಳದ ಬಗ್ಗೆ ರಾಷ್ಟ್ರೀಯ ಅಪರಾಧ ದಾಖಲೆ ಬ್ಯೂರೋ (ಎನ್‌ಸಿಆರ್‌ಬಿ) ಮಾಹಿತಿ ಉಲ್ಲೇಖಿಸಿ ಕಳವಳ ವ್ಯಕ್ತಪಡಿಸಿದರು.",
-     "source": "https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Which ransomware hit BESCOM's application server?",
-     "options": [
-      "LockBit 3.0",
-      "WannaCry",
-      "REvil",
-      "Conti"
-     ],
-     "answer": 0,
-     "why": "A LockBit 3.0 attack encrypted files including the MySQL database on the Azure-hosted server.",
-     "q_kn": "ಬೆಸ್ಕಾಂ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್‌ಗೆ ಯಾವ ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ ನಡೆಸಿತು?",
-     "options_kn": [
-      "ಲಾಕ್‌ಬಿಟ್ 3.0",
-      "ವಾನಾಕ್ರೈ",
-      "ಆರ್‌ಇವಿಲ್",
-      "ಕಾಂಟಿ"
-     ],
-     "why_kn": "ಅಜೂರ್ ಸರ್ವರ್‌ನಲ್ಲಿ ಮೈಎಸ್‌ಕ್ಯೂಎಲ್ ಡೇಟಾಬೇಸ್ ಸೇರಿ ಫೈಲ್‌ಗಳನ್ನು ಲಾಕ್‌ಬಿಟ್ 3.0 ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿತು."
-    },
-    {
-     "q": "What did the IT Minister release to seek views on protecting citizens from online harm?",
-     "options": [
-      "A consultation paper on online safety",
-      "A new IT rules notification",
-      "A draft data bill",
-      "A cybercrime helpline"
-     ],
-     "answer": 0,
-     "why": "Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and other harms.",
-     "q_kn": "ಆನ್‌ಲೈನ್ ಹಾನಿಯಿಂದ ನಾಗರಿಕರ ರಕ್ಷಣೆ ಬಗ್ಗೆ ಅಭಿಪ್ರಾಯ ಕೇಳಲು ಐಟಿ ಸಚಿವರು ಏನನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದರು?",
-     "options_kn": [
-      "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಸಮಾಲೋಚನಾ ಪತ್ರ",
-      "ಹೊಸ ಐಟಿ ನಿಯಮ ಅಧಿಸೂಚನೆ",
-      "ಕರಡು ದತ್ತಾಂಶ ಮಸೂದೆ",
-      "ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿ"
-     ],
-     "why_kn": "ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ ಸೇರಿ ವಿವಿಧ ಹಾನಿಗಳನ್ನು ಒಳಗೊಂಡ ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಸಮಾಲೋಚನಾ ಪತ್ರ ಬಿಡುಗಡೆ ಮಾಡಲಾಯಿತು."
-    },
-    {
-     "q": "Which bank said fraudsters siphoned off Rs 92.54 crore by manipulating its online banking system?",
-     "options": [
-      "Bank of Maharashtra",
-      "Axis Bank",
-      "Saraswat Bank",
-      "CSB Bank"
-     ],
-     "answer": 0,
-     "why": "Bank of Maharashtra reported the Rs 92.54 crore fraud as several banks, including Axis and Saraswat, disclosed cyber incidents in December.",
-     "q_kn": "ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆಯನ್ನು ಬದಲಾಯಿಸಿ 92.54 ಕೋಟಿ ರೂಪಾಯಿ ದೋಚಲಾಗಿದೆ ಎಂದು ಯಾವ ಬ್ಯಾಂಕ್ ತಿಳಿಸಿತು?",
-     "options_kn": [
-      "ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ",
-      "ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್",
-      "ಸಾರಸ್ವತ್ ಬ್ಯಾಂಕ್",
-      "ಸಿಎಸ್‌ಬಿ ಬ್ಯಾಂಕ್"
-     ],
-     "why_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಆಕ್ಸಿಸ್ ಮತ್ತು ಸಾರಸ್ವತ್ ಸೇರಿ ಹಲವು ಬ್ಯಾಂಕುಗಳು ಸೈಬರ್ ಘಟನೆಗಳನ್ನು ಬಹಿರಂಗಪಡಿಸಿದ ಸಂದರ್ಭದಲ್ಲಿ ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ 92.54 ಕೋಟಿ ರೂಪಾಯಿ ವಂಚನೆ ವರದಿ ಮಾಡಿತ್ತು."
-    },
-    {
-     "q": "Which version of iOS fixes the Apple flaw CERT-In warned about on Monday?",
-     "options": [
-      "27.3.1",
-      "27.3",
-      "26.4",
-      "28.0"
-     ],
-     "answer": 0,
-     "why": "The advisory covers iPhones and iPads older than iOS and iPadOS 27.3.1, so devices on 27.3 from the earlier advisory need a newer update.",
-     "q_kn": "ಸೋಮವಾರ ಸಿಇಆರ್‌ಟಿ-ಇನ್ ಎಚ್ಚರಿಕೆ ನೀಡಿದ ಆ್ಯಪಲ್ ದುರ್ಬಲತೆಯನ್ನು ಸರಿಪಡಿಸುವ ಐಒಎಸ್ ಆವೃತ್ತಿ ಯಾವುದು?",
-     "options_kn": [
-      "27.3.1",
-      "27.3",
-      "26.4",
-      "28.0"
-     ],
-     "why_kn": "ಐಒಎಸ್ ಮತ್ತು ಐಪ್ಯಾಡ್‌ಒಎಸ್ 27.3.1ಕ್ಕಿಂತ ಹಳೆಯ ಸಾಧನಗಳಿಗೆ ಸಲಹೆ ಅನ್ವಯಿಸುತ್ತದೆ; 27.3ರಲ್ಲಿರುವ ಸಾಧನಗಳಿಗೆ ಹೊಸ ನವೀಕರಣ ಬೇಕು."
-    }
-   ]
-  }
- ]
+  ]
 }
