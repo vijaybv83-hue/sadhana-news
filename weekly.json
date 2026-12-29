@@ -1,2098 +1,874 @@
 {
  "period": {
-  "week_start": "2026-12-21",
-  "week_end": "2026-12-27"
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03"
  },
- "generated": "2026-12-27",
- "count": 87,
+ "generated": "2026-12-29",
+ "count": 36,
  "questions": [
   {
-   "id": "w01",
-   "item_date": "2026-12-21",
-   "item_id": "ka-1",
-   "headline_en": "42.7 per cent left out of rolls in Vijayanagar SIR check",
-   "headline_kn": "ವಿಜಯನಗರ ಎಸ್‌ಐಆರ್ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಶೇ.42.7 ಮತದಾರರು ಪಟ್ಟಿಯಿಂದ ಹೊರಗೆ",
-   "q_en": "In the public verification of electoral rolls in Bengaluru's Vijayanagar, what share of the eligible voters who attended was found left out of the rolls after the SIR?",
-   "q_kn": "ಬೆಂಗಳೂರಿನ ವಿಜಯನಗರದಲ್ಲಿ ನಡೆದ ಮತದಾರರ ಪಟ್ಟಿ ಸಾರ್ವಜನಿಕ ಪರಿಶೀಲನೆಯಲ್ಲಿ, ಬಂದ ಅರ್ಹ ಮತದಾರರಲ್ಲಿ ಎಷ್ಟು ಭಾಗ ಎಸ್‌ಐಆರ್ ನಂತರ ಪಟ್ಟಿಯಿಂದ ಹೊರಗುಳಿದಿದ್ದರು?",
+   "id": "w88",
+   "item_date": "2026-12-28",
+   "item_id": "ka-33",
+   "headline_en": "No forest clearance for Mekedatu, says Centre",
+   "headline_kn": "ಮೇಕೆದಾಟು ಯೋಜನೆಗೆ ಅರಣ್ಯ ಅನುಮತಿ ಇಲ್ಲ: ಕೇಂದ್ರ",
+   "q_en": "What did the Union Environment Ministry tell the Lok Sabha about forest clearance for the Mekedatu project?",
+   "q_kn": "ಮೇಕೆದಾಟು ಯೋಜನೆಗೆ ಅರಣ್ಯ ಅನುಮತಿ ಬಗ್ಗೆ ಕೇಂದ್ರ ಪರಿಸರ ಸಚಿವಾಲಯ ಲೋಕಸಭೆಗೆ ಏನು ತಿಳಿಸಿತು?",
    "options_en": [
-    "42.7 per cent",
-    "24.7 per cent",
-    "52.7 per cent",
-    "32.7 per cent"
+    "Clearance has been rejected permanently",
+    "The project does not need forest clearance",
+    "Clearance has been granted with conditions",
+    "No proposal for forest clearance is under consideration"
    ],
    "options_kn": [
-    "ಶೇ.42.7",
-    "ಶೇ.24.7",
-    "ಶೇ.52.7",
-    "ಶೇ.32.7"
-   ],
-   "answer": 0,
-   "why_en": "The verification found 42.7 per cent of the eligible voters who attended had been left out of the rolls after the Special Intensive Revision.",
-   "why_kn": "ವಿಶೇಷ ತೀವ್ರ ಪರಿಶೀಲನೆ (ಎಸ್‌ಐಆರ್) ನಂತರ, ಪರಿಶೀಲನೆಗೆ ಬಂದ ಅರ್ಹ ಮತದಾರರಲ್ಲಿ ಶೇ.42.7 ಮಂದಿ ಪಟ್ಟಿಯಿಂದ ಹೊರಗುಳಿದಿದ್ದರು ಎಂದು ಕಂಡುಬಂದಿದೆ."
-  },
-  {
-   "id": "w02",
-   "item_date": "2026-12-21",
-   "item_id": "ka-3",
-   "headline_en": "Karnataka Assembly passes State Symbols Bill",
-   "headline_kn": "ರಾಜ್ಯ ಚಿಹ್ನೆಗಳ ಮಸೂದೆಗೆ ವಿಧಾನಸಭೆ ಒಪ್ಪಿಗೆ",
-   "q_en": "What did the Karnataka State Symbols (Prevention of Improper Use) Bill, passed on the first day of the special session, do?",
-   "q_kn": "ವಿಶೇಷ ಅಧಿವೇಶನದ ಮೊದಲ ದಿನ ಅಂಗೀಕಾರವಾದ ಕರ್ನಾಟಕ ರಾಜ್ಯ ಚಿಹ್ನೆಗಳ (ಅನುಚಿತ ಬಳಕೆ ತಡೆ) ಮಸೂದೆ ಏನು ಮಾಡಿತು?",
-   "options_en": [
-    "It changed the state anthem to a new composition",
-    "It made Kannada compulsory in private schools",
-    "It created a new state award for language activists",
-    "It made the yellow-and-red Gandaberunda flag the official state flag and gave statutory recognition to the state anthem"
-   ],
-   "options_kn": [
-    "ರಾಜ್ಯಗೀತೆಯನ್ನು ಹೊಸ ರಚನೆಗೆ ಬದಲಿಸಿತು",
-    "ಖಾಸಗಿ ಶಾಲೆಗಳಲ್ಲಿ ಕನ್ನಡ ಕಡ್ಡಾಯ ಮಾಡಿತು",
-    "ಭಾಷಾ ಹೋರಾಟಗಾರರಿಗೆ ಹೊಸ ರಾಜ್ಯ ಪ್ರಶಸ್ತಿ ಸ್ಥಾಪಿಸಿತು",
-    "ಗಂಡಭೇರುಂಡ ಇರುವ ಹಳದಿ-ಕೆಂಪು ಧ್ವಜವನ್ನು ಅಧಿಕೃತ ರಾಜ್ಯ ಧ್ವಜವಾಗಿಸಿ, ರಾಜ್ಯಗೀತೆಗೆ ಶಾಸನಬದ್ಧ ಮಾನ್ಯತೆ ನೀಡಿತು"
+    "ಅನುಮತಿ ಶಾಶ್ವತವಾಗಿ ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+    "ಯೋಜನೆಗೆ ಅರಣ್ಯ ಅನುಮತಿ ಅಗತ್ಯವಿಲ್ಲ",
+    "ಷರತ್ತುಗಳೊಂದಿಗೆ ಅನುಮತಿ ನೀಡಲಾಗಿದೆ",
+    "ಅರಣ್ಯ ಅನುಮತಿಗೆ ಯಾವುದೇ ಪ್ರಸ್ತಾವನೆ ಪರಿಶೀಲನೆಯಲ್ಲಿಲ್ಲ"
    ],
    "answer": 3,
-   "why_en": "The law makes the yellow-and-red flag with the Gandaberunda the official flag and insignia and gives statutory recognition to Kuvempu's poem Jaya Bharata Jananiya Tanujate as the state anthem; Karnataka is the first state to protect its flag, emblem and anthem by legislation.",
-   "why_kn": "ಗಂಡಭೇರುಂಡ ಇರುವ ಹಳದಿ-ಕೆಂಪು ಧ್ವಜ ಅಧಿಕೃತ ರಾಜ್ಯ ಧ್ವಜ ಮತ್ತು ಲಾಂಛನವಾಯಿತು; ಕುವೆಂಪುರವರ 'ಜಯ ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ' ಕವನಕ್ಕೆ ರಾಜ್ಯಗೀತೆ ಎಂದು ಶಾಸನಬದ್ಧ ಮಾನ್ಯತೆ ದೊರೆಯಿತು. ಧ್ವಜ, ಲಾಂಛನ ಮತ್ತು ರಾಜ್ಯಗೀತೆಗೆ ಕಾನೂನು ರಕ್ಷಣೆ ನೀಡಿದ ಮೊದಲ ರಾಜ್ಯ ಕರ್ನಾಟಕ."
+   "why_en": "Minister of State Kirti Vardhan Singh said no forest clearance proposal is under consideration, and the wildlife board's approval is only for survey and investigation.",
+   "why_kn": "ಅರಣ್ಯ ಅನುಮತಿಗೆ ಯಾವುದೇ ಪ್ರಸ್ತಾವನೆ ಪರಿಶೀಲನೆಯಲ್ಲಿಲ್ಲ ಎಂದೂ, ವನ್ಯಜೀವಿ ಮಂಡಳಿಯ ಒಪ್ಪಿಗೆ ಕೇವಲ ಸಮೀಕ್ಷೆ ಮತ್ತು ತನಿಖೆಗೆ ಸೀಮಿತ ಎಂದೂ ಸಚಿವ ಕೀರ್ತಿ ವರ್ಧನ್ ಸಿಂಗ್ ಹೇಳಿದರು."
   },
   {
-   "id": "w03",
-   "item_date": "2026-12-21",
-   "item_id": "ka-5",
-   "headline_en": "Special session takes up 132nd Amendment and Delimitation laws",
-   "headline_kn": "132ನೇ ತಿದ್ದುಪಡಿ ಮತ್ತು ಸೀಮಾ ಪುನರ್ ವಿಭಜನೆ ಕಾಯ್ದೆಗಳ ಚರ್ಚೆ",
-   "q_en": "Which two laws were listed for debate on the second day of the Karnataka legislature's special session?",
-   "q_kn": "ಕರ್ನಾಟಕ ಶಾಸನಸಭೆಗಳ ವಿಶೇಷ ಅಧಿವೇಶನದ ಎರಡನೇ ದಿನ ಯಾವ ಎರಡು ಕಾಯ್ದೆಗಳ ಚರ್ಚೆ ನಿಗದಿಯಾಗಿತ್ತು?",
+   "id": "w89",
+   "item_date": "2026-12-28",
+   "item_id": "ka-32",
+   "headline_en": "CM seeks all-party delegation on drought relief",
+   "headline_kn": "ಬರ ಪರಿಹಾರಕ್ಕೆ ಸರ್ವಪಕ್ಷ ನಿಯೋಗ: ಸಿಎಂ ಪತ್ರ",
+   "q_en": "How many of Karnataka's taluks have been declared drought-affected?",
+   "q_kn": "ಕರ್ನಾಟಕದ ಎಷ್ಟು ತಾಲೂಕುಗಳನ್ನು ಬರಪೀಡಿತ ಎಂದು ಘೋಷಿಸಲಾಗಿದೆ?",
    "options_en": [
-    "The Goods and Services Tax (Amendment) Act and the Finance Act",
-    "The Constitution (132nd Amendment) Act, 2026 and the Delimitation (Second) Act, 2026",
-    "The National Anti-Doping Act and the Wildlife Protection Act",
-    "The Citizenship Amendment Act and the National Register of Citizens rules"
+    "180 of 240",
+    "240 of 240",
+    "226 of 240",
+    "112 of 240"
    ],
    "options_kn": [
-    "ಸರಕು ಮತ್ತು ಸೇವಾ ತೆರಿಗೆ (ತಿದ್ದುಪಡಿ) ಕಾಯ್ದೆ ಮತ್ತು ಹಣಕಾಸು ಕಾಯ್ದೆ",
-    "ಸಂವಿಧಾನ (132ನೇ ತಿದ್ದುಪಡಿ) ಕಾಯ್ದೆ, 2026 ಮತ್ತು ಸೀಮಾ ಪುನರ್ ವಿಭಜನೆ (ಎರಡನೇ) ಕಾಯ್ದೆ, 2026",
-    "ರಾಷ್ಟ್ರೀಯ ಡೋಪಿಂಗ್ ವಿರೋಧಿ ಕಾಯ್ದೆ ಮತ್ತು ವನ್ಯಜೀವಿ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ",
-    "ಪೌರತ್ವ ತಿದ್ದುಪಡಿ ಕಾಯ್ದೆ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ನಾಗರಿಕರ ಪಟ್ಟಿ ನಿಯಮಗಳು"
-   ],
-   "answer": 1,
-   "why_en": "The Houses were to debate the Constitution (132nd Amendment) Act, 2026 and the Delimitation (Second) Act, 2026, after which the government would move a resolution rejecting the delimitation law.",
-   "why_kn": "ಸಂವಿಧಾನ (132ನೇ ತಿದ್ದುಪಡಿ) ಕಾಯ್ದೆ, 2026 ಮತ್ತು ಸೀಮಾ ಪುನರ್ ವಿಭಜನೆ (ಎರಡನೇ) ಕಾಯ್ದೆ, 2026 ಚರ್ಚೆಗೆ ಬಂದಿದ್ದವು; ಬಳಿಕ ಸರ್ಕಾರ ಸೀಮಾ ಪುನರ್ ವಿಭಜನೆ ಕಾಯ್ದೆಯನ್ನು ತಿರಸ್ಕರಿಸುವ ನಿರ್ಣಯ ಮಂಡಿಸಲಿತ್ತು."
-  },
-  {
-   "id": "w04",
-   "item_date": "2026-12-22",
-   "item_id": "ka-6",
-   "headline_en": "Karnataka seeks Rs 1,000 crore for wildlife conflict",
-   "headline_kn": "ವನ್ಯಜೀವಿ ಸಂಘರ್ಷ ನಿರ್ವಹಣೆಗೆ 1,000 ಕೋಟಿ ರೂ. ಕೋರಿಕೆ",
-   "q_en": "How much did Forest Minister Ramalinga Reddy ask the Centre for to manage wildlife and human-animal conflict in Karnataka?",
-   "q_kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ವನ್ಯಜೀವಿ ಮತ್ತು ಮನುಷ್ಯ-ಪ್ರಾಣಿ ಸಂಘರ್ಷ ನಿರ್ವಹಣೆಗೆ ಅರಣ್ಯ ಸಚಿವ ರಾಮಲಿಂಗಾ ರೆಡ್ಡಿ ಕೇಂದ್ರದಿಂದ ಎಷ್ಟು ಹಣ ಕೋರಿದರು?",
-   "options_en": [
-    "Rs 2,000 crore",
-    "Rs 1,000 crore",
-    "Rs 100 crore",
-    "Rs 500 crore"
-   ],
-   "options_kn": [
-    "2,000 ಕೋಟಿ ರೂ.",
-    "1,000 ಕೋಟಿ ರೂ.",
-    "100 ಕೋಟಿ ರೂ.",
-    "500 ಕೋಟಿ ರೂ."
-   ],
-   "answer": 1,
-   "why_en": "He made the request in a letter to Union Environment Minister Bhupender Yadav, noting 298 deaths in six years.",
-   "why_kn": "ಆರು ವರ್ಷಗಳಲ್ಲಿ 298 ಸಾವುಗಳನ್ನು ಉಲ್ಲೇಖಿಸಿ, ಕೇಂದ್ರ ಪರಿಸರ ಸಚಿವ ಭೂಪೇಂದ್ರ ಯಾದವ್ ಅವರಿಗೆ ಪತ್ರ ಬರೆದು ಅವರು ಈ ಕೋರಿಕೆ ಮಾಡಿದರು."
-  },
-  {
-   "id": "w05",
-   "item_date": "2026-12-23",
-   "item_id": "ka-6",
-   "headline_en": "Quota rotation will perpetuate male domination, says Byre Gowda",
-   "headline_kn": "ಮೀಸಲಾತಿ ಪರಿವರ್ತನೆ ಪುರುಷ ಪ್ರಾಧಾನ್ಯ ಮುಂದುವರಿಸುತ್ತದೆ: ಬೈರೇಗೌಡ",
-   "q_en": "Why did Minister Krishna Byre Gowda argue that delimitation-linked women's reservation would preserve male dominance?",
-   "q_kn": "ಸೀಮಾ ಪುನರ್ ವಿಭಜನೆಗೆ ಸಂಬಂಧಿಸಿದ ಮಹಿಳಾ ಮೀಸಲಾತಿ ಪುರುಷ ಪ್ರಾಧಾನ್ಯವನ್ನೇ ಮುಂದುವರಿಸುತ್ತದೆ ಎಂದು ಸಚಿವ ಕೃಷ್ಣ ಬೈರೇಗೌಡ ಏಕೆ ವಾದಿಸಿದರು?",
-   "options_en": [
-    "Seats reserved for women would rotate every five years while other reservations run for 25 years",
-    "Reservation would apply only after 2035",
-    "The Bill leaves the number of reserved seats to the states",
-    "Women would be barred from contesting general seats"
-   ],
-   "options_kn": [
-    "ಮಹಿಳೆಯರಿಗೆ ಮೀಸಲಾದ ಕ್ಷೇತ್ರಗಳು ಪ್ರತಿ ಐದು ವರ್ಷಕ್ಕೊಮ್ಮೆ ಬದಲಾಗುತ್ತವೆ, ಇತರ ಮೀಸಲಾತಿಗಳು 25 ವರ್ಷ ಇರುತ್ತವೆ",
-    "ಮೀಸಲಾತಿ 2035ರ ನಂತರವಷ್ಟೇ ಜಾರಿ",
-    "ಮೀಸಲು ಕ್ಷೇತ್ರಗಳ ಸಂಖ್ಯೆಯನ್ನು ರಾಜ್ಯಗಳಿಗೆ ಬಿಟ್ಟಿದೆ",
-    "ಮಹಿಳೆಯರು ಸಾಮಾನ್ಯ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಸ್ಪರ್ಧಿಸದಂತೆ ನಿರ್ಬಂಧ"
-   ],
-   "answer": 0,
-   "why_en": "He said women alone are denied permanent reservation, with their constituencies changed every five years, so a woman has no assurance of contesting again from the seat she won.",
-   "why_kn": "ಮಹಿಳೆಯರಿಗೆ ಮಾತ್ರ ಶಾಶ್ವತ ಮೀಸಲಾತಿ ನಿರಾಕರಿಸಿ, ಐದು ವರ್ಷಕ್ಕೊಮ್ಮೆ ಕ್ಷೇತ್ರ ಬದಲಾಗುತ್ತದೆ; ಹೀಗಾದರೆ ಗೆದ್ದ ಮಹಿಳೆ ಮತ್ತೆ ಅದೇ ಕ್ಷೇತ್ರದಿಂದ ಸ್ಪರ್ಧಿಸುವ ಖಾತರಿ ಇಲ್ಲ ಎಂದರು."
-  },
-  {
-   "id": "w06",
-   "item_date": "2026-12-23",
-   "item_id": "ka-7",
-   "headline_en": "31 houses removed from Shikaripalya lake, school to shift",
-   "headline_kn": "ಶಿಕಾರಿಪಾಳ್ಯ ಕೆರೆಯಿಂದ 31 ಮನೆ ತೆರವು, ಶಾಲೆ ಸ್ಥಳಾಂತರ",
-   "q_en": "How many unauthorised houses were removed in the drive on Shikaripalya lake in Bengaluru?",
-   "q_kn": "ಬೆಂಗಳೂರಿನ ಶಿಕಾರಿಪಾಳ್ಯ ಕೆರೆಯ ಮೇಲಿನ ಕಾರ್ಯಾಚರಣೆಯಲ್ಲಿ ಎಷ್ಟು ಅನಧಿಕೃತ ಮನೆಗಳನ್ನು ತೆರವು ಮಾಡಲಾಯಿತು?",
-   "options_en": [
-    "13",
-    "41",
-    "21",
-    "31"
-   ],
-   "options_kn": [
-    "13",
-    "41",
-    "21",
-    "31"
-   ],
-   "answer": 3,
-   "why_en": "Revenue authorities cleared two acres of the lake bed and removed 31 houses; the government school complex on the lake bed will shift to reserved land in Hulimangala after this academic year.",
-   "why_kn": "ಕೆರೆ ಒಡಲಿನ ಎರಡು ಎಕರೆ ತೆರವುಗೊಳಿಸಿ 31 ಮನೆಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಯಿತು; ಕೆರೆ ಒಡಲಿನ ಸರ್ಕಾರಿ ಶಾಲಾ ಸಂಕೀರ್ಣವನ್ನು ಈ ಶೈಕ್ಷಣಿಕ ವರ್ಷದ ನಂತರ ಹುಲಿಮಂಗಲದ ಮೀಸಲು ಜಾಗಕ್ಕೆ ಸ್ಥಳಾಂತರಿಸಲಾಗುತ್ತದೆ."
-  },
-  {
-   "id": "w07",
-   "item_date": "2026-12-21",
-   "item_id": "n-1",
-   "headline_en": "Supreme Court reaches full strength of 38 judges",
-   "headline_kn": "ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯ ಸಂಪೂರ್ಣ ಸಾಮರ್ಥ್ಯ 38 ನ್ಯಾಯಾಧೀಶರಿಗೆ",
-   "q_en": "What is the Supreme Court's full sanctioned strength of judges, which it reached on 22 December?",
-   "q_kn": "ಡಿಸೆಂಬರ್ 22ರಂದು ತಲುಪಿದ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ ಸಂಪೂರ್ಣ ಅನುಮೋದಿತ ನ್ಯಾಯಾಧೀಶರ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
-   "options_en": [
-    "38",
-    "34",
-    "40",
-    "31"
-   ],
-   "options_kn": [
-    "38",
-    "34",
-    "40",
-    "31"
-   ],
-   "answer": 0,
-   "why_en": "Two judges took oath, taking the court to its full sanctioned strength of 38.",
-   "why_kn": "ಇಬ್ಬರು ನ್ಯಾಯಾಧೀಶರು ಪ್ರಮಾಣವಚನ ಸ್ವೀಕರಿಸಿದ್ದರಿಂದ ನ್ಯಾಯಾಲಯವು 38ರ ಸಂಪೂರ್ಣ ಅನುಮೋದಿತ ಸಾಮರ್ಥ್ಯ ತಲುಪಿತು."
-  },
-  {
-   "id": "w08",
-   "item_date": "2026-12-21",
-   "item_id": "n-2",
-   "headline_en": "Winter Session begins with six new bills listed",
-   "headline_kn": "ಚಳಿಗಾಲದ ಅಧಿವೇಶನ ಆರಂಭ; ಆರು ಹೊಸ ಮಸೂದೆಗಳು",
-   "q_en": "How many new bills were listed for consideration and passage in the Winter Session that began on 21 December?",
-   "q_kn": "ಡಿಸೆಂಬರ್ 21ರಂದು ಆರಂಭವಾದ ಚಳಿಗಾಲದ ಅಧಿವೇಶನದಲ್ಲಿ ಪರಿಗಣನೆ ಮತ್ತು ಅಂಗೀಕಾರಕ್ಕೆ ಎಷ್ಟು ಹೊಸ ಮಸೂದೆಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡಲಾಗಿತ್ತು?",
-   "options_en": [
-    "Four",
-    "Ten",
-    "Eight",
-    "Six"
-   ],
-   "options_kn": [
-    "ನಾಲ್ಕು",
-    "ಹತ್ತು",
-    "ಎಂಟು",
-    "ಆರು"
-   ],
-   "answer": 3,
-   "why_en": "Six new bills were listed, including the Banking Corporate Governance Reforms Bill, 2026, for a session running to 30 December.",
-   "why_kn": "ಡಿಸೆಂಬರ್ 30ರವರೆಗೆ ನಡೆಯುವ ಅಧಿವೇಶನದಲ್ಲಿ ಬ್ಯಾಂಕಿಂಗ್ ಕಾರ್ಪೊರೇಟ್ ಆಡಳಿತ ಸುಧಾರಣಾ ಮಸೂದೆ, 2026 ಸೇರಿ ಆರು ಹೊಸ ಮಸೂದೆಗಳು ಪಟ್ಟಿಯಲ್ಲಿದ್ದವು."
-  },
-  {
-   "id": "w09",
-   "item_date": "2026-12-22",
-   "item_id": "n-2",
-   "headline_en": "Foreign nationals barred from protests and agitations",
-   "headline_kn": "ವಿದೇಶಿಯರಿಗೆ ಪ್ರತಿಭಟನೆಗಳ ನಿಷೇಧ",
-   "q_en": "What have foreign nationals been barred from doing under the new rules?",
-   "q_kn": "ಹೊಸ ನಿಯಮಗಳ ಅಡಿಯಲ್ಲಿ ವಿದೇಶಿ ನಾಗರಿಕರಿಗೆ ಏನು ಮಾಡದಂತೆ ನಿಷೇಧಿಸಲಾಗಿದೆ?",
-   "options_en": [
-    "Holding Indian bank accounts",
-    "Taking part in protests, marches, picketing, strikes and other agitations",
-    "Working in print media",
-    "Travelling to border states without a permit"
-   ],
-   "options_kn": [
-    "ಭಾರತೀಯ ಬ್ಯಾಂಕ್ ಖಾತೆ ಹೊಂದುವುದು",
-    "ಪ್ರತಿಭಟನೆ, ಮೆರವಣಿಗೆ, ಧರಣಿ, ಮುಷ್ಕರ ಮತ್ತು ಇತರ ಆಂದೋಲನಗಳಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳುವುದು",
-    "ಮುದ್ರಣ ಮಾಧ್ಯಮದಲ್ಲಿ ಕೆಲಸ",
-    "ಅನುಮತಿ ಇಲ್ಲದೆ ಗಡಿ ರಾಜ್ಯಗಳಿಗೆ ಪ್ರಯಾಣ"
-   ],
-   "answer": 1,
-   "why_en": "The bar comes under the immigration and foreigners rules notified by the government, covering agitations against the state or its development works.",
-   "why_kn": "ರಾಜ್ಯ ಅಥವಾ ಅದರ ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿಗಳ ವಿರುದ್ಧದ ಆಂದೋಲನಗಳಿಗೂ ಅನ್ವಯವಾಗುವಂತೆ ಸರ್ಕಾರದ ವಲಸೆ ಮತ್ತು ವಿದೇಶಿಯರ ನಿಯಮಗಳ ಅಡಿಯಲ್ಲಿ ಈ ನಿಷೇಧ ಬಂದಿದೆ."
-  },
-  {
-   "id": "w10",
-   "item_date": "2026-12-23",
-   "item_id": "n-9",
-   "headline_en": "Government agrees to tribal discussion on 28 December",
-   "headline_kn": "ಡಿಸೆಂಬರ್ 28ಕ್ಕೆ ಬುಡಕಟ್ಟು ಚರ್ಚೆಗೆ ಸರ್ಕಾರ ಒಪ್ಪಿಗೆ",
-   "q_en": "On which date has the government agreed to discuss tribal issues in both Houses of Parliament?",
-   "q_kn": "ಸಂಸತ್ತಿನ ಎರಡೂ ಸದನಗಳಲ್ಲಿ ಬುಡಕಟ್ಟು ಸಂಬಂಧಿ ವಿಷಯಗಳ ಚರ್ಚೆಗೆ ಸರ್ಕಾರ ಯಾವ ದಿನಾಂಕ ಒಪ್ಪಿದೆ?",
-   "options_en": [
-    "31 December",
-    "30 December",
-    "28 December",
-    "26 December"
-   ],
-   "options_kn": [
-    "ಡಿಸೆಂಬರ್ 31",
-    "ಡಿಸೆಂಬರ್ 30",
-    "ಡಿಸೆಂಬರ್ 28",
-    "ಡಿಸೆಂಬರ್ 26"
+    "240ರಲ್ಲಿ 180",
+    "240ರಲ್ಲಿ 240",
+    "240ರಲ್ಲಿ 226",
+    "240ರಲ್ಲಿ 112"
    ],
    "answer": 2,
-   "why_en": "Kiren Rijiju told the Rajya Sabha the government had agreed to the discussion on 28 December and would not avoid any issue.",
-   "why_kn": "ಡಿಸೆಂಬರ್ 28ರಂದು ಚರ್ಚೆಗೆ ಸರ್ಕಾರ ಒಪ್ಪಿದೆ, ಯಾವ ವಿಷಯವನ್ನೂ ತಪ್ಪಿಸುವುದಿಲ್ಲ ಎಂದು ಕಿರಣ್ ರಿಜಿಜು ರಾಜ್ಯಸಭೆಯಲ್ಲಿ ಹೇಳಿದರು."
+   "why_en": "Chief Minister D K Shivakumar's letter to R Ashoka said 226 of 240 taluks are drought-affected and the state has sought Rs 22,400.58 crore.",
+   "why_kn": "240 ತಾಲೂಕುಗಳಲ್ಲಿ 226 ಬರಪೀಡಿತ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಅವರ ಪತ್ರ ತಿಳಿಸಿದೆ; ರಾಜ್ಯ 22,400.58 ಕೋಟಿ ರೂಪಾಯಿ ನೆರವು ಕೋರಿದೆ."
   },
   {
-   "id": "w11",
-   "item_date": "2026-12-23",
-   "item_id": "n-8",
-   "headline_en": "Anti-doping amendment bill listed in Rajya Sabha",
-   "headline_kn": "ರಾಜ್ಯಸಭೆಯಲ್ಲಿ ಡೋಪಿಂಗ್ ವಿರೋಧಿ ತಿದ್ದುಪಡಿ ಮಸೂದೆ",
-   "q_en": "Which bill, aligning Indian law with the revised World Anti-Doping Code of 2027, was listed in the Rajya Sabha?",
-   "q_kn": "2027ರ ಪರಿಷ್ಕೃತ ವಿಶ್ವ ಡೋಪಿಂಗ್ ವಿರೋಧಿ ಸಂಹಿತೆಗೆ ಕಾನೂನನ್ನು ಹೊಂದಿಸುವ ಯಾವ ಮಸೂದೆ ರಾಜ್ಯಸಭೆಯ ಪಟ್ಟಿಯಲ್ಲಿತ್ತು?",
+   "id": "w90",
+   "item_date": "2026-12-28",
+   "item_id": "ka-30",
+   "headline_en": "Special-needs children to be enrolled for 2027-28",
+   "headline_kn": "2027-28ಕ್ಕೆ ವಿಶೇಷ ಅಗತ್ಯ ಮಕ್ಕಳ ದಾಖಲೆ",
+   "q_en": "For which academic year must children with special needs be identified and enrolled under the new guidelines?",
+   "q_kn": "ಹೊಸ ಮಾರ್ಗಸೂಚಿಗಳ ಅಡಿಯಲ್ಲಿ ವಿಶೇಷ ಅಗತ್ಯವಿರುವ ಮಕ್ಕಳನ್ನು ಯಾವ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಗುರುತಿಸಿ ದಾಖಲಿಸಬೇಕು?",
    "options_en": [
-    "The Sports Integrity Bill, 2026",
-    "The National Anti-Doping (Amendment) Bill, 2026",
-    "The National Sports Governance Bill, 2026",
-    "The Athletics Reform Bill, 2026"
+    "2027-28",
+    "2025-26",
+    "2026-27",
+    "2028-29"
    ],
    "options_kn": [
-    "ಕ್ರೀಡಾ ಸಮಗ್ರತಾ ಮಸೂದೆ, 2026",
-    "ರಾಷ್ಟ್ರೀಯ ಡೋಪಿಂಗ್ ವಿರೋಧಿ (ತಿದ್ದುಪಡಿ) ಮಸೂದೆ, 2026",
-    "ರಾಷ್ಟ್ರೀಯ ಕ್ರೀಡಾ ಆಡಳಿತ ಮಸೂದೆ, 2026",
-    "ಅಥ್ಲೆಟಿಕ್ಸ್ ಸುಧಾರಣಾ ಮಸೂದೆ, 2026"
+    "2027-28",
+    "2025-26",
+    "2026-27",
+    "2028-29"
+   ],
+   "answer": 0,
+   "why_en": "The Department of School Education and Literacy asked authorities to identify children aged six to 18 with special needs and enrol them for 2027-28.",
+   "why_kn": "ಆರು ರಿಂದ 18 ವರ್ಷದ ವಿಶೇಷ ಅಗತ್ಯ ಮಕ್ಕಳನ್ನು ಗುರುತಿಸಿ 2027-28 ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ದಾಖಲಿಸುವಂತೆ ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆ ಸೂಚಿಸಿದೆ."
+  },
+  {
+   "id": "w91",
+   "item_date": "2026-12-28",
+   "item_id": "ka-29",
+   "headline_en": "Tiger hunt continues in Kodagu",
+   "headline_kn": "ಕೊಡಗಿನಲ್ಲಿ ಹುಲಿ ಶೋಧ ಮುಂದುವರಿಕೆ",
+   "q_en": "In which district is the forest department searching for the tiger that killed a man at Begur?",
+   "q_kn": "ಬೇಗೂರಿನಲ್ಲಿ ಮನುಷ್ಯನನ್ನು ಬಲಿ ತೆಗೆದುಕೊಂಡ ಹುಲಿಯನ್ನು ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿ ಹುಡುಕಲಾಗುತ್ತಿದೆ?",
+   "options_en": [
+    "Chikkamagaluru",
+    "Kodagu",
+    "Hassan",
+    "Mysuru"
+   ],
+   "options_kn": [
+    "ಚಿಕ್ಕಮಗಳೂರು",
+    "ಕೊಡಗು",
+    "ಹಾಸನ",
+    "ಮೈಸೂರು"
    ],
    "answer": 1,
-   "why_en": "The bill adds a chapter on offences and penalties and aligns the law with the revised WADA code of 2027.",
-   "why_kn": "ಈ ಮಸೂದೆ ಅಪರಾಧ ಮತ್ತು ದಂಡಗಳ ಅಧ್ಯಾಯ ಸೇರಿಸಿ, 2027ರ ಪರಿಷ್ಕೃತ ವಿಶ್ವ ಡೋಪಿಂಗ್ ವಿರೋಧಿ ಸಂಹಿತೆಗೆ ಕಾನೂನನ್ನು ಹೊಂದಿಸುತ್ತದೆ."
+   "why_en": "The killing took place at Begur in Ponnampet taluk of Kodagu district, and teams are using drones and cages at five locations.",
+   "why_kn": "ಕೊಡಗು ಜಿಲ್ಲೆಯ ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರಿನಲ್ಲಿ ಈ ಘಟನೆ ನಡೆದಿದ್ದು, ಐದು ಸ್ಥಳಗಳಲ್ಲಿ ಬೋನುಗಳನ್ನು ಇಡಲಾಗಿದೆ."
   },
   {
-   "id": "w12",
-   "item_date": "2026-12-21",
-   "item_id": "w-3",
-   "headline_en": "India hands BRICS chairmanship to China",
-   "headline_kn": "ಬ್ರಿಕ್ಸ್ ಅಧ್ಯಕ್ಷತೆ ಚೀನಾಗೆ ಹಸ್ತಾಂತರ",
-   "q_en": "Which country took over the BRICS chairmanship from India at the end of the Jaipur meeting of Sherpas?",
-   "q_kn": "ಜೈಪುರದ ಶೆರ್ಪಾಗಳ ಸಭೆ ಮುಗಿದ ಬಳಿಕ ಭಾರತದಿಂದ ಬ್ರಿಕ್ಸ್ ಅಧ್ಯಕ್ಷತೆ ಯಾವ ದೇಶಕ್ಕೆ ಹಸ್ತಾಂತರವಾಯಿತು?",
+   "id": "w92",
+   "item_date": "2026-12-28",
+   "item_id": "ka-27",
+   "headline_en": "Two-stanza cap on Vande Mataram draws case threat",
+   "headline_kn": "ವಂದೇ ಮಾತರಂ ಎರಡು ಸ್ತಾನಗಳ ಮಿತಿ: ಪ್ರಕರಣದ ಎಚ್ಚರಿಕೆ",
+   "q_en": "Whose presence at an event exempts it from Karnataka's two-stanza cap on Vande Mataram?",
+   "q_kn": "ಯಾರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ವಂದೇ ಮಾತರಂನ ಎರಡು ಸ್ತಾನಗಳ ಮಿತಿ ಅನ್ವಯವಾಗುವುದಿಲ್ಲ?",
    "options_en": [
-    "Brazil",
-    "Russia",
-    "China",
-    "South Africa"
+    "Any Union Minister",
+    "The Chief Minister and the Governor",
+    "The President, Vice-President, Prime Minister or Governor",
+    "Only the President"
    ],
    "options_kn": [
-    "ಬ್ರೆಜಿಲ್",
-    "ರಷ್ಯಾ",
-    "ಚೀನಾ",
-    "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ"
+    "ಯಾವುದೇ ಕೇಂದ್ರ ಸಚಿವ",
+    "ಮುಖ್ಯಮಂತ್ರಿ ಮತ್ತು ರಾಜ್ಯಪಾಲ",
+    "ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು",
+    "ಕೇವಲ ರಾಷ್ಟ್ರಪತಿ"
    ],
    "answer": 2,
-   "why_en": "Secretary (East) Rudrendra Tandon handed over the gavel to China at the end of the fourth BRICS Sherpas and Sous-Sherpas meeting.",
-   "why_kn": "ನಾಲ್ಕನೇ ಬ್ರಿಕ್ಸ್ ಶೆರ್ಪಾಗಳ ಮತ್ತು ಸೌ-ಶೆರ್ಪಾಗಳ ಸಭೆಯ ಅಂತ್ಯದಲ್ಲಿ ಪೂರ್ವ ವಿಭಾಗದ ಕಾರ್ಯದರ್ಶಿ ರುದ್ರೇಂದ್ರ ಟಂಡನ್ ಅವರು ಚೀನಾಗೆ ಅಧ್ಯಕ್ಷತೆ ಹಸ್ತಾಂತರಿಸಿದರು."
+   "why_en": "Minister Shivaraj Tangadagi said only events attended by the President, Vice-President, Prime Minister or Governor are exempt from the 8 September directive.",
+   "why_kn": "ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ಸೆಪ್ಟೆಂಬರ್ 8ರ ಆದೇಶ ಅನ್ವಯವಾಗುವುದಿಲ್ಲ ಎಂದು ಸಚಿವ ಶಿವರಾಜ್ ತಂಗಡಗಿ ಹೇಳಿದರು."
   },
   {
-   "id": "w13",
-   "item_date": "2026-12-23",
-   "item_id": "w-8",
-   "headline_en": "Security Council recommends Catherine Pollard as interim UN chief",
-   "headline_kn": "ಹಂಗಾಮಿ ವಿಶ್ವಸಂಸ್ಥೆ ಮುಖ್ಯಸ್ಥೆಯಾಗಿ ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ಶಿಫಾರಸು",
-   "q_en": "Who did the UN Security Council recommend as Interim Secretary-General from 1 January 2027?",
-   "q_kn": "2027ರ ಜನವರಿ 1ರಿಂದ ಹಂಗಾಮಿ ಮಹಾಕಾರ್ಯದರ್ಶಿಯಾಗಿ ವಿಶ್ವಸಂಸ್ಥೆಯ ಭದ್ರತಾ ಮಂಡಳಿ ಯಾರನ್ನು ಶಿಫಾರಸು ಮಾಡಿತು?",
+   "id": "w93",
+   "item_date": "2026-12-28",
+   "item_id": "ka-28",
+   "headline_en": "Karnataka financially strong, says Deputy CM",
+   "headline_kn": "ಕರ್ನಾಟಕ ಆರ್ಥಿಕವಾಗಿ ಸದೃಢ: ಉಪಮುಖ್ಯಮಂತ್ರಿ",
+   "q_en": "Which project did Deputy Chief Minister G Parameshwara cite as evidence that Karnataka can still fund large work?",
+   "q_kn": "ರಾಜ್ಯ ದೊಡ್ಡ ಕಾಮಗಾರಿಗಳಿಗೆ ಹಣ ಒದಗಿಸಬಲ್ಲದು ಎಂಬುದಕ್ಕೆ ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ ಪರಮೇಶ್ವರ ಯಾವ ಯೋಜನೆಯನ್ನು ಉದಾಹರಿಸಿದರು?",
    "options_en": [
-    "Catherine Pollard of Guyana",
-    "Rebeca Grynspan of Costa Rica",
-    "Amina Mohammed of Nigeria",
-    "Lana Nusseibeh of the UAE"
+    "The Rs 52,000 crore guarantee schemes",
+    "The Mekedatu project",
+    "The Rs 24,000 crore Yettinahole drinking water project",
+    "The Rs 2,125 crore drought relief payout"
    ],
    "options_kn": [
-    "ಗಯಾನಾದ ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್",
-    "ಕೋಸ್ಟಾ ರಿಕಾದ ರೆಬೆಕಾ ಗ್ರಿನ್ಸ್ಪಾನ್",
-    "ನೈಜೀರಿಯಾದ ಅಮೀನಾ ಮೊಹಮ್ಮದ್",
-    "ಯುಎಇಯ ಲಾನಾ ನುಸೈಬೆಹ್"
-   ],
-   "answer": 0,
-   "why_en": "The Council recommended Guyanese diplomat Catherine Pollard unanimously; the General Assembly was to vote on the appointment.",
-   "why_kn": "ಗಯಾನಾ ರಾಜತಾಂತ್ರಿಕೆ ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ಅವರನ್ನು ಮಂಡಳಿ ಸರ್ವಾನುಮತದಿಂದ ಶಿಫಾರಸು ಮಾಡಿತು; ನೇಮಕದ ಮೇಲೆ ಮಹಾಸಭೆ ಮತ ಹಾಕಲಿತ್ತು."
-  },
-  {
-   "id": "w14",
-   "item_date": "2026-12-21",
-   "item_id": "w-1",
-   "headline_en": "US Senate fails to advance defence policy bill",
-   "headline_kn": "ಅಮೆರಿಕ ಸೆನೆಟ್‌ನಲ್ಲಿ ರಕ್ಷಣಾ ನೀತಿ ಮಸೂದೆ ಮುಂದುವರಿಯಲಿಲ್ಲ",
-   "q_en": "By what vote did the US Senate fail to advance the annual defence policy bill?",
-   "q_kn": "ವಾರ್ಷಿಕ ರಕ್ಷಣಾ ನೀತಿ ಮಸೂದೆಯನ್ನು ಮುಂದುವರಿಸಲು ಅಮೆರಿಕ ಸೆನೆಟ್ ಯಾವ ಮತದಾನದಲ್ಲಿ ವಿಫಲವಾಯಿತು?",
-   "options_en": [
-    "56-42",
-    "50-48",
-    "60-40",
-    "52-46"
-   ],
-   "options_kn": [
-    "56-42",
-    "50-48",
-    "60-40",
-    "52-46"
-   ],
-   "answer": 0,
-   "why_en": "The bill, worth about one trillion dollars, fell short of the 60 votes needed on a 56-42 vote, the first such failure in 65 years.",
-   "why_kn": "ಸುಮಾರು ಒಂದು ಟ್ರಿಲಿಯನ್ ಡಾಲರ್ ಮೌಲ್ಯದ ಮಸೂದೆಗೆ ಅಗತ್ಯವಿದ್ದ 60 ಮತಗಳಿಗಿಂತ 56-42 ಮತಗಳಷ್ಟೇ ಬಂದವು; 65 ವರ್ಷಗಳಲ್ಲಿ ಇಂತಹ ಮೊದಲ ವೈಫಲ್ಯ ಇದು."
-  },
-  {
-   "id": "w15",
-   "item_date": "2026-12-23",
-   "item_id": "w-9",
-   "headline_en": "Indian toll in Sharjah bus-truck crash rises to 11",
-   "headline_kn": "ಶಾರ್ಜಾ ಅಪಘಾತದಲ್ಲಿ ಭಾರತೀಯ ಮೃತರ ಸಂಖ್ಯೆ 11ಕ್ಕೆ ಏರಿಕೆ",
-   "q_en": "How many Indians have died in the Sharjah bus-truck collision on 21 December?",
-   "q_kn": "ಡಿಸೆಂಬರ್ 21ರ ಶಾರ್ಜಾ ಬಸ್-ಟ್ರಕ್ ಅಪಘಾತದಲ್ಲಿ ಎಷ್ಟು ಭಾರತೀಯರು ಮೃತಪಟ್ಟಿದ್ದಾರೆ?",
-   "options_en": [
-    "7",
-    "11",
-    "9",
-    "14"
-   ],
-   "options_kn": [
-    "7",
-    "11",
-    "9",
-    "14"
-   ],
-   "answer": 1,
-   "why_en": "The External Affairs Ministry said the Indian toll rose to 11, with 14 dead overall.",
-   "why_kn": "ಭಾರತೀಯರ ಮೃತರ ಸಂಖ್ಯೆ 11ಕ್ಕೆ ಏರಿದೆ, ಒಟ್ಟು 14 ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ ಎಂದು ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ತಿಳಿಸಿತು."
-  },
-  {
-   "id": "w16",
-   "item_date": "2026-12-23",
-   "item_id": "b-1",
-   "headline_en": "Sensex ends at 82,965.33 as banks gain",
-   "headline_kn": "ಬ್ಯಾಂಕ್ ಷೇರುಗಳ ಏರಿಕೆಯಲ್ಲಿ ಸೆನ್ಸೆಕ್ಸ್ 82,965.33ಕ್ಕೆ",
-   "q_en": "At Wednesday's close, where did the BSE Sensex end?",
-   "q_kn": "ಬುಧವಾರದ ಮುಕ್ತಾಯದಲ್ಲಿ ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ ಎಲ್ಲಿಗೆ ತಲುಪಿತು?",
-   "options_en": [
-    "82,831.56",
-    "83,277.82",
-    "25,526.00",
-    "82,965.33"
-   ],
-   "options_kn": [
-    "82,831.56",
-    "83,277.82",
-    "25,526.00",
-    "82,965.33"
-   ],
-   "answer": 3,
-   "why_en": "The Sensex closed at 82,965.33, up 133.77 points or 0.16 per cent.",
-   "why_kn": "ಸೆನ್ಸೆಕ್ಸ್ 133.77 ಅಂಕಗಳು ಅಥವಾ ಶೇ.0.16 ಏರಿಕೆಯೊಂದಿಗೆ 82,965.33ಕ್ಕೆ ಮುಕ್ತಾಯವಾಯಿತು."
-  },
-  {
-   "id": "w17",
-   "item_date": "2026-12-21",
-   "item_id": "b-2",
-   "headline_en": "Supplementary Demands seek Rs 1.57 lakh crore more",
-   "headline_kn": "ಪೂರಕ ಬೇಡಿಕೆಗಳಲ್ಲಿ 1.57 ಲಕ್ಷ ಕೋಟಿ ರೂ. ಹೆಚ್ಚುವರಿ",
-   "q_en": "How much additional spending did the first batch of Supplementary Demands for Grants for 2026-27 seek when introduced?",
-   "q_kn": "2026-27ರ ಮೊದಲ ಹಂತದ ಪೂರಕ ಬೇಡಿಕೆಗಳ ಅನುದಾನಗಳು ಎಷ್ಟು ಹೆಚ್ಚುವರಿ ವೆಚ್ಚಕ್ಕೆ ಅನುಮತಿ ಕೋರಿದವು?",
-   "options_en": [
-    "Rs 78,000 crore",
-    "Rs 1.57 lakh crore",
-    "Rs 57,000 crore",
-    "Rs 3.14 lakh crore"
-   ],
-   "options_kn": [
-    "78,000 ಕೋಟಿ ರೂ.",
-    "1.57 ಲಕ್ಷ ಕೋಟಿ ರೂ.",
-    "57,000 ಕೋಟಿ ರೂ.",
-    "3.14 ಲಕ್ಷ ಕೋಟಿ ರೂ."
-   ],
-   "answer": 1,
-   "why_en": "The Finance Minister sought approval for additional spending of Rs 1.57 lakh crore when she introduced the first batch.",
-   "why_kn": "ಮೊದಲ ಹಂತದ ಪೂರಕ ಬೇಡಿಕೆಗಳನ್ನು ಮಂಡಿಸಿದಾಗ ಹಣಕಾಸು ಸಚಿವರು 1.57 ಲಕ್ಷ ಕೋಟಿ ರೂ. ಹೆಚ್ಚುವರಿ ವೆಚ್ಚಕ್ಕೆ ಅನುಮತಿ ಕೋರಿದರು."
-  },
-  {
-   "id": "w18",
-   "item_date": "2026-12-21",
-   "item_id": "b-5",
-   "headline_en": "Exports at 568 billion dollars from April to October",
-   "headline_kn": "ಏಪ್ರಿಲ್-ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ರಫ್ತು 568 ಬಿಲಿಯನ್ ಡಾಲರ್",
-   "q_en": "What were India's total exports in April to October of the current financial year?",
-   "q_kn": "ಪ್ರಸ್ತುತ ಹಣಕಾಸು ವರ್ಷದ ಏಪ್ರಿಲ್‌ನಿಂದ ಅಕ್ಟೋಬರ್‌ವರೆಗೆ ಭಾರತದ ಒಟ್ಟು ರಫ್ತು ಎಷ್ಟು?",
-   "options_en": [
-    "668 billion dollars",
-    "863 billion dollars",
-    "568 billion dollars",
-    "468 billion dollars"
-   ],
-   "options_kn": [
-    "668 ಬಿಲಿಯನ್ ಡಾಲರ್",
-    "863 ಬಿಲಿಯನ್ ಡಾಲರ್",
-    "568 ಬಿಲಿಯನ್ ಡಾಲರ್",
-    "468 ಬಿಲಿಯನ್ ಡಾಲರ್"
+    "52,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಖಾತರಿ ಯೋಜನೆಗಳು",
+    "ಮೇಕೆದಾಟು ಯೋಜನೆ",
+    "24,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಯತ್ತಿನಹೊಳೆ ಕುಡಿಯುವ ನೀರಿನ ಯೋಜನೆ",
+    "2,125 ಕೋಟಿ ರೂಪಾಯಿಯ ಬರ ಪರಿಹಾರ"
    ],
    "answer": 2,
-   "why_en": "Exports were 568 billion dollars, more than 16 per cent higher than a year earlier; the whole of 2025-26 was 863 billion dollars.",
-   "why_kn": "ರಫ್ತು 568 ಬಿಲಿಯನ್ ಡಾಲರ್ ಆಗಿದ್ದು, ಹಿಂದಿನ ವರ್ಷಕ್ಕಿಂತ ಶೇ.16ಕ್ಕೂ ಹೆಚ್ಚು; 2025-26ರ ಪೂರ್ಣ ವರ್ಷದ ರಫ್ತು 863 ಬಿಲಿಯನ್ ಡಾಲರ್ ಆಗಿತ್ತು."
+   "why_en": "He cited the Rs 24,000 crore Yettinahole drinking water project while rejecting claims that the state is heading towards bankruptcy.",
+   "why_kn": "ರಾಜ್ಯ ದಿವಾಳಿಯಾಗುತ್ತಿದೆ ಎಂಬ ಆರೋಪ ತಳ್ಳಿಹಾಕಿದ ಅವರು, 24,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಯತ್ತಿನಹೊಳೆ ಯೋಜನೆಯನ್ನು ಉದಾಹರಿಸಿದರು."
   },
   {
-   "id": "w19",
-   "item_date": "2026-12-23",
-   "item_id": "s-5",
-   "headline_en": "India sweep South Africa 3-0 with 154-run win",
-   "headline_kn": "154 ರನ್ ಗೆಲುವಿನೊಂದಿಗೆ ಭಾರತ 3-0 ಕ್ಲೀನ್ ಸ್ವೀಪ್",
-   "q_en": "By what margin did India win the third women's ODI at Bloemfontein?",
-   "q_kn": "ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್‌ನಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಮಹಿಳಾ ಏಕದಿನ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಗೆದ್ದಿತು?",
+   "id": "w94",
+   "item_date": "2026-12-28",
+   "item_id": "n-47",
+   "headline_en": "Parliament approves three GST amendment bills",
+   "headline_kn": "ಮೂರು ಜಿಎಸ್ಟಿ ತಿದ್ದುಪಡಿ ಮಸೂದೆಗಳಿಗೆ ಸಂಸತ್ ಒಪ್ಪಿಗೆ",
+   "q_en": "From when do the changes to the CGST and UT GST laws take effect?",
+   "q_kn": "ಸಿಜಿಎಸ್ಟಿ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶ ಜಿಎಸ್ಟಿ ಕಾಯ್ದೆಗಳ ಬದಲಾವಣೆಗಳು ಯಾವಾಗಿನಿಂದ ಜಾರಿಗೆ ಬರುತ್ತವೆ?",
    "options_en": [
-    "154 runs",
-    "65 runs",
-    "130 runs",
-    "80 runs"
+    "1 April 2027",
+    "1 April 2026",
+    "1 January 2027",
+    "They take effect immediately"
    ],
    "options_kn": [
-    "154 ರನ್",
-    "65 ರನ್",
-    "130 ರನ್",
-    "80 ರನ್"
+    "2027ರ ಏಪ್ರಿಲ್ 1",
+    "2026ರ ಏಪ್ರಿಲ್ 1",
+    "2027ರ ಜನವರಿ 1",
+    "ತಕ್ಷಣ ಜಾರಿಗೆ ಬರುತ್ತವೆ"
    ],
    "answer": 0,
-   "why_en": "India made 378 for five and bowled South Africa out for 224, winning by 154 runs to sweep the series 3-0.",
-   "why_kn": "ಭಾರತ 378/5 ಗಳಿಸಿ, ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು 224ಕ್ಕೆ ಆಲ್ ಔಟ್ ಮಾಡಿ 154 ರನ್‌ಗಳಿಂದ ಗೆದ್ದು ಸರಣಿ 3-0ಕ್ಕೆ ಸ್ವೀಪ್ ಮಾಡಿತು."
+   "why_en": "The CGST and UT GST changes apply from 1 April 2027, while the IGST change applies from 1 January.",
+   "why_kn": "ಸಿಜಿಎಸ್ಟಿ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶ ಕಾಯ್ದೆಗಳ ಬದಲಾವಣೆ 2027ರ ಏಪ್ರಿಲ್ 1ರಿಂದ, ಐಜಿಎಸ್ಟಿ ಬದಲಾವಣೆ ಜನವರಿ 1ರಿಂದ ಜಾರಿಯಾಗಲಿದೆ."
   },
   {
-   "id": "w20",
-   "item_date": "2026-12-23",
-   "item_id": "t-5",
-   "headline_en": "Centre summons Meta over 5.4 million posts restricted",
-   "headline_kn": "54 ಲಕ್ಷ ಪೋಸ್ಟ್ ನಿರ್ಬಂಧ: ಮೆಟಾ ಅಧಿಕಾರಿಗಳಿಗೆ ಕೇಂದ್ರ ಸಮನ್ಸ್",
-   "q_en": "How many Facebook and Instagram posts did Meta say it restricted in the first half of 2026, prompting the IT ministry to summon its officials?",
-   "q_kn": "2026ರ ಮೊದಲ ಆರು ತಿಂಗಳಲ್ಲಿ ಎಷ್ಟು ಫೇಸ್‌ಬುಕ್ ಮತ್ತು ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿದೆ ಎಂದು ಮೆಟಾ ತಿಳಿಸಿದ್ದರಿಂದ ಐಟಿ ಸಚಿವಾಲಯ ಅಧಿಕಾರಿಗಳನ್ನು ಕರೆಸಿತು?",
+   "id": "w95",
+   "item_date": "2026-12-28",
+   "item_id": "n-46",
+   "headline_en": "Three soldiers killed in Kupwara avalanche",
+   "headline_kn": "ಕುಪ್ವಾರದಲ್ಲಿ ಹಿಮಪಾತ: ಮೂವರು ಸೇನಾ ಸಿಬ್ಬಂದಿ ಸಾವು",
+   "q_en": "In which sector did the avalanche that killed three Army personnel occur?",
+   "q_kn": "ಮೂವರು ಸೇನಾ ಸಿಬ್ಬಂದಿಯನ್ನು ಬಲಿ ತೆಗೆದುಕೊಂಡ ಹಿಮಪಾತ ಯಾವ ಕ್ಷೇತ್ರದಲ್ಲಿ ಸಂಭವಿಸಿತು?",
    "options_en": [
-    "More than 5.4 million",
-    "More than 540,000",
-    "More than 5,400",
-    "More than 54 million"
+    "Sonamarg in Ganderbal",
+    "Gulmarg in Baramulla",
+    "Machil sector in Kupwara",
+    "Pahalgam in Anantnag"
    ],
    "options_kn": [
-    "54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು",
-    "5.4 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು",
-    "5,400ಕ್ಕೂ ಹೆಚ್ಚು",
-    "5.4 ಕೋಟಿಗೂ ಹೆಚ್ಚು"
-   ],
-   "answer": 0,
-   "why_en": "Meta's biannual transparency report said over 5.4 million posts were restricted; the ministry has asked officials to explain.",
-   "why_kn": "ಮೆಟಾದ ಅರ್ಧವಾರ್ಷಿಕ ಪಾರದರ್ಶಕತಾ ವರದಿ ಪ್ರಕಾರ 54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಪೋಸ್ಟ್‌ಗಳು ನಿರ್ಬಂಧಕ್ಕೊಳಗಾಗಿವೆ; ವಿವರಣೆ ನೀಡುವಂತೆ ಸಚಿವಾಲಯ ಅಧಿಕಾರಿಗಳನ್ನು ಕೇಳಿದೆ."
-  },
-  {
-   "id": "w21",
-   "item_date": "2026-12-23",
-   "item_id": "n-10",
-   "headline_en": "PM assures farmers of fertiliser supply despite Gulf conflict",
-   "headline_kn": "ಕೊಲ್ಲಿ ಸಂಘರ್ಷದ ನಡುವೆಯೂ ರಸಗೊಬ್ಬರ ಪೂರೈಕೆ ಭರವಸೆ",
-   "q_en": "How much has the Centre spent on fertiliser subsidy, according to the Prime Minister at the Hapur rally?",
-   "q_kn": "ಹಾಪುರ ರ್ಯಾಲಿಯಲ್ಲಿ ಪ್ರಧಾನಿ ತಿಳಿಸಿದಂತೆ ರಸಗೊಬ್ಬರ ಸಬ್ಸಿಡಿಗೆ ಕೇಂದ್ರ ಎಷ್ಟು ವ್ಯಯಿಸಿದೆ?",
-   "options_en": [
-    "Rs 6 lakh crore",
-    "Rs 16 lakh crore",
-    "Rs 60 lakh crore",
-    "Rs 1.6 lakh crore"
-   ],
-   "options_kn": [
-    "6 ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ",
-    "16 ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ",
-    "60 ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ",
-    "1.6 ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ"
-   ],
-   "answer": 1,
-   "why_en": "He said the Centre had spent Rs 16 lakh crore on fertiliser subsidy to keep fertilisers affordable, with DAP at Rs 1,300 a bag against about Rs 5,000 internationally.",
-   "why_kn": "ರಸಗೊಬ್ಬರ ದರ ಕೈಗೆಟುಕುವಂತೆ ಇರಿಸಲು ಕೇಂದ್ರ 16 ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ವ್ಯಯಿಸಿದೆ; ಡಿಎಪಿ ಚೀಲ ಅಂತರರಾಷ್ಟ್ರೀಯ ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಸುಮಾರು 5,000 ರೂಪಾಯಿ ಇರುವಾಗ ಭಾರತದಲ್ಲಿ 1,300 ರೂಪಾಯಿ ಎಂದರು."
-  },
-  {
-   "id": "w22",
-   "item_date": "2026-12-23",
-   "item_id": "n-11",
-   "headline_en": "No active armed Naxal formation since 1967, says Vice President",
-   "headline_kn": "1967ರ ನಂತರ ಸಕ್ರಿಯ ಸಶಸ್ತ್ರ ನಕ್ಸಲ್ ಸಂಘಟನೆ ಇಲ್ಲ: ಉಪರಾಷ್ಟ್ರಪತಿ",
-   "q_en": "By which year does the government aim for a drug-free India, a goal the Vice President welcomed in his lecture?",
-   "q_kn": "ಮಾದಕ ವಸ್ತು ಮುಕ್ತ ಭಾರತದ ಗುರಿಯನ್ನು ಯಾವ ವರ್ಷದೊಳಗೆ ಸಾಧಿಸಲು ಸರ್ಕಾರ ಯೋಜಿಸಿದೆ ಎಂದು ಉಪರಾಷ್ಟ್ರಪತಿ ಉಲ್ಲೇಖಿಸಿದರು?",
-   "options_en": [
-    "2030",
-    "2025",
-    "2029",
-    "2032"
-   ],
-   "options_kn": [
-    "2030",
-    "2025",
-    "2029",
-    "2032"
+    "ಗಾಂದರ್ಬಲ್ನ ಸೋನಮಾರ್ಗ್",
+    "ಬಾರಾಮುಲ್ಲಾದ ಗುಲ್ಮಾರ್ಗ್",
+    "ಕುಪ್ವಾರ ಜಿಲ್ಲೆಯ ಮಾಚಿಲ್ ಕ್ಷೇತ್ರ",
+    "ಅನಂತನಾಗ್ನ ಪಹಲ್ಗಾಮ್"
    ],
    "answer": 2,
-   "why_en": "At the 39th IB Centenary Endowment Lecture he congratulated the Home Minister on the roadmap for a drug-free India by 2029.",
-   "why_kn": "39ನೇ ಗುಪ್ತಚರ ಬ್ಯೂರೋ ಶತಮಾನೋತ್ಸವ ಉಪನ್ಯಾಸದಲ್ಲಿ, 2029ರೊಳಗೆ ಮಾದಕ ವಸ್ತು ಮುಕ್ತ ಭಾರತದ ನಕ್ಷೆಗೆ ಗೃಹ ಸಚಿವರಿಗೆ ಅಭಿನಂದನೆ ಸಲ್ಲಿಸಿದರು."
+   "why_en": "The avalanche swept through a forward area in the Machil sector along the Line of Control in Kupwara district.",
+   "why_kn": "ನಿಯಂತ್ರಣ ರೇಖೆಗೆ ಸಮೀಪವಿರುವ ಕುಪ್ವಾರ ಜಿಲ್ಲೆಯ ಮಾಚಿಲ್ ಕ್ಷೇತ್ರದ ಮುಂಚೂಣಿ ಪ್ರದೇಶದಲ್ಲಿ ಹಿಮಪಾತ ಸಂಭವಿಸಿತು."
   },
   {
-   "id": "w23",
-   "item_date": "2026-12-23",
-   "item_id": "w-12",
-   "headline_en": "World Bank approves $378 million for Bangladesh",
-   "headline_kn": "ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ವಿಶ್ವ ಬ್ಯಾಂಕ್ 378 ಮಿಲಿಯನ್ ಡಾಲರ್ ಒಪ್ಪಿಗೆ",
-   "q_en": "How much has the World Bank approved for Bangladesh's digital and health projects?",
-   "q_kn": "ಬಾಂಗ್ಲಾದೇಶದ ಡಿಜಿಟಲ್ ಮತ್ತು ಆರೋಗ್ಯ ಯೋಜನೆಗಳಿಗೆ ವಿಶ್ವ ಬ್ಯಾಂಕ್ ಎಷ್ಟು ಮೊತ್ತಕ್ಕೆ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ?",
+   "id": "w96",
+   "item_date": "2026-12-28",
+   "item_id": "n-45",
+   "headline_en": "NTA proposes common aptitude test for admissions",
+   "headline_kn": "ಪ್ರವೇಶಕ್ಕೆ ಸಾಮಾನ್ಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ ಪ್ರಸ್ತಾವ: ಎನ್‌ಟಿಎ",
+   "q_en": "Who heads the high-powered task force considering the proposed common aptitude test?",
+   "q_kn": "ಪ್ರಸ್ತಾವಿತ ಸಾಮಾನ್ಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿರುವ ಉನ್ನತಾಧಿಕಾರ ಸಮಿತಿಯ ಮುಖ್ಯಸ್ಥರು ಯಾರು?",
    "options_en": [
-    "218 million dollars",
-    "378 million dollars",
-    "47 million dollars",
-    "160 million dollars"
+    "S Ramadorai",
+    "Nandan Nilekani",
+    "Kris Gopalakrishnan",
+    "Anand Mahindra"
    ],
    "options_kn": [
-    "218 ಮಿಲಿಯನ್ ಡಾಲರ್",
-    "378 ಮಿಲಿಯನ್ ಡಾಲರ್",
-    "47 ಮಿಲಿಯನ್ ಡಾಲರ್",
-    "160 ಮಿಲಿಯನ್ ಡಾಲರ್"
+    "ಎಸ್ ರಾಮದೊರೈ",
+    "ನಂದನ್ ನಿಲೇಕಣಿ",
+    "ಕ್ರಿಸ್ ಗೋಪಾಲಕೃಷ್ಣನ್",
+    "ಆನಂದ್ ಮಹೀಂದ್ರಾ"
    ],
    "answer": 1,
-   "why_en": "The package is 378 million dollars in all, 160 million for the digital services project and 218 million for the One Health project, both financed by the World Bank's IDA.",
-   "why_kn": "ಒಟ್ಟು 378 ಮಿಲಿಯನ್ ಡಾಲರ್; ಡಿಜಿಟಲ್ ಸೇವಾ ಯೋಜನೆಗೆ 160 ಮಿಲಿಯನ್, ಒನ್ ಹೆಲ್ತ್ ಯೋಜನೆಗೆ 218 ಮಿಲಿಯನ್ ಡಾಲರ್; ಎರಡೂ ವಿಶ್ವ ಬ್ಯಾಂಕ್‌ನ ಐಡಿಎಯಿಂದ ಹಣ."
+   "why_en": "The proposal is before a high-powered task force on examination reforms headed by Infosys co-founder Nandan Nilekani.",
+   "why_kn": "ಇನ್ಫೋಸಿಸ್ ಸಹ ಸಂಸ್ಥಾಪಕ ನಂದನ್ ನಿಲೇಕಣಿ ನೇತೃತ್ವದ ಪರೀಕ್ಷಾ ಸುಧಾರಣಾ ಉನ್ನತಾಧಿಕಾರ ಸಮಿತಿ ಈ ಪ್ರಸ್ತಾವ ಪರಿಶೀಲಿಸುತ್ತಿದೆ."
   },
   {
-   "id": "w24",
-   "item_date": "2026-12-23",
-   "item_id": "ka-9",
-   "headline_en": "Parameshwara renews pitch for second Bengaluru airport at Sira-Nelamangala",
-   "headline_kn": "ಸಿರಾ-ನೆಲಮಂಗಲದಲ್ಲಿ ಎರಡನೇ ಬೆಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ಮತ್ತೆ ಒತ್ತಾಯ",
-   "q_en": "In which region does Deputy Chief Minister G Parameshwara want Bengaluru's second international airport to come up?",
-   "q_kn": "ಬೆಂಗಳೂರಿನ ಎರಡನೇ ಅಂತರರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ ಯಾವ ಪ್ರದೇಶದಲ್ಲಿ ಆಗಬೇಕು ಎಂದು ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ. ಪರಮೇಶ್ವರ ಬಯಸಿದ್ದಾರೆ?",
+   "id": "w97",
+   "item_date": "2026-12-28",
+   "item_id": "n-44",
+   "headline_en": "Vaishno Devi yatra resumes after three days",
+   "headline_kn": "ಮೂರು ದಿನಗಳ ಬಳಿಕ ವೈಷ್ಣೋ ದೇವಿ ಯಾತ್ರೆ ಪುನರಾರಂಭ",
+   "q_en": "For how many days was the Vaishno Devi pilgrimage suspended?",
+   "q_kn": "ವೈಷ್ಣೋ ದೇವಿ ಯಾತ್ರೆಯನ್ನು ಎಷ್ಟು ದಿನ ಸ್ಥಗಿತಗೊಳಿಸಲಾಗಿತ್ತು?",
    "options_en": [
-    "Sira-Nelamangala",
-    "Devanahalli",
-    "Harohalli-Bidadi",
-    "Doddaballapur"
-   ],
-   "options_kn": [
-    "ಸಿರಾ-ನೆಲಮಂಗಲ",
-    "ದೇವನಹಳ್ಳಿ",
-    "ಹಾರೋಹಳ್ಳಿ-ಬಿಡದಿ",
-    "ದೊಡ್ಡಬಳ್ಳಾಪುರ"
-   ],
-   "answer": 0,
-   "why_en": "He said the Sira-Nelamangala region would boost development of more than a dozen districts, a week after the Chief Minister said the state would submit its proposal to the Centre soon.",
-   "why_kn": "ಸಿರಾ-ನೆಲಮಂಗಲ ಪ್ರದೇಶದಿಂದ ಒಂದು ಡಜನ್‌ಗೂ ಹೆಚ್ಚು ಜಿಲ್ಲೆಗಳ ಅಭಿವೃದ್ಧಿಗೆ ಬಲ ಬರುತ್ತದೆ ಎಂದ ಅವರು, ರಾಜ್ಯ ಶೀಘ್ರವೇ ಕೇಂದ್ರಕ್ಕೆ ಪ್ರಸ್ತಾವನೆ ಸಲ್ಲಿಸಲಿದೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಹೇಳಿದ ಒಂದು ವಾರದ ಬಳಿಕ ಈ ಒತ್ತಾಯ ಮುಂದಿಟ್ಟರು."
-  },
-  {
-   "id": "w25",
-   "item_date": "2026-12-23",
-   "item_id": "s-6",
-   "headline_en": "Shreyas Iyer to lead India's ODI squad against Zimbabwe",
-   "headline_kn": "ಜಿಂಬಾಬ್ವೆ ವಿರುದ್ಧ ಏಕದಿನ ತಂಡಕ್ಕೆ ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ನಾಯಕ",
-   "q_en": "Who will captain India in the three-match one-day series against Zimbabwe next month?",
-   "q_kn": "ಮುಂದಿನ ತಿಂಗಳ ಜಿಂಬಾಬ್ವೆ ವಿರುದ್ಧದ ಮೂರು ಪಂದ್ಯಗಳ ಏಕದಿನ ಸರಣಿಯಲ್ಲಿ ಭಾರತದ ನಾಯಕರು ಯಾರು?",
-   "options_en": [
-    "Rohit Sharma",
-    "Shreyas Iyer",
-    "Virat Kohli",
-    "Ishan Kishan"
-   ],
-   "options_kn": [
-    "ರೋಹಿತ್ ಶರ್ಮಾ",
-    "ಶ್ರೇಯಸ್ ಅಯ್ಯರ್",
-    "ವಿರಾಟ್ ಕೊಹ್ಲಿ",
-    "ಇಶಾನ್ ಕಿಶನ್"
-   ],
-   "answer": 1,
-   "why_en": "The BCCI named a 15-member squad with Shreyas Iyer as captain and Ishan Kishan as vice-captain, with Rohit Sharma and Virat Kohli also included.",
-   "why_kn": "15 ಸದಸ್ಯರ ತಂಡವನ್ನು ಪ್ರಕಟಿಸಿದ ಬಿಸಿಸಿಐ, ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ಅವರನ್ನು ನಾಯಕರನ್ನಾಗಿ ಮತ್ತು ಇಶಾನ್ ಕಿಶನ್ ಅವರನ್ನು ಉಪನಾಯಕರನ್ನಾಗಿ ಮಾಡಿದೆ; ರೋಹಿತ್ ಶರ್ಮಾ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಕೂಡ ಇದ್ದಾರೆ."
-  },
-  {
-   "id": "w26",
-   "item_date": "2026-12-24",
-   "item_id": "n-12",
-   "headline_en": "India climbs to 31st in Travel and Tourism Development Index",
-   "headline_kn": "ಪ್ರವಾಸ ಅಭಿವೃದ್ಧಿ ಸೂಚ್ಯಂಕದಲ್ಲಿ ಭಾರತ 31ನೇ ಸ್ಥಾನಕ್ಕೆ",
-   "q_en": "How many jobs did India's tourism sector support in 2025, according to the Tourism Ministry?",
-   "q_kn": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯದ ಪ್ರಕಾರ 2025ರಲ್ಲಿ ಭಾರತದ ಪ್ರವಾಸೋದ್ಯಮ ಕ್ಷೇತ್ರ ಎಷ್ಟು ಉದ್ಯೋಗ ನೀಡಿತ್ತು?",
-   "options_en": [
-    "9.9 crore",
-    "2.02 crore",
-    "16.1 crore",
-    "4.3 crore"
-   ],
-   "options_kn": [
-    "9.9 ಕೋಟಿ",
-    "2.02 ಕೋಟಿ",
-    "16.1 ಕೋಟಿ",
-    "4.3 ಕೋಟಿ"
-   ],
-   "answer": 0,
-   "why_en": "The ministry said the sector supported 9.9 crore jobs in 2025, which is 16.1 per cent of total employment.",
-   "why_kn": "2025ರಲ್ಲಿ ಈ ಕ್ಷೇತ್ರ 9.9 ಕೋಟಿ ಉದ್ಯೋಗ ನೀಡಿದ್ದು, ಅದು ಒಟ್ಟು ಉದ್ಯೋಗದ ಶೇ.16.1 ಎಂದು ಸಚಿವಾಲಯ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w27",
-   "item_date": "2026-12-24",
-   "item_id": "n-13",
-   "headline_en": "Nine workers die of generator fumes in Kandhamal",
-   "headline_kn": "ಕಂಧಮಾಲ್‌ನಲ್ಲಿ ಜನರೇಟರ್ ಹೊಗೆಯಿಂದ ಒಂಬತ್ತು ಕಾರ್ಮಿಕರ ಸಾವು",
-   "q_en": "What is suspected to have caused the deaths of nine construction workers in Kandhamal district?",
-   "q_kn": "ಕಂಧಮಾಲ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ಒಂಬತ್ತು ಕಟ್ಟಡ ಕಾರ್ಮಿಕರ ಸಾವಿಗೆ ಕಾರಣವೆಂದು ಶಂಕಿಸಿರುವುದು ಏನು?",
-   "options_en": [
-    "The collapse of an under-construction wall",
-    "A gas cylinder explosion",
-    "Carbon monoxide fumes from a generator running in a closed room",
-    "Food poisoning"
-   ],
-   "options_kn": [
-    "ನಿರ್ಮಾಣ ಹಂತದ ಗೋಡೆ ಕುಸಿತ",
-    "ಗ್ಯಾಸ್ ಸಿಲಿಂಡರ್ ಸ್ಫೋಟ",
-    "ಮುಚ್ಚಿದ ಕೋಣೆಯಲ್ಲಿ ಚಾಲನೆಯಲ್ಲಿದ್ದ ಜನರೇಟರ್‌ನ ಕಾರ್ಬನ್ ಮಾನಾಕ್ಸೈಡ್ ಹೊಗೆ",
-    "ಆಹಾರ ವಿಷಕಾರಿ"
-   ],
-   "answer": 2,
-   "why_en": "The workers were sleeping in a closed room with a generator running overnight at Puruna Sahi; carbon monoxide poisoning is suspected.",
-   "why_kn": "ಪುರುಣ ಸಾಹಿಯಲ್ಲಿ ಮುಚ್ಚಿದ ಕೋಣೆಯಲ್ಲಿ ರಾತ್ರಿಯಿಡೀ ಜನರೇಟರ್ ಚಾಲನೆಯಲ್ಲಿದ್ದು, ಅಲ್ಲಿ ಮಲಗಿದ್ದ ಕಾರ್ಮಿಕರು ಮೃತಪಟ್ಟರು; ಕಾರ್ಬನ್ ಮಾನಾಕ್ಸೈಡ್ ವಿಷ ಎಂದು ಶಂಕಿಸಲಾಗಿದೆ."
-  },
-  {
-   "id": "w28",
-   "item_date": "2026-12-24",
-   "item_id": "n-14",
-   "headline_en": "India condemns Pakistan's airstrikes on Afghan territory",
-   "headline_kn": "ಅಫ್ಘಾನ್ ಭೂಪ್ರದೇಶದ ಮೇಲಿನ ಪಾಕ್ ದಾಳಿ ಖಂಡನೆ",
-   "q_en": "What did India say about Pakistan's airstrikes on Afghan territory?",
-   "q_kn": "ಅಫ್ಘಾನಿಸ್ತಾನದ ಭೂಪ್ರದೇಶದ ಮೇಲಿನ ಪಾಕಿಸ್ತಾನದ ವಾಯುದಾಳಿಗಳ ಬಗ್ಗೆ ಭಾರತ ಏನು ಹೇಳಿತು?",
-   "options_en": [
-    "That they were a justified counter-terror operation",
-    "That India would mediate between the two countries",
-    "That India had no comment",
-    "That they violate international law and threaten regional peace and security"
-   ],
-   "options_kn": [
-    "ಅವು ಸಮರ್ಥನೀಯ ಭಯೋತ್ಪಾದನಾ ವಿರೋಧಿ ಕಾರ್ಯಾಚರಣೆ",
-    "ಭಾರತ ಎರಡೂ ದೇಶಗಳ ನಡುವೆ ಮಧ್ಯಸ್ಥಿಕೆ ವಹಿಸುತ್ತದೆ",
-    "ಭಾರತಕ್ಕೆ ಯಾವುದೇ ಪ್ರತಿಕ್ರಿಯೆ ಇಲ್ಲ",
-    "ಅವು ಅಂತರರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಉಲ್ಲಂಘಿಸಿ ಪ್ರಾದೇಶಿಕ ಶಾಂತಿ ಮತ್ತು ಭದ್ರತೆಗೆ ಅಪಾಯ"
-   ],
-   "answer": 3,
-   "why_en": "The External Affairs Ministry said the strikes violated international law and killed innocent civilians, and backed Afghanistan's sovereignty and territorial integrity.",
-   "why_kn": "ದಾಳಿಗಳು ಅಂತರರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಉಲ್ಲಂಘಿಸಿ ನಿರಪರಾಧಿ ನಾಗರಿಕರನ್ನು ಬಲಿ ತೆಗೆದುಕೊಂಡಿವೆ ಎಂದು ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ಹೇಳಿ, ಅಫ್ಘಾನಿಸ್ತಾನದ ಸಾರ್ವಭೌಮತೆ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಸಮಗ್ರತೆಗೆ ಬೆಂಬಲ ವ್ಯಕ್ತಪಡಿಸಿತು."
-  },
-  {
-   "id": "w29",
-   "item_date": "2026-12-24",
-   "item_id": "w-13",
-   "headline_en": "Pakistan strike kills 12 civilians in Afghanistan's Paktika",
-   "headline_kn": "ಪಕ್ತಿಕಾದಲ್ಲಿ ಪಾಕ್ ದಾಳಿಗೆ 12 ನಾಗರಿಕರ ಸಾವು",
-   "q_en": "How many civilians were killed in the Pakistani airstrike in Afghanistan's Paktika province?",
-   "q_kn": "ಅಫ್ಘಾನಿಸ್ತಾನದ ಪಕ್ತಿಕಾ ಪ್ರಾಂತ್ಯದಲ್ಲಿ ಪಾಕಿಸ್ತಾನದ ವಾಯುದಾಳಿಯಲ್ಲಿ ಎಷ್ಟು ನಾಗರಿಕರು ಮೃತಪಟ್ಟರು?",
-   "options_en": [
-    "12",
-    "16",
-    "20",
-    "9"
-   ],
-   "options_kn": [
-    "12",
-    "16",
-    "20",
-    "9"
-   ],
-   "answer": 0,
-   "why_en": "Twelve civilians, most of them women and children, were killed and about 20 injured in Barmal district of Paktika province.",
-   "why_kn": "ಪಕ್ತಿಕಾ ಪ್ರಾಂತ್ಯದ ಬರ್ಮಲ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ಬಹುತೇಕ ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳನ್ನು ಒಳಗೊಂಡ 12 ನಾಗರಿಕರು ಮೃತಪಟ್ಟರು, ಸುಮಾರು 20 ಮಂದಿ ಗಾಯಗೊಂಡರು."
-  },
-  {
-   "id": "w30",
-   "item_date": "2026-12-24",
-   "item_id": "s-7",
-   "headline_en": "Rohit Sharma rises to fourth in ICC ODI batting rankings",
-   "headline_kn": "ಐಸಿಸಿ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ರೋಹಿತ್ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ",
-   "q_en": "How many places did Rohit Sharma climb in the ICC men's ODI batting rankings?",
-   "q_kn": "ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ಶ್ರೇಯಾಂಕದಲ್ಲಿ ರೋಹಿತ್ ಶರ್ಮಾ ಎಷ್ಟು ಸ್ಥಾನ ಏರಿದರು?",
-   "options_en": [
+    "Three",
+    "Seven",
     "Five",
-    "One",
-    "Four",
     "Two"
    ],
    "options_kn": [
+    "ಮೂರು",
+    "ಏಳು",
     "ಐದು",
-    "ಒಂದು",
-    "ನಾಲ್ಕು",
     "ಎರಡು"
    ],
-   "answer": 3,
-   "why_en": "He moved up two places to fourth after two centuries in the Sri Lanka series, with Shubman Gill and Virat Kohli still first and second.",
-   "why_kn": "ಶ್ರೀಲಂಕಾ ಸರಣಿಯಲ್ಲಿ ಎರಡು ಶತಕ ಬಾರಿಸಿ ಅವರು ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದರು; ಶುಭಮನ್ ಗಿಲ್ ಮತ್ತು ವಿರಾಟ್ ಕೊಹ್ಲಿ ಮೊದಲ ಎರಡು ಸ್ಥಾನಗಳಲ್ಲಿದ್ದಾರೆ."
+   "answer": 0,
+   "why_en": "The yatra was stopped on Friday evening and resumed on Monday, a suspension of three days because of bad weather.",
+   "why_kn": "ಶುಕ್ರವಾರ ಸಂಜೆ ಯಾತ್ರೆ ಸ್ಥಗಿತಗೊಂಡು ಸೋಮವಾರ ಪುನರಾರಂಭವಾಯಿತು, ಅಂದರೆ ಮೂರು ದಿನಗಳ ವಿರಾಮ."
   },
   {
-   "id": "w31",
-   "item_date": "2026-12-24",
-   "item_id": "w-14",
-   "headline_en": "Indian vessel Desh Mahima rescues 13 crew in Gulf of Oman",
-   "headline_kn": "ಒಮಾನ್ ಕೊಲ್ಲಿಯಲ್ಲಿ ದೇಶ್ ಮಹಿಮಾ 13 ಸಿಬ್ಬಂದಿ ರಕ್ಷಣೆ",
-   "q_en": "How many crew members did the Indian vessel Desh Mahima rescue from the MV KEN G in the Gulf of Oman?",
-   "q_kn": "ಒಮಾನ್ ಕೊಲ್ಲಿಯಲ್ಲಿ ಎಂವಿ ಕೆನ್ ಜಿ ನೌಕೆಯಿಂದ ಭಾರತೀಯ ನೌಕೆ ದೇಶ್ ಮಹಿಮಾ ಎಷ್ಟು ಸಿಬ್ಬಂದಿಯನ್ನು ರಕ್ಷಿಸಿತು?",
+   "id": "w98",
+   "item_date": "2026-12-28",
+   "item_id": "n-43",
+   "headline_en": "SC warns Chief Secretaries on trafficking plan",
+   "headline_kn": "ಜಾಲರಿ ಯೋಜನೆ: ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳಿಗೆ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯ ಎಚ್ಚರಿಕೆ",
+   "q_en": "Which states and Union Territory had notified recognised welfare institutions under the trafficking Victim Protection Plan?",
+   "q_kn": "ಜಾಲರಿ ಬಲಿಪಶು ರಕ್ಷಣಾ ಯೋಜನೆಯಡಿ ಗುರುತಿಸಲಾದ ಕಲ್ಯಾಣ ಸಂಸ್ಥೆಗಳನ್ನು ಯಾವ ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳು ಅಧಿಸೂಚಿಸಿದ್ದವು?",
    "options_en": [
-    "Thirteen",
-    "Ten",
-    "Six",
-    "Twenty-three"
+    "Andhra Pradesh, Arunachal Pradesh, Kerala and Puducherry",
+    "None of them",
+    "All southern states",
+    "Kerala alone"
    ],
    "options_kn": [
-    "ಹದಿಮೂರು",
-    "ಹತ್ತು",
-    "ಆರು",
-    "ಇಪ್ಪತ್ತಮೂರು"
+    "ಆಂಧ್ರಪ್ರದೇಶ, ಅರುಣಾಚಲ ಪ್ರದೇಶ, ಕೇರಳ ಮತ್ತು ಪುದುಚೇರಿ",
+    "ಯಾವುವೂ ಇಲ್ಲ",
+    "ಎಲ್ಲ ದಕ್ಷಿಣ ರಾಜ್ಯಗಳು",
+    "ಕೇವಲ ಕೇರಳ"
    ],
    "answer": 0,
-   "why_en": "Desh Mahima rescued 13 of the 23 crew, including all six Indian seafarers; the others stayed aboard to keep fighting the fire.",
-   "why_kn": "23 ಸಿಬ್ಬಂದಿಯಲ್ಲಿ 13 ಮಂದಿಯನ್ನು, ಅವರಲ್ಲಿ ಆರು ಭಾರತೀಯ ನಾವಿಕರೂ ಸೇರಿ, ರಕ್ಷಿಸಲಾಯಿತು; ಉಳಿದವರು ಬೆಂಕಿ ನಂದಿಸಲು ನೌಕೆಯಲ್ಲೇ ಉಳಿದರು."
+   "why_en": "The court recorded that only Andhra Pradesh, Arunachal Pradesh, Kerala and Puducherry had notified recognised welfare institutions.",
+   "why_kn": "ಆಂಧ್ರಪ್ರದೇಶ, ಅರುಣಾಚಲ ಪ್ರದೇಶ, ಕೇರಳ ಮತ್ತು ಪುದುಚೇರಿ ಮಾತ್ರ ಅಧಿಸೂಚಿಸಿವೆ ಎಂದು ನ್ಯಾಯಾಲಯ ದಾಖಲಿಸಿದೆ."
   },
   {
-   "id": "w32",
-   "item_date": "2026-12-24",
-   "item_id": "ka-12",
-   "headline_en": "No Karnataka candidate scores 100 percentile in CAT 2026",
-   "headline_kn": "ಸಿಎಟಿ 2026: ಕರ್ನಾಟಕದ ಯಾರಿಗೂ 100 ಪರ್ಸೆಂಟೈಲ್ ಇಲ್ಲ",
-   "q_en": "How many candidates nationally scored a perfect 100 percentile in CAT 2026?",
-   "q_kn": "ಸಿಎಟಿ 2026ರಲ್ಲಿ ದೇಶದಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಪರಿಪೂರ್ಣ 100 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆದರು?",
+   "id": "w99",
+   "item_date": "2026-12-28",
+   "item_id": "n-42",
+   "headline_en": "UGC-NET December answer keys out",
+   "headline_kn": "ಯುಜಿಸಿ-ನೆಟ್ ಡಿಸೆಂಬರ್ ಉತ್ತರ ಕೀಲಿಗಳು ಬಿಡುಗಡೆ",
+   "q_en": "Till what date can the UGC-NET December 2026 provisional answer keys be challenged?",
+   "q_kn": "ಯುಜಿಸಿ-ನೆಟ್ ಡಿಸೆಂಬರ್ 2026ರ ತಾತ್ಕಾಲಿಕ ಉತ್ತರ ಕೀಲಿಗಳನ್ನು ಯಾವ ದಿನಾಂಕದವರೆಗೆ ಪ್ರಶ್ನಿಸಬಹುದು?",
    "options_en": [
-    "Two",
-    "Twenty-five",
-    "Twelve",
-    "Twenty-four"
+    "28 December",
+    "5 January",
+    "31 December",
+    "29 December"
    ],
    "options_kn": [
-    "ಇಬ್ಬರು",
-    "ಇಪ್ಪತ್ತೈದು ಮಂದಿ",
-    "ಹನ್ನೆರಡು ಮಂದಿ",
-    "ಇಪ್ಪತ್ತನಾಲ್ಕು ಮಂದಿ"
-   ],
-   "answer": 2,
-   "why_en": "Twelve candidates scored 100 percentile, eight from engineering and four from non-engineering streams; Karnataka's best was 99.99.",
-   "why_kn": "12 ಮಂದಿ 100 ಪರ್ಸೆಂಟೈಲ್ ಪಡೆದರು; ಎಂಟು ಮಂದಿ ಎಂಜಿನಿಯರಿಂಗ್, ನಾಲ್ಕು ಮಂದಿ ಎಂಜಿನಿಯರಿಂಗ್‌ಯೇತರ ಹಿನ್ನೆಲೆ. ಕರ್ನಾಟಕದ ಅತ್ಯುತ್ತಮ ಫಲಿತಾಂಶ 99.99."
-  },
-  {
-   "id": "w33",
-   "item_date": "2026-12-24",
-   "item_id": "ka-13",
-   "headline_en": "Karnataka PU colleges told to hold classes till February-end",
-   "headline_kn": "ಪಿಯು ಕಾಲೇಜುಗಳಲ್ಲಿ ಫೆಬ್ರವರಿ ಅಂತ್ಯದವರೆಗೆ ತರಗತಿ",
-   "q_en": "Until when has the pre-university department told government PU colleges to conduct academic activities?",
-   "q_kn": "ಸರ್ಕಾರಿ ಪಿಯು ಕಾಲೇಜುಗಳಲ್ಲಿ ಯಾವವರೆಗೆ ಶೈಕ್ಷಣಿಕ ಚಟುವಟಿಕೆಗಳನ್ನು ನಡೆಸುವಂತೆ ಪದವಿಪೂರ್ವ ಇಲಾಖೆ ಸೂಚಿಸಿದೆ?",
-   "options_en": [
-    "End of December 2026",
-    "End of March 2027",
-    "End of February 2027",
-    "End of January 2027"
-   ],
-   "options_kn": [
-    "ಡಿಸೆಂಬರ್ 2026ರ ಅಂತ್ಯ",
-    "ಮಾರ್ಚ್ 2027ರ ಅಂತ್ಯ",
-    "ಫೆಬ್ರವರಿ 2027ರ ಅಂತ್ಯ",
-    "ಜನವರಿ 2027ರ ಅಂತ್ಯ"
-   ],
-   "answer": 2,
-   "why_en": "The department warned colleges against declaring study holidays and said classes must run till the end of February 2027.",
-   "why_kn": "ಅಧ್ಯಯನ ರಜೆ ಘೋಷಿಸಬೇಡಿ ಎಂದು ಎಚ್ಚರಿಸಿದ ಇಲಾಖೆ, ಫೆಬ್ರವರಿ 2027ರ ಅಂತ್ಯದವರೆಗೆ ತರಗತಿಗಳು ನಡೆಯಬೇಕು ಎಂದು ಸೂಚಿಸಿದೆ."
-  },
-  {
-   "id": "w34",
-   "item_date": "2026-12-24",
-   "item_id": "n-16",
-   "headline_en": "NDA Parliamentary Party meets at Parliament House",
-   "headline_kn": "ಸಂಸತ್ ಭವನದಲ್ಲಿ ಎನ್‌ಡಿಎ ಸಂಸದೀಯ ಪಕ್ಷ ಸಭೆ",
-   "q_en": "Whose Parliamentary Party meeting is being held at the Parliament House complex this morning?",
-   "q_kn": "ಇಂದು ಬೆಳಿಗ್ಗೆ ಸಂಸತ್ ಭವನ ಸಂಕೀರ್ಣದಲ್ಲಿ ಯಾವ ಪಕ್ಷದ ಸಂಸದೀಯ ಪಕ್ಷ ಸಭೆ ನಡೆಯುತ್ತಿದೆ?",
-   "options_en": [
-    "The Congress Parliamentary Party",
-    "The Trinamool Congress",
-    "The INDIA bloc",
-    "The National Democratic Alliance"
-   ],
-   "options_kn": [
-    "ಕಾಂಗ್ರೆಸ್ ಸಂಸದೀಯ ಪಕ್ಷ",
-    "ತೃಣಮೂಲ ಕಾಂಗ್ರೆಸ್",
-    "ಇಂಡಿಯಾ ಕೂಟ",
-    "ರಾಷ್ಟ್ರೀಯ ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಒಕ್ಕೂಟ (ಎನ್‌ಡಿಎ)"
+    "ಡಿಸೆಂಬರ್ 28",
+    "ಜನವರಿ 5",
+    "ಡಿಸೆಂಬರ್ 31",
+    "ಡಿಸೆಂಬರ್ 29"
    ],
    "answer": 3,
-   "why_en": "Union Ministers and MPs of the BJP and NDA allies from both Houses are attending the NDA Parliamentary Party meeting.",
-   "why_kn": "ಎರಡೂ ಸದನಗಳ ಬಿಜೆಪಿ ಮತ್ತು ಮಿತ್ರಪಕ್ಷಗಳ ಕೇಂದ್ರ ಸಚಿವರು ಹಾಗೂ ಸಂಸದರು ಎನ್‌ಡಿಎ ಸಂಸದೀಯ ಪಕ್ಷದ ಸಭೆಯಲ್ಲಿ ಭಾಗವಹಿಸುತ್ತಿದ್ದಾರೆ."
+   "why_en": "The National Testing Agency released the provisional answer keys and the challenge window is open till 29 December.",
+   "why_kn": "ತಾತ್ಕಾಲಿಕ ಉತ್ತರ ಕೀಲಿಗಳನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿರುವ ಎನ್‌ಟಿಎ, ಅವನ್ನು ಪ್ರಶ್ನಿಸುವ ಅವಕಾಶವನ್ನು ಡಿಸೆಂಬರ್ 29ರವರೆಗೆ ನೀಡಿದೆ."
   },
   {
-   "id": "w35",
-   "item_date": "2026-12-24",
-   "item_id": "b-7",
-   "headline_en": "Centre defers UPI merchant discount rate framework",
-   "headline_kn": "ಯುಪಿಐ ಎಂಡಿಆರ್ ಚೌಕಟ್ಟು ಮುಂದೂಡಿಕೆ",
-   "q_en": "Who will bear the charges when the UPI merchant discount rate framework is implemented?",
-   "q_kn": "ಯುಪಿಐ ಮರ್ಚೆಂಟ್ ಡಿಸ್ಕೌಂಟ್ ರೇಟ್ ಚೌಕಟ್ಟು ಜಾರಿಯಾದರೆ ಶುಲ್ಕ ಯಾರಿಗೆ ಅನ್ವಯವಾಗುತ್ತದೆ?",
+   "id": "w100",
+   "item_date": "2026-12-28",
+   "item_id": "w-40",
+   "headline_en": "India urges restraint after US strikes on Cuba",
+   "headline_kn": "ಕ್ಯೂಬಾ ದಾಳಿ ಬಳಿಕ ಭಾರತದ ಸಂಯಮ ಕರೆ",
+   "q_en": "What did India call for after the US strikes on Cuba?",
+   "q_kn": "ಅಮೆರಿಕದ ದಾಳಿಯ ಬಳಿಕ ಭಾರತ ಏನು ಕರೆ ನೀಡಿತು?",
    "options_en": [
-    "The Reserve Bank of India",
-    "Telecom operators",
-    "Merchants and banks",
-    "Consumers"
+    "Support for the strikes",
+    "Withdrawal of its ambassador from Washington",
+    "An emergency UN Security Council vote",
+    "Restraint and respect for sovereignty and territorial integrity"
    ],
    "options_kn": [
-    "ಆರ್‌ಬಿಐ",
-    "ದೂರಸಂಪರ್ಕ ಸೇವಾ ಪೂರೈಕೆದಾರರು",
-    "ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಬ್ಯಾಂಕುಗಳು",
-    "ಗ್ರಾಹಕರು"
+    "ದಾಳಿಗೆ ಬೆಂಬಲ",
+    "ವಾಷಿಂಗ್ಟನ್ನಿಂದ ರಾಯಭಾರಿ ಹಿಂಪಡೆಯುವುದು",
+    "ವಿಶ್ವಸಂಸ್ಥೆ ಭದ್ರತಾ ಮಂಡಳಿಯ ತುರ್ತು ಮತದಾನ",
+    "ಸಂಯಮ ಮತ್ತು ಸಾರ್ವಭೌಮತೆ ಹಾಗೂ ಪ್ರಾದೇಶಿಕ ಸಮಗ್ರತೆಯ ಗೌರವ"
    ],
-   "answer": 2,
-   "why_en": "The Minister of State for Finance said the charges apply to merchants and banks, not directly to consumers, and to about 4 per cent of merchant transactions.",
-   "why_kn": "ಶುಲ್ಕ ನೇರವಾಗಿ ಗ್ರಾಹಕರಿಗಲ್ಲ, ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಬ್ಯಾಂಕುಗಳಿಗೆ ಅನ್ವಯವಾಗುತ್ತದೆ; ಸುಮಾರು ಶೇ.4ರಷ್ಟು ವ್ಯಾಪಾರಿ ವಹಿವಾಟುಗಳಿಗೆ ಮಾತ್ರ ಎಂದು ಹಣಕಾಸು ರಾಜ್ಯ ಸಚಿವರು ಹೇಳಿದರು."
+   "answer": 3,
+   "why_en": "The Ministry of External Affairs called for restraint, respect for sovereignty and territorial integrity and a return to dialogue and diplomacy.",
+   "why_kn": "ಸಂಯಮ, ಸಾರ್ವಭೌಮತೆ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಸಮಗ್ರತೆಯ ಗೌರವ ಹಾಗೂ ಸಂಭಾಷಣೆ ಮತ್ತು ಕೂಟನೀತಿಯ ಮಾರ್ಗಕ್ಕೆ ಮರಳುವಂತೆ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಕರೆ ನೀಡಿತು."
   },
   {
-   "id": "w36",
-   "item_date": "2026-12-24",
-   "item_id": "t-6",
-   "headline_en": "India's first Telecom Manufacturing Zone at Gwalior",
-   "headline_kn": "ಗ್ವಾಲಿಯರ್‌ನಲ್ಲಿ ದೇಶದ ಮೊದಲ ದೂರಸಂಪರ್ಕ ಉತ್ಪಾದನಾ ವಲಯ",
-   "q_en": "How much investment is expected in India's first Telecom Manufacturing Zone at Gwalior?",
-   "q_kn": "ಗ್ವಾಲಿಯರ್‌ನಲ್ಲಿನ ದೇಶದ ಮೊದಲ ದೂರಸಂಪರ್ಕ ಉತ್ಪಾದನಾ ವಲಯದಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿಕೆ ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ?",
+   "id": "w101",
+   "item_date": "2026-12-28",
+   "item_id": "w-39",
+   "headline_en": "Cuba condemns US strike as aggression",
+   "headline_kn": "ಅಮೆರಿಕ ದಾಳಿಯನ್ನು ಕ್ಯೂಬಾ ಖಂಡನೆ",
+   "q_en": "How did Cuba's foreign ministry describe the US strike?",
+   "q_kn": "ಅಮೆರಿಕದ ದಾಳಿಯನ್ನು ಕ್ಯೂಬಾದ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಹೇಗೆ ವಿವರಿಸಿತು?",
    "options_en": [
-    "About Rs 5,000 crore",
-    "About Rs 500 crore",
-    "About Rs 1,700 crore",
-    "About Rs 50,000 crore"
+    "A misunderstanding between the two countries",
+    "An unjustified act of aggression and a violation of international law",
+    "A limited and lawful action",
+    "A response to a Cuban request"
    ],
    "options_kn": [
-    "ಸುಮಾರು 5,000 ಕೋಟಿ ರೂಪಾಯಿ",
-    "ಸುಮಾರು 500 ಕೋಟಿ ರೂಪಾಯಿ",
-    "ಸುಮಾರು 1,700 ಕೋಟಿ ರೂಪಾಯಿ",
-    "ಸುಮಾರು 50,000 ಕೋಟಿ ರೂಪಾಯಿ"
-   ],
-   "answer": 0,
-   "why_en": "Twenty-nine companies are expected to invest about Rs 5,000 crore and create 17,000 to 18,000 jobs, the Communications Minister said.",
-   "why_kn": "29 ಕಂಪನಿಗಳು ಸುಮಾರು 5,000 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆ ಮಾಡಿ 17ರಿಂದ 18 ಸಾವಿರ ಉದ್ಯೋಗ ಸೃಷ್ಟಿಸುವ ನಿರೀಕ್ಷೆ ಇದೆ ಎಂದು ಸಂವಹನ ಸಚಿವರು ಹೇಳಿದರು."
-  },
-  {
-   "id": "w37",
-   "item_date": "2026-12-24",
-   "item_id": "w-8",
-   "headline_en": "General Assembly appoints Catherine Pollard caretaker UN chief",
-   "headline_kn": "ಆರೈಕೆದಾರ ವಿಶ್ವಸಂಸ್ಥೆ ಮುಖ್ಯಸ್ಥೆಯಾಗಿ ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ನೇಮಕ",
-   "q_en": "On which date does Catherine Pollard take charge as Caretaker Secretary-General, and for how long?",
-   "q_kn": "ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ಯಾವ ದಿನಾಂಕದಿಂದ ಎಷ್ಟು ಕಾಲ ಆರೈಕೆದಾರ ಮಹಾಕಾರ್ಯದರ್ಶಿಯಾಗಿ ಅಧಿಕಾರ ವಹಿಸುತ್ತಾರೆ?",
-   "options_en": [
-    "1 January, for two months",
-    "1 January, for six months",
-    "1 December, for one month",
-    "31 December, for two months"
-   ],
-   "options_kn": [
-    "ಜನವರಿ 1ರಿಂದ, ಎರಡು ತಿಂಗಳ ಕಾಲ",
-    "ಜನವರಿ 1ರಿಂದ, ಆರು ತಿಂಗಳ ಕಾಲ",
-    "ಡಿಸೆಂಬರ್ 1ರಿಂದ, ಒಂದು ತಿಂಗಳ ಕಾಲ",
-    "ಡಿಸೆಂಬರ್ 31ರಿಂದ, ಎರಡು ತಿಂಗಳ ಕಾಲ"
-   ],
-   "answer": 0,
-   "why_en": "The General Assembly approved the Security Council's recommendation; she takes charge on 1 January for two months, after Guterres completes ten years on 31 December.",
-   "why_kn": "ಭದ್ರತಾ ಮಂಡಳಿಯ ಶಿಫಾರಸನ್ನು ಮಹಾಸಭೆ ಅನುಮೋದಿಸಿದ್ದು, ಡಿಸೆಂಬರ್ 31ಕ್ಕೆ ಗುಟೆರೆಸ್ ಅವರ ಹತ್ತು ವರ್ಷಗಳ ಅವಧಿ ಮುಗಿದ ಬಳಿಕ ಜನವರಿ 1ರಿಂದ ಎರಡು ತಿಂಗಳ ಕಾಲ ಅಧಿಕಾರ ವಹಿಸುತ್ತಾರೆ."
-  },
-  {
-   "id": "w38",
-   "item_date": "2026-12-24",
-   "item_id": "n-17",
-   "headline_en": "All ten accused arrested in Chinakuri mine blast case",
-   "headline_kn": "ಚಿನಾಕುರಿ ಗಣಿ ಸ್ಫೋಟ ಪ್ರಕರಣ: ಹತ್ತೂ ಆರೋಪಿಗಳ ಬಂಧನ",
-   "q_en": "How many accused have been arrested in the Chinakuri coal mine blast case?",
-   "q_kn": "ಚಿನಾಕುರಿ ಕಲ್ಲಿದ್ದಲು ಗಣಿ ಸ್ಫೋಟ ಪ್ರಕರಣದಲ್ಲಿ ಎಷ್ಟು ಆರೋಪಿಗಳನ್ನು ಬಂಧಿಸಲಾಗಿದೆ?",
-   "options_en": [
-    "Twelve",
-    "Four",
-    "Ten",
-    "Six"
-   ],
-   "options_kn": [
-    "ಹನ್ನೆರಡು",
-    "ನಾಲ್ಕು",
-    "ಹತ್ತು",
-    "ಆರು"
-   ],
-   "answer": 2,
-   "why_en": "West Bengal Police arrested all ten accused, including the general manager and promoter of Innovative Mining Projects.",
-   "why_kn": "ಇನ್ನೋವೇಟಿವ್ ಮೈನಿಂಗ್ ಪ್ರಾಜೆಕ್ಟ್ಸ್‌ನ ಮಹಾ ವ್ಯವಸ್ಥಾಪಕ ಮತ್ತು ಪ್ರವರ್ತಕ ಸೇರಿ ಹತ್ತೂ ಆರೋಪಿಗಳನ್ನು ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪೊಲೀಸರು ಬಂಧಿಸಿದ್ದಾರೆ."
-  },
-  {
-   "id": "w39",
-   "item_date": "2026-12-24",
-   "item_id": "t-7",
-   "headline_en": "Sam Altman calls for a US federal AI regulator",
-   "headline_kn": "ಎಐ ನಿಯಂತ್ರಣಕ್ಕೆ ಅಮೆರಿಕ ಫೆಡರಲ್ ಏಜೆನ್ಸಿ ಬೇಕು: ಆಲ್ಟ್‌ಮನ್",
-   "q_en": "What kind of body has Sam Altman proposed to regulate advanced artificial intelligence in the United States?",
-   "q_kn": "ಅಮೆರಿಕದಲ್ಲಿ ಮುಂದುವರಿದ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ನಿಯಂತ್ರಣಕ್ಕೆ ಸ್ಯಾಮ್ ಆಲ್ಟ್‌ಮನ್ ಎಂತಹ ಸಂಸ್ಥೆಯನ್ನು ಪ್ರಸ್ತಾಪಿಸಿದ್ದಾರೆ?",
-   "options_en": [
-    "A private foundation funded by AI companies",
-    "A dedicated federal agency with a dual mandate of protecting people from AI risks and widening access to its benefits",
-    "A court-martial style tribunal run by the defence department",
-    "A committee of state governments"
-   ],
-   "options_kn": [
-    "ಎಐ ಕಂಪನಿಗಳು ಹಣ ನೀಡುವ ಖಾಸಗಿ ಟ್ರಸ್ಟ್",
-    "ಎಐ ಅಪಾಯಗಳಿಂದ ಜನರನ್ನು ರಕ್ಷಿಸುವುದು ಮತ್ತು ಅದರ ಪ್ರಯೋಜನಗಳಿಗೆ ಪ್ರವೇಶ ಕಲ್ಪಿಸುವುದು ಎಂಬ ದ್ವಿಮುಖ ಜವಾಬ್ದಾರಿ ಇರುವ ಪ್ರತ್ಯೇಕ ಫೆಡರಲ್ ಏಜೆನ್ಸಿ",
-    "ರಕ್ಷಣಾ ಇಲಾಖೆ ನಡೆಸುವ ಕೋರ್ಟ್-ಮಾರ್ಷಲ್ ತರಹದ ನ್ಯಾಯಮಂಡಳಿ",
-    "ರಾಜ್ಯ ಸರ್ಕಾರಗಳ ಸಮಿತಿ"
+    "ಎರಡು ದೇಶಗಳ ನಡುವಿನ ತಪ್ಪು ಗ್ರಹಿಕೆ",
+    "ಅನ್ಯಾಯದ ಆಕ್ರಮಣ ಮತ್ತು ಅಂತಾರಾಷ್ಟ್ರೀಯ ಕಾನೂನಿನ ಉಲ್ಲಂಘನೆ",
+    "ಸೀಮಿತ ಮತ್ತು ಕಾನೂನುಬದ್ಧ ಕ್ರಮ",
+    "ಕ್ಯೂಬಾದ ಕೋರಿಕೆಗೆ ಪ್ರತಿಕ್ರಿಯೆ"
    ],
    "answer": 1,
-   "why_en": "He proposed a body with a dual mandate that would set common safety standards, assess advanced systems and inspect the companies building them.",
-   "why_kn": "ಸಾಮಾನ್ಯ ಸುರಕ್ಷತಾ ಮಾನದಂಡಗಳನ್ನು ನಿಗದಿಪಡಿಸಿ, ಮುಂದುವರಿದ ಎಐ ವ್ಯವಸ್ಥೆಗಳನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡಿ, ಕಂಪನಿಗಳನ್ನು ಪರಿಶೀಲಿಸುವ ದ್ವಿಮುಖ ಜವಾಬ್ದಾರಿಯ ಸಂಸ್ಥೆಯನ್ನು ಅವರು ಪ್ರಸ್ತಾಪಿಸಿದರು."
+   "why_en": "Cuba's foreign ministry called it an unjustified act of aggression and a flagrant violation of international law and the UN Charter.",
+   "why_kn": "ಅನ್ಯಾಯದ ಆಕ್ರಮಣ ಮತ್ತು ಅಂತಾರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಹಾಗೂ ವಿಶ್ವಸಂಸ್ಥೆ ಸನದಿಯ ಸ್ಪಷ್ಟ ಉಲ್ಲಂಘನೆ ಎಂದು ಕ್ಯೂಬಾ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಕರೆದಿದೆ."
   },
   {
-   "id": "w40",
-   "item_date": "2026-12-24",
-   "item_id": "b-8",
-   "headline_en": "Power transmission network to reach 6.4 lakh circuit km by 2032",
-   "headline_kn": "2032ರ ವೇಳೆಗೆ ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ.",
-   "q_en": "By when does the government plan to expand the transmission network to more than 6.4 lakh circuit kilometres?",
-   "q_kn": "ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್‌ಗಳಿಗೂ ಹೆಚ್ಚಿಸುವ ಯೋಜನೆ ಯಾವಾಗದ್ದು?",
+   "id": "w102",
+   "item_date": "2026-12-28",
+   "item_id": "w-37",
+   "headline_en": "US strikes Havana military sites, says Trump",
+   "headline_kn": "ಹವಾನಾ ಸೇನಾ ನೆಲೆಗಳ ಮೇಲೆ ಅಮೆರಿಕ ದಾಳಿ: ಟ್ರಂಪ್",
+   "q_en": "Which two facilities did Trump say were destroyed in Havana?",
+   "q_kn": "ಹವಾನಾದಲ್ಲಿ ಯಾವ ಎರಡು ಸೌಲಭ್ಯಗಳನ್ನು ನಾಶಪಡಿಸಲಾಗಿದೆ ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು?",
    "options_en": [
-    "December 2029",
-    "March 2032",
-    "March 2030",
-    "March 2035"
+    "An airport and an oil refinery",
+    "A military facility and a naval shipyard",
+    "A missile silo and a port terminal",
+    "A naval base and a hospital"
    ],
    "options_kn": [
-    "ಡಿಸೆಂಬರ್ 2029",
-    "ಮಾರ್ಚ್ 2032",
-    "ಮಾರ್ಚ್ 2030",
-    "ಮಾರ್ಚ್ 2035"
+    "ವಿಮಾನ ನಿಲ್ದಾಣ ಮತ್ತು ತೈಲ ಸಂಸ್ಕರಣಾಗಾರ",
+    "ಸೇನಾ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆ",
+    "ಕ್ಷಿಪಣಿ ಸಿಲೋ ಮತ್ತು ಬಂದರಿನ ಟರ್ಮಿನಲ್",
+    "ನೌಕಾ ನೆಲೆ ಮತ್ತು ಆಸ್ಪತ್ರೆ"
    ],
    "answer": 1,
-   "why_en": "The Power Minister told the Lok Sabha that under the National Electricity Plan the network would cross 6.4 lakh circuit kilometres and 23,000 GVA of transformation capacity by March 2032.",
-   "why_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಮತ್ತು 23,000 ಜಿವಿಎ ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ದಾಟುವ ಗುರಿ ಎಂದು ವಿದ್ಯುತ್ ಸಚಿವರು ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದರು."
+   "why_en": "Trump said the strike destroyed the military facility and naval shipyard in the port of Havana.",
+   "why_kn": "ಹವಾನಾ ಬಂದರಿನಲ್ಲಿರುವ ಸೇನಾ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆಯನ್ನು ನಾಶಪಡಿಸಲಾಗಿದೆ ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು."
   },
   {
-   "id": "w41",
-   "item_date": "2026-12-24",
-   "item_id": "n-16",
-   "headline_en": "PM asks NDA MPs to engage youth, women and MSMEs",
-   "headline_kn": "ಯುವ, ಮಹಿಳಾ ಮತ್ತು ಎಂಎಸ್‌ಎಂಇ ಸಂಪರ್ಕ ಬಲಪಡಿಸಲು ಸೂಚನೆ",
-   "q_en": "What did the Prime Minister ask NDA MPs to promote at the Parliamentary Party meeting?",
-   "q_kn": "ಸಂಸದೀಯ ಪಕ್ಷದ ಸಭೆಯಲ್ಲಿ ಪ್ರಧಾನಿ ಎನ್‌ಡಿಎ ಸಂಸದರಿಗೆ ಏನನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವಂತೆ ಹೇಳಿದರು?",
+   "id": "w103",
+   "item_date": "2026-12-28",
+   "item_id": "w-38",
+   "headline_en": "India advises caution in Bangladesh",
+   "headline_kn": "ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿ ಭಾರತದ ಎಚ್ಚರಿಕೆ ಸಲಹೆ",
+   "q_en": "What does India's advisory ask students in Bangladesh to do if the situation worsens?",
+   "q_kn": "ಪರಿಸ್ಥಿತಿ ಬಿಗಡಾಯಿಸಿದರೆ ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಭಾರತದ ಸಲಹೆ ಏನು ಹೇಳಿದೆ?",
    "options_en": [
-    "A new farm loan scheme",
-    "Only parliamentary attendance",
-    "Foreign investment missions",
-    "Sports, the Fit India movement and a drug-free India"
+    "To move to the capital",
+    "To register with the high commission",
+    "Not to leave their hostel or campus premises",
+    "To return to India immediately"
    ],
    "options_kn": [
-    "ಹೊಸ ಕೃಷಿ ಸಾಲ ಯೋಜನೆ",
-    "ಸಂಸತ್ತಿನ ಹಾಜರಾತಿ ಮಾತ್ರ",
-    "ವಿದೇಶಿ ಹೂಡಿಕೆ ನಿಯೋಗಗಳು",
-    "ಕ್ರೀಡೆ, ಫಿಟ್ ಇಂಡಿಯಾ ಮತ್ತು ಮಾದಕ ವಸ್ತು ಮುಕ್ತ ಭಾರತ"
-   ],
-   "answer": 3,
-   "why_en": "He urged MPs to promote sports, the Fit India movement and a drug-free India, and to strengthen engagement with youth, women, business communities and MSMEs.",
-   "why_kn": "ಕ್ರೀಡೆ, ಫಿಟ್ ಇಂಡಿಯಾ ಮತ್ತು ಮಾದಕ ವಸ್ತು ಮುಕ್ತ ಭಾರತವನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವಂತೆ, ಯುವಜನರು, ಮಹಿಳೆಯರು, ವ್ಯಾಪಾರ ಸಮುದಾಯ ಮತ್ತು ಎಂಎಸ್‌ಎಂಇಗಳೊಂದಿಗೆ ಸಂಪರ್ಕ ಬಲಪಡಿಸುವಂತೆ ಅವರು ಸೂಚಿಸಿದರು."
-  },
-  {
-   "id": "w42",
-   "item_date": "2026-12-24",
-   "item_id": "s-8",
-   "headline_en": "India top Asian Youth Archery with record 19 medals",
-   "headline_kn": "ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿಯಲ್ಲಿ ಭಾರತಕ್ಕೆ ದಾಖಲೆ 19 ಪದಕ",
-   "q_en": "How many gold medals did India win at the Asian Youth Archery Championships in Sharjah?",
-   "q_kn": "ಶಾರ್ಜಾದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಚಿನ್ನದ ಪದಕ ಗೆದ್ದಿತು?",
-   "options_en": [
-    "Seven",
-    "Nineteen",
-    "Ten",
-    "Five"
-   ],
-   "options_kn": [
-    "ಏಳು",
-    "ಹತ್ತೊಂಬತ್ತು",
-    "ಹತ್ತು",
-    "ಐದು"
+    "ರಾಜಧಾನಿಗೆ ತೆರಳಿ",
+    "ರಾಯಭಾರ ಕಚೇರಿಯಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿ",
+    "ಹಾಸ್ಟೆಲ್ ಅಥವಾ ಕ್ಯಾಂಪಸ್ ಆವರಣ ಬಿಡಬೇಡಿ",
+    "ತಕ್ಷಣ ಭಾರತಕ್ಕೆ ಮರಳಿ"
    ],
    "answer": 2,
-   "why_en": "India won 10 gold, seven silver and two bronze, with the 10 golds making half of the 20 titles on offer.",
-   "why_kn": "ಭಾರತ 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ, ಎರಡು ಕಂಚು ಗೆದ್ದಿತು; 20 ಪ್ರಶಸ್ತಿಗಳಲ್ಲಿ ಹತ್ತು ಚಿನ್ನ ಭಾರತದ ಪಾಲಾಯಿತು."
+   "why_en": "The MEA advisory asks Indian students not to leave their hostel or campus premises if the situation worsens.",
+   "why_kn": "ಪರಿಸ್ಥಿತಿ ಬಿಗಡಾಯಿಸಿದರೆ ವಿದ್ಯಾರ್ಥಿಗಳು ಹಾಸ್ಟೆಲ್ ಅಥವಾ ಕ್ಯಾಂಪಸ್ ಆವರಣ ಬಿಡಬಾರದು ಎಂದು ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯದ ಸಲಹೆ ತಿಳಿಸಿದೆ."
   },
   {
-   "id": "w43",
-   "item_date": "2026-12-24",
+   "id": "w104",
+   "item_date": "2026-12-28",
+   "item_id": "w-36",
+   "headline_en": "Trump calls Taiwan part of China",
+   "headline_kn": "ತೈವಾನ್ ಚೀನಾದ ಭಾಗ: ಟ್ರಂಪ್ ಹೇಳಿಕೆ",
+   "q_en": "How did Taiwan's foreign ministry respond to Trump's post?",
+   "q_kn": "ಟ್ರಂಪ್ ಅವರ ಪೋಸ್ಟ್‌ಗೆ ತೈವಾನ್ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಹೇಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಿತು?",
+   "options_en": [
+    "It said Taiwan and China are not subordinate to each other",
+    "It offered talks with Beijing",
+    "It accepted the statement",
+    "It declined to comment"
+   ],
+   "options_kn": [
+    "ತೈವಾನ್ ಮತ್ತು ಚೀನಾ ಒಂದಕ್ಕೊಂದು ಅಧೀನವಲ್ಲ ಎಂದಿತು",
+    "ಬೀಜಿಂಗ್ ಜೊತೆ ಮಾತುಕತೆಗೆ ಮುಂದಾಯಿತು",
+    "ಹೇಳಿಕೆಯನ್ನು ಒಪ್ಪಿಕೊಂಡಿತು",
+    "ಪ್ರತಿಕ್ರಿಯೆ ನೀಡಲಿಲ್ಲ"
+   ],
+   "answer": 0,
+   "why_en": "Taiwan's foreign ministry said the island and China are not subordinate to each other and that Taiwan is Taiwan.",
+   "why_kn": "ತೈವಾನ್ ಮತ್ತು ಚೀನಾ ಒಂದಕ್ಕೊಂದು ಅಧೀನವಲ್ಲ, ತೈವಾನ್ ಎಂಬುದು ತೈವಾನ್ ಎಂದು ದ್ವೀಪದ ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಹೇಳಿತು."
+  },
+  {
+   "id": "w105",
+   "item_date": "2026-12-28",
+   "item_id": "w-33",
+   "headline_en": "Hasina denied entry at Benapole",
+   "headline_kn": "ಬೆನಾಪೋಲ್‌ನಲ್ಲಿ ಹಸೀನಾಗೆ ಪ್ರವೇಶ ನಿರಾಕರಣೆ",
+   "q_en": "At which border point was Sheikh Hasina stopped from entering Bangladesh?",
+   "q_kn": "ಶೇಖ್ ಹಸೀನಾ ಅವರನ್ನು ಯಾವ ಗಡಿ ಬಿಂದುವಿನಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶ ಪ್ರವೇಶಿಸದಂತೆ ತಡೆಯಲಾಯಿತು?",
+   "options_en": [
+    "Hili",
+    "Benapole, opposite Petrapole in West Bengal",
+    "Gede, opposite Darshana",
+    "Sonamasjid"
+   ],
+   "options_kn": [
+    "ಹಿಲಿ",
+    "ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಪೆಟ್ರಾಪೋಲ್ ಎದುರಿನ ಬೆನಾಪೋಲ್",
+    "ದರ್ಶನ ಎದುರಿನ ಗೇಡೆ",
+    "ಸೋನಾಮಸ್ಜಿದ್"
+   ],
+   "answer": 1,
+   "why_en": "Sheikh Hasina was not allowed to cross at Benapole, opposite Petrapole in West Bengal, and said she would keep trying.",
+   "why_kn": "ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಪೆಟ್ರಾಪೋಲ್ ಎದುರಿನ ಬೆನಾಪೋಲ್‌ನಲ್ಲಿ ಪ್ರವೇಶ ನಿರಾಕರಿಸಲಾಯಿತು; ಮತ್ತೆ ಪ್ರಯತ್ನಿಸುವುದಾಗಿ ಹಸೀನಾ ಹೇಳಿದರು."
+  },
+  {
+   "id": "w106",
+   "item_date": "2026-12-28",
    "item_id": "b-1",
-   "headline_en": "Sensex falls 786 points as IT stocks slide",
-   "headline_kn": "ಐಟಿ ಷೇರುಗಳ ಕುಸಿತದಲ್ಲಿ ಸೆನ್ಸೆಕ್ಸ್ 786 ಅಂಕ ನಷ್ಟ",
-   "q_en": "By how many points did the Sensex fall at Thursday's close?",
-   "q_kn": "ಗುರುವಾರದ ಮುಕ್ತಾಯದಲ್ಲಿ ಸೆನ್ಸೆಕ್ಸ್ ಎಷ್ಟು ಅಂಕಗಳಷ್ಟು ಕುಸಿಯಿತು?",
+   "headline_en": "Sensex, Nifty close higher; gold ends at Rs 1,24,745",
+   "headline_kn": "ಸೆನ್ಸೆಕ್ಸ್, ನಿಫ್ಟಿ ಏರಿಕೆ; ಚಿನ್ನ 1,24,745ಕ್ಕೆ ಮುಕ್ತಾಯ",
+   "q_en": "By how much did the Nifty rise on Monday, 28 December?",
+   "q_kn": "ಸೋಮವಾರ ಡಿಸೆಂಬರ್ 28ರಂದು ನಿಫ್ಟಿ ಎಷ್ಟು ಅಂಕ ಏರಿಕೆಯಾಯಿತು?",
    "options_en": [
-    "786.13 points",
-    "245.60 points",
-    "13.40 points",
-    "932.02 points"
+    "110.25 points or 0.41 per cent",
+    "339.88 points or 0.41 per cent",
+    "414.65 points or 0.66 per cent",
+    "110.25 points or 0.44 per cent"
    ],
    "options_kn": [
-    "786.13 ಅಂಕಗಳು",
-    "245.60 ಅಂಕಗಳು",
-    "13.40 ಅಂಕಗಳು",
-    "932.02 ಅಂಕಗಳು"
-   ],
-   "answer": 0,
-   "why_en": "The Sensex closed at 82,179.20, down 786.13 points or 0.95 per cent, while the Bank Nifty was almost flat and the BSE Focused IT index fell 2.40 per cent.",
-   "why_kn": "ಸೆನ್ಸೆಕ್ಸ್ 786.13 ಅಂಕಗಳು ಅಥವಾ ಶೇ.0.95 ಕುಸಿದು 82,179.20ಕ್ಕೆ ಮುಕ್ತಾಯವಾಯಿತು; ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ ಬಹುತೇಕ ಬದಲಾಗದೆ ಉಳಿದರೆ ಬಿಎಸ್‌ಇ ಫೋಕಸ್ಡ್ ಐಟಿ ಶೇ.2.40 ಕುಸಿಯಿತು."
-  },
-  {
-   "id": "w44",
-   "item_date": "2026-12-24",
-   "item_id": "b-9",
-   "headline_en": "Cabinet clears Odisha rail lines and NH-65 six-laning",
-   "headline_kn": "ಒಡಿಶಾ ರೈಲು ಮಾರ್ಗ ಮತ್ತು ಎನ್‌ಎಚ್-65 ವಿಸ್ತರಣೆಗೆ ಕ್ಯಾಬಿನೆಟ್ ಒಪ್ಪಿಗೆ",
-   "q_en": "What is the capital cost of the two new railway lines approved for Odisha?",
-   "q_kn": "ಒಡಿಶಾದಲ್ಲಿ ಅನುಮೋದನೆ ಪಡೆದ ಎರಡು ಹೊಸ ರೈಲು ಮಾರ್ಗಗಳ ಬಂಡವಾಳ ವೆಚ್ಚ ಎಷ್ಟು?",
-   "options_en": [
-    "Rs 21,507 crore",
-    "Rs 11,220 crore",
-    "Rs 1,122 crore",
-    "Rs 10,287 crore"
-   ],
-   "options_kn": [
-    "21,507 ಕೋಟಿ ರೂಪಾಯಿ",
-    "11,220 ಕೋಟಿ ರೂಪಾಯಿ",
-    "1,122 ಕೋಟಿ ರೂಪಾಯಿ",
-    "10,287 ಕೋಟಿ ರೂಪಾಯಿ"
-   ],
-   "answer": 1,
-   "why_en": "The Cabinet Committee on Economic Affairs approved the 113-km Budhapank-Luburi and 50-km Balaram-Putagadia-Tentuloi lines at a capital cost of Rs 11,220 crore under PPP, plus Rs 10,287 crore for six-laning NH-65.",
-   "why_kn": "ಆರ್ಥಿಕ ವ್ಯವಹಾರಗಳ ಸಮಿತಿ 113 ಕಿ.ಮೀ. ಬುಧಪಾಂಕ-ಲುಬುರಿ ಮತ್ತು 50 ಕಿ.ಮೀ. ಬಲರಾಮ-ಪುಟಗಾಡಿಯಾ-ತೆಂತುಲೋಯಿ ಮಾರ್ಗಗಳಿಗೆ 11,220 ಕೋಟಿ ರೂಪಾಯಿ ಬಂಡವಾಳ ವೆಚ್ಚಕ್ಕೆ ಒಪ್ಪಿಗೆ ನೀಡಿತು; ಎನ್‌ಎಚ್-65ಗೆ ಪ್ರತ್ಯೇಕ 10,287 ಕೋಟಿ ರೂಪಾಯಿ."
-  },
-  {
-   "id": "w45",
-   "item_date": "2026-12-24",
-   "item_id": "t-8",
-   "headline_en": "Government releases consultation paper on online safety",
-   "headline_kn": "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರ ಬಿಡುಗಡೆ",
-   "q_en": "What did the IT Minister release on online safety?",
-   "q_kn": "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತು ಐಟಿ ಸಚಿವರು ಏನನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದರು?",
-   "options_en": [
-    "A new Act",
-    "A spectrum policy",
-    "A consultation paper",
-    "A draft judicial Bill"
-   ],
-   "options_kn": [
-    "ಹೊಸ ಕಾಯ್ದೆ",
-    "ಸ್ಪೆಕ್ಟ್ರಮ್ ನೀತಿ",
-    "ಒಪ್ಪಂದ ಪತ್ರ (ಕನ್ಸಲ್ಟೇಶನ್ ಪೇಪರ್)",
-    "ಕರಡು ನ್ಯಾಯಾಂಗ ಮಸೂದೆ"
-   ],
-   "answer": 2,
-   "why_en": "Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and impersonation, and cited NCRB data on digital arrest scams.",
-   "why_kn": "ಸೈಬರ್ ಬೆದರಿಕೆ, ಆರ್ಥಿಕ ವಂಚನೆ ಮತ್ತು ನಕಲಿ ಗುರುತು ಸೇರಿ ಆನ್‌ಲೈನ್ ಹಾನಿ ಕುರಿತ ಒಪ್ಪಂದ ಪತ್ರವನ್ನು ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬಿಡುಗಡೆ ಮಾಡಿ, ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ವಂಚನೆ ಬಗ್ಗೆ ಎನ್‌ಸಿಆರ್‌ಬಿ ಮಾಹಿತಿ ಉಲ್ಲೇಖಿಸಿದರು."
-  },
-  {
-   "id": "w46",
-   "item_date": "2026-12-24",
-   "item_id": "ka-14",
-   "headline_en": "50 extra days of guaranteed work for drought-hit Karnataka districts",
-   "headline_kn": "ಬರ ಪೀಡಿತ ಜಿಲ್ಲೆಗಳಿಗೆ ಹೆಚ್ಚುವರಿ 50 ದಿನ ಖಾತರಿ ಉದ್ಯೋಗ",
-   "q_en": "How many days of guaranteed unskilled wage employment will rural households in drought-affected areas get in 2026-27?",
-   "q_kn": "2026-27ರಲ್ಲಿ ಬರ ಪೀಡಿತ ಪ್ರದೇಶಗಳ ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಒಟ್ಟು ಎಷ್ಟು ದಿನಗಳ ಖಾತರಿ ಕೂಲಿ ಉದ್ಯೋಗ ಸಿಗುತ್ತದೆ?",
-   "options_en": [
-    "175 days",
-    "125 days",
-    "150 days",
-    "200 days"
-   ],
-   "options_kn": [
-    "175 ದಿನಗಳು",
-    "125 ದಿನಗಳು",
-    "150 ದಿನಗಳು",
-    "200 ದಿನಗಳು"
-   ],
-   "answer": 0,
-   "why_en": "The Centre added 50 days under Viksit Bharat G RAM G for five states including Karnataka, taking the total to 175 days in the financial year.",
-   "why_kn": "ವಿಕಸಿತ ಭಾರತ ಜಿ ರಾಮ್ ಜಿ ಅಡಿ ಕರ್ನಾಟಕ ಸೇರಿ ಐದು ರಾಜ್ಯಗಳಿಗೆ ಹೆಚ್ಚುವರಿ 50 ದಿನ ಸೇರಿಸಿದ್ದರಿಂದ ಒಟ್ಟು 175 ದಿನಗಳಾದವು."
-  },
-  {
-   "id": "w47",
-   "item_date": "2026-12-24",
-   "item_id": "w-15",
-   "headline_en": "US and China extend trade truce to 10 July",
-   "headline_kn": "ಅಮೆರಿಕ-ಚೀನಾ ವ್ಯಾಪಾರ ಕದನ ವಿರಾಮ ಜುಲೈ 10ರವರೆಗೆ",
-   "q_en": "Until when have the US and China extended their trade truce?",
-   "q_kn": "ಅಮೆರಿಕ ಮತ್ತು ಚೀನಾ ತಮ್ಮ ವ್ಯಾಪಾರ ಕದನ ವಿರಾಮವನ್ನು ಯಾವವರೆಗೆ ವಿಸ್ತರಿಸಿವೆ?",
-   "options_en": [
-    "1 July next year",
-    "31 December this year",
-    "10 January next year",
-    "10 July next year"
-   ],
-   "options_kn": [
-    "ಮುಂದಿನ ವರ್ಷ ಜುಲೈ 1",
-    "ಈ ವರ್ಷ ಡಿಸೆಂಬರ್ 31",
-    "ಮುಂದಿನ ವರ್ಷ ಜನವರಿ 10",
-    "ಮುಂದಿನ ವರ್ಷ ಜುಲೈ 10"
+    "110.25 ಅಂಕ ಅಥವಾ ಶೇ.0.41",
+    "339.88 ಅಂಕ ಅಥವಾ ಶೇ.0.41",
+    "414.65 ಅಂಕ ಅಥವಾ ಶೇ.0.66",
+    "110.25 ಅಂಕ ಅಥವಾ ಶೇ.0.44"
    ],
    "answer": 3,
-   "why_en": "The six-month extension keeps lower tariffs and eases export restrictions including China's rare earths, though Beijing has not officially confirmed it.",
-   "why_kn": "ಆರು ತಿಂಗಳ ವಿಸ್ತರಣೆಯಿಂದ ಕಡಿಮೆ ಸುಂಕ ಮತ್ತು ಚೀನಾದ ಅಪರೂಪದ ಮಣ್ಣು ಸೇರಿ ರಫ್ತು ನಿರ್ಬಂಧ ಸಡಿಲಿಕೆ ಮುಂದುವರಿಯುತ್ತದೆ; ಆದರೆ ಚೀನಾ ಅಧಿಕೃತ ದೃಢೀಕರಣ ನೀಡಿಲ್ಲ."
+   "why_en": "The Nifty closed at 25,390.65, up 110.25 points or 0.44 per cent, while the Sensex rose 339.88 points.",
+   "why_kn": "ನಿಫ್ಟಿ 25,390.65ಕ್ಕೆ, 110.25 ಅಂಕ ಅಥವಾ ಶೇ.0.44 ಏರಿಕೆಯೊಂದಿಗೆ ಮುಕ್ತಾಯವಾಯಿತು; ಸೆನ್ಸೆಕ್ಸ್ 339.88 ಅಂಕ ಏರಿತು."
   },
   {
-   "id": "w48",
-   "item_date": "2026-12-24",
-   "item_id": "b-10",
-   "headline_en": "Lok Sabha takes up three GST amendment bills",
-   "headline_kn": "ಮೂರು ಜಿಎಸ್‌ಟಿ ತಿದ್ದುಪಡಿ ಮಸೂದೆಗಳು ಲೋಕಸಭೆಯಲ್ಲಿ",
-   "q_en": "From about 66 lakh in 2017, how large has the GST taxpayer base grown, according to the Lok Sabha debate?",
-   "q_kn": "2017ರ ಸುಮಾರು 66 ಲಕ್ಷದಿಂದ ಜಿಎಸ್‌ಟಿ ತೆರಿಗೆದಾರರ ಸಂಖ್ಯೆ ಎಷ್ಟಕ್ಕೆ ಬೆಳೆದಿದೆ ಎಂದು ಲೋಕಸಭೆಯಲ್ಲಿ ತಿಳಿಸಲಾಯಿತು?",
+   "id": "w107",
+   "item_date": "2026-12-28",
+   "item_id": "b-13",
+   "headline_en": "Industrial output growth slows to 2.8% in November",
+   "headline_kn": "ನವೆಂಬರ್ನಲ್ಲಿ ಕೈಗಾರಿಕಾ ಬೆಳವಣಿಗೆ ಶೇ.2.8ಕ್ಕೆ ಇಳಿಕೆ",
+   "q_en": "What was India's industrial output growth in November?",
+   "q_kn": "ನವೆಂಬರ್ನಲ್ಲಿ ಭಾರತದ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನಾ ಬೆಳವಣಿಗೆ ಎಷ್ಟು?",
    "options_en": [
-    "More than 1.65 crore",
-    "More than 1.65 lakh",
-    "More than 66 crore",
-    "More than 16.5 lakh"
+    "7.1 per cent",
+    "4.7 per cent",
+    "14.2 per cent",
+    "2.8 per cent"
    ],
    "options_kn": [
-    "1.65 ಕೋಟಿಗೂ ಹೆಚ್ಚು",
-    "1.65 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು",
-    "66 ಕೋಟಿಗೂ ಹೆಚ್ಚು",
-    "16.5 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು"
-   ],
-   "answer": 0,
-   "why_en": "A member said the taxpayer base grew from about 66 lakh in 2017 to over 1.65 crore in May this year as the House took up the three GST amendment bills.",
-   "why_kn": "2017ರ ಸುಮಾರು 66 ಲಕ್ಷದಿಂದ ಈ ವರ್ಷ ಮೇ ವೇಳೆಗೆ 1.65 ಕೋಟಿಗೂ ಹೆಚ್ಚಾಗಿದೆ ಎಂದು ಸದಸ್ಯರೊಬ್ಬರು ಹೇಳಿದರು; ಆ ಸಂದರ್ಭದಲ್ಲಿ ಮೂರು ಜಿಎಸ್‌ಟಿ ತಿದ್ದುಪಡಿ ಮಸೂದೆಗಳು ಸದನದಲ್ಲಿದ್ದವು."
-  },
-  {
-   "id": "w49",
-   "item_date": "2026-12-24",
-   "item_id": "w-16",
-   "headline_en": "Suicide blast at funeral in Khyber kills 27",
-   "headline_kn": "ಖೈಬರ್‌ನಲ್ಲಿ ಅಂತ್ಯಕ್ರಿಯೆ ವೇಳೆ ಸ್ಫೋಟ: 27 ಸಾವು",
-   "q_en": "How many people were killed in the suicide blast at funeral prayers in Khyber district?",
-   "q_kn": "ಖೈಬರ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ಅಂತ್ಯಕ್ರಿಯೆ ಪ್ರಾರ್ಥನೆ ವೇಳೆ ನಡೆದ ಆತ್ಮಹತ್ಯಾ ಸ್ಫೋಟದಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಮೃತಪಟ್ಟರು?",
-   "options_en": [
-    "52",
-    "17",
-    "27",
-    "37"
-   ],
-   "options_kn": [
-    "52",
-    "17",
-    "27",
-    "37"
-   ],
-   "answer": 2,
-   "why_en": "Twenty-seven people were killed and 52 injured in the blast in the Qambar Khel area of Bara tehsil while funeral prayers were being offered.",
-   "why_kn": "ಬಾರಾ ತಹಸೀಲ್‌ನ ಕಂಬರ್ ಖೇಲ್ ಪ್ರದೇಶದಲ್ಲಿ ಪ್ರಾರ್ಥನೆ ನಡೆಯುತ್ತಿರುವಾಗ ಸ್ಫೋಟ ಸಂಭವಿಸಿ 27 ಮಂದಿ ಮೃತಪಟ್ಟು 52 ಮಂದಿ ಗಾಯಗೊಂಡರು."
-  },
-  {
-   "id": "w50",
-   "item_date": "2026-12-25",
-   "item_id": "w-17",
-   "headline_en": "First of three holiday ceasefires takes effect in Ukraine",
-   "headline_kn": "ಮೂರು ಕದನ ವಿರಾಮಗಳಲ್ಲಿ ಮೊದಲನೆಯದು ಜಾರಿ",
-   "q_en": "How many 48-hour holiday ceasefires have Russia and Ukraine agreed to observe?",
-   "q_kn": "ರಷ್ಯಾ ಮತ್ತು ಉಕ್ರೇನ್ ಎಷ್ಟು 48 ಗಂಟೆಗಳ ಹಬ್ಬದ ಕದನ ವಿರಾಮಗಳನ್ನು ಪಾಲಿಸಲು ಒಪ್ಪಿಕೊಂಡಿವೆ?",
-   "options_en": [
-    "Three",
-    "Two",
-    "One",
-    "Four"
-   ],
-   "options_kn": [
-    "ಮೂರು",
-    "ಎರಡು",
-    "ಒಂದು",
-    "ನಾಲ್ಕು"
-   ],
-   "answer": 0,
-   "why_en": "The first began on Wednesday night with no major assaults reported on Thursday; the others cover the New Year and Orthodox Christmas on 6 and 7 January.",
-   "why_kn": "ಮೊದಲನೆಯದು ಬುಧವಾರ ರಾತ್ರಿ ಆರಂಭವಾಗಿ ಗುರುವಾರ ದೊಡ್ಡ ದಾಳಿಗಳು ವರದಿಯಾಗಲಿಲ್ಲ; ಉಳಿದವು ಹೊಸ ವರ್ಷ ಮತ್ತು ಜನವರಿ 6, 7ರ ಆರ್ಥೊಡಾಕ್ಸ್ ಕ್ರಿಸ್‌ಮಸ್‌ಗೆ."
-  },
-  {
-   "id": "w51",
-   "item_date": "2026-12-25",
-   "item_id": "w-18",
-   "headline_en": "Canada warns citizens and OCI holders over protests in India",
-   "headline_kn": "ಭಾರತದಲ್ಲಿ ಪ್ರತಿಭಟನೆ ಬಗ್ಗೆ ಕೆನಡಾ ಎಚ್ಚರಿಕೆ",
-   "q_en": "What has Canada warned its citizens and OCI cardholders about in its updated advisory for India?",
-   "q_kn": "ಭಾರತದ ಬಗ್ಗೆ ನವೀಕರಿಸಿದ ಸಲಹೆಯಲ್ಲಿ ಕೆನಡಾ ತನ್ನ ನಾಗರಿಕರು ಮತ್ತು ಒಸಿಐ ಕಾರ್ಡ್‌ದಾರರಿಗೆ ಏನು ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ?",
-   "options_en": [
-    "That visas will no longer be issued",
-    "That OCI cards are being cancelled",
-    "That joining anti-government protests is illegal and could lead to deportation",
-    "That travel to Karnataka is restricted"
-   ],
-   "options_kn": [
-    "ವೀಸಾ ನೀಡುವುದನ್ನು ನಿಲ್ಲಿಸಲಾಗಿದೆ",
-    "ಒಸಿಐ ಕಾರ್ಡ್‌ಗಳನ್ನು ರದ್ದು ಮಾಡಲಾಗುತ್ತಿದೆ",
-    "ಸರ್ಕಾರ ವಿರೋಧಿ ಪ್ರತಿಭಟನೆಗಳಲ್ಲಿ ಭಾಗಿಯಾಗುವುದು ಕಾನೂನುಬಾಹಿರ, ಗಡೀಪಾರಿಗೂ ಕಾರಣವಾಗಬಹುದು",
-    "ಕರ್ನಾಟಕಕ್ಕೆ ಪ್ರಯಾಣ ನಿರ್ಬಂಧ"
-   ],
-   "answer": 2,
-   "why_en": "The advisory says protests against the Indian government or its projects are illegal for foreign nationals and OCI holders and could lead to deportation, following India's amended rules.",
-   "why_kn": "ಭಾರತ ಸರ್ಕಾರ ಅಥವಾ ಅದರ ಯೋಜನೆಗಳ ವಿರುದ್ಧ ಪ್ರತಿಭಟನೆ ವಿದೇಶಿಯರಿಗೆ ಮತ್ತು ಒಸಿಐದಾರರಿಗೆ ಕಾನೂನುಬಾಹಿರ, ಗಡೀಪಾರಿಗೆ ಕಾರಣವಾಗಬಹುದು ಎಂದು ಸಲಹೆ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w52",
-   "item_date": "2026-12-25",
-   "item_id": "ka-15",
-   "headline_en": "No government approval yet for Sharavathi, says Forest Minister",
-   "headline_kn": "ಶರಾವತಿಗೆ ಸರ್ಕಾರದ ಅನುಮೋದನೆ ಇಲ್ಲ: ಅರಣ್ಯ ಸಚಿವ",
-   "q_en": "What did Forest Minister Ramalinga Reddy say about the Sharavathi pumped storage project?",
-   "q_kn": "ಶರಾವತಿ ಪಂಪ್ಡ್ ಸ್ಟೋರೇಜ್ ಯೋಜನೆ ಬಗ್ಗೆ ಅರಣ್ಯ ಸಚಿವ ರಾಮಲಿಂಗಾ ರೆಡ್ಡಿ ಏನು ಹೇಳಿದರು?",
-   "options_en": [
-    "It has received forest clearance",
-    "The government has not approved it and the Forest department has received no proposal",
-    "It was approved by the Cabinet",
-    "It was scrapped by the Assembly"
-   ],
-   "options_kn": [
-    "ಅರಣ್ಯ ಅನುಮತಿ ಸಿಕ್ಕಿದೆ",
-    "ಸರ್ಕಾರ ಅನುಮೋದನೆ ನೀಡಿಲ್ಲ, ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಪ್ರಸ್ತಾವನೆಯೂ ಬಂದಿಲ್ಲ",
-    "ಸಂಪುಟ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ",
-    "ವಿಧಾನಸಭೆ ರದ್ದು ಮಾಡಿದೆ"
-   ],
-   "answer": 1,
-   "why_en": "He said no approval has been given and no proposal has reached the Forest department, with strong local opposition in Uttara Kannada and Shivamogga and possible irreversible harm to forests.",
-   "why_kn": "ಸರ್ಕಾರ ಅನುಮೋದನೆ ನೀಡಿಲ್ಲ, ಅರಣ್ಯ ಇಲಾಖೆಗೆ ಪ್ರಸ್ತಾವನೆ ಬಂದಿಲ್ಲ ಎಂದ ಅವರು, ಉತ್ತರ ಕನ್ನಡ ಮತ್ತು ಶಿವಮೊಗ್ಗದಲ್ಲಿ ತೀವ್ರ ವಿರೋಧ ಹಾಗೂ ಅರಣ್ಯಕ್ಕೆ ಮರುಪಡೆಯಲಾಗದ ಹಾನಿಯ ಆತಂಕ ವ್ಯಕ್ತಪಡಿಸಿದರು."
-  },
-  {
-   "id": "w53",
-   "item_date": "2026-12-25",
-   "item_id": "t-9",
-   "headline_en": "DRDO completes deep-dive trials of underwater vehicle",
-   "headline_kn": "ಡಿಆರ್‌ಡಿಒ ನೀರೊಳಗಿನ ನೌಕೆಯ ಆಳದ ಪ್ರಯೋಗ ಯಶಸ್ವಿ",
-   "q_en": "Which DRDO laboratory carried out the deep-dive trials of the High Endurance Autonomous Underwater Vehicle?",
-   "q_kn": "ಹೆಚ್ಚು ಸಹಿಷ್ಣು ಸ್ವಾಯತ್ತ ನೀರೊಳಗಿನ ನೌಕೆಯ ಆಳದ ಪ್ರಯೋಗಗಳನ್ನು ಡಿಆರ್‌ಡಿಒದ ಯಾವ ಪ್ರಯೋಗಾಲಯ ನಡೆಸಿತು?",
-   "options_en": [
-    "Defence Research and Development Laboratory",
-    "Naval Science and Technological Laboratory",
-    "Gas Turbine Research Establishment",
-    "Naval Physical and Oceanographic Laboratory"
-   ],
-   "options_kn": [
-    "ರಕ್ಷಣಾ ಸಂಶೋಧನಾ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಪ್ರಯೋಗಾಲಯ",
-    "ನೌಕಾ ವಿಜ್ಞಾನ ಮತ್ತು ತಾಂತ್ರಿಕ ಪ್ರಯೋಗಾಲಯ",
-    "ಗ್ಯಾಸ್ ಟರ್ಬೈನ್ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ",
-    "ನೌಕಾ ಭೌತ ಮತ್ತು ಸಾಗರ ವಿಜ್ಞಾನ ಪ್ರಯೋಗಾಲಯ"
-   ],
-   "answer": 1,
-   "why_en": "NSTL completed the trials in the Arabian Sea over three days, and the sonars the vehicle used were built by NPOL.",
-   "why_kn": "ಎನ್‌ಎಸ್‌ಟಿಎಲ್ ಅರಬ್ಬೀ ಸಮುದ್ರದಲ್ಲಿ ಮೂರು ದಿನಗಳ ಪ್ರಯೋಗ ಪೂರ್ಣಗೊಳಿಸಿತು; ನೌಕೆ ಬಳಸಿದ ಸೋನಾರ್‌ಗಳನ್ನು ಎನ್‌ಪಿಒಎಲ್ ನಿರ್ಮಿಸಿತು."
-  },
-  {
-   "id": "w54",
-   "item_date": "2026-12-25",
-   "item_id": "s-9",
-   "headline_en": "India take 2-0 lead with 30-run win at Cuttack",
-   "headline_kn": "ಕಟಕ್‌ನಲ್ಲಿ 30 ರನ್ ಗೆಲುವು, ಸರಣಿಯಲ್ಲಿ 2-0 ಮುನ್ನಡೆ",
-   "q_en": "By how many runs did India beat Sri Lanka in the second Twenty20 international at Cuttack?",
-   "q_kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು?",
-   "options_en": [
-    "Five wickets",
-    "65 runs",
-    "30 runs",
-    "154 runs"
-   ],
-   "options_kn": [
-    "ಐದು ವಿಕೆಟ್",
-    "65 ರನ್",
-    "30 ರನ್",
-    "154 ರನ್"
-   ],
-   "answer": 2,
-   "why_en": "India made 191 for eight, with Ishan Kishan's 82 off 54, and held Sri Lanka to 161 for seven; the third match is in Pune on Sunday.",
-   "why_kn": "ಇಶಾನ್ ಕಿಶನ್ 82 ರನ್ ಬಾರಿಸಿದ ಭಾರತ 191/8 ಗಳಿಸಿ ಶ್ರೀಲಂಕಾವನ್ನು 161/7ಕ್ಕೆ ಸೀಮಿತಗೊಳಿಸಿತು; ಮೂರನೇ ಪಂದ್ಯ ಭಾನುವಾರ ಪುಣೆಯಲ್ಲಿ."
-  },
-  {
-   "id": "w55",
-   "item_date": "2026-12-25",
-   "item_id": "t-10",
-   "headline_en": "One Pensioner, One Portal to unify pension services",
-   "headline_kn": "ಒಬ್ಬ ಪಿಂಚಣಿದಾರ, ಒಂದು ಪೋರ್ಟಲ್ ಯೋಜನೆ",
-   "q_en": "What is the outlay of the Central Sector Scheme approved for the One Pensioner, One Portal initiative?",
-   "q_kn": "'ಒಬ್ಬ ಪಿಂಚಣಿದಾರ, ಒಂದು ಪೋರ್ಟಲ್' ಯೋಜನೆಗೆ ಅನುಮೋದನೆ ಪಡೆದ ಕೇಂದ್ರ ಕ್ಷೇತ್ರ ಯೋಜನೆಯ ವೆಚ್ಚ ಎಷ್ಟು?",
-   "options_en": [
-    "Rs 38 crore",
-    "Rs 83 crore",
-    "Rs 830 crore",
-    "Rs 8.3 crore"
-   ],
-   "options_kn": [
-    "38 ಕೋಟಿ ರೂಪಾಯಿ",
-    "83 ಕೋಟಿ ರೂಪಾಯಿ",
-    "830 ಕೋಟಿ ರೂಪಾಯಿ",
-    "8.3 ಕೋಟಿ ರೂಪಾಯಿ"
-   ],
-   "answer": 1,
-   "why_en": "The scheme runs from 2026-27 to 2030-31 and will give pensioners a unique user ID and single sign-on across pension records, grievances, Digital Life Certificates and bank transactions.",
-   "why_kn": "2026-27ರಿಂದ 2030-31ರವರೆಗೆ ಈ ಯೋಜನೆ ಇರಲಿದ್ದು, ಪಿಂಚಣಿ ದಾಖಲೆ, ಕುಂದುಕೊರತೆ, ಡಿಜಿಟಲ್ ಜೀವನ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಹಿವಾಟಿಗೆ ಒಂದೇ ಐಡಿ ಹಾಗೂ ಸೈನ್-ಇನ್ ಸಿಗಲಿದೆ."
-  },
-  {
-   "id": "w56",
-   "item_date": "2026-12-25",
-   "item_id": "w-19",
-   "headline_en": "Both sides accuse each other of violating Christmas ceasefire",
-   "headline_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಉಲ್ಲಂಘನೆ ಆರೋಪ ಪರಸ್ಪರ",
-   "q_en": "Between which times was the US-brokered Christmas ceasefire scheduled to run?",
-   "q_kn": "ಅಮೆರಿಕ ಮಧ್ಯಸ್ಥಿಕೆಯ ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಯಾವ ಅವಧಿಗೆ ನಿಗದಿಯಾಗಿತ್ತು?",
-   "options_en": [
-    "6 am Thursday to 6 am Saturday",
-    "11.01 pm Wednesday to 11.01 pm Friday",
-    "Midnight Wednesday to midnight Thursday",
-    "11.01 pm Thursday to 11.01 pm Saturday"
-   ],
-   "options_kn": [
-    "ಗುರುವಾರ ಬೆಳಿಗ್ಗೆ 6ರಿಂದ ಶನಿವಾರ ಬೆಳಿಗ್ಗೆ 6",
-    "ಬುಧವಾರ ರಾತ್ರಿ 11:01ರಿಂದ ಶುಕ್ರವಾರ ರಾತ್ರಿ 11:01",
-    "ಬುಧವಾರ ಮಧ್ಯರಾತ್ರಿಯಿಂದ ಗುರುವಾರ ಮಧ್ಯರಾತ್ರಿ",
-    "ಗುರುವಾರ ರಾತ್ರಿ 11:01ರಿಂದ ಶನಿವಾರ ರಾತ್ರಿ 11:01"
-   ],
-   "answer": 1,
-   "why_en": "The truce ran from 11.01 pm on Wednesday to 11.01 pm on Friday, with both sides accusing the other of violations; two more 48-hour pauses are planned.",
-   "why_kn": "ಬುಧವಾರ ರಾತ್ರಿ 11:01ರಿಂದ ಶುಕ್ರವಾರ ರಾತ್ರಿ 11:01ರವರೆಗೆ ಕದನ ವಿರಾಮ ಇತ್ತು; ಎರಡೂ ಕಡೆ ಉಲ್ಲಂಘನೆ ಆರೋಪ ಮಾಡಿಕೊಂಡವು; ಇನ್ನೆರಡು 48 ಗಂಟೆಗಳ ವಿರಾಮಗಳು ಯೋಜಿತವಾಗಿವೆ."
-  },
-  {
-   "id": "w57",
-   "item_date": "2026-12-25",
-   "item_id": "n-20",
-   "headline_en": "PM to chair sixth Chief Secretaries conference from tomorrow",
-   "headline_kn": "ನಾಳೆಯಿಂದ ಆರನೇ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನ",
-   "q_en": "Where is the sixth National Conference of Chief Secretaries being held, and from when?",
-   "q_kn": "ಆರನೇ ರಾಷ್ಟ್ರೀಯ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನ ಎಲ್ಲಿ, ಯಾವಾಗಿನಿಂದ ನಡೆಯುತ್ತದೆ?",
-   "options_en": [
-    "Delhi, from 26 December",
-    "Bengaluru, from 27 December",
-    "Delhi, from 28 December",
-    "Mumbai, from 26 December"
-   ],
-   "options_kn": [
-    "ದೆಹಲಿ, ಡಿಸೆಂಬರ್ 26ರಿಂದ",
-    "ಬೆಂಗಳೂರು, ಡಿಸೆಂಬರ್ 27ರಿಂದ",
-    "ದೆಹಲಿ, ಡಿಸೆಂಬರ್ 28ರಿಂದ",
-    "ಮುಂಬೈ, ಡಿಸೆಂಬರ್ 26ರಿಂದ"
-   ],
-   "answer": 0,
-   "why_en": "The Prime Minister chairs the two-day conference in Delhi from tomorrow, with four themes for detailed discussion.",
-   "why_kn": "ಪ್ರಧಾನಿ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ನಾಳೆ ದೆಹಲಿಯಲ್ಲಿ ಎರಡು ದಿನಗಳ ಸಮ್ಮೇಳನ ನಡೆಯಲಿದ್ದು, ನಾಲ್ಕು ವಿಷಯಗಳ ವಿಸ್ತೃತ ಚರ್ಚೆ ನಡೆಯಲಿದೆ."
-  },
-  {
-   "id": "w58",
-   "item_date": "2026-12-26",
-   "item_id": "ka-16",
-   "headline_en": "No deadline yet for Bengaluru's Doppler weather radars",
-   "headline_kn": "ಬೆಂಗಳೂರಿನ ಡಾಪ್ಲರ್ ರಾಡಾರ್‌ಗಳಿಗೆ ಗಡುವು ಇಲ್ಲ",
-   "q_en": "What range will the C-Band Doppler radar planned for Hesaraghatta have?",
-   "q_kn": "ಹೆಸರಘಟ್ಟದಲ್ಲಿ ಯೋಜಿಸಿರುವ ಸಿ-ಬ್ಯಾಂಡ್ ಡಾಪ್ಲರ್ ರಾಡಾರ್ ವ್ಯಾಪ್ತಿ ಎಷ್ಟು?",
-   "options_en": [
-    "250 km",
-    "100 km",
-    "50 km",
-    "500 km"
-   ],
-   "options_kn": [
-    "250 ಕಿ.ಮೀ.",
-    "100 ಕಿ.ಮೀ.",
-    "50 ಕಿ.ಮೀ.",
-    "500 ಕಿ.ಮೀ."
-   ],
-   "answer": 0,
-   "why_en": "The Hesaraghatta C-Band radar has a 250 km range with the contract awarded; the X-Band radar will cover 100 km and still has no site.",
-   "why_kn": "ಹೆಸರಘಟ್ಟದ ಸಿ-ಬ್ಯಾಂಡ್ ರಾಡಾರ್ ವ್ಯಾಪ್ತಿ 250 ಕಿ.ಮೀ.; ಒಪ್ಪಂದ ನೀಡಲಾಗಿದೆ. ಎಕ್ಸ್-ಬ್ಯಾಂಡ್ ರಾಡಾರ್ 100 ಕಿ.ಮೀ. ವ್ಯಾಪ್ತಿ ಹೊಂದಿದ್ದು ಸ್ಥಳ ಇನ್ನೂ ನಿಗದಿಯಾಗಿಲ್ಲ."
-  },
-  {
-   "id": "w59",
-   "item_date": "2026-12-26",
-   "item_id": "ka-17",
-   "headline_en": "Karnataka orders inspections of IVF and surrogacy centres",
-   "headline_kn": "ಐವಿಎಫ್, ಸರೋಗಸಿ ಕೇಂದ್ರಗಳ ತಪಾಸಣೆಗೆ ಆದೇಶ",
-   "q_en": "What has Karnataka's health department asked IVF and surrogacy centres to submit within a month?",
-   "q_kn": "ಒಂದು ತಿಂಗಳೊಳಗೆ ಐವಿಎಫ್ ಮತ್ತು ಸರೋಗಸಿ ಕೇಂದ್ರಗಳು ಏನನ್ನು ಸಲ್ಲಿಸಬೇಕು ಎಂದು ಆರೋಗ್ಯ ಇಲಾಖೆ ಸೂಚಿಸಿದೆ?",
-   "options_en": [
-    "Annual balance sheets",
-    "Donor records and informed consent forms",
-    "Copies of doctors' degrees",
-    "Lists of foreign clients"
-   ],
-   "options_kn": [
-    "ವಾರ್ಷಿಕ ಆಸ್ತಿ ವಿವರ",
-    "ದಾನಿಗಳ ದಾಖಲೆಗಳು ಮತ್ತು ಮಾಹಿತಿ ಆಧಾರಿತ ಒಪ್ಪಿಗೆ ಪತ್ರ",
-    "ವೈದ್ಯರ ಪದವಿ ಪ್ರತಿಗಳು",
-    "ವಿದೇಶಿ ಗ್ರಾಹಕರ ಪಟ್ಟಿ"
-   ],
-   "answer": 1,
-   "why_en": "A circular following reports of illegal egg harvesting asks all ART clinics, IVF centres and surrogacy facilities for donor records and consent forms.",
-   "why_kn": "ಕಾನೂನುಬಾಹಿರ ಅಂಡಾಣು ಸಂಗ್ರಹದ ವರದಿಗಳ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಎಲ್ಲ ಕೇಂದ್ರಗಳಿಗೆ ದಾನಿಗಳ ದಾಖಲೆ ಮತ್ತು ಒಪ್ಪಿಗೆ ಪತ್ರ ಸಲ್ಲಿಸುವಂತೆ ಸುತ್ತೋಲೆ ಸೂಚಿಸಿದೆ."
-  },
-  {
-   "id": "w60",
-   "item_date": "2026-12-26",
-   "item_id": "ka-18",
-   "headline_en": "Anganwadi protest in Bengaluru enters ninth day",
-   "headline_kn": "ಬೆಂಗಳೂರಿನ ಅಂಗನವಾಡಿ ಪ್ರತಿಭಟನೆ ಒಂಬತ್ತನೇ ದಿನಕ್ಕೆ",
-   "q_en": "What are the anganwadi workers at Freedom Park demanding?",
-   "q_kn": "ಫ್ರೀಡಂ ಪಾರ್ಕ್‌ನಲ್ಲಿ ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಯರು ಏನನ್ನು ಒತ್ತಾಯಿಸುತ್ತಿದ್ದಾರೆ?",
-   "options_en": [
-    "Closure of private play schools",
-    "Implementation of minimum wages",
-    "A new pension scheme",
-    "Transfer of supervisors"
-   ],
-   "options_kn": [
-    "ಖಾಸಗಿ ಆಟದ ಶಾಲೆಗಳ ಮುಚ್ಚುವಿಕೆ",
-    "ಕನಿಷ್ಠ ವೇತನ ಜಾರಿ",
-    "ಹೊಸ ಪಿಂಚಣಿ ಯೋಜನೆ",
-    "ಮೇಲ್ವಿಚಾರಕರ ವರ್ಗಾವಣೆ"
-   ],
-   "answer": 1,
-   "why_en": "Thousands have been sitting day and night at Freedom Park demanding minimum wages; the agitation intensified after the death of Lakshmi, a 30-year-old worker.",
-   "why_kn": "ಕನಿಷ್ಠ ವೇತನ ಒತ್ತಾಯಿಸಿ ಸಾವಿರಾರು ಮಂದಿ ಫ್ರೀಡಂ ಪಾರ್ಕ್‌ನಲ್ಲಿ ಹಗಲಿರುಳು ಧರಣಿ ನಡೆಸಿದ್ದಾರೆ; 30 ವರ್ಷದ ಲಕ್ಷ್ಮಿ ಅವರ ಮೃತ್ಯುವಿನ ನಂತರ ಆಂದೋಲನ ತೀವ್ರಗೊಂಡಿದೆ."
-  },
-  {
-   "id": "w61",
-   "item_date": "2026-12-26",
-   "item_id": "w-20",
-   "headline_en": "Christmas Day stampede in Nigeria kills 19",
-   "headline_kn": "ನೈಜೀರಿಯಾದಲ್ಲಿ ಕ್ರಿಸ್‌ಮಸ್ ಕಾಲ್ತುಳಿತ: 19 ಸಾವು",
-   "q_en": "How many people were killed in the Christmas Day stampede in Cross River State, Nigeria?",
-   "q_kn": "ನೈಜೀರಿಯಾದ ಕ್ರಾಸ್ ರಿವರ್ ರಾಜ್ಯದಲ್ಲಿ ಕ್ರಿಸ್‌ಮಸ್ ದಿನದ ಕಾಲ್ತುಳಿತದಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಮೃತಪಟ್ಟರು?",
-   "options_en": [
-    "At least 9",
-    "At least 12",
-    "At least 29",
-    "At least 19"
-   ],
-   "options_kn": [
-    "ಕನಿಷ್ಠ 9",
-    "ಕನಿಷ್ಠ 12",
-    "ಕನಿಷ್ಠ 29",
-    "ಕನಿಷ್ಠ 19"
+    "ಶೇ.7.1",
+    "ಶೇ.4.7",
+    "ಶೇ.14.2",
+    "ಶೇ.2.8"
    ],
    "answer": 3,
-   "why_en": "At least 19 were killed and 12 injured when a crowd expecting a rice giveaway gathered at the City Boy Movement Secretariat in Calabar.",
-   "why_kn": "ಕಲಬಾರ್‌ನ ಸಿಟಿ ಬಾಯ್ ಮೂವ್‌ಮೆಂಟ್ ಕಚೇರಿ ಬಳಿ ಅಕ್ಕಿ ವಿತರಣೆಯ ನಿರೀಕ್ಷೆಯಲ್ಲಿ ಜನರು ಜಮಾಯಿಸಿದಾಗ ಕನಿಷ್ಠ 19 ಮಂದಿ ಮೃತಪಟ್ಟು 12 ಮಂದಿ ಗಾಯಗೊಂಡರು."
+   "why_en": "Industrial output growth slipped to 2.8 per cent in November from 14.2 per cent in October, with mining contracting 4.7 per cent.",
+   "why_kn": "ಅಕ್ಟೋಬರ್ನ ಶೇ.14.2ರಿಂದ ನವೆಂಬರ್ನಲ್ಲಿ ಬೆಳವಣಿಗೆ ಶೇ.2.8ಕ್ಕೆ ಇಳಿದಿದೆ; ಗಣಿಗಾರಿಕೆ ಶೇ.4.7 ಕುಸಿದಿದೆ."
   },
   {
-   "id": "w62",
-   "item_date": "2026-12-26",
-   "item_id": "n-28",
-   "headline_en": "Assam workers' toll in Meghalaya coal mine blast rises to 10",
-   "headline_kn": "ಮೇಘಾಲಯ ಗಣಿ ಸ್ಫೋಟ: ಆಸ್ಸಾಂ ಕಾರ್ಮಿಕರ ಸಾವು 10ಕ್ಕೆ",
-   "q_en": "How many workers from Assam have now been confirmed killed in the Meghalaya coal mine blast, according to the brief?",
-   "q_kn": "ಮೇಘಾಲಯದ ಕಲ್ಲಿದ್ದಲು ಗಣಿ ಸ್ಫೋಟದಲ್ಲಿ ಆಸ್ಸಾಂನ ಎಷ್ಟು ಕಾರ್ಮಿಕರು ಮೃತಪಟ್ಟಿದ್ದಾರೆ ಎಂದು ವರದಿಯಾಗಿದೆ?",
-   "options_en": [
-    "8",
-    "15",
-    "13",
-    "10"
-   ],
-   "options_kn": [
-    "8",
-    "15",
-    "13",
-    "10"
-   ],
-   "answer": 3,
-   "why_en": "The brief says the toll of workers from Assam rose to 10, with two more deaths reported on Saturday, and more workers feared trapped.",
-   "why_kn": "ಆಸ್ಸಾಂ ಕಾರ್ಮಿಕರ ಸಾವಿನ ಸಂಖ್ಯೆ 10ಕ್ಕೆ ಏರಿದ್ದು, ಶನಿವಾರ ಇನ್ನಿಬ್ಬರ ಸಾವು ವರದಿಯಾಗಿದೆ; ಇನ್ನೂ ಹಲವರು ಸಿಲುಕಿರುವ ಶಂಕೆ ಇದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w63",
-   "item_date": "2026-12-26",
-   "item_id": "n-26",
-   "headline_en": "Nine dead and seven missing as snow paralyses Kashmir",
-   "headline_kn": "ಹಿಮಪಾತದಿಂದ ಕಾಶ್ಮೀರ ಸ್ಥಗಿತ: ಒಂಬತ್ತು ಸಾವು, ಏಳು ಕಾಣೆ",
-   "q_en": "According to the brief, how many people died and how many are missing in the Kashmir snow emergency?",
-   "q_kn": "ಕಾಶ್ಮೀರದ ಹಿಮಪಾತ ತುರ್ತುಸ್ಥಿತಿಯಲ್ಲಿ ಎಷ್ಟು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ ಮತ್ತು ಎಷ್ಟು ಮಂದಿ ಕಾಣೆಯಾಗಿದ್ದಾರೆ?",
-   "options_en": [
-    "Twelve dead and two missing",
-    "Ten dead and five missing",
-    "Seven dead and nine missing",
-    "Nine dead and seven missing"
-   ],
-   "options_kn": [
-    "ಹನ್ನೆರಡು ಸಾವು, ಎರಡು ಕಾಣೆ",
-    "ಹತ್ತು ಸಾವು, ಐದು ಕಾಣೆ",
-    "ಏಳು ಸಾವು, ಒಂಬತ್ತು ಕಾಣೆ",
-    "ಒಂಬತ್ತು ಸಾವು, ಏಳು ಕಾಣೆ"
-   ],
-   "answer": 3,
-   "why_en": "The brief reports avalanches leaving nine people dead and seven missing, with all flights grounded and the Jammu-Srinagar highway shut.",
-   "why_kn": "ಹಿಮ ಕುಸಿತಗಳಿಂದ ಒಂಬತ್ತು ಮಂದಿ ಮೃತಪಟ್ಟು ಏಳು ಮಂದಿ ಕಾಣೆಯಾಗಿದ್ದಾರೆ; ಎಲ್ಲ ವಿಮಾನಗಳು ರದ್ದಾಗಿ ಜಮ್ಮು-ಶ್ರೀನಗರ ಹೆದ್ದಾರಿ ಬಂದ್ ಆಗಿದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w64",
-   "item_date": "2026-12-26",
-   "item_id": "w-23",
-   "headline_en": "Sheikh Hasina announces her return to Bangladesh",
-   "headline_kn": "ಶೇಖ್ ಹಸೀನಾ ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳುವ ಘೋಷಣೆ",
-   "q_en": "What date has Bangladesh's security forces been preparing for, ahead of Sheikh Hasina's announced return?",
-   "q_kn": "ಶೇಖ್ ಹಸೀನಾ ಮರಳುವ ಘೋಷಣೆಯ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶದ ಭದ್ರತಾ ಪಡೆಗಳು ಯಾವ ದಿನಾಂಕಕ್ಕೆ ಸಿದ್ಧತೆ ನಡೆಸಿವೆ?",
-   "options_en": [
-    "5 August",
-    "21 December",
-    "1 January",
-    "28 December"
-   ],
-   "options_kn": [
-    "ಆಗಸ್ಟ್ 5",
-    "ಡಿಸೆಂಬರ್ 21",
-    "ಜನವರಿ 1",
-    "ಡಿಸೆಂಬರ್ 28"
-   ],
-   "answer": 3,
-   "why_en": "The brief says her announcement came two days before the 28 December date on which Bangladeshi security forces are preparing for her possible return.",
-   "why_kn": "ಅವರು ಮರಳಬಹುದೆಂದು ಬಾಂಗ್ಲಾದೇಶದ ಭದ್ರತಾ ಪಡೆಗಳು ಸಿದ್ಧತೆ ನಡೆಸುತ್ತಿರುವ ಡಿಸೆಂಬರ್ 28ಕ್ಕೆ ಎರಡು ದಿನ ಮೊದಲು ಈ ಘೋಷಣೆ ಬಂದಿದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w65",
-   "item_date": "2026-12-26",
-   "item_id": "w-26",
-   "headline_en": "Russia hammers Kyiv minutes after the Christmas ceasefire ends",
-   "headline_kn": "ಕದನ ವಿರಾಮ ಮುಗಿದ ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ಕೀವ್ ಮೇಲೆ ದಾಳಿ",
-   "q_en": "What did Russia use to attack Kyiv minutes after the Christmas truce ended, according to the brief?",
-   "q_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಮುಗಿದ ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ರಷ್ಯಾ ಕೀವ್ ಮೇಲೆ ಯಾವ ಆಯುಧದಿಂದ ದಾಳಿ ನಡೆಸಿತು?",
-   "options_en": [
-    "Drones only",
-    "Ballistic missiles",
-    "Naval gunfire",
-    "Artillery only"
-   ],
-   "options_kn": [
-    "ಕೇವಲ ಡ್ರೋಣ್‌ಗಳು",
-    "ಬ್ಯಾಲಿಸ್ಟಿಕ್ ಕ್ಷಿಪಣಿಗಳು",
-    "ನೌಕಾ ಗುಂಡಿನ ದಾಳಿ",
-    "ಕೇವಲ ಫಿರಂಗಿ"
-   ],
-   "answer": 1,
-   "why_en": "The brief says Russia attacked Kyiv with ballistic missiles minutes after the truce negotiated by the Trump administration ended.",
-   "why_kn": "ಟ್ರಂಪ್ ಆಡಳಿತ ಮಧ್ಯಸ್ಥಿಕೆ ವಹಿಸಿದ ಕದನ ವಿರಾಮ ಮುಗಿದ ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ರಷ್ಯಾ ಬ್ಯಾಲಿಸ್ಟಿಕ್ ಕ್ಷಿಪಣಿಗಳಿಂದ ಕೀವ್ ಮೇಲೆ ದಾಳಿ ನಡೆಸಿತು ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w66",
-   "item_date": "2026-12-26",
-   "item_id": "t-11",
-   "headline_en": "BESCOM server hit by LockBit 3.0 ransomware",
-   "headline_kn": "ಬೆಸ್ಕಾಂ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ 3.0 ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ",
-   "q_en": "Which ransomware is named in the attack on BESCOM's application server, according to the brief?",
-   "q_kn": "ಬೆಸ್ಕಾಂ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್ ಮೇಲಿನ ದಾಳಿಯಲ್ಲಿ ಯಾವ ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ಹೆಸರಿಸಲಾಗಿದೆ?",
-   "options_en": [
-    "Conti",
-    "WannaCry",
-    "LockBit 3.0",
-    "REvil"
-   ],
-   "options_kn": [
-    "ಕಾಂಟಿ",
-    "ವಾನಾಕ್ರೈ",
-    "ಲಾಕ್‌ಬಿಟ್ 3.0",
-    "ಆರ್‌ಇವಿಲ್"
-   ],
-   "answer": 2,
-   "why_en": "The brief reports a LockBit 3.0 attack on the Azure-hosted SRTPV and DSPV application server, which encrypted files including the MySQL database.",
-   "why_kn": "ಅಜೂರ್‌ನಲ್ಲಿ ಹೋಸ್ಟ್ ಮಾಡಲಾಗಿದ್ದ ಎಸ್‌ಆರ್‌ಟಿಪಿವಿ ಮತ್ತು ಡಿಎಸ್‌ಪಿವಿ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ 3.0 ದಾಳಿ ನಡೆದು ಮೈಎಸ್‌ಕ್ಯೂಎಲ್ ಡೇಟಾಬೇಸ್ ಸೇರಿ ಎಲ್ಲ ಫೈಲ್‌ಗಳು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿವೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w67",
-   "item_date": "2026-12-26",
-   "item_id": "ka-20",
-   "headline_en": "Shivakumar urges farmers to conserve groundwater",
-   "headline_kn": "ಅಂತರ್ಜಲ ಉಳಿಸುವಂತೆ ರೈತರಿಗೆ ಶಿವಕುಮಾರ್ ಮನವಿ",
-   "q_en": "According to the brief, how much has Karnataka budgeted this year for free power to irrigation pump sets?",
-   "q_kn": "ನೀರಾವರಿ ಪಂಪ್‌ಸೆಟ್‌ಗಳಿಗೆ ಉಚಿತ ವಿದ್ಯುತ್‌ಗಾಗಿ ಈ ವರ್ಷ ಕರ್ನಾಟಕ ಎಷ್ಟು ಬಜೆಟ್ ಮೀಸಲಿಟ್ಟಿದೆ?",
-   "options_en": [
-    "Rs 12,900 crore",
-    "Rs 19,200 crore",
-    "Rs 30,000 crore",
-    "Rs 9,200 crore"
-   ],
-   "options_kn": [
-    "12,900 ಕೋಟಿ ರೂಪಾಯಿ",
-    "19,200 ಕೋಟಿ ರೂಪಾಯಿ",
-    "30,000 ಕೋಟಿ ರೂಪಾಯಿ",
-    "9,200 ಕೋಟಿ ರೂಪಾಯಿ"
-   ],
-   "answer": 1,
-   "why_en": "The brief says Rs 19,200 crore is budgeted for free power to irrigation pump sets this financial year, though the bill is expected to cross Rs 30,000 crore.",
-   "why_kn": "ಈ ಹಣಕಾಸು ವರ್ಷದಲ್ಲಿ ನೀರಾವರಿ ಪಂಪ್‌ಸೆಟ್‌ಗಳಿಗೆ ಉಚಿತ ವಿದ್ಯುತ್‌ಗೆ 19,200 ಕೋಟಿ ರೂಪಾಯಿ ಬಜೆಟ್ ಇದೆ; ಆದರೆ ವೆಚ್ಚ 30,000 ಕೋಟಿ ರೂಪಾಯಿ ದಾಟುವ ನಿರೀಕ್ಷೆ ಇದೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w68",
-   "item_date": "2026-12-26",
-   "item_id": "ka-22",
-   "headline_en": "Anganwadi workers call off 11-day protest after CM's assurance",
-   "headline_kn": "ಮುಖ್ಯಮಂತ್ರಿಯ ಭರವಸೆ ಬಳಿಕ ಅಂಗನವಾಡಿ ಧರಣಿ ಕೈಬಿಟ್ಟರು",
-   "q_en": "According to the brief, how much compensation did the government announce for the anganwadi worker who died during the protest?",
-   "q_kn": "ಪ್ರತಿಭಟನೆ ವೇಳೆ ಮೃತಪಟ್ಟ ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಗೆ ಸರ್ಕಾರ ಎಷ್ಟು ಪರಿಹಾರ ಘೋಷಿಸಿತು?",
-   "options_en": [
-    "Rs 2 lakh",
-    "Rs 5 lakh",
-    "Rs 23,000",
-    "Rs 10 lakh"
-   ],
-   "options_kn": [
-    "2 ಲಕ್ಷ ರೂಪಾಯಿ",
-    "5 ಲಕ್ಷ ರೂಪಾಯಿ",
-    "23,000 ರೂಪಾಯಿ",
-    "10 ಲಕ್ಷ ರೂಪಾಯಿ"
-   ],
-   "answer": 1,
-   "why_en": "The brief says the government announced Rs 5 lakh compensation and agreed to review the notices and unpaid wages, after which the 11-day protest was called off.",
-   "why_kn": "5 ಲಕ್ಷ ರೂಪಾಯಿ ಪರಿಹಾರ ಘೋಷಿಸಿ, ನೋಟಿಸ್ ಮತ್ತು ಬಾಕಿ ವೇತನ ಪರಿಶೀಲಿಸಲು ಒಪ್ಪಿದ ನಂತರ 11 ದಿನಗಳ ಪ್ರತಿಭಟನೆ ಕೈಬಿಡಲಾಯಿತು ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w69",
-   "item_date": "2026-12-27",
-   "item_id": "ka-29",
-   "headline_en": "Tiger hunt continues in Kodagu after man killed at Begur",
-   "headline_kn": "ಬೇಗೂರಿನಲ್ಲಿ ಮನುಷ್ಯನ ಸಾವು: ಕೊಡಗಿನಲ್ಲಿ ಹುಲಿ ಶೋಧ ಮುಂದುವರಿಕೆ",
-   "q_en": "Where is the forest department searching for the tiger that killed a man in Kodagu?",
-   "q_kn": "ಕೊಡಗಿನಲ್ಲಿ ಮನುಷ್ಯನನ್ನು ಕೊಂದ ಹುಲಿಯನ್ನು ಅರಣ್ಯ ಇಲಾಖೆ ಎಲ್ಲಿ ಹುಡುಕುತ್ತಿದೆ?",
-   "options_en": [
-    "Gonikoppal in Mysuru district",
-    "Begur in Ponnampet taluk",
-    "Aanekadu in Hassan district",
-    "Kushalnagar in Somwarpet taluk"
-   ],
-   "options_kn": [
-    "ಮೈಸೂರು ಜಿಲ್ಲೆಯ ಗೋಣಿಕೊಪ್ಪಲು",
-    "ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರು",
-    "ಹಾಸನ ಜಿಲ್ಲೆಯ ಆನೆಕಾಡು",
-    "ಸೋಮವಾರಪೇಟೆ ತಾಲೂಕಿನ ಕುಶಾಲನಗರ"
-   ],
-   "answer": 1,
-   "why_en": "The operation is at Begur in Ponnampet taluk of Kodagu, with drones in use and cages placed at five locations.",
-   "why_kn": "ಕೊಡಗಿನ ಪೊನ್ನಂಪೇಟೆ ತಾಲೂಕಿನ ಬೇಗೂರಿನಲ್ಲಿ ಶೋಧ ನಡೆಯುತ್ತಿದ್ದು, ಡ್ರೋನ್ ಬಳಸಲಾಗುತ್ತಿದೆ ಮತ್ತು ಐದು ಸ್ಥಳಗಳಲ್ಲಿ ಬೋನುಗಳಿವೆ."
-  },
-  {
-   "id": "w70",
-   "item_date": "2026-12-27",
-   "item_id": "ka-28",
-   "headline_en": "Karnataka not bankrupt, says Deputy CM Parameshwara",
-   "headline_kn": "ಕರ್ನಾಟಕ ದಿವಾಳಿಯಲ್ಲ ಎಂದ ಉಪಮುಖ್ಯಮಂತ್ರಿ ಪರಮೇಶ್ವರ",
-   "q_en": "How much does Karnataka spend a year on its five guarantee schemes, according to Deputy Chief Minister G Parameshwara?",
-   "q_kn": "ಉಪಮುಖ್ಯಮಂತ್ರಿ ಜಿ ಪರಮೇಶ್ವರ ಅವರ ಪ್ರಕಾರ ರಾಜ್ಯದ ಐದು ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ಎಷ್ಟು ವೆಚ್ಚವಾಗುತ್ತಿದೆ?",
-   "options_en": [
-    "Rs 24,000 crore",
-    "Rs 19,200 crore",
-    "Rs 30,000 crore",
-    "Rs 52,000 crore"
-   ],
-   "options_kn": [
-    "24,000 ಕೋಟಿ ರೂಪಾಯಿ",
-    "19,200 ಕೋಟಿ ರೂಪಾಯಿ",
-    "30,000 ಕೋಟಿ ರೂಪಾಯಿ",
-    "52,000 ಕೋಟಿ ರೂಪಾಯಿ"
-   ],
-   "answer": 3,
-   "why_en": "Parameshwara said the state spends Rs 52,000 crore a year on the five guarantees and cited the Rs 24,000 crore Yettinahole project as proof of its financial strength.",
-   "why_kn": "ಐದು ಗ್ಯಾರಂಟಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ 52,000 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಗುತ್ತಿದೆ ಎಂದು ಪರಮೇಶ್ವರ ಹೇಳಿದ್ದು, 24,000 ಕೋಟಿ ರೂಪಾಯಿಯ ಯೆಟ್ಟಿನಹೊಳೆ ಯೋಜನೆಯನ್ನು ಆರ್ಥಿಕ ಸದೃಢತೆಯ ಉದಾಹರಣೆಯಾಗಿ ನೀಡಿದರು."
-  },
-  {
-   "id": "w71",
-   "item_date": "2026-12-27",
-   "item_id": "ka-27",
-   "headline_en": "Police cases threatened for singing Vande Mataram beyond two stanzas",
-   "headline_kn": "ಎರಡು ಪಾದ ಮೀರಿ ವಂದೇ ಮಾತರಂ ಹಾಡಿದರೆ ಪ್ರಕರಣ: ಸಚಿವ ತಂಗಡಗಿ ಎಚ್ಚರಿಕೆ",
-   "q_en": "Under the state directive, how many stanzas of Vande Mataram may be sung at a standard official Karnataka event?",
-   "q_kn": "ರಾಜ್ಯದ ಆದೇಶದ ಪ್ರಕಾರ ಸಾಮಾನ್ಯ ಅಧಿಕೃತ ಕರ್ನಾಟಕ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ವಂದೇ ಮಾತರಂನ ಎಷ್ಟು ಪಾದಗಳನ್ನು ಹಾಡಬಹುದು?",
-   "options_en": [
-    "One",
-    "Two",
-    "Three",
-    "The full song"
-   ],
-   "options_kn": [
-    "ಒಂದು",
-    "ಎರಡು",
-    "ಮೂರು",
-    "ಪೂರ್ಣ ಗೀತೆ"
-   ],
-   "answer": 1,
-   "why_en": "The 8 September directive caps the national song at two stanzas, and only events attended by the President, Vice-President, Prime Minister or Governor are exempt.",
-   "why_kn": "ಸೆಪ್ಟೆಂಬರ್ 8ರ ಆದೇಶ ರಾಷ್ಟ್ರಗೀತೆಯನ್ನು ಎರಡು ಪಾದಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಿದೆ; ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ವಿನಾಯಿತಿ."
-  },
-  {
-   "id": "w72",
-   "item_date": "2026-12-27",
-   "item_id": "ka-26",
-   "headline_en": "Ten killed on Mysuru-Bengaluru Expressway; PM announces ex-gratia",
-   "headline_kn": "ಮೈಸೂರು-ಬೆಂಗಳೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ ಅಪಘಾತ: ಹತ್ತು ಸಾವು, ಪ್ರಧಾನಿ ಪರಿಹಾರ ಘೋಷಣೆ",
-   "q_en": "What ex-gratia did the Prime Minister announce for the next of kin of each person killed in the Bengaluru South expressway crash?",
-   "q_kn": "ಬೆಂಗಳೂರು ದಕ್ಷಿಣ ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ ಅಪಘಾತದಲ್ಲಿ ಮೃತರ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ಪ್ರಧಾನಿ ಎಷ್ಟು ಪರಿಹಾರ ಘೋಷಿಸಿದರು?",
-   "options_en": [
-    "Rs 5 lakh",
-    "Rs 2 lakh",
-    "Rs 50,000",
-    "Rs 10 lakh"
-   ],
-   "options_kn": [
-    "5 ಲಕ್ಷ ರೂಪಾಯಿ",
-    "2 ಲಕ್ಷ ರೂಪಾಯಿ",
-    "50,000 ರೂಪಾಯಿ",
-    "10 ಲಕ್ಷ ರೂಪಾಯಿ"
-   ],
-   "answer": 1,
-   "why_en": "Modi announced Rs 2 lakh from the PM National Relief Fund to the next of kin of each person killed, and Rs 50,000 to each of the injured.",
-   "why_kn": "ಪ್ರಧಾನಮಂತ್ರಿ ರಾಷ್ಟ್ರೀಯ ಪರಿಹಾರ ನಿಧಿಯಿಂದ ಮೃತರ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ 2 ಲಕ್ಷ ರೂಪಾಯಿ ಮತ್ತು ಗಾಯಾಳುಗಳಿಗೆ ತಲಾ 50,000 ರೂಪಾಯಿ ಘೋಷಿಸಲಾಯಿತು."
-  },
-  {
-   "id": "w73",
-   "item_date": "2026-12-27",
-   "item_id": "ka-23",
-   "headline_en": "Drought leaves Byadgi taluk villages short of drinking water",
-   "headline_kn": "ಬ್ಯಾಡಗಿ ತಾಲೂಕಿನ ಹಳ್ಳಿಗಳಲ್ಲಿ ಕುಡಿಯುವ ನೀರಿನ ತೀವ್ರ ಕೊರತೆ",
-   "q_en": "In which district is Byadgi taluk, where a severe drinking water crisis has been reported?",
-   "q_kn": "ತೀವ್ರ ಕುಡಿಯುವ ನೀರಿನ ಸಮಸ್ಯೆ ವರದಿಯಾಗಿರುವ ಬ್ಯಾಡಗಿ ತಾಲೂಕು ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ?",
-   "options_en": [
-    "Belagavi",
-    "Koppal",
-    "Haveri",
-    "Chitradurga"
-   ],
-   "options_kn": [
-    "ಬೆಳಗಾವಿ",
-    "ಕೊಪ್ಪಳ",
-    "ಹಾವೇರಿ",
-    "ಚಿತ್ರದುರ್ಗ"
-   ],
-   "answer": 2,
-   "why_en": "The item places Byadgi taluk in Haveri district, with the worst situation in Motebennur village.",
-   "why_kn": "ಬ್ಯಾಡಗಿ ತಾಲೂಕು ಹಾವೇರಿ ಜಿಲ್ಲೆಯಲ್ಲಿದ್ದು, ಅತ್ಯಂತ ತೀವ್ರ ಪರಿಸ್ಥಿತಿ ಮೋಟೇಬೆನ್ನೂರು ಗ್ರಾಮದಲ್ಲಿದೆ."
-  },
-  {
-   "id": "w74",
-   "item_date": "2026-12-27",
-   "item_id": "n-39",
-   "headline_en": "Snowfall blackout leaves Kashmir homes without power for days",
-   "headline_kn": "ಹಿಮಪಾತದಿಂದ ಕಾಶ್ಮೀರದ ಹಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ದಿನಗಳಿಂದ ವಿದ್ಯುತ್ ಇಲ್ಲ",
-   "q_en": "In which part of Kashmir do residents fear at least another week without electricity?",
-   "q_kn": "ಕಾಶ್ಮೀರದ ಯಾವ ಭಾಗದ ನಿವಾಸಿಗಳು ಕನಿಷ್ಠ ಇನ್ನೊಂದು ವಾರ ವಿದ್ಯುತ್ ಇರುವುದಿಲ್ಲ ಎಂದು ಆತಂಕಪಡುತ್ತಿದ್ದಾರೆ?",
-   "options_en": [
-    "Pir Panjal",
-    "South Kashmir",
-    "North Kashmir",
-    "Ladakh"
-   ],
-   "options_kn": [
-    "ಪೀರ್ ಪಂಜಾಲ್",
-    "ದಕ್ಷಿಣ ಕಾಶ್ಮೀರ",
-    "ಉತ್ತರ ಕಾಶ್ಮೀರ",
-    "ಲಡಾಖ್"
-   ],
-   "answer": 2,
-   "why_en": "Residents in parts of north Kashmir fear at least another week without electricity after snowfall damaged power lines.",
-   "why_kn": "ಹಿಮಪಾತದಿಂದ ವಿದ್ಯುತ್ ಮಾರ್ಗಗಳು ಹಾನಿಗೊಂಡ ಬಳಿಕ ಉತ್ತರ ಕಾಶ್ಮೀರದ ಭಾಗಗಳ ನಿವಾಸಿಗಳು ಕನಿಷ್ಠ ಇನ್ನೊಂದು ವಾರ ವಿದ್ಯುತ್ ಇರುವುದಿಲ್ಲ ಎಂದು ಆತಂಕಪಡುತ್ತಿದ್ದಾರೆ."
-  },
-  {
-   "id": "w75",
-   "item_date": "2026-12-27",
-   "item_id": "n-38",
-   "headline_en": "CPI(M) seeks cancellation of Rs 38 crore Madurai festival amid drought",
-   "headline_kn": "ಬರದ ನಡುವೆ 38 ಕೋಟಿ ರೂ. ಮಧುರೈ ಉತ್ಸವ ರದ್ದುಗೊಳಿಸಲು ಸಿಪಿಐ(ಎಂ) ಒತ್ತಾಯ",
-   "q_en": "How much is the Madurai festival reported to cost, which the CPI(M) wants Tamil Nadu to cancel?",
-   "q_kn": "ರದ್ದು ಮಾಡುವಂತೆ ಸಿಪಿಐ(ಎಂ) ಒತ್ತಾಯಿಸಿರುವ ಮಧುರೈ ಉತ್ಸವದ ವೆಚ್ಚ ಎಷ್ಟು ಎಂದು ವರದಿಯಾಗಿದೆ?",
-   "options_en": [
-    "Rs 12 crore",
-    "Rs 83 crore",
-    "Rs 24 crore",
-    "Rs 38 crore"
-   ],
-   "options_kn": [
-    "12 ಕೋಟಿ ರೂಪಾಯಿ",
-    "83 ಕೋಟಿ ರೂಪಾಯಿ",
-    "24 ಕೋಟಿ ರೂಪಾಯಿ",
-    "38 ಕೋಟಿ ರೂಪಾಯಿ"
-   ],
-   "answer": 3,
-   "why_en": "The CPI(M) questioned the reported Rs 38 crore cost of the three-day Pongal festival while 24 districts are drought-affected and rainfall since 1 October is 22 per cent below normal.",
-   "why_kn": "24 ಜಿಲ್ಲೆಗಳು ಬರಪೀಡಿತವಾಗಿದ್ದು ಅಕ್ಟೋಬರ್ 1ರಿಂದ ಮಳೆ ಶೇ 22ರಷ್ಟು ಕಡಿಮೆಯಾಗಿರುವಾಗ, ಮೂರು ದಿನಗಳ ಪೊಂಗಲ್ ಉತ್ಸವಕ್ಕೆ 38 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚದ ಅಂದಾಜನ್ನು ಸಿಪಿಐ(ಎಂ) ಪ್ರಶ್ನಿಸಿದೆ."
-  },
-  {
-   "id": "w76",
-   "item_date": "2026-12-27",
-   "item_id": "n-37",
-   "headline_en": "Panel suggests 10 per cent discount on tickets bought at vending machines",
-   "headline_kn": "ಟಿಕೆಟ್ ವೆಂಡಿಂಗ್ ಯಂತ್ರಗಳಲ್ಲಿ ಟಿಕೆಟ್‌ಗೆ ಶೇ 10 ರಿಯಾಯಿತಿ ಸೂಚನೆ",
-   "q_en": "What discount has a parliamentary panel suggested on unreserved tickets bought through automatic ticket vending machines?",
-   "q_kn": "ಸ್ವಯಂಚಾಲಿತ ಟಿಕೆಟ್ ವೆಂಡಿಂಗ್ ಯಂತ್ರಗಳ ಮೂಲಕ ಖರೀದಿಸುವ ಅನಾರಕ್ಷಿತ ಟಿಕೆಟ್‌ಗಳ ಮೇಲೆ ಸಂಸತ್ತಿನ ಸಮಿತಿ ಯಾವ ರಿಯಾಯಿತಿ ಸೂಚಿಸಿದೆ?",
-   "options_en": [
-    "20 per cent on long-distance tickets only",
-    "A flat 10 per cent",
-    "No cash discount, only extra value on smart card recharge",
-    "A flat 5 per cent"
-   ],
-   "options_kn": [
-    "ದೀರ್ಘ ದೂರದ ಟಿಕೆಟ್‌ಗಳಿಗೆ ಮಾತ್ರ ಶೇ 20",
-    "ಶೇ 10ರಷ್ಟು ಏಕರೂಪದ ರಿಯಾಯಿತಿ",
-    "ನಗದು ರಿಯಾಯಿತಿ ಇಲ್ಲ, ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್ ಮರುಭರ್ತಿಗೆ ಹೆಚ್ಚುವರಿ ಮೌಲ್ಯ ಮಾತ್ರ",
-    "ಶೇ 5ರಷ್ಟು ಏಕರೂಪದ ರಿಯಾಯಿತಿ"
-   ],
-   "answer": 1,
-   "why_en": "The Public Accounts Committee recommended a flat 10 per cent instant discount on every unreserved ticket bought at an ATVM, whatever the distance or passenger category.",
-   "why_kn": "ದೂರ ಅಥವಾ ಪ್ರಯಾಣಿಕರ ವರ್ಗ ಲೆಕ್ಕಿಸದೆ ಎಟಿವಿಎಂನಲ್ಲಿ ಖರೀದಿಸುವ ಪ್ರತಿ ಅನಾರಕ್ಷಿತ ಟಿಕೆಟ್‌ಗೂ ಶೇ 10ರಷ್ಟು ತಕ್ಷಣದ ರಿಯಾಯಿತಿ ನೀಡುವಂತೆ ಸಾರ್ವಜನಿಕ ಲೆಕ್ಕಪತ್ರ ಸಮಿತಿ ಶಿಫಾರಸು ಮಾಡಿದೆ."
-  },
-  {
-   "id": "w77",
-   "item_date": "2026-12-27",
-   "item_id": "n-36",
-   "headline_en": "Railways carry 25,000 passengers as snow shuts highway and airport",
-   "headline_kn": "ಹಿಮದ ನಡುವೆ ರೈಲ್ವೆ ಆಸರೆ: 25,000 ಪ್ರಯಾಣಿಕರ ಸಾಗಣೆ",
-   "q_en": "How many passengers did the railways carry to and from the Kashmir Valley over 26 and 27 December?",
-   "q_kn": "ಡಿಸೆಂಬರ್ 26 ಮತ್ತು 27ರಂದು ರೈಲ್ವೆ ಕಾಶ್ಮೀರ ಕಣಿವೆಗೆ ಮತ್ತು ಅಲ್ಲಿಂದ ಎಷ್ಟು ಪ್ರಯಾಣಿಕರನ್ನು ಸಾಗಿಸಿತು?",
-   "options_en": [
-    "More than 50,000",
-    "About 14,000",
-    "More than 25,000",
-    "About 11,000"
-   ],
-   "options_kn": [
-    "50,000ಕ್ಕೂ ಹೆಚ್ಚು",
-    "ಸುಮಾರು 14,000",
-    "25,000ಕ್ಕೂ ಹೆಚ್ಚು",
-    "ಸುಮಾರು 11,000"
-   ],
-   "answer": 2,
-   "why_en": "Over 11,000 travelled on 26 December and about 14,000 were expected on 27 December, taking the two-day total past 25,000.",
-   "why_kn": "26ರಂದು 11,000ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿ ಪ್ರಯಾಣಿಸಿದ್ದು, 27ರಂದು ಸುಮಾರು 14,000 ಮಂದಿ ಪ್ರಯಾಣಿಸಿದರು; ಎರಡು ದಿನಗಳ ಒಟ್ಟು ಸಂಖ್ಯೆ 25,000 ಮೀರಿತು."
-  },
-  {
-   "id": "w78",
-   "item_date": "2026-12-27",
-   "item_id": "n-35",
-   "headline_en": "Calcutta High Court orders appointment of CAPF candidate with tattoo-removal scar",
-   "headline_kn": "ಹಚ್ಚೆ ತೆಗೆದ ಗುರುತಿನಿಂದ ಅನರ್ಹ: ನೇಮಕಕ್ಕೆ ಕಲ್ಕತ್ತಾ ಹೈಕೋರ್ಟ್ ಆದೇಶ",
-   "q_en": "What did the Calcutta High Court hold about a CAPF candidate's tattoo-removal scar?",
-   "q_kn": "ಹಚ್ಚೆ ತೆಗೆದ ಗುರುತಿನ ಬಗ್ಗೆ ಕಲ್ಕತ್ತಾ ಹೈಕೋರ್ಟ್ ಏನು ತೀರ್ಪು ನೀಡಿತು?",
-   "options_en": [
-    "Only the Union government can decide such cases",
-    "The candidate must get the tattoo re-done before joining",
-    "Such a scar disqualifies a candidate for good",
-    "A scar from a removed tattoo cannot by itself make a candidate medically unfit"
-   ],
-   "options_kn": [
-    "ಇಂತಹ ಪ್ರಕರಣಗಳನ್ನು ಕೇಂದ್ರ ಸರ್ಕಾರವಷ್ಟೇ ನಿರ್ಣಯಿಸಬಹುದು",
-    "ಅಭ್ಯರ್ಥಿ ಸೇರುವ ಮೊದಲು ಮತ್ತೆ ಹಚ್ಚೆ ಹಾಕಿಸಿಕೊಳ್ಳಬೇಕು",
-    "ಅಂತಹ ಗುರುತು ಅಭ್ಯರ್ಥಿಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಅನರ್ಹಗೊಳಿಸುತ್ತದೆ",
-    "ಹಚ್ಚೆ ತೆಗೆದ ಗುರುತಿನ ಕಾರಣಕ್ಕಷ್ಟೇ ಅಭ್ಯರ್ಥಿಯನ್ನು ವೈದ್ಯಕೀಯವಾಗಿ ಅನರ್ಹಗೊಳಿಸಲಾಗದು"
-   ],
-   "answer": 3,
-   "why_en": "The division bench said disqualifying a candidate only for a scar from a removed tattoo amounts to discrimination, and ordered his appointment.",
-   "why_kn": "ಹಚ್ಚೆ ತೆಗೆದ ಗುರುತಿನ ಕಾರಣಕ್ಕಷ್ಟೇ ಅಭ್ಯರ್ಥಿಯನ್ನು ಅನರ್ಹಗೊಳಿಸುವುದು ತಾರತಮ್ಯ ಎಂದು ವಿಭಾಗೀಯ ಪೀಠ ಹೇಳಿ, ಅವರ ನೇಮಕಕ್ಕೆ ಆದೇಶಿಸಿತು."
-  },
-  {
-   "id": "w79",
-   "item_date": "2026-12-27",
-   "item_id": "n-34",
-   "headline_en": "Modi says 2026 full of achievements in 141st Mann Ki Baat",
-   "headline_kn": "141ನೇ ಮನ್ ಕೀ ಬಾತ್: 2026 ಸಾಧನೆಗಳ ವರ್ಷ ಎಂದ ಪ್ರಧಾನಿ ಮೋದಿ",
-   "q_en": "Which episode of Mann Ki Baat did the Prime Minister address on Sunday?",
-   "q_kn": "ಭಾನುವಾರ ಪ್ರಧಾನಿ ಯಾವ ಸಂಚಿಕೆಯ ಮನ್ ಕೀ ಬಾತ್ ಭಾಷಣ ಮಾಡಿದರು?",
-   "options_en": [
-    "141st",
-    "114th",
-    "151st",
-    "140th"
-   ],
-   "options_kn": [
-    "141ನೇ",
-    "114ನೇ",
-    "151ನೇ",
-    "140ನೇ"
-   ],
-   "answer": 0,
-   "why_en": "The item says it was the 141st episode of the monthly radio programme, broadcast at 11 am.",
-   "why_kn": "ಇದು ಮಾಸಿಕ ರೇಡಿಯೋ ಕಾರ್ಯಕ್ರಮದ 141ನೇ ಸಂಚಿಕೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ."
-  },
-  {
-   "id": "w80",
-   "item_date": "2026-12-27",
-   "item_id": "w-31",
-   "headline_en": "Police officer shot dead in Bangladesh a day before Hasina return",
-   "headline_kn": "ಹಸೀನಾ ಮರಳುವ ಮುನ್ನ ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿ ಪೊಲೀಸ್ ಅಧಿಕಾರಿ ಹತ್ಯೆ",
-   "q_en": "Who was shot dead in Jashore on Sunday, a day before Sheikh Hasina's planned return?",
-   "q_kn": "ಹಸೀನಾ ಮರಳಲು ಉದ್ದೇಶಿಸಿದ್ದಕ್ಕೆ ಒಂದು ದಿನ ಮೊದಲು ಭಾನುವಾರ ಜಶೋರ್‌ನಲ್ಲಿ ಗುಂಡಿಗೆ ಬಲಿಯಾದವರು ಯಾರು?",
-   "options_en": [
-    "A police sub-inspector, Babla Das",
-    "A National Citizen Party activist",
-    "A Border Guard Bangladesh officer",
-    "An Awami League member of Parliament"
-   ],
-   "options_kn": [
-    "ಪೊಲೀಸ್ ಸಬ್ ಇನ್ಸ್ಪೆಕ್ಟರ್ ಬಬ್ಲಾ ದಾಸ್",
-    "ರಾಷ್ಟ್ರೀಯ ನಾಗರಿಕ ಪಕ್ಷದ ಕಾರ್ಯಕರ್ತ",
-    "ಬಾರ್ಡರ್ ಗಾರ್ಡ್ ಬಾಂಗ್ಲಾದೇಶ ಅಧಿಕಾರಿ",
-    "ಅವಾಮಿ ಲೀಗ್ ಸಂಸದರು"
-   ],
-   "answer": 0,
-   "why_en": "Sub-Inspector Babla Das was killed and at least five others injured when activists opened fire and threw crude bombs at police in Jashore, near the Benapole border.",
-   "why_kn": "ಬೆನಾಪೋಲ್ ಗಡಿ ಬಳಿಯ ಜಶೋರ್‌ನಲ್ಲಿ ಕಾರ್ಯಕರ್ತರು ಪೊಲೀಸರ ಮೇಲೆ ಗುಂಡು ಹಾರಿಸಿ ಸಿಡಿಮದ್ದು ಎಸೆದ ಪರಿಣಾಮ ಸಬ್ ಇನ್ಸ್ಪೆಕ್ಟರ್ ಬಬ್ಲಾ ದಾಸ್ ಮೃತಪಟ್ಟರು, ಕನಿಷ್ಠ ಐವರು ಗಾಯಗೊಂಡರು."
-  },
-  {
-   "id": "w81",
-   "item_date": "2026-12-27",
-   "item_id": "w-30",
-   "headline_en": "High Commission helps family of Indian driver shot dead in Singapore",
-   "headline_kn": "ಸಿಂಗಾಪುರದಲ್ಲಿ ಗುಂಡಿಗೆ ಬಲಿಯಾದ ಭಾರತೀಯ ಚಾಲಕ ಕುಟುಂಬಕ್ಕೆ ಹೈಕಮಿಷನ್ ನೆರವು",
-   "q_en": "How many vehicles were damaged when the bus was driven into traffic in Singapore?",
-   "q_kn": "ಸಿಂಗಾಪುರದಲ್ಲಿ ಬಸ್ ಸಂಚಾರಿ ವಾಹನಗಳ ನಡುವೆ ಡಿಕ್ಕಿ ಹೊಡೆದಾಗ ಎಷ್ಟು ವಾಹನಗಳಿಗೆ ಹಾನಿಯಾಯಿತು?",
-   "options_en": [
-    "40",
-    "21",
-    "45",
-    "15"
-   ],
-   "options_kn": [
-    "40",
-    "21",
-    "45",
-    "15"
-   ],
-   "answer": 2,
-   "why_en": "The bus damaged 45 vehicles and injured 21 people before the driver was shot on public safety grounds.",
-   "why_kn": "ಬಸ್ 45 ವಾಹನಗಳಿಗೆ ಹಾನಿ ಮಾಡಿ 21 ಮಂದಿಗೆ ಗಾಯ ಮಾಡಿತ್ತು; ಬಳಿಕ ಚಾಲಕನನ್ನು ಸಾರ್ವಜನಿಕ ಸುರಕ್ಷತೆಯ ದೃಷ್ಟಿಯಿಂದ ಪೊಲೀಸರು ಗುಂಡಿಕ್ಕಿ ಕೊಂದರು."
-  },
-  {
-   "id": "w82",
-   "item_date": "2026-12-27",
-   "item_id": "w-28",
-   "headline_en": "Hasina will be arrested immediately if she returns, warns prosecutor",
-   "headline_kn": "ಹಸೀನಾ ಮರಳಿದರೆ ತಕ್ಷಣ ಬಂಧನ: ಬಾಂಗ್ಲಾದೇಶ ಮುಖ್ಯ ಅಭಿಯೋಜಕ ಎಚ್ಚರಿಕೆ",
-   "q_en": "Who warned that Sheikh Hasina will be arrested immediately if she returns to Bangladesh?",
-   "q_kn": "ಶೇಖ್ ಹಸೀನಾ ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳಿದರೆ ತಕ್ಷಣ ಬಂಧಿಸಲಾಗುವುದು ಎಂದು ಎಚ್ಚರಿಕೆ ನೀಡಿದವರು ಯಾರು?",
-   "options_en": [
-    "Bangladesh's chief prosecutor",
-    "The interim leader Muhammad Yunus",
-    "The army chief",
-    "The home minister"
-   ],
-   "options_kn": [
-    "ಬಾಂಗ್ಲಾದೇಶದ ಮುಖ್ಯ ಅಭಿಯೋಜಕರು",
-    "ಮಧ್ಯಂತರ ನಾಯಕ ಮುಹಮ್ಮದ್ ಯುನುಸ್",
-    "ಸೇನಾ ಮುಖ್ಯಸ್ಥರು",
-    "ಗೃಹ ಸಚಿವರು"
-   ],
-   "answer": 0,
-   "why_en": "The chief prosecutor said any perpetrator spotted along the border will be arrested under the law on crimes against humanity.",
-   "why_kn": "ಗಡಿಯ ಬಳಿ ಯಾವುದೇ ಅಪರಾಧಿ ಕಂಡುಬಂದರೆ ಮಾನವೀಯತೆ ವಿರುದ್ಧದ ಅಪರಾಧಗಳ ಕಾನೂನಿನಡಿ ಬಂಧಿಸಲಾಗುವುದು ಎಂದು ಮುಖ್ಯ ಅಭಿಯೋಜಕರು ಹೇಳಿದರು."
-  },
-  {
-   "id": "w83",
-   "item_date": "2026-12-27",
-   "item_id": "w-29",
-   "headline_en": "Maldives reverses Christmas celebrations ban after US criticism",
-   "headline_kn": "ಅಮೆರಿಕ ಟೀಕೆ ಬಳಿಕ ಮಾಲ್ದೀವ್ಸ್ ಕ್ರಿಸ್‌ಮಸ್ ನಿಷೇಧ ಹಿಂಪಡೆಯಿತು",
-   "q_en": "Why did the Maldives reverse its ban on Christmas celebrations?",
-   "q_kn": "ಕ್ರಿಸ್‌ಮಸ್ ಆಚರಣೆ ನಿಷೇಧವನ್ನು ಮಾಲ್ದೀವ್ಸ್ ಏಕೆ ಹಿಂಪಡೆಯಿತು?",
-   "options_en": [
-    "After protests by resort owners",
-    "After a vote in parliament",
-    "After a Supreme Court order",
-    "After criticism from the United States"
-   ],
-   "options_kn": [
-    "ರೆಸಾರ್ಟ್ ಮಾಲೀಕರ ಪ್ರತಿಭಟನೆಯ ನಂತರ",
-    "ಸಂಸತ್ತಿನ ಮತದಾನದ ನಂತರ",
-    "ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಆದೇಶದ ನಂತರ",
-    "ಅಮೆರಿಕದ ಟೀಕೆಯ ನಂತರ"
-   ],
-   "answer": 3,
-   "why_en": "The Maldives lifted the ban on Sunday after criticism from the United States.",
-   "why_kn": "ಅಮೆರಿಕದ ಟೀಕೆಯ ಬಳಿಕ ಭಾನುವಾರ ಮಾಲ್ದೀವ್ಸ್ ನಿಷೇಧವನ್ನು ಹಿಂಪಡೆಯಿತು."
-  },
-  {
-   "id": "w84",
-   "item_date": "2026-12-27",
+   "id": "w108",
+   "item_date": "2026-12-28",
    "item_id": "b-11",
-   "headline_en": "Trade agreements open new doors for farmers and MSMEs, says Amit Shah",
-   "headline_kn": "ರೈತರು, ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಹೊಸ ಅವಕಾಶ: ಅಮಿತ್ ಶಾ",
-   "q_en": "With which three partners did Amit Shah say recent trade agreements help farmers and MSMEs?",
-   "q_kn": "ಇತ್ತೀಚಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ರೈತರು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ನೀಡಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದ ಮೂರು ಪಾಲುದಾರರು ಯಾರು?",
+   "headline_en": "Trade deals opened doors for farmers, MSMEs: Shah",
+   "headline_kn": "ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳಿಂದ ರೈತ, ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ: ಶಾ",
+   "q_en": "With which three partners did Amit Shah say recent trade agreements help Indian farmers and MSMEs?",
+   "q_kn": "ಇತ್ತೀಚಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ಯಾವ ಮೂರು ಪಾಲುದಾರರೊಂದಿಗೆ ರೈತರು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ಕಲ್ಪಿಸಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದರು?",
    "options_en": [
-    "Britain, UAE and Singapore",
-    "China, Russia and Iran",
-    "Japan, Australia and Brazil",
-    "Canada, the United States and the European Union"
+    "The UAE, Singapore and Japan",
+    "Canada, the United States and the European Union",
+    "Japan, Australia and the United Kingdom",
+    "China, Russia and Brazil"
    ],
    "options_kn": [
-    "ಬ್ರಿಟನ್, ಯುಎಇ ಮತ್ತು ಸಿಂಗಾಪುರ",
-    "ಚೀನಾ, ರಷ್ಯಾ ಮತ್ತು ಇರಾನ್",
-    "ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಬ್ರೆಜಿಲ್",
-    "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ"
+    "ಯುಎಇ, ಸಿಂಗಾಪುರ ಮತ್ತು ಜಪಾನ್",
+    "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ",
+    "ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಬ್ರಿಟನ್",
+    "ಚೀನಾ, ರಷ್ಯಾ ಮತ್ತು ಬ್ರೆಜಿಲ್"
    ],
-   "answer": 3,
-   "why_en": "He named Canada, the United States and the European Union.",
-   "why_kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ ಎಂದು ಅವರು ಹೆಸರಿಸಿದರು."
+   "answer": 1,
+   "why_en": "Amit Shah said the recent trade agreements with Canada, the United States and the European Union have created opportunities for farmers and MSMEs.",
+   "why_kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದೊಂದಿಗಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ರೈತರು ಮತ್ತು ಸಣ್ಣ ಹಾಗೂ ಮಧ್ಯಮ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ನೀಡಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದರು."
   },
   {
-   "id": "w85",
-   "item_date": "2026-12-27",
+   "id": "w109",
+   "item_date": "2026-12-28",
+   "item_id": "b-8",
+   "headline_en": "Transmission network to cross 6.4 lakh circuit km by 2032",
+   "headline_kn": "2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಮೀ ಸಾಮರ್ಥ್ಯ",
+   "q_en": "What transformation capacity does the government plan to reach by March 2032?",
+   "q_kn": "ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ ಎಷ್ಟು ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯವನ್ನು ತಲುಪಲು ಸರ್ಕಾರ ಯೋಜಿಸಿದೆ?",
+   "options_en": [
+    "About 1,545 gigavolt-amperes",
+    "Above 23,000 megavolt-amperes",
+    "Above 6.4 lakh gigavolt-amperes",
+    "Above 23,000 gigavolt-amperes"
+   ],
+   "options_kn": [
+    "ಸುಮಾರು 1,545 ಗಿಗಾವೋಲ್ಟ್ ಆಂಪಿಯರ್",
+    "23,000 ಮೆಗಾವೋಲ್ಟ್ ಆಂಪಿಯರ್‌ಗಿಂತ ಹೆಚ್ಚು",
+    "6.4 ಲಕ್ಷ ಗಿಗಾವೋಲ್ಟ್ ಆಂಪಿಯರ್‌ಗಿಂತ ಹೆಚ್ಚು",
+    "23,000 ಗಿಗಾವೋಲ್ಟ್ ಆಂಪಿಯರ್‌ಗಿಂತ ಹೆಚ್ಚು"
+   ],
+   "answer": 3,
+   "why_en": "The National Electricity Plan targets more than 6.4 lakh circuit kilometres and above 23,000 GVA of transformation capacity by March 2032.",
+   "why_kn": "ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಮತ್ತು 23,000 ಜಿವಿಎಗಿಂತ ಹೆಚ್ಚು ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ಗುರಿಯಾಗಿದೆ."
+  },
+  {
+   "id": "w110",
+   "item_date": "2026-12-28",
    "item_id": "b-4",
-   "headline_en": "FPIs put Rs 30,684 crore into Indian equities in December",
-   "headline_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಷೇರುಗಳಿಗೆ 30,684 ಕೋಟಿ ರೂ. ವಿದೇಶಿ ಹೂಡಿಕೆ",
-   "q_en": "How much have foreign portfolio investors put into Indian equities in December so far?",
-   "q_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೋ ಹೂಡಿಕೆದಾರರು ಭಾರತೀಯ ಷೇರುಗಳಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿದ್ದಾರೆ?",
+   "headline_en": "FPIs put Rs 30,684 crore into equities in December",
+   "headline_kn": "ಡಿಸೆಂಬರ್ನಲ್ಲಿ ಷೇರುಗಳಿಗೆ 30,684 ಕೋಟಿ ಎಫ್‌ಪಿಐ ಹೂಡಿಕೆ",
+   "q_en": "How much did foreign portfolio investors put into Indian equities in December so far?",
+   "q_kn": "ಡಿಸೆಂಬರ್ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ವಿದೇಶಿ ಪೋರ್ಟ್‌ಫೋಲಿಯೊ ಹೂಡಿಕೆದಾರರು ಷೇರುಗಳಲ್ಲಿ ಎಷ್ಟು ಹೂಡಿದ್ದಾರೆ?",
    "options_en": [
+    "Rs 10,227 crore",
     "Rs 30,684 crore",
-    "Rs 3,068 crore",
-    "Rs 20,457 crore",
-    "Rs 13,000 crore"
+    "Rs 6,934 crore",
+    "Rs 20,457 crore"
    ],
    "options_kn": [
+    "10,227 ಕೋಟಿ ರೂಪಾಯಿ",
     "30,684 ಕೋಟಿ ರೂಪಾಯಿ",
-    "3,068 ಕೋಟಿ ರೂಪಾಯಿ",
-    "20,457 ಕೋಟಿ ರೂಪಾಯಿ",
-    "13,000 ಕೋಟಿ ರೂಪಾಯಿ"
+    "6,934 ಕೋಟಿ ರೂಪಾಯಿ",
+    "20,457 ಕೋಟಿ ರೂಪಾಯಿ"
    ],
-   "answer": 0,
-   "why_en": "FPIs put in Rs 30,684 crore in December so far, of which Rs 20,457 crore came through stock purchases.",
-   "why_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ 30,684 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆಯಾಗಿದ್ದು, ಅದರಲ್ಲಿ 20,457 ಕೋಟಿ ರೂಪಾಯಿ ಷೇರು ಖರೀದಿ ಮೂಲಕ ಬಂದಿದೆ."
+   "answer": 1,
+   "why_en": "FPIs invested Rs 30,684 crore in equities, of which Rs 20,457 crore came through exchanges and Rs 10,227 crore through the primary market.",
+   "why_kn": "ಒಟ್ಟು 30,684 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆಯಲ್ಲಿ 20,457 ಕೋಟಿ ವಿನಿಮಯ ಕೇಂದ್ರಗಳ ಮೂಲಕ ಮತ್ತು 10,227 ಕೋಟಿ ಪ್ರಾಥಮಿಕ ಮಾರುಕಟ್ಟೆಯ ಮೂಲಕ ಬಂದಿದೆ."
   },
   {
-   "id": "w86",
-   "item_date": "2026-12-27",
-   "item_id": "s-11",
-   "headline_en": "New Zealand bowl Australia out for 228 in Boxing Day Test",
-   "headline_kn": "ಬಾಕ್ಸಿಂಗ್ ಡೇ ಟೆಸ್ಟ್: ಆಸ್ಟ್ರೇಲಿಯಾ 228ಕ್ಕೆ ಆಲೌಟ್",
-   "q_en": "How many runs did Australia make in their first innings of the third Test against New Zealand?",
-   "q_kn": "ನ್ಯೂಜಿಲೆಂಡ್ ವಿರುದ್ಧದ ಮೂರನೇ ಟೆಸ್ಟ್‌ನ ಮೊದಲ ಇನಿಂಗ್ಸ್‌ನಲ್ಲಿ ಆಸ್ಟ್ರೇಲಿಯಾ ಎಷ್ಟು ರನ್ ಗಳಿಸಿತು?",
+   "id": "w111",
+   "item_date": "2026-12-28",
+   "item_id": "b-12",
+   "headline_en": "Job market split in two in 2026: report",
+   "headline_kn": "2026ರ ಉದ್ಯೋಗ ಮಾರುಕಟ್ಟೆ ಎರಡು ಭಾಗ: ವರದಿ",
+   "q_en": "What employment growth did Nasscom project for the wider technology sector in FY26?",
+   "q_kn": "ಎಫ್‌ವೈ26ರಲ್ಲಿ ವಿಸ್ತೃತ ತಂತ್ರಜ್ಞಾನ ಕ್ಷೇತ್ರಕ್ಕೆ ನಾಸ್ಕಾಮ್ ಎಷ್ಟು ಉದ್ಯೋಗ ಬೆಳವಣಿಗೆ ಅಂದಾಜಿಸಿದೆ?",
    "options_en": [
-    "128",
-    "328",
-    "258",
-    "228"
+    "No change from last year",
+    "A decline of 2.3 per cent",
+    "About 5 per cent, or 3 lakh additions",
+    "About 2.3 per cent, or 1.35 lakh net additions"
    ],
    "options_kn": [
-    "128",
-    "328",
-    "258",
-    "228"
+    "ಕಳೆದ ವರ್ಷಕ್ಕೆ ಹೋಲಿಸಿದರೆ ಬದಲಾವಣೆ ಇಲ್ಲ",
+    "ಶೇ.2.3 ಕುಸಿತ",
+    "ಸುಮಾರು ಶೇ.5, ಅಂದರೆ 3 ಲಕ್ಷ ಸೇರ್ಪಡೆ",
+    "ಸುಮಾರು ಶೇ.2.3, ಅಂದರೆ 1.35 ಲಕ್ಷ ನಿವ್ವಳ ಸೇರ್ಪಡೆ"
    ],
    "answer": 3,
-   "why_en": "New Zealand bowled Australia out for 228 after lunch on day two of the third Test at the Melbourne Cricket Ground.",
-   "why_kn": "ಮೆಲ್ಬರ್ನ್ ಕ್ರಿಕೆಟ್ ಗ್ರೌಂಡ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಮೂರನೇ ಟೆಸ್ಟ್‌ನ ಎರಡನೇ ದಿನ ಮಧ್ಯಾಹ್ನದ ನಂತರ ನ್ಯೂಜಿಲೆಂಡ್ ಆಸ್ಟ್ರೇಲಿಯಾವನ್ನು 228ಕ್ಕೆ ಆಲೌಟ್ ಮಾಡಿತು."
+   "why_en": "Nasscom projected about 2.3 per cent employment growth and 1.35 lakh net job additions in the wider technology sector in FY26.",
+   "why_kn": "ಎಫ್‌ವೈ26ರಲ್ಲಿ ಸುಮಾರು ಶೇ.2.3 ಉದ್ಯೋಗ ಬೆಳವಣಿಗೆ ಮತ್ತು 1.35 ಲಕ್ಷ ನಿವ್ವಳ ಉದ್ಯೋಗ ಸೇರ್ಪಡೆ ಎಂದು ನಾಸ್ಕಾಮ್ ಅಂದಾಜಿಸಿದೆ."
   },
   {
-   "id": "w87",
-   "item_date": "2026-12-27",
-   "item_id": "s-10",
-   "headline_en": "Australia to tour India for five-Test Border-Gavaskar Trophy",
-   "headline_kn": "ಐದು ಟೆಸ್ಟ್‌ಗಳ ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿಗೆ ಆಸ್ಟ್ರೇಲಿಯಾ ಭಾರತ ಪ್ರವಾಸ",
-   "q_en": "Where will the first Test of the Border-Gavaskar Trophy be played?",
-   "q_kn": "ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿಯ ಮೊದಲ ಟೆಸ್ಟ್ ಎಲ್ಲಿ ನಡೆಯಲಿದೆ?",
+   "id": "w112",
+   "item_date": "2026-12-28",
+   "item_id": "s-12",
+   "headline_en": "India sweep Sri Lanka 3-0 with 17-run win",
+   "headline_kn": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧ 17 ರನ್ ಗೆಲುವು; ಭಾರತ 3-0 ಸ್ವೀಪ್",
+   "q_en": "By how many runs did India beat Sri Lanka in the third T20 in Pune?",
+   "q_kn": "ಪುಣೆಯಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು?",
    "options_en": [
-    "Ranchi",
+    "24 runs",
+    "17 runs",
+    "9 runs",
+    "30 runs"
+   ],
+   "options_kn": [
+    "24 ರನ್",
+    "17 ರನ್",
+    "9 ರನ್",
+    "30 ರನ್"
+   ],
+   "answer": 1,
+   "why_en": "India beat Sri Lanka by 17 runs in Pune to complete a 3-0 series sweep, with Vaibhav Sooryavanshi making 66 off 25 balls.",
+   "why_kn": "ಪುಣೆಯಲ್ಲಿ 17 ರನ್‌ಗಳಿಂದ ಗೆದ್ದ ಭಾರತ 3-0 ಸರಣಿ ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಮಾಡಿತು; ವೈಭವ್ ಸೂರ್ಯವಂಶಿ 25 ಎಸೆತಗಳಲ್ಲಿ 66 ರನ್ ಮಾಡಿದರು."
+  },
+  {
+   "id": "w113",
+   "item_date": "2026-12-28",
+   "item_id": "s-11",
+   "headline_en": "New Zealand bowl Australia out for 228 at MCG",
+   "headline_kn": "ಎಂಸಿಜಿಯಲ್ಲಿ ಆಸ್ಟ್ರೇಲಿಯಾ 228ಕ್ಕೆ ಆಲೌಟ್",
+   "q_en": "Who took 4-14 for New Zealand on day two of the third Test at the MCG?",
+   "q_kn": "ಎಂಸಿಜಿಯಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಟೆಸ್ಟ್‌ನ ಎರಡನೇ ದಿನ ನ್ಯೂಜಿಲೆಂಡ್‌ಗಾಗಿ 4-14 ವಿಕೆಟ್ ಪಡೆದವರು ಯಾರು?",
+   "options_en": [
+    "Matt Henry",
+    "Kyle Jamieson",
+    "Rachin Ravindra",
+    "Glenn Phillips"
+   ],
+   "options_kn": [
+    "ಮ್ಯಾಟ್ ಹೆನ್ರಿ",
+    "ಕೈಲ್ ಜೇಮಿಸನ್",
+    "ರಚಿನ್ ರವೀಂದ್ರ",
+    "ಗ್ಲೆನ್ ಫಿಲಿಪ್ಸ್"
+   ],
+   "answer": 2,
+   "why_en": "Rachin Ravindra finished with 4-14 and Kyle Jamieson took 3-66 as New Zealand bowled Australia out for 228.",
+   "why_kn": "ರಚಿನ್ ರವೀಂದ್ರ 4-14 ಮತ್ತು ಕೈಲ್ ಜೇಮಿಸನ್ 3-66 ವಿಕೆಟ್ ಪಡೆದರು; ಆಸ್ಟ್ರೇಲಿಯಾ 228ಕ್ಕೆ ಆಲೌಟ್ ಆಯಿತು."
+  },
+  {
+   "id": "w114",
+   "item_date": "2026-12-28",
+   "item_id": "s-9",
+   "headline_en": "India take 2-0 lead with 30-run win",
+   "headline_kn": "30 ರನ್ ಗೆಲುವಿನೊಂದಿಗೆ ಭಾರತ 2-0 ಮುನ್ನಡೆ",
+   "q_en": "Who was player of the match in the second T20 at Cuttack?",
+   "q_kn": "ಕಟಕ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಟಿ20 ಪಂದ್ಯದ ಪಂದ್ಯಶ್ರೇಷ್ಠ ಯಾರು?",
+   "options_en": [
+    "Shreyas Iyer",
+    "Tilak Varma",
+    "Ishan Kishan",
+    "Dasun Shanaka"
+   ],
+   "options_kn": [
+    "ಶ್ರೇಯಸ್ ಅಯ್ಯರ್",
+    "ತಿಲಕ್ ವರ್ಮಾ",
+    "ಇಶಾನ್ ಕಿಶನ್",
+    "ದಸುನ್ ಶನಕ"
+   ],
+   "answer": 2,
+   "why_en": "Ishan Kishan made 82 off 54 balls and took the player of the match award in India's 30-run win at Cuttack.",
+   "why_kn": "ಇಶಾನ್ ಕಿಶನ್ 54 ಎಸೆತಗಳಲ್ಲಿ 82 ರನ್ ಮಾಡಿ ಪಂದ್ಯಶ್ರೇಷ್ಠ ಪ್ರಶಸ್ತಿ ಪಡೆದರು; ಭಾರತ 30 ರನ್‌ಗಳಿಂದ ಗೆದ್ದಿತು."
+  },
+  {
+   "id": "w115",
+   "item_date": "2026-12-28",
+   "item_id": "s-10",
+   "headline_en": "Australia to tour India for five Tests",
+   "headline_kn": "ಐದು ಟೆಸ್ಟ್‌ಗಳಿಗೆ ಆಸ್ಟ್ರೇಲಿಯಾ ಭಾರತ ಪ್ರವಾಸ",
+   "q_en": "Where does the five-Test Border-Gavaskar Trophy series begin in January?",
+   "q_kn": "ಜನವರಿಯಲ್ಲಿ ಆರಂಭವಾಗುವ ಐದು ಟೆಸ್ಟ್‌ಗಳ ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಸರಣಿ ಎಲ್ಲಿಂದ ಆರಂಭವಾಗುತ್ತದೆ?",
+   "options_en": [
     "Nagpur",
     "Chennai",
-    "Guwahati"
+    "Guwahati",
+    "Ahmedabad"
    ],
    "options_kn": [
-    "ರಾಂಚಿ",
     "ನಾಗಪುರ",
     "ಚೆನ್ನೈ",
-    "ಗುವಾಹಟಿ"
+    "ಗುವಾಹಟಿ",
+    "ಅಹಮದಾಬಾದ್"
+   ],
+   "answer": 0,
+   "why_en": "Nagpur hosts the first Test from 21 to 25 January, followed by Chennai, Guwahati, Ranchi and Ahmedabad.",
+   "why_kn": "ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ ಮೊದಲ ಟೆಸ್ಟ್; ಬಳಿಕ ಚೆನ್ನೈ, ಗುವಾಹಟಿ, ರಾಂಚಿ ಮತ್ತು ಅಹಮದಾಬಾದ್."
+  },
+  {
+   "id": "w116",
+   "item_date": "2026-12-28",
+   "item_id": "s-7",
+   "headline_en": "Rohit climbs to fourth in ODI rankings",
+   "headline_kn": "ಏಕದಿನ ರ್ಯಾಂಕಿಂಗ್‌ನಲ್ಲಿ ರೋಹಿತ್ ನಾಲ್ಕನೇ ಸ್ಥಾನ",
+   "q_en": "To which position did Rohit Sharma climb in the ICC men's ODI batting rankings?",
+   "q_kn": "ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ರ್ಯಾಂಕಿಂಗ್‌ನಲ್ಲಿ ರೋಹಿತ್ ಶರ್ಮಾ ಎಷ್ಟನೇ ಸ್ಥಾನಕ್ಕೆ ಏರಿದರು?",
+   "options_en": [
+    "Tenth",
+    "Fourth",
+    "Second",
+    "Sixth"
+   ],
+   "options_kn": [
+    "ಹತ್ತನೇ",
+    "ನಾಲ್ಕನೇ",
+    "ಎರಡನೇ",
+    "ಆರನೇ"
    ],
    "answer": 1,
-   "why_en": "Nagpur hosts the first Test from 21 to 25 January.",
-   "why_kn": "ಜನವರಿ 21ರಿಂದ 25ರವರೆಗೆ ನಾಗಪುರದಲ್ಲಿ ಮೊದಲ ಟೆಸ್ಟ್ ನಡೆಯಲಿದೆ."
+   "why_en": "Rohit Sharma climbed two places to fourth after his two centuries against Sri Lanka, with Shubman Gill and Virat Kohli holding the top two positions.",
+   "why_kn": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧದ ಎರಡು ಶತಕಗಳ ಬಳಿಕ ರೋಹಿತ್ ಶರ್ಮಾ ಎರಡು ಸ್ಥಾನ ಏರಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದರು."
+  },
+  {
+   "id": "w117",
+   "item_date": "2026-12-28",
+   "item_id": "s-8",
+   "headline_en": "India top Asian Youth Archery medal table",
+   "headline_kn": "ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿಯಲ್ಲಿ ಭಾರತ ಅಗ್ರ",
+   "q_en": "How many gold medals did India win at the Asian Youth Archery Championships in Sharjah?",
+   "q_kn": "ಶಾರ್ಜಾದಲ್ಲಿ ನಡೆದ ಏಷ್ಯನ್ ಯೂತ್ ಆರ್ಚರಿ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಭಾರತ ಎಷ್ಟು ಚಿನ್ನದ ಪದಕ ಗೆದ್ದಿತು?",
+   "options_en": [
+    "10",
+    "7",
+    "19",
+    "5"
+   ],
+   "options_kn": [
+    "10",
+    "7",
+    "19",
+    "5"
+   ],
+   "answer": 0,
+   "why_en": "India won a record 19 medals in all, including 10 golds, seven silver and two bronze, its first top finish at the event.",
+   "why_kn": "ಒಟ್ಟು 19 ಪದಕಗಳಲ್ಲಿ 10 ಚಿನ್ನ, ಏಳು ಬೆಳ್ಳಿ ಮತ್ತು ಎರಡು ಕಂಚು ಸೇರಿವೆ; ಇದು ಭಾರತದ ಮೊದಲ ಅಗ್ರಸ್ಥಾನ."
+  },
+  {
+   "id": "w118",
+   "item_date": "2026-12-28",
+   "item_id": "t-15",
+   "headline_en": "Tech job openings pause at 1,32,000",
+   "headline_kn": "ತಂತ್ರಜ್ಞಾನ ಉದ್ಯೋಗಾವಕಾಶಗಳು 1,32,000ಕ್ಕೆ ಸ್ಥಿರ",
+   "q_en": "At what level do active tech job openings in India stand for January 2027?",
+   "q_kn": "ಜನವರಿ 2027ಕ್ಕೆ ಭಾರತದಲ್ಲಿ ಸಕ್ರಿಯ ತಂತ್ರಜ್ಞಾನ ಉದ್ಯೋಗಾವಕಾಶಗಳು ಎಷ್ಟಿವೆ?",
+   "options_en": [
+    "76,000",
+    "1,32,000",
+    "1,34,000",
+    "19,000"
+   ],
+   "options_kn": [
+    "76,000",
+    "1,32,000",
+    "1,34,000",
+    "19,000"
+   ],
+   "answer": 1,
+   "why_en": "Active tech openings stand at 1,32,000 for January 2027, a 1 per cent dip from December's 1,34,000, per an Xpheno report.",
+   "why_kn": "ಎಕ್ಸ್‌ಫೆನೊ ವರದಿ ಪ್ರಕಾರ ಜನವರಿ 2027ಕ್ಕೆ 1,32,000 ಅವಕಾಶಗಳಿವೆ; ಡಿಸೆಂಬರ್‌ನ 1,34,000ಕ್ಕಿಂತ ಶೇ.1 ಕಡಿಮೆ."
+  },
+  {
+   "id": "w119",
+   "item_date": "2026-12-28",
+   "item_id": "t-14",
+   "headline_en": "IT Ministry asks Meta to fix automated takedowns",
+   "headline_kn": "ಸ್ವಯಂಚಾಲಿತ ಪೋಸ್ಟ್ ತೆಗೆಯುವಿಕೆ ಸರಿಪಡಿಸಲು ಮೆಟಾಗೆ ಸೂಚನೆ",
+   "q_en": "How many items did Meta say it restricted in India between January and June 2026?",
+   "q_kn": "2026ರ ಜನವರಿಯಿಂದ ಜೂನ್‌ವರೆಗೆ ಭಾರತದಲ್ಲಿ ಮೆಟಾ ಎಷ್ಟು ವಿಷಯಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿತು ಎಂದು ತಿಳಿಸಿದೆ?",
+   "options_en": [
+    "More than 5.4 million",
+    "28,000",
+    "41,400",
+    "About 5 lakh"
+   ],
+   "options_kn": [
+    "54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು",
+    "28,000",
+    "41,400",
+    "ಸುಮಾರು 5 ಲಕ್ಷ"
+   ],
+   "answer": 0,
+   "why_en": "Meta's transparency report showed more than 5.4 million items restricted in India between January and June 2026, against 41,400 in the previous six months.",
+   "why_kn": "2026ರ ಜನವರಿಯಿಂದ ಜೂನ್‌ವರೆಗೆ 54 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ವಿಷಯಗಳನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ ಎಂದು ಮೆಟಾದ ಪಾರದರ್ಶಕತಾ ವರದಿ ತಿಳಿಸಿದೆ; ಹಿಂದಿನ ಆರು ತಿಂಗಳಲ್ಲಿ ಇದು 41,400 ಆಗಿತ್ತು."
+  },
+  {
+   "id": "w120",
+   "item_date": "2026-12-28",
+   "item_id": "t-13",
+   "headline_en": "CERT-In flags actively exploited Apple flaw",
+   "headline_kn": "ಆಪಲ್ ದೋಷ ಸಕ್ರಿಯ ದುರುಪಯೋಗ: ಸಿಇಆರ್ಟಿ-ಇನ್ ಎಚ್ಚರಿಕೆ",
+   "q_en": "What CVE identifier did CERT-In give the Apple flaw it warned about?",
+   "q_kn": "ಸಿಇಆರ್ಟಿ-ಇನ್ ಎಚ್ಚರಿಸಿದ ಆಪಲ್ ದೋಷಕ್ಕೆ ನೀಡಿದ ಸಿವಿಇ ಗುರುತು ಯಾವುದು?",
+   "options_en": [
+    "CVE-2025-145459",
+    "CVE-2026-145495",
+    "CVE-2026-154459",
+    "CVE-2026-145459"
+   ],
+   "options_kn": [
+    "CVE-2025-145459",
+    "CVE-2026-145495",
+    "CVE-2026-154459",
+    "CVE-2026-145459"
+   ],
+   "answer": 3,
+   "why_en": "CERT-In listed the flaw as CVE-2026-145459 and said an attacker could exploit it by persuading a user to visit a malicious site.",
+   "why_kn": "ದೋಷವನ್ನು CVE-2026-145459 ಎಂದು ಪಟ್ಟಿ ಮಾಡಿರುವ ಸಿಇಆರ್ಟಿ-ಇನ್, ದುರುದ್ದೇಶಪೂರಿತ ತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿಸಿ ದಾಳಿ ನಡೆಸಬಹುದು ಎಂದು ಎಚ್ಚರಿಸಿದೆ."
+  },
+  {
+   "id": "w121",
+   "item_date": "2026-12-28",
+   "item_id": "t-12",
+   "headline_en": "Banks report cyber attacks in December",
+   "headline_kn": "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಬ್ಯಾಂಕುಗಳಿಗೆ ಸೈಬರ್ ದಾಳಿ",
+   "q_en": "How much did Bank of Maharashtra say fraudsters siphoned off by manipulating its online banking system?",
+   "q_kn": "ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆ ಕುಶಲತೆಯಿಂದ ವಂಚಕರು ಎಷ್ಟು ಹಣ ದೋಚಿದ್ದಾರೆ ಎಂದು ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ ಹೇಳಿದೆ?",
+   "options_en": [
+    "Rs 92.54 crore",
+    "Rs 9.25 crore",
+    "Rs 925 crore",
+    "Rs 52.94 crore"
+   ],
+   "options_kn": [
+    "92.54 ಕೋಟಿ ರೂಪಾಯಿ",
+    "9.25 ಕೋಟಿ ರೂಪಾಯಿ",
+    "925 ಕೋಟಿ ರೂಪಾಯಿ",
+    "52.94 ಕೋಟಿ ರೂಪಾಯಿ"
+   ],
+   "answer": 0,
+   "why_en": "Bank of Maharashtra said fraudsters siphoned off Rs 92.54 crore by manipulating its online banking system.",
+   "why_kn": "ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆಯನ್ನು ಕುಶಲತೆಯಿಂದ ಬಳಸಿ 92.54 ಕೋಟಿ ರೂಪಾಯಿ ದೋಚಲಾಗಿದೆ ಎಂದು ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ ತಿಳಿಸಿದೆ."
+  },
+  {
+   "id": "w122",
+   "item_date": "2026-12-28",
+   "item_id": "t-11",
+   "headline_en": "LockBit ransomware hits BESCOM server",
+   "headline_kn": "ಬೆಸ್ಕಾಂ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ",
+   "q_en": "Which ransomware variant hit BESCOM's application server?",
+   "q_kn": "ಬೆಸ್ಕಾಂನ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್‌ಗೆ ಯಾವ ರ್ಯಾನ್ಸಮ್‌ವೇರ್ ದಾಳಿ ನಡೆಸಿತು?",
+   "options_en": [
+    "BlackCat",
+    "LockBit 3.0",
+    "Conti",
+    "WannaCry"
+   ],
+   "options_kn": [
+    "ಬ್ಲ್ಯಾಕ್‌ಕ್ಯಾಟ್",
+    "ಲಾಕ್‌ಬಿಟ್ 3.0",
+    "ಕಾಂಟಿ",
+    "ವಾನಾಕ್ರೈ"
+   ],
+   "answer": 1,
+   "why_en": "BESCOM reported a LockBit 3.0 ransomware attack on its SRTPV and DSPV application server hosted on Microsoft Azure.",
+   "why_kn": "ಮೈಕ್ರೋಸಾಫ್ಟ್ ಅಜೂರ್‌ನಲ್ಲಿರುವ ತನ್ನ ಅಪ್ಲಿಕೇಶನ್ ಸರ್ವರ್‌ಗೆ ಲಾಕ್‌ಬಿಟ್ 3.0 ದಾಳಿ ನಡೆದಿದೆ ಎಂದು ಬೆಸ್ಕಾಂ ದೂರು ನೀಡಿದೆ."
+  },
+  {
+   "id": "w123",
+   "item_date": "2026-12-28",
+   "item_id": "t-8",
+   "headline_en": "Vaishnaw releases online safety consultation paper",
+   "headline_kn": "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಸಲಹಾ ಪತ್ರ ಬಿಡುಗಡೆ: ವೈಷ್ಣವ್",
+   "q_en": "Which data did the minister cite while flagging the rise in digital arrest scams?",
+   "q_kn": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ವಂಚನೆಗಳ ಹೆಚ್ಚಳವನ್ನು ಪ್ರಸ್ತಾಪಿಸುವಾಗ ಸಚಿವರು ಯಾವ ಮಾಹಿತಿಯನ್ನು ಉಲ್ಲೇಖಿಸಿದರು?",
+   "options_en": [
+    "CERT-In data",
+    "Reserve Bank of India data",
+    "National Crime Records Bureau data",
+    "TRAI data"
+   ],
+   "options_kn": [
+    "ಸಿಇಆರ್ಟಿ-ಇನ್ ಮಾಹಿತಿ",
+    "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಮಾಹಿತಿ",
+    "ರಾಷ್ಟ್ರೀಯ ಅಪರಾಧ ದಾಖಲೆಗಳ ಬ್ಯೂರೋ ಮಾಹಿತಿ",
+    "ಟ್ರಾಯ್ ಮಾಹಿತಿ"
+   ],
+   "answer": 2,
+   "why_en": "Ashwini Vaishnaw flagged the rise in digital arrest scams and cyber fraud, citing National Crime Records Bureau data.",
+   "why_kn": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಮತ್ತು ಸೈಬರ್ ವಂಚನೆ ಹೆಚ್ಚುತ್ತಿರುವುದನ್ನು ಪ್ರಸ್ತಾಪಿಸಿದ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್, ರಾಷ್ಟ್ರೀಯ ಅಪರಾಧ ದಾಖಲೆಗಳ ಬ್ಯೂರೋ ಮಾಹಿತಿ ಉಲ್ಲೇಖಿಸಿದರು."
   }
  ]
 }
