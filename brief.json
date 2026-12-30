@@ -1,11 +1,17 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sections": [
     {
       "id": "karnataka",
       "name": "Karnataka",
       "name_kn": "ಕರ್ನಾಟಕ",
       "items": [
+        {
+          "id": "ka-37",
+          "en": "Chief Minister D K Shivakumar warned that the state government could take control of any private borewell to supply drinking water, saying the drinking water situation is alarming because of drought and that groundwater levels must be protected. Speaking in Kuppali in Shivamogga district on Tuesday, he said his first priority is drinking water, that he has told MLAs not to encourage new borewells for irrigation, and that he will get a report from officials. He said farmers would not be stopped from protecting plantations with existing borewells, but that new borewells are being drilled in areas that have already dried up.",
+          "kn": "ಬರದಿಂದ ರಾಜ್ಯದಲ್ಲಿ ಕುಡಿಯುವ ನೀರಿನ ಪರಿಸ್ಥಿತಿ ಆತಂಕಕಾರಿಯಾಗಿದ್ದು, ಅಗತ್ಯವಿದ್ದರೆ ಖಾಸಗಿ ಕೊಳವೆಬಾವಿಗಳನ್ನು ಸರ್ಕಾರ ತನ್ನ ನಿಯಂತ್ರಣಕ್ಕೆ ತೆಗೆದುಕೊಂಡು ಜನರಿಗೆ ಕುಡಿಯುವ ನೀರು ಪೂರೈಸಬಹುದು ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಎಚ್ಚರಿಸಿದರು; ಅಂತರ್ಜಲ ಮಟ್ಟವನ್ನು ರಕ್ಷಿಸುವ ಅಗತ್ಯವಿದೆ ಎಂದರು. ಮಂಗಳವಾರ ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಯ ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಮಾಧ್ಯಮಗಳೊಂದಿಗೆ ಮಾತನಾಡಿದ ಅವರು, ಸರ್ಕಾರದ ಮೊದಲ ಆದ್ಯತೆ ಕುಡಿಯುವ ನೀರಿಗೆ ನೀಡುವುದು ಎಂದೂ, ನೀರಾವರಿಗಾಗಿ ಹೊಸ ಕೊಳವೆಬಾವಿ ಕೊರೆಯುವುದನ್ನು ಪ್ರೋತ್ಸಾಹಿಸಬೇಡಿ ಎಂದು ಶಾಸಕರಿಗೆ ತಿಳಿಸಿರುವುದಾಗಿಯೂ ಹೇಳಿದರು. ಈ ಬಗ್ಗೆ ಅಧಿಕಾರಿಗಳಿಂದ ವರದಿ ಪಡೆಯುತ್ತೇನೆ ಎಂದರು. ಈಗಿರುವ ಕೊಳವೆಬಾವಿಗಳಿಂದ ತೋಟಗಳನ್ನು ರಕ್ಷಿಸುವುದನ್ನು ತಡೆಯುವುದಿಲ್ಲ, ಆದರೆ ಈಗಾಗಲೇ ಬತ್ತಿರುವ ಪ್ರದೇಶಗಳಲ್ಲಿ ಹೊಸ ಕೊಳವೆಬಾವಿ ಕೊರೆಯಲಾಗುತ್ತಿದೆ ಎಂದು ಅವರು ಹೇಳಿದರು.",
+          "source": "https://www.deccanherald.com/india/karnataka/karnataka-govt-can-take-control-of-private-borewells-to-supply-drinking-water-to-people-d-k-shivakumar-4271649"
+        },
         {
           "id": "ka-36",
           "en": "The Cauvery Water Regulation Committee urged all basin states to conserve water, improve reservoir management and use available resources judiciously, prioritising drinking water, industry and environmental flows, amid a severe shortage across the basin. At its meeting it directed Karnataka to ensure the stipulated quantity reaches Biligundlu, the inter-state border monitoring point, for the rest of December 2026 and January 2027 under the Cauvery Water Disputes Tribunal's final award as modified by the Supreme Court. In a normal year that means 7.35 TMC in December and 2.76 TMC in January, 10.11 TMC in all. Karnataka cited declining inflows into its four major Cauvery reservoirs.",
@@ -35,33 +41,27 @@
           "en": "The Department of School Education and Literacy has told authorities to identify children aged six to 18 with special needs across Karnataka and enrol them in schools for the 2027-28 academic year. Its new guidelines, framed on the Project Approval Board's June recommendations, provide for home-based education for children with severe and profound disabilities, a transport and escort allowance to help them reach school, and barrier-free infrastructure. Schools must prepare an individual education plan for each child under the Right to Education Act, 2009 and the Rights of Persons With Disabilities Act, 2016, and upload details on UDISE+ and SATS. The department also asked for Braille textbooks, large-print and audio books and sign-language support, with assessment camps to identify what each child needs.",
           "kn": "ವಿಶೇಷ ಅಗತ್ಯವುಳ್ಳ 6ರಿಂದ 18 ವರ್ಷದ ಮಕ್ಕಳನ್ನು ಗುರುತಿಸಿ 2027-28 ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ಶಾಲೆಗಳಿಗೆ ದಾಖಲಿಸುವಂತೆ ಶಾಲಾ ಶಿಕ್ಷಣ ಮತ್ತು ಸಾಕ್ಷರತಾ ಇಲಾಖೆ ಅಧಿಕಾರಿಗಳಿಗೆ ಸೂಚಿಸಿದೆ. ಪ್ರಾಜೆಕ್ಟ್ ಅನುಮೋದನಾ ಮಂಡಳಿಯ ಜೂನ್ ಶಿಫಾರಸುಗಳ ಆಧಾರದಲ್ಲಿ ರೂಪಿಸಿರುವ ಹೊಸ ಮಾರ್ಗಸೂಚಿಗಳಲ್ಲಿ, ತೀವ್ರ ಮತ್ತು ಅತಿ ತೀವ್ರ ಅಂಗವೈಕಲ್ಯವಿರುವ ಮಕ್ಕಳಿಗೆ ಮನೆಯಲ್ಲೇ ಶಿಕ್ಷಣ, ಶಾಲೆಗೆ ತಲುಪಲು ಸಾರಿಗೆ ಮತ್ತು ಸಹಾಯಕ ಭತ್ಯೆ ಹಾಗೂ ಶಾಲೆಗಳಲ್ಲಿ ಅಡೆತಡೆರಹಿತ ಮೂಲಸೌಕರ್ಯ ಒದಗಿಸುವ ಅಂಶಗಳಿವೆ. ಶಿಕ್ಷಣ ಹಕ್ಕು ಕಾಯ್ದೆ 2009 ಮತ್ತು ವಿಕಲಚೇತನರ ಹಕ್ಕುಗಳ ಕಾಯ್ದೆ 2016ರ ಅನ್ವಯ ಪ್ರತಿ ಮಗುವಿಗೂ ಪ್ರತ್ಯೇಕ ಶಿಕ್ಷಣ ಯೋಜನೆ ಸಿದ್ಧಪಡಿಸಬೇಕು ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ಯುಡೈಸ್+ ಹಾಗೂ ಸ್ಯಾಟ್ಸ್ ತಾಣಗಳಲ್ಲಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು ಎಂದು ಶಾಲೆಗಳಿಗೆ ಸೂಚಿಸಲಾಗಿದೆ. ಬ್ರೇಲ್ ಪಠ್ಯಪುಸ್ತಕಗಳು, ದೊಡ್ಡ ಅಕ್ಷರದ ಮತ್ತು ಧ್ವನಿ ಪುಸ್ತಕಗಳು ಹಾಗೂ ಸಂಜ್ಞಾ ಭಾಷಾ ಬೆಂಬಲ ಒದಗಿಸಬೇಕು; ಮಕ್ಕಳ ಅಗತ್ಯ ಗುರುತಿಸಲು ಮೌಲ್ಯಮಾಪನ ಶಿಬಿರ ನಡೆಸಬೇಕು ಎಂದು ಇಲಾಖೆ ತಿಳಿಸಿದೆ.",
           "source": "https://www.deccanherald.com/india/karnataka/karnataka-govt-issues-norms-for-education-of-kids-with-special-needs-4269411"
-        },
-        {
-          "id": "ka-27",
-          "en": "Kannada and Culture Minister Shivaraj Tangadagi warned on Sunday that police cases will be filed against anyone who sings more than the first two stanzas of Vande Mataram at official state events. Speaking in Koppal, he said the state's 8 September directive caps the national song at two stanzas for standard government functions and binds organisers and attendees alike, and that only events attended by the President, the Vice-President, the Prime Minister or the Governor are exempt. That order has been challenged in the Karnataka High Court. The dispute follows a programme in Gangavathi where MLA G Janardhana Reddy insisted on the full song, and objections by MP Jagadish Shettar in Belagavi and MP Basavaraj Bommai in Gadag to abridged versions.",
-          "kn": "ರಾಜ್ಯದ ಅಧಿಕೃತ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ವಂದೇ ಮಾತರಂನ ಮೊದಲ ಎರಡು ಪಾದಗಳಿಗಿಂತ ಹೆಚ್ಚು ಹಾಡಿದವರ ವಿರುದ್ಧ ಪೊಲೀಸ್ ಪ್ರಕರಣ ದಾಖಲಿಸಲಾಗುವುದು ಎಂದು ಕನ್ನಡ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಸಚಿವ ಶಿವರಾಜ ತಂಗಡಗಿ ಭಾನುವಾರ ಎಚ್ಚರಿಕೆ ನೀಡಿದರು. ಕೊಪ್ಪಳದಲ್ಲಿ ಮಾತನಾಡಿದ ಅವರು, ಸೆಪ್ಟೆಂಬರ್ 8ರ ಸರ್ಕಾರದ ಆದೇಶದ ಪ್ರಕಾರ ಸಾಮಾನ್ಯ ಸರ್ಕಾರಿ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ರಾಷ್ಟ್ರಗೀತೆಯನ್ನು ಎರಡು ಪಾದಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಲಾಗಿದ್ದು, ಅದು ಆಯೋಜಕರು ಮತ್ತು ಭಾಗವಹಿಸುವವರಿಗೂ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂದರು. ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ವಿನಾಯಿತಿ ಇದೆ. ಈ ಆದೇಶವನ್ನು ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್‌ನಲ್ಲಿ ಪ್ರಶ್ನಿಸಲಾಗಿದೆ. ಗಂಗಾವತಿಯಲ್ಲಿ ಶಾಸಕ ಜಿ ಜನಾರ್ಧನ ರೆಡ್ಡಿ ಪೂರ್ಣ ಗೀತೆ ಹಾಡಿಸುವಂತೆ ಒತ್ತಾಯಿಸಿದ ಘಟನೆ, ಬೆಳಗಾವಿಯಲ್ಲಿ ಸಂಕ್ಷಿಪ್ತ ಆವೃತ್ತಿಗೆ ಸಂಸದ ಜಗದೀಶ ಶೆಟ್ಟರ್ ಆಕ್ಷೇಪ ಮತ್ತು ಗದಗದಲ್ಲಿ ಸಂಸದ ಬಸವರಾಜ ಬೊಮ್ಮಾಯಿ ಟೀಕೆಯ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಈ ವಿವಾದ ತೀವ್ರಗೊಂಡಿದೆ.",
-          "source": "https://www.deccanherald.com/india/karnataka/criminal-cases-for-singing-vande-mataram-beyond-two-stanzas-at-official-events-warns-karnataka-minister-tangadagi-4269011"
         }
       ],
       "quiz": [
         {
-          "q": "Under the state directive, how many stanzas of Vande Mataram may be sung at a standard official Karnataka event?",
+          "q": "What did Chief Minister D K Shivakumar say the government could take control of to supply drinking water?",
           "options": [
-            "Two",
-            "One",
-            "Three",
-            "The full song"
+            "Private borewells",
+            "Private water tankers",
+            "Canal water from Tamil Nadu",
+            "Borewells in neighbouring states"
           ],
           "answer": 0,
-          "why": "The 8 September directive caps the national song at two stanzas, and only events attended by the President, Vice-President, Prime Minister or Governor are exempt.",
-          "q_kn": "ರಾಜ್ಯದ ಆದೇಶದ ಪ್ರಕಾರ ಸಾಮಾನ್ಯ ಅಧಿಕೃತ ಕರ್ನಾಟಕ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ವಂದೇ ಮಾತರಂನ ಎಷ್ಟು ಪಾದಗಳನ್ನು ಹಾಡಬಹುದು?",
+          "why": "He warned that the government could take control of any private borewell to supply drinking water, and asked MLAs not to encourage new borewells for irrigation.",
+          "q_kn": "ಕುಡಿಯುವ ನೀರು ಪೂರೈಸಲು ಸರ್ಕಾರ ಯಾವುದರ ನಿಯಂತ್ರಣ ತೆಗೆದುಕೊಳ್ಳಬಹುದು ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಹೇಳಿದರು?",
           "options_kn": [
-            "ಎರಡು",
-            "ಒಂದು",
-            "ಮೂರು",
-            "ಪೂರ್ಣ ಗೀತೆ"
+            "ಖಾಸಗಿ ಕೊಳವೆಬಾವಿಗಳು",
+            "ಖಾಸಗಿ ನೀರಿನ ಟ್ಯಾಂಕರ್‌ಗಳು",
+            "ತಮಿಳುನಾಡಿನ ಕಾಲುವೆ ನೀರು",
+            "ನೆರಲಿನ ರಾಜ್ಯಗಳ ಕೊಳವೆಬಾವಿಗಳು"
           ],
-          "why_kn": "ಸೆಪ್ಟೆಂಬರ್ 8ರ ಆದೇಶ ರಾಷ್ಟ್ರಗೀತೆಯನ್ನು ಎರಡು ಪಾದಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಿದೆ; ರಾಷ್ಟ್ರಪತಿ, ಉಪರಾಷ್ಟ್ರಪತಿ, ಪ್ರಧಾನಿ ಅಥವಾ ರಾಜ್ಯಪಾಲರು ಭಾಗವಹಿಸುವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾತ್ರ ವಿನಾಯಿತಿ."
+          "why_kn": "ಅಗತ್ಯವಿದ್ದರೆ ಖಾಸಗಿ ಕೊಳವೆಬಾವಿಗಳನ್ನು ಸರ್ಕಾರ ತೆಗೆದುಕೊಳ್ಳಬಹುದು ಎಂದು ಶಿවಕುಮಾರ್ ಎಚ್ಚರಿಸಿದರು."
         },
         {
           "q": "Which two airports did H D Kumaraswamy ask to be reopened to bring back stranded Karnataka tourists?",
@@ -376,6 +376,12 @@
           "source": "https://www.nseindia.com/market-data/live-market-indices"
         },
         {
+          "id": "b-15",
+          "en": "The Atal Pension Yojana, the government's social security scheme run by the Pension Fund Regulatory and Development Authority, has crossed 10 crore total enrolments as of 16 December 2026. PIB said the scheme recorded its fastest single-year enrolment in 2026-27 with 1 crore subscribers, and that women accounted for 55.35 per cent of the enrolments in the year.",
+          "kn": "ಪೆನ್ಷನ್ ಫಂಡ್ ನಿಯಂತ್ರಣ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ನಿರ್ವಹಿಸುವ ಸರ್ಕಾರದ ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಯೋಜನೆ ಅಟಲ್ ಪೆನ್ಷನ್ ಯೋಜನೆ, 2026ರ ಡಿಸೆಂಬರ್ 16ರವರೆಗೆ ಒಟ್ಟು 10 ಕೋಟಿ ದಾಖಲಾತಿಗಳನ್ನು ದಾಟಿ ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲು ಸಾಧಿಸಿದೆ. 2026-27ರಲ್ಲಿ ಒಂದೇ ವಷರದಲ್ಲಿ 1 ಕೋಟಿ ಚಂದಾದಾರರ ದಾಖಲಾತಿ ದಾಖಲಾಗಿದ್ದು ಇದು ಯೋಜನೆಯ ಆರಂಭದಿಂದ ಇಲ್ಲಿಯವರೆಗಿನ ವೇಗವಾದ ದಾಖಲಾತಿ ಎಂದು ಪಿಐಬಿ ತಿಳಿಸಿದೆ. ಈ ವಷರದ ಒಟ್ಟು ದಾಖಲಾತಿಗಳಲ್ಲಿ ಮಹಿಳೆಯರ ಪಾಲು ಶೇ.55.35.",
+          "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356779"
+        },
+        {
           "id": "b-14",
           "en": "Prime Minister Narendra Modi chaired a meeting of the Economic Advisory Council to the Prime Minister, which he said discussed using free trade agreements to unlock new opportunities, speeding up exports and widening access to global markets, sustaining India's high growth rate, carrying reforms further to raise competitiveness, and boosting investment, productivity and job creation. He posted about the meeting on X.",
           "kn": "ಪ್ರಧಾನಮಂತ್ರಿಗಳ ಆರ್ಥಿಕ ಸಲಹಾ ಮಂಡಳಿ (ಇಎಸಿ-ಪಿಎಂ) ಸಭೆಯ ಅಧ್ಯಕ್ಷತೆಯನ್ನು ಪ್ರಧಾನಮಂತ್ರಿ ನರೇಂದ್ರ ಮೋದಿ ವಹಿಸಿದರು. ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳ ಮೂಲಕ ಹೊಸ ಅವಕಾಶಗಳ ಬಳಕೆ, ರಫ್ತು ವೇಗವರ್ಧನೆ ಮತ್ತು ಜಾಗತಿಕ ಮಾರುಕತ್ತೆ ಪ್ರವೇಶ ವಿಸ್ತರಣೆ, ಭಾರತದ ಉನ್ನತ ಬೆಳವಣಿಗೆ ದರ ಉಳಿಸಿಕೊಳ್ಳುವುದು, ಸ್ಪರ್ಧಾತ್ಮಕತೆ ಹೆಚ್ಚಿಸಲು ಸುಧಾರಣೆಗಳನ್ನು ಮುಂದುವರಿಸುವುದು ಹಾಗೂ ಹೂಡಿಕೆ, ಉತ್ಪಾದಕತೆ ಮತ್ತು ಉದ್ಯೋಗ ಸೃಷ್ಟಿಗೆ ಒತ್ತು ನೀಡುವುದು — ಈ ವಿಷಯಗಳನ್ನು ಚರ್ಚಿಸಲಾಯಿತು ಎಂದು ಅವರು ಎಕ್ಸ್ ನಲ್ಲಿ ತಿಳಿಸಿದರು.",
@@ -386,12 +392,6 @@
           "en": "India's industrial output growth slowed to 2.8 per cent in November from 14.2 per cent in October, pulled down by manufacturing and mining, official data showed on Monday. Mining and quarrying contracted 4.7 per cent, manufacturing grew 2.8 per cent, electricity and gas supply 9.8 per cent and water supply and waste management 5.1 per cent. Thirteen of 23 manufacturing industry groups recorded positive growth, led by motor vehicles at 8.8 per cent and electrical equipment at 15.3 per cent. For April to November industrial production grew 7.1 per cent against 4.1 per cent a year earlier, and the October figure was revised up from the 13.2 per cent provisional estimate.",
           "kn": "ದೇಶದ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನಾ ಬೆಳವಣಿಗೆ ನವೆಂಬರ್‌ನಲ್ಲಿ ಶೇ.2.8ಕ್ಕೆ ಇಳಿದಿದೆ; ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಇದು ಶೇ.14.2 ಆಗಿತ್ತು. ತಯಾರಿಕೆ ಮತ್ತು ಗಣಿಗಾರಿಕೆ ಕ್ಷೇತ್ರಗಳ ಕಳಪೆ ಸಾಧನೆಯಿಂದ ಈ ಇಳಿಕೆ ಉಂಟಾಗಿದೆ ಎಂದು ಸೋಮವಾರ ಬಿಡುಗಡೆಯಾದ ಅಧಿಕೃತ ಅಂಕಿಅಂಶಗಳು ತಿಳಿಸಿವೆ. ಗಣಿಗಾರಿಕೆ ಮತ್ತು ಕ್ವಾರಿ ಚಟುವಟಿಕೆ ಶೇ.4.7 ಕುಸಿದರೆ, ತಯಾರಿಕೆ ಶೇ.2.8, ವಿದ್ಯುತ್ ಮತ್ತು ಅನಿಲ ಪೂರೈಕೆ ಶೇ.9.8 ಹಾಗೂ ನೀರು ಮತ್ತು ತ್ಯಾಜ್ಯ ನಿರ್ವಹಣೆ ಶೇ.5.1 ಬೆಳವಣಿಗೆ ದಾಖಲಿಸಿದೆ. 23 ತಯಾರಿಕಾ ಗುಂಪುಗಳಲ್ಲಿ 13 ಸಕಾರಾತ್ಮಕ ಬೆಳವಣಿಗೆ ಕಂಡಿವೆ; ಮೋಟಾರು ವಾಹನಗಳು ಶೇ.8.8, ವಿದ್ಯುತ್ ಉಪಕರಣಗಳು ಶೇ.15.3 ಬೆಳೆದಿವೆ. ಏಪ್ರಿಲ್‌ನಿಂದ ನವೆಂಬರ್‌ವರೆಗೆ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನೆ ಶೇ.7.1 ಬೆಳೆದಿದ್ದು, ಕಳೆದ ವರ್ಷ ಇದೇ ಅವಧಿಯಲ್ಲಿ ಶೇ.4.1 ಆಗಿತ್ತು. ಅಕ್ಟೋಬರ್‌ನ ಶೇ.13.2ರ ತಾತ್ಕಾಲಿಕ ಅಂದಾಜನ್ನು ಶೇ.14.2ಕ್ಕೆ ಪರಿಷ್ಕರಿಸಲಾಗಿದೆ.",
           "source": "https://www.deccanherald.com/business/indias-industrial-production-growth-slips-to-28-in-november-govt-data-shows-4270018"
-        },
-        {
-          "id": "b-11",
-          "en": "Union Home and Cooperation Minister Amit Shah said the recent trade agreements with Canada, the United States and the European Union have created opportunities for Indian farmers and micro, small and medium enterprises. Speaking at the foundation stone-laying ceremony for an academic building costing over Rs 200 crore on the Gujarat College campus in Ahmedabad, he recalled the college's role in the Navnirman Movement and the Quit India Movement.",
-          "kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದೊಂದಿಗೆ ಇತ್ತೀಚೆಗೆ ಮಾಡಿಕೊಂಡ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ಭಾರತದ ರೈತರು ಮತ್ತು ಸೂಕ್ಷ್ಮ, ಕಿರು ಹಾಗೂ ಮಧ್ಯಮ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶಗಳನ್ನು ಸೃಷ್ಟಿಸಿವೆ ಎಂದು ಕೇಂದ್ರ ಗೃಹ ಮತ್ತು ಸಹಕಾರ ಸಚಿವ ಅಮಿತ್ ಶಾ ಹೇಳಿದರು. ಅಹಮದಾಬಾದ್‌ನ ಗುಜರಾತ್ ಕಾಲೇಜು ಆವರಣದಲ್ಲಿ 200 ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ವೆಚ್ಚದ ಶೈಕ್ಷಣಿಕ ಕಟ್ಟಡದ ಶಿಲಾನ್ಯಾಸ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಮಾತನಾಡಿ, ನವನಿರ್ಮಾಣ ಚಳವಳಿ ಮತ್ತು ಭಾರತ ಛೋಡೋ ಚಳವಳಿಯಲ್ಲಿ ಕಾಲೇಜಿನ ಪಾತ್ರವನ್ನು ಅವರು ಸ್ಮರಿಸಿದರು.",
-          "source": "https://newsonair.gov.in/amit-shah-says-recent-trade-agreements-open-new-opportunities-for-farmers-and-msmes/"
         },
         {
           "id": "b-8",
@@ -427,23 +427,23 @@
           "why_kn": "ಸೆನ್ಸೆಕ್ಸ್ 82,519.08ಕ್ಕೆ, 339.88 ಅಂಕ ಅಥವಾ ಶೇ.0.41 ಏರಿಕೆಯೊಂದಿಗೆ ಮುಕ್ತಾಯವಾಯಿತು. 25,390.65 ನಿಫ್ಟಿ ಮತ್ತು 63,391.75 ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ ಮುಕ್ತಾಯ ದರ."
         },
         {
-          "q": "With which three partners did Amit Shah say recent trade agreements help farmers and MSMEs?",
+          "q": "How many total enrolments has the Atal Pension Yojana crossed?",
           "options": [
-            "Canada, the United States and the European Union",
-            "Japan, Australia and Brazil",
-            "China, Russia and Iran",
-            "Britain, UAE and Singapore"
+            "10 crore",
+            "1 crore",
+            "5 crore",
+            "20 crore"
           ],
           "answer": 0,
-          "why": "He named Canada, the United States and the European Union.",
-          "q_kn": "ಇತ್ತೀಚಿನ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ರೈತರು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಅವಕಾಶ ನೀಡಿವೆ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದ ಮೂರು ಪಾಲುದಾರರು ಯಾರು?",
+          "why": "PIB said the scheme crossed 10 crore total enrolments as of 16 December 2026, with its fastest single-year addition of 1 crore subscribers in 2026-27.",
+          "q_kn": "ಅಟಲ್ ಪೆನ್ಷನ್ ಯೋಜನೆ ಒಟ್ಟು ಎಷ್ಟು ದಾಖಲಾತಿಗಳನ್ನು ದಾಟಿದೆ?",
           "options_kn": [
-            "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ",
-            "ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಬ್ರೆಜಿಲ್",
-            "ಚೀನಾ, ರಷ್ಯಾ ಮತ್ತು ಇರಾನ್",
-            "ಬ್ರಿಟನ್, ಯುಎಇ ಮತ್ತು ಸಿಂಗಾಪುರ"
+            "10 ಕೋಟಿ",
+            "1 ಕೋಟಿ",
+            "5 ಕೋಟಿ",
+            "20 ಕೋಟಿ"
           ],
-          "why_kn": "ಕೆನಡಾ, ಅಮೆರಿಕ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ ಎಂದು ಅವರು ಹೆಸರಿಸಿದರು."
+          "why_kn": "2026ರ ಡಿಸೆಂಬರ್ 16ರವರೆಗೆ ಒಟ್ಟು 10 ಕೋಟಿ ದಾಖಲಾತಿ ದಾಟಿದೆ; 2026-27ರಲ್ಲಿ ಒಂದೇ ವಷರದಲ್ಲಿ 1 ಕೋಟಿ ಸೇರಿದೆ."
         },
         {
           "q": "By when does the government plan to take the transmission network past 6.4 lakh circuit kilometres?",
