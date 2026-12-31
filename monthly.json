@@ -2,8 +2,8 @@
   "period": {
     "month": "2026-12"
   },
-  "generated": "2026-12-30",
-  "count": 204,
+  "generated": "2026-12-31",
+  "count": 217,
   "questions": [
     {
       "id": "w01",
@@ -4900,6 +4900,318 @@
       "answer": 1,
       "why_en": "Ashwini Vaishnaw said the hydrogen train flagged off between Jind and Sonipat in July is the world's most powerful, with a capacity of 2,400 kilowatts. It will run on the Delhi-Jind section after clearance from the Commissioner of Railway Safety.",
       "why_kn": "ಜಿಂದ್ ಮತ್ತು ಸೋನಿಪತ್ ನಡುವೆ ಜುಲೈನಲ್ಲಿ ಉದ್ಘಾಟನೆಯಾದ ಈ ರೈಲು 2,400 ಕಿಲೋವ್ಯಾಟ್ ಸಾಮರ್ಥ್ಯದೊಂದಿಗೆ ಜಗತ್ತಿನ ಅತ್ಯಂತ ಶಕ್ತಿಶಾಲಿ ಹೈಡ್ರೋಜನ್ ರೈಲು ಎಂದು ಸಚಿವ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಹೇಳಿದರು; ರೈಲ್ವೆ ಸುರಕ್ಷತಾ ಆಯುಕ್ತರ ಅನುಮತಿ ನಂತರ ದೆಹಲಿ-ಜಿಂದ್ ವಿಭಾಗದಲ್ಲಿ ಸಂಚರಿಸಲಿದೆ."
+    },
+    {
+      "id": "w185",
+      "item_date": "2026-12-31",
+      "item_id": "ka-47",
+      "headline_en": "Karnataka police launch first highway drunk-driving drive",
+      "headline_kn": "ರಾಜ್ಯ ಪೊಲೀಸರಿಂದ ಹೆದ್ದಾರಿಗಳಲ್ಲಿ ಮೊದಲ ಕುಡಿದು ಚಾಲನೆ ವಿರೋಧಿ ಕಾರ್ಯಾಚರಣೆ",
+      "q_en": "Which special drive has Karnataka police launched for the first time, ahead of the New Year?",
+      "q_kn": "ಹೊಸ ವರ್ಷದ ಮುಂಚಿತವಾಗಿ ಕರ್ನಾಟಕ ಪೊಲೀಸರು ಮೊದಲ ಬಾರಿಗೆ ಯಾವ ವಿಶೇಷ ಕಾರ್ಯಾಚರಣೆ ಆರಂಭಿಸಿದ್ದಾರೆ?",
+      "options_en": [
+        "Checks on vehicle insurance papers",
+        "Checks on loud music at parties",
+        "Checks on helmet use in cities",
+        "Checks for drunk driving on state and national highways"
+      ],
+      "options_kn": [
+        "ವಾಹನ ವಿಮೆ ದಾಖಲೆ ಪರಿಶೀಲನೆ",
+        "ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ಗದ್ದಲದ ಸಂಗೀತ ಪರಿಶೀಲನೆ",
+        "ನಗರಗಳಲ್ಲಿ ಹೆಲ್ಮೆಟ್ ಪರಿಶೀಲನೆ",
+        "ರಾಜ್ಯ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಗಳಲ್ಲಿ ಮದ್ಯಪಾನ ಪರಿಶೀಲನೆ"
+      ],
+      "answer": 3,
+      "why_en": "The drive began on 27 December and reports close to 800 cases a day. Police say accidents rise during Christmas and New Year celebrations, and highway fatalities have grown since 2021.",
+      "why_kn": "ಡಿಸೆಂಬರ್ 27ರಿಂದ ಆರಂಭವಾದ ಕಾರ್ಯಾಚರಣೆಯಲ್ಲಿ ಪ್ರತಿದಿನ ಸುಮಾರು 800 ಪ್ರಕರಣಗಳು ದಾಖಲಾಗುತ್ತಿವೆ; ಕ್ರಿಸ್ಮಸ್ ಮತ್ತು ಹೊಸ ವರ್ಷದ ವೇಳೆ ಅಪಘಾತಗಳು ಹೆಚ್ಚಾಗುತ್ತವೆ ಎಂದು ಪೊಲೀಸರು ಹೇಳುತ್ತಾರೆ."
+    },
+    {
+      "id": "w186",
+      "item_date": "2026-12-31",
+      "item_id": "n-70",
+      "headline_en": "Justice Satish Chandra Sharma takes charge of Delimitation Commission",
+      "headline_kn": "ಪರಿಸೀಮನ ಆಯೋಗದ ಅಧ್ಯಕ್ಷರಾಗಿ ಸತೀಶ್ ಚಂದ್ರ ಶರ್ಮಾ ಅಧಿಕಾರ ಸ್ವೀಕಾರ",
+      "q_en": "Who has been appointed Chairperson of the Delimitation Commission constituted by the Centre?",
+      "q_kn": "ಕೇಂದ್ರ ರಚಿಸಿರುವ ಪರಿಸೀಮನ ಆಯೋಗದ ಅಧ್ಯಕ್ಷರಾಗಿ ಯಾರನ್ನು ನೇಮಿಸಲಾಗಿದೆ?",
+      "options_en": [
+        "Justice Satish Chandra Sharma",
+        "Arjun Ram Meghwal",
+        "Justice Rajesh Rai K",
+        "Gyanesh Kumar"
+      ],
+      "options_kn": [
+        "ನ್ಯಾಯಮೂರ್ತಿ ಸತೀಶ್ ಚಂದ್ರ ಶರ್ಮಾ",
+        "ಅರ್ಜುನ್ ರಾಮ್ ಮೇಘವಾಲ್",
+        "ನ್ಯಾಯಮೂರ್ತಿ ರಾಜೇಶ್ ರೈ ಕೆ",
+        "ಜ್ಞಾನೇಶ್ ಕುಮಾರ್"
+      ],
+      "answer": 0,
+      "why_en": "The Law Ministry notification names retired Supreme Court Judge Justice Satish Chandra Sharma as Chairperson. The Chief Election Commissioner and State Election Commissioners are ex-officio members, and the Commission has a two-year tenure.",
+      "why_kn": "ಕಾನೂನು ಸಚಿವಾಲಯದ ಅಧಿಸೂಚನೆಯ ಪ್ರಕಾರ ಸುಪ್ರೀಂ ಕೋರ್ಟ್‌ನ ನಿವೃತ್ತ ನ್ಯಾಯಮೂರ್ತಿ ಸತೀಶ್ ಚಂದ್ರ ಶರ್ಮಾ ಅಧ್ಯಕ್ಷರು; ಮುಖ್ಯ ಚುನಾವಣಾ ಆಯುಕ್ತ ಮತ್ತು ರಾಜ್ಯ ಚುನಾವಣಾ ಆಯುಕ್ತರು ಪದನಿಮಿತ್ತ ಸದಸ್ಯರು. ಆಯೋಗದ ಅವಧಿ ಎರಡು ವರ್ಷ."
+    },
+    {
+      "id": "w187",
+      "item_date": "2026-12-31",
+      "item_id": "n-69",
+      "headline_en": "Over 60 feared dead as avalanche buries Gurez village",
+      "headline_kn": "ಗುರೆಜ್ ಗ್ರಾಮ ಹಿಮದಡಿ; 60ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿ ಮೃತಪಟ್ಟಿರಬಹುದು",
+      "q_en": "Where did a massive avalanche bury a village near the Line of Control, with many feared killed?",
+      "q_kn": "ನಿಯಂತ್ರಣ ರೇಖೆ ಸಮೀಪದಲ್ಲಿ ಭಾರೀ ಹಿಮಪಾತಕ್ಕೆ ಯಾವ ಗ್ರಾಮ ಹೂತುಹೋಗಿ ಹಲವರು ಮೃತಪಟ್ಟಿರಬಹುದು ಎಂದು ಭಯಪಡಲಾಗಿದೆ?",
+      "options_en": [
+        "Chamba in Himachal Pradesh",
+        "Gund Gul Sheikh in Gurez valley, Kashmir",
+        "Sonamarg in Kashmir",
+        "Minamarg in Ladakh"
+      ],
+      "options_kn": [
+        "ಹಿಮಾಚಲ ಪ್ರದೇಶದ ಚಂಬಾ",
+        "ಕಾಶ್ಮೀರದ ಗುರೆಜ್ ಕಣಿವೆಯ ಗುಂಡ್ ಗುಲ್ ಶೇಖ್",
+        "ಕಾಶ್ಮೀರದ ಸೋನಮಾರ್ಗ್",
+        "ಲಡಾಖ್ನ ಮಿನಮಾರ್ಗ್"
+      ],
+      "answer": 1,
+      "why_en": "The village in north Kashmir's Gurez valley, with a population of 63, was buried on Thursday morning. Police said 31 bodies had been recovered and one child rescued, while Union Minister Jitendra Singh put the toll at more than 65 and said a network breakdown delayed reports.",
+      "why_kn": "ಉತ್ತರ ಕಾಶ್ಮೀರದ ಗುರೆಜ್ ಕಣಿವೆಯ 63 ಜನರ ಈ ಗ್ರಾಮ ಗುರುವಾರ ಬೆಳಗ್ಗೆ ಹಿಮದಡಿ ಹೂತಿತು. 31 ಮೃತದೇಹಗಳು ಪತ್ತೆಯಾಗಿ ಓರ್ವ ಮಗು ರಕ್ಷಣೆ ಪಡೆದಿದೆ ಎಂದು ಪೊಲೀಸರು ಹೇಳಿದರೆ, 65ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ ಎಂದು ಕೇಂದ್ರ ಸಚಿವ ಜಿತೇಂದ್ರ ಸಿಂಗ್ ತಿಳಿಸಿದರು; ಜಾಲ ಕುಸಿತದಿಂದ ಮಾಹಿತಿ ತಡವಾಯಿತು ಎಂದರು."
+    },
+    {
+      "id": "w188",
+      "item_date": "2026-12-31",
+      "item_id": "n-68",
+      "headline_en": "NDPS drugs only through licensed physical pharmacies: Health Ministry",
+      "headline_kn": "ಎನ್‌ಡಿಪಿಎಸ್ ಔಷಧಿಗಳು ಪರವಾನಗಿ ಇರುವ ಔಷಧಾಲಯಗಳಿಗಷ್ಟೇ: ಆರೋಗ್ಯ ಸಚಿವಾಲಯ",
+      "q_en": "How can NDPS drugs be dispensed, according to the Health Ministry?",
+      "q_kn": "ಆರೋಗ್ಯ ಸಚಿವಾಲಯದ ಪ್ರಕಾರ ಎನ್‌ಡಿಪಿಎಸ್ ಔಷಧಿಗಳನ್ನು ಹೇಗೆ ನೀಡಬಹುದು?",
+      "options_en": [
+        "Through any online pharmacy",
+        "Only through physical pharmacies holding the required licence",
+        "Through government hospitals only",
+        "Through licensed e-pharmacies with a prescription"
+      ],
+      "options_kn": [
+        "ಯಾವುದೇ ಆನ್‌ಲೈನ್ ಔಷಧಾಲಯದ ಮೂಲಕ",
+        "ಅಗತ್ಯ ಪರವಾನಗಿ ಹೊಂದಿರುವ ಭೌತಿಕ ಔಷಧಾಲಯಗಳ ಮೂಲಕ ಮಾತ್ರ",
+        "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಗಳ ಮೂಲಕ ಮಾತ್ರ",
+        "ಚೀಟಿ ಇರುವ ಪರವಾನಗಿ ಪಡೆದ ಇ-ಔಷಧಾಲಯಗಳ ಮೂಲಕ"
+      ],
+      "answer": 1,
+      "why_en": "The ministry said NDPS drugs can be dispensed only through physical pharmacies with the requisite licence and that online sale or delivery is not permitted; the Health Secretary wrote to Chief Secretaries of states and UTs.",
+      "why_kn": "ಅಗತ್ಯ ಪರವಾನಗಿ ಹೊಂದಿರುವ ಭೌತಿಕ ಔಷಧಾಲಯಗಳ ಮೂಲಕ ಮಾತ್ರ ಎನ್‌ಡಿಪಿಎಸ್ ಔಷಧಿಗಳನ್ನು ನೀಡಬಹುದು; ಆನ್‌ಲೈನ್ ಮಾರಾಟ ಅಥವಾ ತಲುಪಿಸುವಿಕೆಗೆ ಅನುಮತಿ ಇಲ್ಲ ಎಂದು ಸಚಿವಾಲಯ ಹೇಳಿದೆ. ಕೇಂದ್ರ ಆರೋಗ್ಯ ಕಾರ್ಯದರ್ಶಿ ರಾಜ್ಯಗಳಿಗೆ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ."
+    },
+    {
+      "id": "w189",
+      "item_date": "2026-12-31",
+      "item_id": "n-73",
+      "headline_en": "2026 India's hottest year since 1901, says IMD",
+      "headline_kn": "1901ರ ನಂತರ ಅತ್ಯಂತ ಬಿಸಿಯ ವರ್ಷ 2026: ಐಎಂಡಿ",
+      "q_en": "By how much was India's annual average temperature above normal in 2026, its hottest year since 1901?",
+      "q_kn": "1901ರ ನಂತರ ಅತ್ಯಂತ ಬಿಸಿಯ ವರ್ಷವಾದ 2026ರಲ್ಲಿ ಭಾರತದ ವಾರ್ಷಿಕ ಸರಾಸರಿ ತಾಪಮಾನ ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಎಷ್ಟು ಹೆಚ್ಚಿತ್ತು?",
+      "options_en": [
+        "0.54 degrees Celsius",
+        "0.67 degrees Celsius",
+        "1.2 degrees Celsius",
+        "0.65 degrees Celsius"
+      ],
+      "options_kn": [
+        "0.54 ಡಿಗ್ರಿ ಸೆಲ್ಸಿಯಸ್",
+        "0.67 ಡಿಗ್ರಿ ಸೆಲ್ಸಿಯಸ್",
+        "1.2 ಡಿಗ್ರಿ ಸೆಲ್ಸಿಯಸ್",
+        "0.65 ಡಿಗ್ರಿ ಸೆಲ್ಸಿಯಸ್"
+      ],
+      "answer": 1,
+      "why_en": "IMD said the 2026 annual average was 0.67 degrees Celsius above normal, the highest since record-keeping began in 1901. 2024, the previous hottest year, was 0.65 degrees above normal.",
+      "why_kn": "2026ರ ವಾರ್ಷಿಕ ಸರಾಸರಿ ತಾಪಮಾನ ಸಾಮಾನ್ಯಕ್ಕಿಂತ 0.67 ಡಿಗ್ರಿ ಸೆಲ್ಸಿಯಸ್ ಹೆಚ್ಚಿತ್ತು; 1901ರಲ್ಲಿ ದಾಖಲೆ ಆರಂಭವಾದ ನಂತರ ಇದೇ ಅತ್ಯಧಿಕ. ಹಿಂದಿನ ಅತ್ಯಂತ ಬಿಸಿಯ ವರ್ಷ 2024ರಲ್ಲಿ ಇದು 0.65 ಡಿಗ್ರಿ ಆಗಿತ್ತು."
+    },
+    {
+      "id": "w190",
+      "item_date": "2026-12-31",
+      "item_id": "w-43",
+      "headline_en": "US export controls squeeze Chinese chipmakers",
+      "headline_kn": "ಅಮೆರಿಕದ ರಫ್ತು ನಿಯಂತ್ರಣಗಳಿಂದ ಚೀನಾ ಚಿಪ್ ತಯಾರಕರಿಗೆ ಒತ್ತಡ",
+      "q_en": "What does the US Export Controls Modernization Act, due to take effect on 1 January, target?",
+      "q_kn": "ಜನವರಿ 1ರಿಂದ ಜಾರಿಗೆ ಬರಲಿರುವ ಅಮೆರಿಕದ ರಫ್ತು ನಿಯಂತ್ರಣ ಆಧುನೀಕರಣ ಕಾಯ್ದೆ ಯಾವುದನ್ನು ಗುರಿಯಾಗಿಸಿದೆ?",
+      "options_en": [
+        "Imports of Chinese electric vehicles",
+        "Rare earth exports from China",
+        "Chinese software exports",
+        "Shipments of advanced chipmaking equipment"
+      ],
+      "options_kn": [
+        "ಚೀನೀ ವಿದ್ಯುತ್ ವಾಹನಗಳ ಆಮದು",
+        "ಚೀನಾದ ಅಪರೂಪದ ಮಣ್ಣಿನ ರಫ್ತು",
+        "ಚೀನೀ ತಂತ್ರಾಂಶ ರಫ್ತು",
+        "ಮುಂದುವರಿದ ಚಿಪ್ ತಯಾರಿಕಾ ಯಂತ್ರೋಪಕರಣಗಳ ರವಾನೆ"
+      ],
+      "answer": 3,
+      "why_en": "The law includes provisions known as the MATCH Act targeting shipments of advanced chipmaking equipment, as Chinese chipmakers rely heavily on foreign machinery and expertise.",
+      "why_kn": "ಮ್ಯಾಚ್ ಕಾಯ್ದೆ ಎಂದು ಕರೆಯಲಾಗುವ ಅಂಶಗಳು ಮುಂದುವರಿದ ಚಿಪ್ ತಯಾರಿಕಾ ಯಂತ್ರೋಪಕರಣಗಳ ರವಾನೆಯನ್ನು ಗುರಿಯಾಗಿಸಿವೆ; ಚೀನಾದ ಚಿಪ್ ತಯಾರಕರು ವಿದೇಶಿ ಯಂತ್ರೋಪಕರಣ ಮತ್ತು ಪರಿಣತಿಯನ್ನು ಅವಲಂಬಿಸಿದ್ದಾರೆ."
+    },
+    {
+      "id": "w191",
+      "item_date": "2026-12-31",
+      "item_id": "b-1",
+      "headline_en": "Sensex ends 2026 at 82,249.19, up 702.77 points",
+      "headline_kn": "2026ರ ಅಂತ್ಯಕ್ಕೆ ಸೆನ್ಸೆಕ್ಸ್ 82,249.19ಕ್ಕೆ; 702.77 ಅಂಕ ಏರಿಕೆ",
+      "q_en": "At what level did the BSE Sensex close on Thursday, 31 December?",
+      "q_kn": "ಗುರುವಾರ ಡಿಸೆಂಬರ್ 31ರಂದು ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ ಎಷ್ಟು ಮಟ್ಟದಲ್ಲಿ ಮುಕ್ತಾಯವಾಯಿತು?",
+      "options_en": [
+        "81,546.42",
+        "82,249.19",
+        "81,749.19",
+        "82,949.19"
+      ],
+      "options_kn": [
+        "81,546.42",
+        "82,249.19",
+        "81,749.19",
+        "82,949.19"
+      ],
+      "answer": 1,
+      "why_en": "The Sensex ended at 82,249.19, up 702.77 points or 0.86 per cent, while the Nifty closed at 25,309.90, up 0.92 per cent. 81,546.42 was Wednesday's close.",
+      "why_kn": "ಸೆನ್ಸೆಕ್ಸ್ 702.77 ಅಂಕ ಅಥವಾ ಶೇ.0.86 ಏರಿಕೆಯೊಂದಿಗೆ 82,249.19ಕ್ಕೆ ಮುಕ್ತಾಯವಾಯಿತು; ನಿಫ್ಟಿ ಶೇ.0.92 ಏರಿಕೆಯೊಂದಿಗೆ 25,309.90ಕ್ಕೆ ನಿಂತಿತು. 81,546.42 ಬುಧವಾರದ ಮುಕ್ತಾಯ ದರ."
+    },
+    {
+      "id": "w192",
+      "item_date": "2026-12-31",
+      "item_id": "b-18",
+      "headline_en": "Fiscal deficit at 63.2 per cent of full-year target by November",
+      "headline_kn": "ನವೆಂಬರ್ ಅಂತ್ಯಕ್ಕೆ ರಾಜಕೋಶೀಯ ಕೊರತೆ ವಾರ್ಷಿಕ ಗುರಿಯ ಶೇ.63.2",
+      "q_en": "At what share of the full-year Budget target had the Centre's fiscal deficit reached by the end of November?",
+      "q_kn": "ನವೆಂಬರ್ ಅಂತ್ಯಕ್ಕೆ ಕೇಂದ್ರದ ರಾಜಕೋಶೀಯ ಕೊರತೆ ವಾರ್ಷಿಕ ಬಜೆಟ್ ಗುರಿಯ ಎಷ್ಟು ಶೇಕಡಾವಾರಿಗೆ ತಲುಪಿತ್ತು?",
+      "options_en": [
+        "52.5 per cent",
+        "63.2 per cent",
+        "59.9 per cent",
+        "62.3 per cent"
+      ],
+      "options_kn": [
+        "ಶೇ.52.5",
+        "ಶೇ.63.2",
+        "ಶೇ.59.9",
+        "ಶೇ.62.3"
+      ],
+      "answer": 1,
+      "why_en": "CGA data released on 31 December put the fiscal deficit at Rs 10,71,399 crore, or 63.2 per cent of the 2026-27 Budget estimate, against 62.3 per cent a year earlier. 52.5 per cent was the share of net tax revenue and 59.9 per cent that of total expenditure.",
+      "why_kn": "ಡಿಸೆಂಬರ್ 31ರಂದು ಬಿಡುಗಡೆಯಾದ ಸಿಜಿಎ ಅಂಕಿಅಂಶಗಳ ಪ್ರಕಾರ ಕೊರತೆ 10,71,399 ಕೋಟಿ ರೂಪಾಯಿ ಅಂದರೆ 2026-27ರ ಬಜೆಟ್ ಅಂದಾಜಿನ ಶೇ.63.2; ಕಳೆದ ವರ್ಷ ಶೇ.62.3 ಆಗಿತ್ತು. ಶೇ.52.5 ನಿವ್ವಳ ತೆರಿಗೆ ಆದಾಯದ ಪಾಲು, ಶೇ.59.9 ಒಟ್ಟು ವೆಚ್ಚದ ಪಾಲು."
+    },
+    {
+      "id": "w193",
+      "item_date": "2026-12-31",
+      "item_id": "s-17",
+      "headline_en": "India win both titles at Throwball International Cup",
+      "headline_kn": "ಥ್ರೋಬಾಲ್ ಇಂಟರ್ನ್ಯಾಷನಲ್ ಕಪ್‌ನಲ್ಲಿ ಭಾರತಕ್ಕೆ ಎರಡೂ ಪ್ರಶಸ್ತಿ",
+      "q_en": "Whom did India beat in the women's final of the Throwball International Cup 2026 at Itanagar?",
+      "q_kn": "ಇಟಾನಗರದಲ್ಲಿ ನಡೆದ ಥ್ರೋಬಾಲ್ ಇಂಟರ್ನ್ಯಾಷನಲ್ ಕಪ್ 2026ರ ಮಹಿಳಾ ಫೈನಲ್‌ನಲ್ಲಿ ಭಾರತ ಯಾರನ್ನು ಸೋಲಿಸಿತು?",
+      "options_en": [
+        "Nepal",
+        "Sri Lanka",
+        "The USA",
+        "Bangladesh"
+      ],
+      "options_kn": [
+        "ನೇಪಾಳ",
+        "ಶ್ರೀಲಂಕಾ",
+        "ಅಮೆರಿಕ",
+        "ಬಾಂಗ್ಲಾದೇಶ"
+      ],
+      "answer": 1,
+      "why_en": "India beat Sri Lanka 19-25, 25-23, 26-24 in the women's final; the men's team beat Bangladesh in its final.",
+      "why_kn": "ಮಹಿಳಾ ಫೈನಲ್‌ನಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧ 19-25, 25-23, 26-24 ಅಂತರದಿಂದ ಗೆದ್ದಿತು; ಪುರುಷರ ಫೈನಲ್‌ನಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶವನ್ನು ಸೋಲಿಸಿತು."
+    },
+    {
+      "id": "w194",
+      "item_date": "2026-12-31",
+      "item_id": "s-15",
+      "headline_en": "South Africa women take T20I series 2-1 against India",
+      "headline_kn": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ಮಹಿಳಾ ತಂಡಕ್ಕೆ ಟಿ20 ಸರಣಿ 2-1",
+      "q_en": "By what margin did South Africa Women beat India in the third T20I to take the series 2-1?",
+      "q_kn": "ಮೂರನೇ ಟಿ20 ಪಂದ್ಯದಲ್ಲಿ ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ಮಹಿಳಾ ತಂಡ ಭಾರತವನ್ನು ಎಷ್ಟು ವಿಕೆಟ್‌ಗಳಿಂದ ಸೋಲಿಸಿ ಸರಣಿ 2-1ಕ್ಕೆ ಗೆದ್ದಿತು?",
+      "options_en": [
+        "Five wickets",
+        "Seven wickets",
+        "17 runs",
+        "29 runs"
+      ],
+      "options_kn": [
+        "ಐದು ವಿಕೆಟ್",
+        "ಏಳು ವಿಕೆಟ್",
+        "17 ರನ್",
+        "29 ರನ್"
+      ],
+      "answer": 1,
+      "why_en": "South Africa reached 135 for three in 17.2 overs at Potchefstroom, with Sune Luus unbeaten on 66 and Laura Wolvaardt making 54. India had made 134 for seven.",
+      "why_kn": "ಪೊಚೆಫ್‌ಸ್ಟ್ರೂಮ್‌ನಲ್ಲಿ ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ 17.2 ಓವರ್‌ಗಳಲ್ಲಿ ಮೂರು ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 135 ರನ್ ಗುರಿ ಮುಟ್ಟಿತು; ಸುನೆ ಲೂಸ್ ಅಜೇಯ 66, ಲಾರಾ ವೋಲ್ವಾರ್ಡ್ 54. ಭಾರತ 134/7 ಮಾಡಿತ್ತು."
+    },
+    {
+      "id": "w195",
+      "item_date": "2026-12-31",
+      "item_id": "s-16",
+      "headline_en": "Carlsen wins record tenth World Blitz title",
+      "headline_kn": "ಕಾರ್ಲ್ಸನ್‌ಗೆ ದಾಖಲೆಯ ಹತ್ತನೇ ವಿಶ್ವ ಬ್ಲಿಟ್ಜ್ ಕಿರೀಡೆ",
+      "q_en": "How many times has Magnus Carlsen now won the World Blitz Championship?",
+      "q_kn": "ಮ್ಯಾಗ್ನಸ್ ಕಾರ್ಲ್ಸನ್ ಈಗ ಎಷ್ಟು ಬಾರಿ ವಿಶ್ವ ಬ್ಲಿಟ್ಜ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್ ಗೆದ್ದಿದ್ದಾರೆ?",
+      "options_en": [
+        "Twelve",
+        "Ten",
+        "Seven",
+        "Twenty-two"
+      ],
+      "options_kn": [
+        "ಹನ್ನೆರಡು",
+        "ಹತ್ತು",
+        "ಏಳು",
+        "ಇಪ್ಪತ್ತೆರಡು"
+      ],
+      "answer": 1,
+      "why_en": "Carlsen beat Ediz Gurel 2.5-0.5 in the final in Istanbul for a record-extending tenth Blitz title, which took his world titles across formats to 22.",
+      "why_kn": "ಇಸ್ತಾನ್‌ಬುಲ್ ಫೈನಲ್‌ನಲ್ಲಿ ಎಡಿಜ್ ಗುರೆಲ್ ಅವರನ್ನು 2.5-0.5 ಅಂತರದಿಂದ ಸೋಲಿಸಿ ದಾಖಲೆಯ ಹತ್ತನೇ ಬ್ಲಿಟ್ಜ್ ಪ್ರಶಸ್ತಿ ಗೆದ್ದರು; ಎಲ್ಲಾ ಸ್ವರೂಪಗಳಲ್ಲಿ ಒಟ್ಟು 22 ವಿಶ್ವ ಪ್ರಶಸ್ತಿಗಳು."
+    },
+    {
+      "id": "w196",
+      "item_date": "2026-12-31",
+      "item_id": "t-27",
+      "headline_en": "Zoho says breach exposed customer records",
+      "headline_kn": "ಜೋಹೋ ದತ್ತಸೋರಿಕೆ: ಗ್ರಾಹಕರ ದಾಖಲೆಗಳು ಬಹಿರಂಗ",
+      "q_en": "What did Zoho Corp say was exposed in its data breach?",
+      "q_kn": "ತನ್ನ ಡೇಟಾ ಉಲ್ಲಂಘನೆಯಲ್ಲಿ ಏನು ಬಹಿರಂಗವಾಯಿತು ಎಂದು ಜೋಹೋ ಕಾರ್ಪ್ ಹೇಳಿದೆ?",
+      "options_en": [
+        "Card and bank account numbers",
+        "Customer names, job titles, phone numbers and contact records",
+        "Data stored in customers' Zoho applications",
+        "Customers' Zoho passwords and tokens"
+      ],
+      "options_kn": [
+        "ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆಗಳು",
+        "ಗ್ರಾಹಕರ ಹೆಸರು, ಹುದ್ದೆ, ದೂರವಾಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ಸಂಪರ್ಕ ದಾಖಲೆಗಳು",
+        "ಗ್ರಾಹಕರ ಜೋಹೋ ಆಪ್‌ಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿದ ಮಾಹಿತಿ",
+        "ಗ್ರಾಹಕರ ಜೋಹೋ ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು ಟೋಕನ್‌ಗಳು"
+      ],
+      "answer": 1,
+      "why_en": "Zoho said a few employees fell victim to phishing and attackers copied customer records. It said login credentials, passwords, tokens, card and bank numbers and the business data inside its applications were not compromised.",
+      "why_kn": "ಕೆಲವು ಉದ್ಯೋಗಿಗಳು ಫಿಶಿಂಗ್‌ಗೆ ಬಲಿಯಾಗಿ ಗ್ರಾಹಕರ ದಾಖಲೆಗಳನ್ನು ನಕಲಿಸಲಾಗಿದೆ ಎಂದು ಕಂಪನಿ ತಿಳಿಸಿದೆ; ಲಾಗಿನ್ ರುಜುವಾತು, ಪಾಸ್‌ವರ್ಡ್, ಟೋಕನ್, ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ಮತ್ತು ಆಪ್‌ಗಳಲ್ಲಿನ ವ್ಯಾಪಾರ ಮಾಹಿತಿ ಸೋಂಕಿಗೊಳಗಾಗಿಲ್ಲ ಎಂದು ಸ್ಪಷ್ಟಪಡಿಸಿದೆ."
+    },
+    {
+      "id": "w197",
+      "item_date": "2026-12-31",
+      "item_id": "t-28",
+      "headline_en": "Google to make Android quantum-resistant from January 2027",
+      "headline_kn": "ಜನವರಿ 2027ರಿಂದ ಆಂಡ್ರಾಯ್ಡ್ ಕ್ವಾಂಟಮ್ ನಿರೋಧಕ",
+      "q_en": "From when will Google upgrade Android's network stack to be quantum-resistant?",
+      "q_kn": "ಆಂಡ್ರಾಯ್ಡ್ ನೆಟ್‌ವರ್ಕ್ ಸ್ಟ್ಯಾಕ್ ಅನ್ನು ಕ್ವಾಂಟಮ್ ಎದುರಿಸಬಲ್ಲದಾಗಿ ಮೇಲ್ದರ್ಜೆಗೇರಿಸುವುದು ಯಾವಾಗಿನಿಂದ?",
+      "options_en": [
+        "January 2028",
+        "December 2026",
+        "March 2027",
+        "January 2027"
+      ],
+      "options_kn": [
+        "ಜನವರಿ 2028",
+        "ಡಿಸೆಂಬರ್ 2026",
+        "ಮಾರ್ಚ್ 2027",
+        "ಜನವರಿ 2027"
+      ],
+      "answer": 3,
+      "why_en": "Google said the upgrade starts with January 2027 and happens in three phases to defend against store-now-decrypt-later attacks, rolling out without users changing settings.",
+      "why_kn": "ಜನವರಿ 2027ರಿಂದ ಮೂರು ಹಂತಗಳಲ್ಲಿ ಈ ಬದಲಾವಣೆ ಮಾಡಲಾಗುತ್ತದೆ ಎಂದು ಗೂಗಲ್ ತಿಳಿಸಿದೆ; ಸಂಗ್ರಹಿಸಿ ನಂತರ ಡೀಕ್ರಿಪ್ಟ್ ಮಾಡುವ ದಾಳಿ ತಡೆಯಲು ಇದು ಸಹಾಯ ಮಾಡುತ್ತದೆ ಮತ್ತು ಬಳಕೆದಾರರು ಏನೂ ಬದಲಿಸಬೇಕಿಲ್ಲ."
     }
   ]
 }
