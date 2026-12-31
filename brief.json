@@ -1,11 +1,17 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sections": [
     {
       "id": "karnataka",
       "name": "Karnataka",
       "name_kn": "ಕರ್ನಾಟಕ",
       "items": [
+        {
+          "id": "ka-47",
+          "en": "For the first time in Karnataka, the police have launched a special drive against drunk driving on state and national highways, ahead of the New Year. The drive began on 27 December and close to 800 cases are being reported every day. The decision followed the police observation that accidents rise during Christmas and New Year celebrations. On national highways in the state, accidents rose from about 11,462 in 2021 to around 14,000 in 2025 and fatalities from 3,487 to 4,392, while fatalities on state highways rose from 2,777 in 2021 to 3,272 in 2025. Director General of Police M A Saleem said drunk driving on highways is more dangerous and needs more attention.",
+          "kn": "ಹೊಸ ವರ್ಷದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ರಾಜ್ಯ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಗಳಲ್ಲಿ ಮದ್ಯಪಾನ ಮಾಡಿ ವಾಹನ ಚಲಾಯಿಸುವವರ ವಿರುದ್ಧ ರಾಜ್ಯದಲ್ಲೇ ಮೊದಲ ಬಾರಿಗೆ ವಿಶೇಷ ಕಾರ್ಯಾಚರಣೆ ಆರಂಭಿಸಲಾಗಿದೆ. ಡಿಸೆಂಬರ್ 27ರಿಂದ ಆರಂಭವಾದ ಈ ಕಾರ್ಯಾಚರಣೆಯಲ್ಲಿ ಪ್ರತಿದಿನ ಸುಮಾರು 800 ಪ್ರಕರಣಗಳು ದಾಖಲಾಗುತ್ತಿವೆ. ಕ್ರಿಸ್ಮಸ್ ಮತ್ತು ಹೊಸ ವರ್ಷದ ಆಚರಣೆಗಳ ವೇಳೆ ಅಪಘಾತಗಳ ಸಂಖ್ಯೆ ಹೆಚ್ಚಾಗುವುದನ್ನು ಗಮನಿಸಿ ಈ ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳಲಾಗಿದೆ. ರಾಜ್ಯದ ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಗಳಲ್ಲಿ 2021ರಲ್ಲಿ ಸುಮಾರು 11,462 ಅಪಘಾತಗಳು ಸಂಭವಿಸಿದ್ದು 2025ರ ವೇಳೆಗೆ ಅದು ಸುಮಾರು 14,000ಕ್ಕೆ ಏರಿದೆ; ಮೃತರ ಸಂಖ್ಯೆ 3,487ರಿಂದ 4,392ಕ್ಕೆ ಹೆಚ್ಚಿದೆ. ರಾಜ್ಯ ಹೆದ್ದಾರಿಗಳಲ್ಲಿ ಮೃತರ ಸಂಖ್ಯೆ 2021ರಲ್ಲಿ 2,777 ಇದ್ದದ್ದು 2025ರಲ್ಲಿ 3,272ಕ್ಕೆ ಏರಿದೆ. ಹೆದ್ದಾರಿಗಳಲ್ಲಿ ಮದ್ಯಪಾನ ಮಾಡಿ ಚಲಾಯಿಸುವುದು ಹೆಚ್ಚು ಅಪಾಯಕಾರಿ ಮತ್ತು ಹೆಚ್ಚಿನ ಗಮನ ಅಗತ್ಯ ಎಂದು ಪೊಲೀಸ್ ಮಹಾನಿರ್ದೇಶಕ ಎಂ ಎ ಸಲೀಂ ಹೇಳಿದರು.",
+          "source": "https://www.deccanherald.com/india/karnataka/karnataka-now-drive-to-check-drunk-driving-on-state-national-highways-4273030"
+        },
         {
           "id": "ka-46",
           "en": "Deputy Chief Minister G Parameshwara attacked the Union government over its drought assistance, saying only Rs 2,762.275 crore was being released against Karnataka's demand of Rs 22,400.58 crore, and that the Union Finance Ministry's release order deducted Rs 1,195.55 crore available in the State Disaster Response Fund from that sum. \"Releasing what is already due to a State, deducting it from extraordinary disaster assistance, and presenting the remaining amount as generosity is neither relief nor cooperative federalism,\" he said in a statement. He said drought had affected 226 of the state's 240 taluks and damaged crops across 57.93 lakh hectares, with nearly 36,000 lakes dried up and thousands of villages facing acute drinking water shortages. Sources said the state government is considering moving the Supreme Court over the relief.",
@@ -35,12 +41,6 @@
           "en": "Bengaluru City Police Commissioner R Hitendra has warned that photographing or recording videos of women and children without their consent during New Year celebrations, and sharing such content on social media, amounts to a violation of privacy and will invite legal action. Appealing to the public to respect the privacy and dignity of women and children, he said the police would act strictly against those found recording and circulating photographs or videos without permission, and that such behaviour would not be tolerated during public celebrations when large crowds gather across the city. Anyone who witnesses an offence can record it and submit the evidence to the nearest police station, he said. Hitendra added that specialised police teams, including the Channapatna team, would be deployed as part of the security arrangements for the celebrations.",
           "kn": "ಹೊಸ ವರ್ಷದ ಆಚರಣೆಗಳ ವೇಳೆ ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳ ಫೋಟೋ ಅಥವಾ ವಿಡಿಯೋ ಅವರ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ತೆಗೆಯುವುದು ಮತ್ತು ಅಂತಹ ವಿಷಯವನ್ನು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳುವುದು ಗೋಪ್ಯತಾ ಉಲ್ಲಂಘನೆಯಾಗಿದ್ದು ಕಾನೂನು ಕ್ರಮಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ ಎಂದು ಬೆಂಗಳೂರು ನಗರ ಪೊಲೀಸ್ ಆಯುಕ್ತ ಆರ್ ಹಿತೇಂದ್ರ ಎಚ್ಚರಿಸಿದ್ದಾರೆ. ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳ ಗೋಪ್ಯತೆ ಹಾಗೂ ಘನತೆಯನ್ನು ಗೌರವಿಸುವಂತೆ ಜನರಿಗೆ ಮನವಿ ಮಾಡಿದ ಅವರು, ಅನುಮತಿ ಇಲ್ಲದೆ ಚಿತ್ರ ಅಥವಾ ವಿಡಿಯೋ ತೆಗೆದು ಹಂಚುವವರ ವಿರುದ್ಧ ಕಠಿಣ ಕ್ರಮ ತೆಗೆದುಕೊಳ್ಳಲಾಗುತ್ತದೆ ಎಂದರು. ನಗರದಲ್ಲಿ ದೊಡ್ಡ ಗುಂಪು ಸೇರುವ ಸಾರ್ವಜನಿಕ ಆಚರಣೆಗಳ ವೇಳೆ ಇಂತಹ ನಡವಳಿಕೆಯನ್ನು ಸಹಿಸಲಾಗುವುದಿಲ್ಲ ಎಂದು ಅವರು ಹೇಳಿದರು. ಯಾರಾದರೂ ಅಪರಾಧ ನಡೆಯುವುದನ್ನು ಕಂಡರೆ ಅದನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ ಹತ್ತಿರದ ಪೊಲೀಸ್ ಠಾಣೆಗೆ ಸಾಕ್ಷ್ಯವಾಗಿ ನೀಡಬಹುದು ಎಂದು ಅವರು ತಿಳಿಸಿದರು. ಆಚರಣೆಗಳ ಸುರಕ್ಷತೆಗಾಗಿ ಚನ್ನಪಟ್ಟಣ ತಂಡ ಸೇರಿದಂತೆ ವಿಶೇಷ ಪೊಲೀಸ್ ತಂಡಗಳನ್ನು ನಿಯೋಜಿಸಲಾಗುವುದು ಎಂದು ಹಿತೇಂದ್ರ ಹೇಳಿದರು.",
           "source": "https://www.deccanherald.com/india/karnataka/bengaluru/top-cop-warns-against-photographing-women-children-without-consent-during-new-year-celebrations-4272160"
-        },
-        {
-          "id": "ka-41",
-          "en": "Karnataka has proposed wider commercial activity in residential neighbourhoods, with the Urban Development Department issuing draft rules to amend the zoning regulations of all approved master plans on the principle that everything is permitted unless prohibited. The draft does not apply to Bengaluru and Mangaluru but covers the state's other major cities. In residential zones, all non-residential activities except those specifically restricted would be allowed where the road is at least 12 metres wide. Eateries such as darshinis, gyms, retail shops, hardware stores, banks and business offices are among the uses prohibited on roads up to 12 metres, while corporate offices, shopping complexes, restaurants, hotels, convention centres and banquet halls are among those prohibited on roads between 12 and 18 metres. That leaves activities not named in the prohibited lists open to being treated as permissible. A May notification had allowed specified categories of use in residential zones based on plot size and road width.",
-          "kn": "ನಿವಾಸಿ ಪ್ರದೇಶಗಳಲ್ಲಿ ಹೆಚ್ಚಿನ ರೀತಿಯ ವಾಣಿಜ್ಯ ಚಟುವಟಿಕೆಗಳಿಗೆ ಅವಕಾಶ ನೀಡುವ ಕರಡು ನಿಯಮಗಳನ್ನು ನಗರಾಭಿವೃದ್ಧಿ ಇಲಾಖೆ ಹೊರಡಿಸಿದೆ. ಎಲ್ಲಾ ಅನುಮೋದಿತ ಮಾಸ್ಟರ್ ಪ್ಲಾನ್‌ಗಳ ವಲಯ ನಿಯಮಗಳಿಗೆ ತಿದ್ದುಪಡಿ ತರುವ ಈ ಕರಡು ನಿಯಮಗಳು ಬೆಂಗಳೂರು ಮತ್ತು ಮಂಗಳೂರಿಗೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ; ರಾಜ್ಯದ ಇತರ ಪ್ರಮುಖ ನಗರಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ. 'ನಿಷೇಧಿಸದಿರುವುದೆಲ್ಲವೂ ಅನುಮತಿಸಲ್ಪಟ್ಟಿದೆ' ಎಂಬ ತತ್ವದ ಆಧಾರದಲ್ಲಿ ಭೂಬಳಕೆ ಚೌಕಟ್ಟು ರೂಪಿಸಲಾಗಿದೆ. ನಿವಾಸಿ ವಲಯಗಳಲ್ಲಿ ನಿರ್ದಿಷ್ಟವಾಗಿ ನಿಷೇಧಿಸಿದ ಚಟುವಟಿಕೆಗಳನ್ನು ಹೊರತುಪಡಿಸಿ ಉಳಿದ ಎಲ್ಲಾ ವಸತ್ಯೇತರ ಚಟುವಟಿಕೆಗಳಿಗೆ ಕನಿಷ್ಠ 12 ಮೀಟರ್ ರಸ್ತೆ ಅಗಲದ ಷರತ್ತಿನೊಂದಿಗೆ ಅನುಮತಿ ಇರುತ್ತದೆ. 12 ಮೀಟರ್ ಅಗಲದವರೆಗಿನ ರಸ್ತೆಗಳಲ್ಲಿ ದರ್ಶಿನಿಗಳು, ಜಿಮ್‌ಗಳು, ಚಿಲ್ಲರೆ ಅಂಗಡಿಗಳು, ಗೃಹೋಪಯೋಗಿ ವಸ್ತು ಅಂಗಡಿಗಳು, ಬ್ಯಾಂಕುಗಳು ಮತ್ತು ವ್ಯಾಪಾರ ಕಚೇರಿಗಳು ನಿಷೇಧಿತ ಪಟ್ಟಿಯಲ್ಲಿವೆ; 12ರಿಂದ 18 ಮೀಟರ್ ರಸ್ತೆಗಳಲ್ಲಿ ಕಾರ್ಪೊರೇಟ್ ಕಚೇರಿಗಳು, ಶಾಪಿಂಗ್ ಕಾಂಪ್ಲೆಕ್ಸ್‌ಗಳು, ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು, ಹೋಟೆಲ್‌ಗಳು, ಸಮಾವೇಶ ಕೇಂದ್ರಗಳು ಮತ್ತು ಬ್ಯಾಂಕ್ವೆಟ್ ಹಾಲ್‌ಗಳು ನಿಷೇಧಿತವಾಗಿವೆ. ನಿಷೇಧ ಪಟ್ಟಿಯಲ್ಲಿ ಹೆಸರಿಸದ ಚಟುವಟಿಕೆಗಳಿಗೆ ಅನುಮತಿ ಸಿಗಬಹುದು. ಮೇ ತಿಂಗಳ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಕಥಾವಿಸ್ತೀರ ಮತ್ತು ರಸ್ತೆ ಅಗಲದ ಆಧಾರದಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಬಳಕೆಗಳಿಗೆ ಅನುಮತಿ ನೀಡಲಾಗಿತ್ತು.",
-          "source": "https://www.deccanherald.com/india/karnataka/karnataka-government-proposes-wider-commercial-activity-in-residential-areas-4272076"
         }
       ],
       "quiz": [
@@ -83,23 +83,23 @@
           "why_kn": "ಅನುಮತಿ ಇಲ್ಲದೆ ಚಿತ್ರ ಅಥವಾ ವಿಡಿಯೋ ತೆಗೆದು ಹಂಚುವುದು ಗೋಪ್ಯತಾ ಉಲ್ಲಂಘನೆಯಾಗಿದ್ದು ಕಾನೂನು ಕ್ರಮಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ ಎಂದು ಅವರು ಹೇಳಿದರು; ಅಪರಾಧ ಕಂಡವರು ಅದನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ ಹತ್ತಿರದ ಠಾಣೆಗೆ ಸಾಕ್ಷ್ಯ ನೀಡಬಹುದು."
         },
         {
-          "q": "Under Karnataka's draft zoning rules, what minimum road width applies to non-residential activity in residential zones?",
+          "q": "Which special drive has Karnataka police launched for the first time, ahead of the New Year?",
           "options": [
-            "12 metres",
-            "9 metres",
-            "18 metres",
-            "24 metres"
+            "Checks for drunk driving on state and national highways",
+            "Checks on helmet use in cities",
+            "Checks on vehicle insurance papers",
+            "Checks on loud music at parties"
           ],
           "answer": 0,
-          "why": "The draft allows all non-residential activities except those specifically restricted, subject to a minimum road width of 12 metres. Bengaluru and Mangaluru are excluded from the draft.",
-          "q_kn": "ನಿವಾಸಿ ವಲಯಗಳಲ್ಲಿ ವಸತ್ಯೇತರ ಚಟುವಟಿಕೆಗಳಿಗೆ ಕರ್ನಾಟಕದ ಕರಡು ನಿಯಮಗಳು ಎಷ್ಟು ಕನಿಷ್ಠ ರಸ್ತೆ ಅಗಲದ ಷರತ್ತು ವಿಧಿಸಿವೆ?",
+          "why": "The drive began on 27 December and reports close to 800 cases a day. Police say accidents rise during Christmas and New Year celebrations, and highway fatalities have grown since 2021.",
+          "q_kn": "ಹೊಸ ವರ್ಷದ ಮುಂಚಿತವಾಗಿ ಕರ್ನಾಟಕ ಪೊಲೀಸರು ಮೊದಲ ಬಾರಿಗೆ ಯಾವ ವಿಶೇಷ ಕಾರ್ಯಾಚರಣೆ ಆರಂಭಿಸಿದ್ದಾರೆ?",
           "options_kn": [
-            "12 ಮೀಟರ್",
-            "9 ಮೀಟರ್",
-            "18 ಮೀಟರ್",
-            "24 ಮೀಟರ್"
+            "ರಾಜ್ಯ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಗಳಲ್ಲಿ ಮದ್ಯಪಾನ ಪರಿಶೀಲನೆ",
+            "ನಗರಗಳಲ್ಲಿ ಹೆಲ್ಮೆಟ್ ಪರಿಶೀಲನೆ",
+            "ವಾಹನ ವಿಮೆ ದಾಖಲೆ ಪರಿಶೀಲನೆ",
+            "ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ಗದ್ದಲದ ಸಂಗೀತ ಪರಿಶೀಲನೆ"
           ],
-          "why_kn": "ನಿರ್ದಿಷ್ಟವಾಗಿ ನಿಷೇಧಿಸಿದ ಚಟುವಟಿಕೆಗಳನ್ನು ಹೊರತುಪಡಿಸಿ ಉಳಿದ ಎಲ್ಲಾ ವಸತ್ಯೇತರ ಚಟುವಟಿಕೆಗಳಿಗೆ ಕನಿಷ್ಠ 12 ಮೀಟರ್ ರಸ್ತೆ ಅಗಲದ ಷರತ್ತಿನೊಂದಿಗೆ ಅನುಮತಿ; ಬೆಂಗಳೂರು ಮತ್ತು ಮಂಗಳೂರು ಈ ಕರಡು ನಿಯಮಗಳಿಂದ ಹೊರಗಿವೆ."
+          "why_kn": "ಡಿಸೆಂಬರ್ 27ರಿಂದ ಆರಂಭವಾದ ಕಾರ್ಯಾಚರಣೆಯಲ್ಲಿ ಪ್ರತಿದಿನ ಸುಮಾರು 800 ಪ್ರಕರಣಗಳು ದಾಖಲಾಗುತ್ತಿವೆ; ಕ್ರಿಸ್ಮಸ್ ಮತ್ತು ಹೊಸ ವರ್ಷದ ವೇಳೆ ಅಪಘಾತಗಳು ಹೆಚ್ಚಾಗುತ್ತವೆ ಎಂದು ಪೊಲೀಸರು ಹೇಳುತ್ತಾರೆ."
         },
         {
           "q": "Which disease, also called monkey fever, caused a death in Shivamogga district?",
@@ -376,6 +376,12 @@
           "source": "https://www.nseindia.com/market-data/live-market-indices"
         },
         {
+          "id": "b-16",
+          "en": "Karnataka Power Corporation Limited and JSW Energy signed a joint venture and shareholders' agreement in the presence of Chief Minister D K Shivakumar on Wednesday to set up a 1,600 MW thermal power plant at Godhna in Chhattisgarh at an estimated cost of Rs 19,200 crore, expected to generate 11,913 million units a year. Officials called it a significant step towards meeting the state's future electricity demand and strengthening long-term energy security. With coal resources limited in Karnataka, the state had approved a pithead plant at Godhna in September 2008, but the project was held up by coal allocation, environmental clearances and mobilising finance. The project was accelerated through what officials described as the special intervention of Shivakumar and Energy Minister K J George.",
+          "kn": "ಚತ್ತೀಸಗಢದ ಗೋಧನಾದಲ್ಲಿ 1,600 ಮೆಗಾವಾಟ್ ಥರ್ಮಲ್ ವಿದ್ಯುತ್ ಸ್ಥಾವರ ಸ್ಥಾಪಿಸಲು ಕರ್ನಾಟಕ ವಿದ್ಯುತ್ ನಿಗಮ ಮತ್ತು ಜೆಎಸ್‌ಡಬ್ಲ್ಯು ಎನರ್ಜಿ ನಡುವೆ ಬುಧವಾರ ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಸಮ್ಮುಖದಲ್ಲಿ ಜಂಟಿ ಉದ್ಯಮ ಮತ್ತು ಷೇರುದಾರರ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಲಾಯಿತು. ಯೋಜನೆಯ ಅಂದಾಜು ವೆಚ್ಚ 19,200 ಕೋಟಿ ರೂಪಾಯಿ; ವರ್ಷಕ್ಕೆ 11,913 ಮಿಲಿಯನ್ ಯೂನಿಟ್ ವಿದ್ಯುತ್ ಉತ್ಪಾದನೆಯಾಗಲಿದೆ. ರಾಜ್ಯದ ಭವಿಷ್ಯದ ವಿದ್ಯುತ್ ಬೇಡಿಕೆ ಪೂರೈಸಲು ಮತ್ತು ದೀರ್ಘಕಾಲೀನ ಇಂಧನ ಭದ್ರತೆ ಬಲಪಡಿಸಲು ಇದು ಮಹತ್ವದ ಹೆಜ್ಜೆ ಎಂದು ಅಧಿಕಾರಿಗಳು ತಿಳಿಸಿದ್ದಾರೆ. ಕರ್ನಾಟಕದಲ್ಲಿ ಕಲ್ಲಿದ್ದಲು ಸಂಪನ್ಮೂಲ ಸೀಮಿತವಾಗಿರುವುದರಿಂದ 2008ರ ಸೆಪ್ಟೆಂಬರ್‌ನಲ್ಲೇ ಗೋಧನಾದಲ್ಲಿ ಗಣಿ ಬಳಿಯ ಥರ್ಮಲ್ ಸ್ಥಾವರ ಸ್ಥಾಪನೆಗೆ ರಾಜ್ಯ ಒಪ್ಪಿಗೆ ನೀಡಿತ್ತು; ಕಲ್ಲಿದ್ದಲು ಹಂಚಿಕೆ, ಪರಿಸರ ಅನುಮತಿ ಮತ್ತು ಹಣಕಾಸು ಸೇರಿದಂತೆ ಹಲವು ಸವಾಲುಗಳಿಂದ ಯೋಜನೆ ವಿಳಂಬವಾಗಿತ್ತು. ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ಮತ್ತು ಇಂಧನ ಸಚಿವ ಕೆ ಜೆ ಜಾರ್ಜ್ ಅವರ ವಿಶೇಷ ಮಧ್ಯಪ್ರವೇಶದಿಂದ ಯೋಜನೆಗೆ ವೇಗ ಸಿಕ್ಕಿದೆ ಎಂದು ಅಧಿಕಾರಿಗಳು ಹೇಳಿದ್ದಾರೆ.",
+          "source": "https://www.deccanherald.com/india/karnataka/karnataka-inks-pact-with-jsw-for-1600-mw-thermal-plant-in-chhattisgarh-4273038"
+        },
+        {
           "id": "b-15",
           "en": "The Atal Pension Yojana, the government's social security scheme run by the Pension Fund Regulatory and Development Authority, has crossed 10 crore total enrolments as of 16 December 2026. PIB said the scheme recorded its fastest single-year enrolment in 2026-27 with 1 crore subscribers, and that women accounted for 55.35 per cent of the enrolments in the year.",
           "kn": "ಪೆನ್ಷನ್ ಫಂಡ್ ನಿಯಂತ್ರಣ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ನಿರ್ವಹಿಸುವ ಸರ್ಕಾರದ ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಯೋಜನೆ ಅಟಲ್ ಪೆನ್ಷನ್ ಯೋಜನೆ, 2026ರ ಡಿಸೆಂಬರ್ 16ರವರೆಗೆ ಒಟ್ಟು 10 ಕೋಟಿ ದಾಖಲಾತಿಗಳನ್ನು ದಾಟಿ ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲು ಸಾಧಿಸಿದೆ. 2026-27ರಲ್ಲಿ ಒಂದೇ ವಷರದಲ್ಲಿ 1 ಕೋಟಿ ಚಂದಾದಾರರ ದಾಖಲಾತಿ ದಾಖಲಾಗಿದ್ದು ಇದು ಯೋಜನೆಯ ಆರಂಭದಿಂದ ಇಲ್ಲಿಯವರೆಗಿನ ವೇಗವಾದ ದಾಖಲಾತಿ ಎಂದು ಪಿಐಬಿ ತಿಳಿಸಿದೆ. ಈ ವಷರದ ಒಟ್ಟು ದಾಖಲಾತಿಗಳಲ್ಲಿ ಮಹಿಳೆಯರ ಪಾಲು ಶೇ.55.35.",
@@ -386,12 +392,6 @@
           "en": "Prime Minister Narendra Modi chaired a meeting of the Economic Advisory Council to the Prime Minister, which he said discussed using free trade agreements to unlock new opportunities, speeding up exports and widening access to global markets, sustaining India's high growth rate, carrying reforms further to raise competitiveness, and boosting investment, productivity and job creation. He posted about the meeting on X.",
           "kn": "ಪ್ರಧಾನಮಂತ್ರಿಗಳ ಆರ್ಥಿಕ ಸಲಹಾ ಮಂಡಳಿ (ಇಎಸಿ-ಪಿಎಂ) ಸಭೆಯ ಅಧ್ಯಕ್ಷತೆಯನ್ನು ಪ್ರಧಾನಮಂತ್ರಿ ನರೇಂದ್ರ ಮೋದಿ ವಹಿಸಿದರು. ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳ ಮೂಲಕ ಹೊಸ ಅವಕಾಶಗಳ ಬಳಕೆ, ರಫ್ತು ವೇಗವರ್ಧನೆ ಮತ್ತು ಜಾಗತಿಕ ಮಾರುಕತ್ತೆ ಪ್ರವೇಶ ವಿಸ್ತರಣೆ, ಭಾರತದ ಉನ್ನತ ಬೆಳವಣಿಗೆ ದರ ಉಳಿಸಿಕೊಳ್ಳುವುದು, ಸ್ಪರ್ಧಾತ್ಮಕತೆ ಹೆಚ್ಚಿಸಲು ಸುಧಾರಣೆಗಳನ್ನು ಮುಂದುವರಿಸುವುದು ಹಾಗೂ ಹೂಡಿಕೆ, ಉತ್ಪಾದಕತೆ ಮತ್ತು ಉದ್ಯೋಗ ಸೃಷ್ಟಿಗೆ ಒತ್ತು ನೀಡುವುದು — ಈ ವಿಷಯಗಳನ್ನು ಚರ್ಚಿಸಲಾಯಿತು ಎಂದು ಅವರು ಎಕ್ಸ್ ನಲ್ಲಿ ತಿಳಿಸಿದರು.",
           "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356301"
-        },
-        {
-          "id": "b-13",
-          "en": "India's industrial output growth slowed to 2.8 per cent in November from 14.2 per cent in October, pulled down by manufacturing and mining, official data showed on Monday. Mining and quarrying contracted 4.7 per cent, manufacturing grew 2.8 per cent, electricity and gas supply 9.8 per cent and water supply and waste management 5.1 per cent. Thirteen of 23 manufacturing industry groups recorded positive growth, led by motor vehicles at 8.8 per cent and electrical equipment at 15.3 per cent. For April to November industrial production grew 7.1 per cent against 4.1 per cent a year earlier, and the October figure was revised up from the 13.2 per cent provisional estimate.",
-          "kn": "ದೇಶದ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನಾ ಬೆಳವಣಿಗೆ ನವೆಂಬರ್‌ನಲ್ಲಿ ಶೇ.2.8ಕ್ಕೆ ಇಳಿದಿದೆ; ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಇದು ಶೇ.14.2 ಆಗಿತ್ತು. ತಯಾರಿಕೆ ಮತ್ತು ಗಣಿಗಾರಿಕೆ ಕ್ಷೇತ್ರಗಳ ಕಳಪೆ ಸಾಧನೆಯಿಂದ ಈ ಇಳಿಕೆ ಉಂಟಾಗಿದೆ ಎಂದು ಸೋಮವಾರ ಬಿಡುಗಡೆಯಾದ ಅಧಿಕೃತ ಅಂಕಿಅಂಶಗಳು ತಿಳಿಸಿವೆ. ಗಣಿಗಾರಿಕೆ ಮತ್ತು ಕ್ವಾರಿ ಚಟುವಟಿಕೆ ಶೇ.4.7 ಕುಸಿದರೆ, ತಯಾರಿಕೆ ಶೇ.2.8, ವಿದ್ಯುತ್ ಮತ್ತು ಅನಿಲ ಪೂರೈಕೆ ಶೇ.9.8 ಹಾಗೂ ನೀರು ಮತ್ತು ತ್ಯಾಜ್ಯ ನಿರ್ವಹಣೆ ಶೇ.5.1 ಬೆಳವಣಿಗೆ ದಾಖಲಿಸಿದೆ. 23 ತಯಾರಿಕಾ ಗುಂಪುಗಳಲ್ಲಿ 13 ಸಕಾರಾತ್ಮಕ ಬೆಳವಣಿಗೆ ಕಂಡಿವೆ; ಮೋಟಾರು ವಾಹನಗಳು ಶೇ.8.8, ವಿದ್ಯುತ್ ಉಪಕರಣಗಳು ಶೇ.15.3 ಬೆಳೆದಿವೆ. ಏಪ್ರಿಲ್‌ನಿಂದ ನವೆಂಬರ್‌ವರೆಗೆ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನೆ ಶೇ.7.1 ಬೆಳೆದಿದ್ದು, ಕಳೆದ ವರ್ಷ ಇದೇ ಅವಧಿಯಲ್ಲಿ ಶೇ.4.1 ಆಗಿತ್ತು. ಅಕ್ಟೋಬರ್‌ನ ಶೇ.13.2ರ ತಾತ್ಕಾಲಿಕ ಅಂದಾಜನ್ನು ಶೇ.14.2ಕ್ಕೆ ಪರಿಷ್ಕರಿಸಲಾಗಿದೆ.",
-          "source": "https://www.deccanherald.com/business/indias-industrial-production-growth-slips-to-28-in-november-govt-data-shows-4270018"
         },
         {
           "id": "b-8",
