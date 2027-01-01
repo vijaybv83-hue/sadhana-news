@@ -1,11 +1,17 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sections": [
     {
       "id": "karnataka",
       "name": "Karnataka",
       "name_kn": "ಕರ್ನಾಟಕ",
       "items": [
+        {
+          "id": "ka-48",
+          "en": "The Airports Authority of India will assess Harohalli as the fourth contender for Bengaluru's second greenfield airport, Infrastructure Development Minister M B Patil said. An AAI team will visit Bengaluru for an on-ground assessment of Harohalli, as it did for the three sites shortlisted earlier, while the Meinhardt-KPMG consortium assesses feasibility. Patil said the pros and cons of Harohalli were discussed at a meeting chaired by Chief Minister D K Shivakumar, that no timeline has been fixed, and that the location will be decided only after a comparative assessment of all four sites.",
+          "kn": "ಬೆಂಗಳೂರಿನ ಎರಡನೇ ಹಸಿರುಕ್ಷೇತ್ರ ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ನಾಲ್ಕನೇ ಸ್ಥಳವಾಗಿ ಹರೋಹಳ್ಳಿಯ ಸಾಧ್ಯತೆಯನ್ನು ಭಾರತೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ ಪ್ರಾಧಿಕಾರ (ಎಎಐ) ಪರಿಶೀಲಿಸಲಿದೆ ಎಂದು ಮೂಲಸೌಕರ್ಯ ಅಭಿವೃದ್ಧಿ ಸಚಿವ ಎಂ ಬಿ ಪಾಟೀಲ ತಿಳಿಸಿದರು. ಈಗಾಗಲೇ ಪಟ್ಟಿ ಮಾಡಿರುವ ಮೂರು ಸ್ಥಳಗಳಿಗೆ ಮಾಡಿದಂತೆ ಹರೋಹಳ್ಳಿಯ ನೆಲದ ಮೇಲಿನ ಪರಿಶೀಲನೆಗೆ ಎಎಐ ತಂಡ ಬೆಂಗಳೂರಿಗೆ ಬರಲಿದೆ; ಈ ನಡುವೆ ಮೆನ್‌ಹಾರ್ಟ್-ಕೆಪಿಎಂಜಿ ಒಕ್ಕೂಟವೂ ಸಾಧ್ಯತೆ ಪರಿಶೀಲನೆ ನಡೆಸಲಿದೆ. ಹರೋಹಳ್ಳಿಯ ಅನುಕೂಲ ಮತ್ತು ಅನಾನುಕೂಲಗಳ ಬಗ್ಗೆ ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ ಅಧ್ಯಕ್ಷತೆಯ ಸಭೆಯಲ್ಲಿ ಚರ್ಚೆಯಾಗಿದೆ; ಯಾವುದೇ ಗಡುವು ನಿಗದಿಯಾಗಿಲ್ಲ ಮತ್ತು ನಾಲ್ಕೂ ಸ್ಥಳಗಳ ತುಲನಾತ್ಮಕ ಪರಿಶೀಲನೆಯ ನಂತರವೇ ಸ್ಥಳದ ಬಗ್ಗೆ ನಿರ್ಧಾರವಾಗುತ್ತದೆ ಎಂದು ಸಚಿವರು ಹೇಳಿದರು.",
+          "source": "https://www.deccanherald.com/india/karnataka/bengaluru/aai-to-inspect-harohalli-as-fourth-contender-for-bengalurus-second-airport-m-b-patil-4273991"
+        },
         {
           "id": "ka-47",
           "en": "For the first time in Karnataka, the police have launched a special drive against drunk driving on state and national highways, ahead of the New Year. The drive began on 27 December and close to 800 cases are being reported every day. The decision followed the police observation that accidents rise during Christmas and New Year celebrations. On national highways in the state, accidents rose from about 11,462 in 2021 to around 14,000 in 2025 and fatalities from 3,487 to 4,392, while fatalities on state highways rose from 2,777 in 2021 to 3,272 in 2025. Director General of Police M A Saleem said drunk driving on highways is more dangerous and needs more attention.",
@@ -35,12 +41,6 @@
           "en": "Health Minister U T Khader said a woman of about 54 from Sagar taluk in Shivamogga district has died of Kyasanur Forest Disease, also called monkey fever, and that nine KFD patients are under treatment. Speaking to reporters in Thirthahalli on Wednesday, he said there is no need to panic and asked people living in villages near forests to use DMP oil on exposed parts of the body when they go out, and to see a doctor and get a blood test immediately if they develop fever, since early detection helps treatment. Private ambulances will be used to move patients to hospital quickly, he said. Khader said the ICMR is conducting clinical trials of a KFD vaccine and that he has discussed it with the Union Health Minister, and that a team of doctors has been set up to find out why patients are being shifted to the KMC hospital in Manipal when the district has the McGann hospital in Shivamogga.",
           "kn": "ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಯ ಸಾಗರ ತಾಲ್ಲೂಕಿನ ಸುಮಾರು 54 ವರ್ಷದ ಮಹಿಳೆಯೊಬ್ಬರು ಕ್ಯಾಸನೂರು ಅರಣ್ಯ ರೋಗ (ಕೆಎಫ್ಡಿ), ಅಂದರೆ ಮಂಕಿ ಫೀವರ್ನಿಂದ ಮೃತಪಟ್ಟಿದ್ದಾರೆ; ಒಂಬತ್ತು ಕೆಎಫ್ಡಿ ರೋಗಿಗಳು ಚಿಕಿತ್ಸೆ ಪಡೆಯುತ್ತಿದ್ದಾರೆ ಎಂದು ಆರೋಗ್ಯ ಸಚಿವ ಯು ಟಿ ಖಾದರ್ ತಿಳಿಸಿದರು. ಬುಧವಾರ ತೀರ್ಥಹಳ್ಳಿಯಲ್ಲಿ ಸುದ್ದಿಗಾರರೊಂದಿಗೆ ಮಾತನಾಡಿದ ಅವರು, ಆತಂಕಪಡಬೇಕಿಲ್ಲ ಎಂದು ಹೇಳಿದರು. ಅರಣ್ಯ ಪ್ರದೇಶಗಳ ಸಮೀಪದ ಹಳ್ಳಿಗಳಲ್ಲಿ ವಾಸಿಸುವವರು ಹೊರಗೆ ಹೋಗುವಾಗ ದೇಹದ ತೆರೆದ ಭಾಗಗಳಿಗೆ ಡಿಎಂಪಿ ಎಣ್ಣೆ ಹಚ್ಚಿಕೊಳ್ಳಬೇಕು; ಜ್ವರ ಬಂದರೆ ತಕ್ಷಣ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ ರಕ್ತ ಪರೀಕ್ಷೆ ಮಾಡಿಸಬೇಕು ಎಂದು ಸೂಚಿಸಿದರು. ಬೇಗ ರೋಗ ಪತ್ತೆಯಾದರೆ ಚಿಕಿತ್ಸೆ ಸುಲಭವಾಗುತ್ತದೆ ಎಂದರು. ರೋಗಿಗಳನ್ನು ತಕ್ಷಣ ಆಸ್ಪತ್ರೆಗೆ ಸಾಗಿಸಲು ಖಾಸಗಿ ಆಂಬ್ಯುಲೆನ್ಸ್ಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ ಎಂದರು. ಕೆಎಫ್ಡಿ ಲಸಿಕೆಗೆ ಐಸಿಎಂಆರ್ ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗ ನಡೆಸುತ್ತಿದ್ದು ಶೀಘ್ರದಲ್ಲೇ ಲಸಿಕೆ ಬರಲಿದೆ ಎಂದು ಕೇಂದ್ರ ಆರೋಗ್ಯ ಸಚಿವರೊಂದಿಗೆ ಚರ್ಚಿಸಿರುವುದಾಗಿ ತಿಳಿಸಿದರು. ಶಿವಮೊಗ್ಗದಲ್ಲಿ ಜಿಲ್ಲಾ ಮೆಗ್ಗಾನ್ ಆಸ್ಪತ್ರೆ ಇದ್ದರೂ ರೋಗಿಗಳನ್ನು ಮಣಿಪಾಲದ ಕೆಎಂಸಿ ಆಸ್ಪತ್ರೆಗೆ ಕಳುಹಿಸುತ್ತಿರುವ ಕಾರಣ ತಿಳಿಯಲು ವೈದ್ಯರ ತಂಡ ರಚಿಸಲಾಗಿದೆ ಎಂದರು.",
           "source": "https://www.deccanherald.com/india/karnataka/health-minister-ut-khader-confirms-monkey-fever-death-in-karnatakas-thirthahalli-4272228"
-        },
-        {
-          "id": "ka-42",
-          "en": "Bengaluru City Police Commissioner R Hitendra has warned that photographing or recording videos of women and children without their consent during New Year celebrations, and sharing such content on social media, amounts to a violation of privacy and will invite legal action. Appealing to the public to respect the privacy and dignity of women and children, he said the police would act strictly against those found recording and circulating photographs or videos without permission, and that such behaviour would not be tolerated during public celebrations when large crowds gather across the city. Anyone who witnesses an offence can record it and submit the evidence to the nearest police station, he said. Hitendra added that specialised police teams, including the Channapatna team, would be deployed as part of the security arrangements for the celebrations.",
-          "kn": "ಹೊಸ ವರ್ಷದ ಆಚರಣೆಗಳ ವೇಳೆ ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳ ಫೋಟೋ ಅಥವಾ ವಿಡಿಯೋ ಅವರ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ತೆಗೆಯುವುದು ಮತ್ತು ಅಂತಹ ವಿಷಯವನ್ನು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳುವುದು ಗೋಪ್ಯತಾ ಉಲ್ಲಂಘನೆಯಾಗಿದ್ದು ಕಾನೂನು ಕ್ರಮಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ ಎಂದು ಬೆಂಗಳೂರು ನಗರ ಪೊಲೀಸ್ ಆಯುಕ್ತ ಆರ್ ಹಿತೇಂದ್ರ ಎಚ್ಚರಿಸಿದ್ದಾರೆ. ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳ ಗೋಪ್ಯತೆ ಹಾಗೂ ಘನತೆಯನ್ನು ಗೌರವಿಸುವಂತೆ ಜನರಿಗೆ ಮನವಿ ಮಾಡಿದ ಅವರು, ಅನುಮತಿ ಇಲ್ಲದೆ ಚಿತ್ರ ಅಥವಾ ವಿಡಿಯೋ ತೆಗೆದು ಹಂಚುವವರ ವಿರುದ್ಧ ಕಠಿಣ ಕ್ರಮ ತೆಗೆದುಕೊಳ್ಳಲಾಗುತ್ತದೆ ಎಂದರು. ನಗರದಲ್ಲಿ ದೊಡ್ಡ ಗುಂಪು ಸೇರುವ ಸಾರ್ವಜನಿಕ ಆಚರಣೆಗಳ ವೇಳೆ ಇಂತಹ ನಡವಳಿಕೆಯನ್ನು ಸಹಿಸಲಾಗುವುದಿಲ್ಲ ಎಂದು ಅವರು ಹೇಳಿದರು. ಯಾರಾದರೂ ಅಪರಾಧ ನಡೆಯುವುದನ್ನು ಕಂಡರೆ ಅದನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ ಹತ್ತಿರದ ಪೊಲೀಸ್ ಠಾಣೆಗೆ ಸಾಕ್ಷ್ಯವಾಗಿ ನೀಡಬಹುದು ಎಂದು ಅವರು ತಿಳಿಸಿದರು. ಆಚರಣೆಗಳ ಸುರಕ್ಷತೆಗಾಗಿ ಚನ್ನಪಟ್ಟಣ ತಂಡ ಸೇರಿದಂತೆ ವಿಶೇಷ ಪೊಲೀಸ್ ತಂಡಗಳನ್ನು ನಿಯೋಜಿಸಲಾಗುವುದು ಎಂದು ಹಿತೇಂದ್ರ ಹೇಳಿದರು.",
-          "source": "https://www.deccanherald.com/india/karnataka/bengaluru/top-cop-warns-against-photographing-women-children-without-consent-during-new-year-celebrations-4272160"
         }
       ],
       "quiz": [
@@ -64,23 +64,23 @@
           "why_kn": "ಪದದ ಸ್ವರೂಪ, ಸಂದರ್ಭ, ಮಾತನಾಡಿದವರ ಉದ್ದೇಶ ಮತ್ತು ಬಳಸಿದ ರೀತಿ ನಿರ್ಣಾಯಕ ಎಂದು ನ್ಯಾಯಮೂರ್ತಿ ರಾಜೇಶ್ ರೈ ಕೆ ಹೇಳಿದರು; ಮಂಗಳೂರಿನ ಪ್ರಕರಣದ ಕ್ರಮವನ್ನು ರದ್ದು ಮಾಡಲಾಯಿತು."
         },
         {
-          "q": "What did Bengaluru Police Commissioner R Hitendra warn the public against during New Year celebrations?",
+          "q": "Which site will the Airports Authority of India assess as the fourth contender for Bengaluru's second airport?",
           "options": [
-            "Photographing or recording women and children without consent",
-            "Carrying bags into MG Road",
-            "Using private vehicles after midnight",
-            "Gathering on Brigade Road"
+            "Harohalli",
+            "Devanahalli",
+            "Bidadi",
+            "Tumakuru"
           ],
           "answer": 0,
-          "why": "He said sharing such content amounts to a privacy violation and would invite legal action, and that anyone who witnesses an offence can record it and give the evidence to the nearest police station.",
-          "q_kn": "ಹೊಸ ವರ್ಷದ ಆಚರಣೆಗಳ ವೇಳೆ ಯಾವ ನಡವಳಿಕೆಯ ವಿರುದ್ಧ ಬೆಂಗಳೂರು ಪೊಲೀಸ್ ಆಯುಕ್ತ ಆರ್ ಹಿತೇಂದ್ರ ಎಚ್ಚರಿಕೆ ನೀಡಿದರು?",
+          "why": "Infrastructure Minister M B Patil said an AAI team will visit Bengaluru to assess Harohalli on the ground, as it did for the three sites shortlisted earlier, while the Meinhardt-KPMG consortium assesses feasibility. No timeline is fixed and the location will be chosen after comparing all four sites.",
+          "q_kn": "ಬೆಂಗಳೂರಿನ ಎರಡನೇ ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ನಾಲ್ಕನೇ ಸ್ಪರ್ಧಿಯಾಗಿ ಭಾರತೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ ಪ್ರಾಧಿಕಾರ ಯಾವ ಸ್ಥಳವನ್ನು ಪರಿಶೀಲಿಸಲಿದೆ?",
           "options_kn": [
-            "ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳನ್ನು ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ಚಿತ್ರೀಕರಿಸುವುದು",
-            "ಎಂಜಿ ರಸ್ತೆಗೆ ಚೀಲ ತೆಗೆದುಕೊಂಡು ಹೋಗುವುದು",
-            "ಮಧ್ಯರಾತ್ರಿಯ ನಂತರ ಖಾಸಗಿ ವಾಹನ ಬಳಸುವುದು",
-            "ಬ್ರಿಗೇಡ್ ರಸ್ತೆಯಲ್ಲಿ ಸೇರುವುದು"
+            "ಹರೋಹಳ್ಳಿ",
+            "ದೇವನಹಳ್ಳಿ",
+            "ಬಿಡದಿ",
+            "ತುಮಕೂರು"
           ],
-          "why_kn": "ಅನುಮತಿ ಇಲ್ಲದೆ ಚಿತ್ರ ಅಥವಾ ವಿಡಿಯೋ ತೆಗೆದು ಹಂಚುವುದು ಗೋಪ್ಯತಾ ಉಲ್ಲಂಘನೆಯಾಗಿದ್ದು ಕಾನೂನು ಕ್ರಮಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ ಎಂದು ಅವರು ಹೇಳಿದರು; ಅಪರಾಧ ಕಂಡವರು ಅದನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ ಹತ್ತಿರದ ಠಾಣೆಗೆ ಸಾಕ್ಷ್ಯ ನೀಡಬಹುದು."
+          "why_kn": "ಈಗಾಗಲೇ ಪಟ್ಟಿ ಮಾಡಿದ ಮೂರು ಸ್ಥಳಗಳಿಗೆ ಮಾಡಿದಂತೆ ಹರೋಹಳ್ಳಿಯ ನೆಲದ ಮೇಲಿನ ಪರಿಶೀಲನೆಗೆ ಎಎಐ ತಂಡ ಬೆಂಗಳೂರಿಗೆ ಬರಲಿದೆ ಎಂದು ಸಚಿವ ಎಂ ಬಿ ಪಾಟೀಲ ಹೇಳಿದರು; ಮೆನ್‌ಹಾರ್ಟ್-ಕೆಪಿಎಂಜಿ ಒಕ್ಕೂಟವೂ ಸಾಧ್ಯತೆ ಪರಿಶೀಲಿಸಲಿದೆ. ಗಡುವು ನಿಗದಿಯಾಗಿಲ್ಲ; ನಾಲ್ಕೂ ಸ್ಥಳಗಳ ಹೋಲಿಕೆಯ ನಂತರ ನಿರ್ಧಾರ."
         },
         {
           "q": "Which special drive has Karnataka police launched for the first time, ahead of the New Year?",
@@ -128,6 +128,12 @@
       "name_kn": "ರಾಷ್ಟ್ರೀಯ",
       "items": [
         {
+          "id": "n-74",
+          "en": "Delhi's annual average air quality index in 2026 was 187, the lowest since 2018 other than the Covid year of 2020, when it was 185, the Commission for Air Quality Management said. The capital had only two days in the 'severe to very severe' category during the year. Delhi's average AQI was 225 in 2018, 215 in 2019, 209 in 2021 and 2022, 204 in 2023, 209 in 2024 and 201 in 2025. The commission, set up in 2021, said its directions and orders had helped bring down pollution in Delhi and the National Capital Region.",
+          "kn": "2026ರಲ್ಲಿ ದೆಹಲಿಯ ವಾರ್ಷಿಕ ಸರಾಸರಿ ವಾಯು ಗುಣಮಟ್ಟ ಸೂಚ್ಯಂಕ (ಎಕ್ಯೂಐ) 187 ಆಗಿದ್ದು, ಕೋವಿಡ್ ವರ್ಷ 2020ರ 185 ಹೊರತುಪಡಿಸಿ 2018ರ ನಂತರ ಅತ್ಯಂತ ಕಡಿಮೆ ಎಂದು ವಾಯು ಗುಣಮಟ್ಟ ನಿರ್ವಹಣಾ ಆಯೋಗ (ಸಿಎಕ್ಯೂಎಂ) ತಿಳಿಸಿದೆ. ವರ್ಷದಲ್ಲಿ ರಾಜಧಾನಿಯಲ್ಲಿ 'ತೀವ್ರದಿಂದ ಅತಿ ತೀವ್ರ' ವರ್ಗದಲ್ಲಿ ಕೇವಲ ಎರಡು ದಿನಗಳಿದ್ದವು. ದೆಹಲಿಯ ಸರಾಸರಿ ಎಕ್ಯೂಐ 2018ರಲ್ಲಿ 225, 2019ರಲ್ಲಿ 215, 2021 ಮತ್ತು 2022ರಲ್ಲಿ 209, 2023ರಲ್ಲಿ 204, 2024ರಲ್ಲಿ 209 ಮತ್ತು 2025ರಲ್ಲಿ 201 ಆಗಿತ್ತು. 2021ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ಆಯೋಗ ತನ್ನ ನಿರ್ದೇಶನಗಳು ಮತ್ತು ಆದೇಶಗಳ ಮೂಲಕ ದೆಹಲಿ ಹಾಗೂ ರಾಷ್ಟ್ರೀಯ ರಾಜಧಾನಿ ಪ್ರದೇಶದಲ್ಲಿ ಮಾಲಿನ್ಯ ಕಡಿಮೆ ಮಾಡಲು ಸಹಕರಿಸಿದೆ ಎಂದು ತಿಳಿಸಿದೆ.",
+          "source": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357893"
+        },
+        {
           "id": "n-73",
           "en": "The year 2026 was India's hottest since meteorological record-keeping began in 1901, the India Meteorological Department said, with the annual average temperature 0.67 degrees Celsius above normal. For the southern peninsula, both maximum and mean temperatures were the highest in 126 years. The rise was sharpest in the post-monsoon months of October to December because of El Nino. The four previous hottest years were 2024 (0.65 degrees above normal), 2016 (0.54), 2009 (0.40) and 2010 (0.39), all within the last two decades. IMD expects January to be warmer than normal across most of the country except Punjab, Haryana and parts of east India, with a warm month likely in Karnataka and the rest of the south and little cold-wave activity outside Ladakh and isolated parts of east India.",
           "kn": "1901ರಲ್ಲಿ ಹವಾಮಾನ ದಾಖಲೆ ಆರಂಭವಾದ ನಂತರ ಭಾರತದ ಅತ್ಯಂತ ಬಿಸಿಯ ವರ್ಷ 2026 ಎಂದು ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆ (ಐಎಂಡಿ) ತಿಳಿಸಿದೆ. ವಾರ್ಷಿಕ ಸರಾಸರಿ ತಾಪಮಾನ ಸಾಮಾನ್ಯಕ್ಕಿಂತ 0.67 ಡಿಗ್ರಿ ಸೆಲ್ಸಿಯಸ್ ಹೆಚ್ಚಿತ್ತು. ದಕ್ಷಿಣ ಭಾರತದ ಭೂಭಾಗದಲ್ಲಿ ಗರಿಷ್ಠ ಮತ್ತು ಸರಾಸರಿ ತಾಪಮಾನ 126 ವರ್ಷಗಳಲ್ಲೇ ಅತ್ಯಧಿಕವಾಗಿತ್ತು. ಎಲ್ ನಿನೋ ಪರಿಣಾಮದಿಂದ ಅಕ್ಟೋಬರ್‌ನಿಂದ ಡಿಸೆಂಬರ್‌ವರೆಗಿನ ಮುಂಗಾರು ನಂತರದ ತಿಂಗಳುಗಳಲ್ಲಿ ಏರಿಕೆ ಅತಿ ಹೆಚ್ಚಿತ್ತು. ಹಿಂದಿನ ನಾಲ್ಕು ಅತ್ಯಂತ ಬಿಸಿಯ ವರ್ಷಗಳು: 2024 (ಸಾಮಾನ್ಯಕ್ಕಿಂತ 0.65 ಡಿಗ್ರಿ), 2016 (0.54), 2009 (0.40) ಮತ್ತು 2010 (0.39); ಇವೆಲ್ಲವೂ ಕಳೆದ ಎರಡು ದಶಕಗಳಲ್ಲೇ. ಪಂಜಾಬ್, ಹರಿಯಾಣ ಮತ್ತು ಪೂರ್ವ ಭಾರತದ ಕೆಲವು ಭಾಗಗಳನ್ನು ಹೊರತುಪಡಿಸಿ ದೇಶದ ಬಹುತೇಕ ಭಾಗಗಳಲ್ಲಿ ಜನವರಿಯೂ ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಬೆಚ್ಚಗಿರಲಿದೆ ಎಂದು ಐಎಂಡಿ ಮುನ್ಸೂಚನೆ ನೀಡಿದೆ; ಕರ್ನಾಟಕ ಸೇರಿದಂತೆ ದಕ್ಷಿಣ ರಾಜ್ಯಗಳಲ್ಲಿ ಹಗಲು ಬಿಸಿಯಾಗಿದ್ದು ರಾತ್ರಿ ತಣ್ಣಗಾಗದಿರಬಹುದು. ಲಡಾಖ್ ಮತ್ತು ಪೂರ್ವ ಭಾರತದ ಕೆಲವು ಪ್ರದೇಶಗಳನ್ನು ಬಿಟ್ಟು ಬೇರೆಡೆ ಶೀತಗಾಳಿ ಅಲೆಯ ದಿನಗಳು ಹೆಚ್ಚಾಗುವ ಸಾಧ್ಯತೆ ಕಡಿಮೆ.",
@@ -156,12 +162,6 @@
           "en": "Thirty-one bodies have been pulled out, one child rescued and many people are still trapped after a massive avalanche buried Gund Gul Sheikh village in Gurez, about 200 km from Srinagar along the Line of Control, police said. The village has a population of only 63 and had been hit by minor avalanches through the week. Union Minister Jitendra Singh, the Udhampur MP, said more than 65 people had been killed and that a breakdown in the mobile network delayed word of the disaster; he said the avalanche struck two or three days ago, while officials said the wall of snow came down on Thursday morning. Chief Minister Omar Abdullah met Union Home Minister Amit Shah in New Delhi and sought additional NDRF teams, machinery and helicopters. Prime Minister Narendra Modi announced an ex gratia of Rs 2 lakh from the Prime Minister's National Relief Fund to the next of kin of each person killed and Rs 50,000 for the injured. Heavy snow has hampered the operation, with police saying helicopters could not land at the village, though the Indian Air Force airlifted 87 personnel on Thursday, including 36 people evacuated from Gurez to Sonarwein and 20 NDRF personnel flown from Srinagar to Sonarwein. The NDRF and the Army are jointly leading the search.",
           "kn": "ನಿಯಂತ್ರಣ ರೇಖೆ ಸಮೀಪ ಶ್ರೀನಗರದಿಂದ ಸುಮಾರು 200 ಕಿ.ಮೀ. ದೂರದ ಗುರೆಜ್‌ನ ಗುಂಡ್ ಗುಲ್ ಶೇಖ್ ಗ್ರಾಮದಲ್ಲಿ ಭಾರೀ ಹಿಮಪಾತ ಸಂಭವಿಸಿ 31 ಮೃತದೇಹಗಳನ್ನು ಹೊರತೆಗೆಯಲಾಗಿದ್ದು, ಓರ್ವ ಮಗುವನ್ನು ರಕ್ಷಿಸಲಾಗಿದೆ; ಇನ್ನೂ ಅನೇಕರು ಹಿಮದಡಿ ಸಿಲುಕಿದ್ದಾರೆ ಎಂದು ಪೊಲೀಸರು ತಿಳಿಸಿದರು. ಕೇವಲ 63 ಜನರ ವಸತಿಯ ಈ ಗ್ರಾಮಕ್ಕೆ ಕಳೆದ ವಾರವಿಡೀ ಸಣ್ಣ ಹಿಮಪಾತಗಳು ಸಂಭವಿಸಿದ್ದವು. 65ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ ಎಂದು ಕೇಂದ್ರ ಸಚಿವ ಜಿತೇಂದ್ರ ಸಿಂಗ್ ಹೇಳಿದ್ದು, ಮೊಬೈಲ್ ಜಾಲ ಕುಸಿದ ಕಾರಣ ದುರಂತದ ಮಾಹಿತಿ ತಡವಾಗಿ ತಲುಪಿತು ಎಂದರು. ಹಿಮಪಾತ ಎರಡು-ಮೂರು ದಿನಗಳ ಹಿಂದೆ ಸಂಭವಿಸಿದೆ ಎಂದು ಸಚಿವರು ಹೇಳಿದರೆ, ಗುರುವಾರ ಬೆಳಗ್ಗೆ ಹಿಮರಾಶಿ ಧಾವಿಸಿ ಬಂದಿತು ಎಂದು ಅಧಿಕಾರಿಗಳು ತಿಳಿಸಿದರು. ಮುಖ್ಯಮಂತ್ರಿ ಒಮರ್ ಅಬ್ದುಲ್ಲಾ ಅವರು ನವದೆಹಲಿಯಲ್ಲಿ ಕೇಂದ್ರ ಗೃಹ ಸಚಿವ ಅಮಿತ್ ಶಾ ಅವರನ್ನು ಭೇಟಿಯಾಗಿ ಹೆಚ್ಚುವರಿ ಎನ್‌ಡಿಆರ್‌ಎಫ್ ತಂಡಗಳು, ಯಂತ್ರೋಪಕರಣ ಮತ್ತು ಹೆಲಿಕಾಪ್ಟರ್‌ಗಳನ್ನು ಕೋರಿದರು. ಮೃತರ ಕುಟುಂಬಗಳಿಗೆ ಪ್ರಧಾನ ಮಂತ್ರಿ ರಾಷ್ಟ್ರೀಯ ಪರಿಹಾರ ನಿಧಿಯಿಂದ ತಲಾ 2 ಲಕ್ಷ ರೂಪಾಯಿ ಮತ್ತು ಗಾಯಾಳುಗಳಿಗೆ 50,000 ರೂಪಾಯಿ ಪರಿಹಾರ ಘೋಷಿಸಿರುವುದಾಗಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ತಿಳಿಸಿದರು. ಸ್ಥಳದಲ್ಲಿ ಹೆಲಿಕಾಪ್ಟರ್‌ಗಳು ಇಳಿಯಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂದು ಪೊಲೀಸರು ಹೇಳಿದ್ದರೂ ಭಾರೀ ಹಿಮದ ನಡುವೆ ಭಾರತೀಯ ವಾಯುಪಡೆ ಗುರುವಾರ 87 ಸಿಬ್ಬಂದಿಯನ್ನು ಸಾಗಿಸಿತು; ಅದರಲ್ಲಿ ಗುರೆಜ್‌ನಿಂದ ಸೋನರ್ವೇಯಿನ್‌ಗೆ ಸ್ಥಳಾಂತರಿಸಲಾದ 36 ಮಂದಿ ಮತ್ತು ಶ್ರೀನಗರದಿಂದ ಸೋನರ್ವೇಯಿನ್‌ಗೆ ಕರೆತರಲಾದ 20 ಎನ್‌ಡಿಆರ್‌ಎಫ್ ಸಿಬ್ಬಂದಿ ಸೇರಿದ್ದಾರೆ. ಎನ್‌ಡಿಆರ್‌ಎಫ್ ಮತ್ತು ಸೇನೆ ಜಂಟಿಯಾಗಿ ಹುಡುಕಾಟ ನಡೆಸುತ್ತಿವೆ.",
           "source": "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanche-31-bodies-recovered-one-child-rescued-many-trapped-4273541"
-        },
-        {
-          "id": "n-68",
-          "en": "The government has stepped up regulatory measures against the misuse, unauthorised sale and illegal diversion of medicines with potential for abuse, and the Ministry of Health and Family Welfare has asked all states and Union Territories to intensify inspections, strengthen surveillance and enforce the rules strictly. The ministry said Narcotic Drugs and Psychotropic Substances can be dispensed only through physical pharmacies holding the requisite licence for their sale, and that online sale or delivery of NDPS drugs is not permitted. Union Health Secretary Punya Salila Srivastava has written to the Chief Secretaries of states and Union Territories and to Advisors to Administrators of UTs, seeking their personal intervention to strengthen oversight of the pharmaceutical supply chain and ensure coordinated enforcement by drug regulators and the Narcotics Control Bureau.",
-          "kn": "ಅಬ್ಯೂಸ್ ಆಗುವ ಸಾಧ್ಯತೆಯಿರುವ ಔಷಧಿಗಳ ದುರುಪಯೋಗ, ಅನಧಿಕೃತ ಮಾರಾಟ ಮತ್ತು ಕಳ್ಳಸಾಗಣೆ ತಡೆಯಲು ಸರ್ಕಾರ ನಿಯಂತ್ರಣ ಕ್ರಮಗಳನ್ನು ತೀವ್ರಗೊಳಿಸಿದೆ. ಎಲ್ಲಾ ರಾಜ್ಯಗಳು ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳಿಗೆ ತಪಾಸಣೆ ಹೆಚ್ಚಿಸಿ, ಕಣ್ಗಾವಲು ಬಲಪಡಿಸಿ ಮತ್ತು ನಿಯಮಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಜಾರಿಗೊಳಿಸುವಂತೆ ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ ಸೂಚಿಸಿದೆ. ಮಾದಕ ದ್ರವ್ಯ ಮತ್ತು ಮನೋವಿಕಾರಿ ವಸ್ತುಗಳನ್ನು (ಎನ್‌ಡಿಪಿಎಸ್) ಮಾರಾಟಕ್ಕೆ ಅಗತ್ಯ ಪರವಾನಗಿ ಹೊಂದಿರುವ ಭೌತಿಕ ಔಷಧಾಲಯಗಳ ಮೂಲಕ ಮಾತ್ರ ನೀಡಬಹುದು; ಅಂತಹ ಔಷಧಿಗಳ ಆನ್‌ಲೈನ್ ಮಾರಾಟ ಅಥವಾ ತಲುಪಿಸುವಿಕೆಗೆ ಅನುಮತಿ ಇಲ್ಲ ಎಂದು ಸಚಿವಾಲಯ ಒತ್ತಿ ಹೇಳಿದೆ. ಈ ಬಗ್ಗೆ ಕೇಂದ್ರ ಆರೋಗ್ಯ ಕಾರ್ಯದರ್ಶಿ ಪುನ್ಯ ಸಲೀಲಾ ಶ್ರೀವಾಸ್ತವ ಅವರು ರಾಜ್ಯಗಳು ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳಿಗೆ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ. ಔಷಧ ಪೂರೈಕೆ ಸರಪಳಿಯ ಮೇಲಿನ ನಿಯಂತ್ರಣ ಬಲಪಡಿಸಲು ಮತ್ತು ಔಷಧ ನಿಯಂತ್ರಣ ಪ್ರಾಧಿಕಾರಗಳು ಹಾಗೂ ಮಾದಕ ದ್ರವ್ಯ ನಿಯಂತ್ರಣ ಬ್ಯೂರೋದ ಸಮನ್ವಯ ಜಾರಿಗೆ ಅವರ ವೈಯಕ್ತಿಕ ಮಧ್ಯಪ್ರವೇಶ ಕೋರಿದ್ದಾರೆ.",
-          "source": "https://newsonair.gov.in/govt-reiterates-prohibition-on-online-sale-delivery-of-ndps-drugs/"
         }
       ],
       "quiz": [
@@ -204,23 +204,23 @@
           "why_kn": "ಉತ್ತರ ಕಾಶ್ಮೀರದ ಗುರೆಜ್ ಕಣಿವೆಯ 63 ಜನರ ಈ ಗ್ರಾಮ ಗುರುವಾರ ಬೆಳಗ್ಗೆ ಹಿಮದಡಿ ಹೂತಿತು. 31 ಮೃತದೇಹಗಳು ಪತ್ತೆಯಾಗಿ ಓರ್ವ ಮಗು ರಕ್ಷಣೆ ಪಡೆದಿದೆ ಎಂದು ಪೊಲೀಸರು ಹೇಳಿದರೆ, 65ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ ಎಂದು ಕೇಂದ್ರ ಸಚಿವ ಜಿತೇಂದ್ರ ಸಿಂಗ್ ತಿಳಿಸಿದರು; ಜಾಲ ಕುಸಿತದಿಂದ ಮಾಹಿತಿ ತಡವಾಯಿತು ಎಂದರು."
         },
         {
-          "q": "How can NDPS drugs be dispensed, according to the Health Ministry?",
+          "q": "What was Delhi's average air quality index for 2026?",
           "options": [
-            "Only through physical pharmacies holding the required licence",
-            "Through any online pharmacy",
-            "Through licensed e-pharmacies with a prescription",
-            "Through government hospitals only"
+            "187",
+            "201",
+            "209",
+            "225"
           ],
           "answer": 0,
-          "why": "The ministry said NDPS drugs can be dispensed only through physical pharmacies with the requisite licence and that online sale or delivery is not permitted; the Health Secretary wrote to Chief Secretaries of states and UTs.",
-          "q_kn": "ಆರೋಗ್ಯ ಸಚಿವಾಲಯದ ಪ್ರಕಾರ ಎನ್‌ಡಿಪಿಎಸ್ ಔಷಧಿಗಳನ್ನು ಹೇಗೆ ನೀಡಬಹುದು?",
+          "why": "The Commission for Air Quality Management said Delhi's annual average AQI was 187 in 2026, the lowest since 2018 apart from the Covid year of 2020, when it was 185. The capital had only two days in the 'severe to very severe' category.",
+          "q_kn": "2026ರಲ್ಲಿ ದೆಹಲಿಯ ಸರಾಸರಿ ವಾಯು ಗುಣಮಟ್ಟ ಸೂಚ್ಯಂಕ ಎಷ್ಟಿತ್ತು?",
           "options_kn": [
-            "ಅಗತ್ಯ ಪರವಾನಗಿ ಹೊಂದಿರುವ ಭೌತಿಕ ಔಷಧಾಲಯಗಳ ಮೂಲಕ ಮಾತ್ರ",
-            "ಯಾವುದೇ ಆನ್‌ಲೈನ್ ಔಷಧಾಲಯದ ಮೂಲಕ",
-            "ಚೀಟಿ ಇರುವ ಪರವಾನಗಿ ಪಡೆದ ಇ-ಔಷಧಾಲಯಗಳ ಮೂಲಕ",
-            "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಗಳ ಮೂಲಕ ಮಾತ್ರ"
+            "187",
+            "201",
+            "209",
+            "225"
           ],
-          "why_kn": "ಅಗತ್ಯ ಪರವಾನಗಿ ಹೊಂದಿರುವ ಭೌತಿಕ ಔಷಧಾಲಯಗಳ ಮೂಲಕ ಮಾತ್ರ ಎನ್‌ಡಿಪಿಎಸ್ ಔಷಧಿಗಳನ್ನು ನೀಡಬಹುದು; ಆನ್‌ಲೈನ್ ಮಾರಾಟ ಅಥವಾ ತಲುಪಿಸುವಿಕೆಗೆ ಅನುಮತಿ ಇಲ್ಲ ಎಂದು ಸಚಿವಾಲಯ ಹೇಳಿದೆ. ಕೇಂದ್ರ ಆರೋಗ್ಯ ಕಾರ್ಯದರ್ಶಿ ರಾಜ್ಯಗಳಿಗೆ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ."
+          "why_kn": "2026ರಲ್ಲಿ ದೆಹಲಿಯ ವಾರ್ಷಿಕ ಸರಾಸರಿ ಎಕ್ಯೂಐ 187 ಆಗಿತ್ತು; ಕೋವಿಡ್ ವರ್ಷ 2020ರ 185 ಹೊರತುಪಡಿಸಿ 2018ರ ನಂತರ ಇದೇ ಅತ್ಯಂತ ಕಡಿಮೆ. ವರ್ಷದಲ್ಲಿ 'ತೀವ್ರದಿಂದ ಅತಿ ತೀವ್ರ' ವರ್ಗದಲ್ಲಿ ಕೇವಲ ಎರಡು ದಿನಗಳಿದ್ದವು."
         },
         {
           "q": "By how much was India's annual average temperature above normal in 2026, its hottest year since 1901?",
@@ -248,6 +248,12 @@
       "name": "World",
       "name_kn": "ವಿಶ್ವ",
       "items": [
+        {
+          "id": "w-46",
+          "en": "North Korean leader Kim Jong Un has urged Cuban President Miguel Diaz-Canel to defend sovereignty and safeguard national security against threats and pressures from enemies, South Korea's Yonhap news agency reported, citing North Korea's state radio. Kim made the call in a letter celebrating the 68th anniversary of the Cuban revolution.",
+          "kn": "ಶತ್ರುಗಳ ಒತ್ತಡ ಮತ್ತು ಬೆದರಿಕೆಗಳ ವಿರುದ್ಧ ಸಾರ್ವಭೌಮತೆ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಭದ್ರತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುವಂತೆ ಉತ್ತರ ಕೊರಿಯಾ ನಾಯಕ ಕಿಮ್ ಜೊಂಗ್ ಉನ್ ಅವರು ಕ್ಯೂಬಾ ಅಧ್ಯಕ್ಷ ಮಿಗೆಲ್ ದಿಯಾಜ್-ಕನೆಲ್ ಅವರಿಗೆ ಕರೆ ನೀಡಿದ್ದಾರೆ ಎಂದು ಉತ್ತರ ಕೊರಿಯಾದ ರಾಜ್ಯ ರೇಡಿಯೋ ಉಲ್ಲೇಖಿಸಿ ದಕ್ಷಿಣ ಕೊರಿಯಾದ ಯೊನ್ಹಾಪ್ ಸುದ್ದಿ ಸಂಸ್ಥೆ ವರದಿ ಮಾಡಿದೆ. ಕ್ಯೂಬಾದ ಕ್ರಾಂತಿಯ 68ನೇ ವಾರ್ಷಿಕೋತ್ಸವದ ಸಂದೇಶ ಪತ್ರದಲ್ಲಿ ಕಿಮ್ ಈ ಕರೆ ನೀಡಿದ್ದಾರೆ.",
+          "source": "https://www.deccanherald.com/world/asia/north-korean-leader-kim-urges-cuba-to-defend-sovereignty-4274015"
+        },
         {
           "id": "w-45",
           "en": "US President Donald Trump on Wednesday signed legislation banning the import, sale and manufacture of Chinese cars in the United States until at least 2042, a White House official said. The ban locks China, the world's largest car exporter, out of the biggest market for automakers; the legislation passed both chambers of Congress with bipartisan support in mid-December. Chinese automakers lead in electric vehicles and have seen sales surge globally, which has raised concerns that US automakers could be squeezed.",
@@ -277,12 +283,6 @@
           "en": "India said it was deeply concerned by the US military strikes on Cuba and called for restraint, respect for sovereignty and territorial integrity and a return to dialogue and diplomacy. In a statement, the Ministry of External Affairs said the turn of developments has serious implications for peace and stability in the region, after confirming reports of a US strike on facilities in the port of Havana. Cuba's government called the strike a violation of international law.",
           "kn": "ಅಮೆರಿಕದ ಸೇನಾ ದಾಳಿ ಕುರಿತು ಭಾರತ ತೀವ್ರ ಆತಂಕ ವ್ಯಕ್ತಪಡಿಸಿದ್ದು, ಸಂಯಮ ತೋರುವಂತೆ, ಸಾರ್ವಭೌಮತೆ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಸಮಗ್ರತೆಯನ್ನು ಗೌರವಿಸುವಂತೆ ಹಾಗೂ ಎಲ್ಲ ವಿಷಯಗಳನ್ನು ಸಂಭಾಷಣೆ ಮತ್ತು ಕೂಟನೀತಿಯ ಮೂಲಕ ಬಗೆಹರಿಸುವಂತೆ ಕರೆ ನೀಡಿದೆ. ಹವಾನಾ ಬಂದರಿನ ಕೆಲವು ಸೌಲಭ್ಯಗಳ ಮೇಲೆ ಅಮೆರಿಕ ದಾಳಿ ನಡೆಸಿದ ಬಗ್ಗೆ ವರದಿಗಳು ಬಂದ ಬಳಿಕ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ಈ ಹೇಳಿಕೆ ನೀಡಿದೆ. ಈ ಬೆಳವಣಿಗೆಗಳು ಗಂಭೀರ ಆತಂಕಕಾರಿಯಾಗಿದ್ದು, ಪ್ರದೇಶದ ಶಾಂತಿ ಮತ್ತು ಸ್ಥಿರತೆಗೆ ಗಂಭೀರ ಪರಿಣಾಮಗಳಿವೆ ಎಂದು ಸಚಿವಾಲಯ ತಿಳಿಸಿದೆ. ದಾಳಿಯನ್ನು ಅಂತಾರಾಷ್ಟ್ರೀಯ ಕಾನೂನಿನ ಉಲ್ಲಂಘನೆ ಎಂದು ಕ್ಯೂಬಾ ಸರ್ಕಾರ ಕರೆದಿದೆ.",
           "source": "https://www.deccanherald.com/india/us-strikes-on-cuba-india-calls-for-respecting-sovereignty-and-territorial-integrity-4270290"
-        },
-        {
-          "id": "w-37",
-          "en": "US President Donald Trump said on Monday that the US military had launched a precision strike against Cuba, destroying a military facility and naval shipyard in the port of Havana. In a statement posted on Truth Social, he said the Southern Command struck to eliminate what he called a significant offensive drone and missile programme, that the site was where the Cuban government had been building and testing attack drones that could threaten the United States, and that the strike was completely successful with all offensive weapons eliminated. He warned that a much more powerful and severe attack would follow if Cuba made any offensive move against the United States. The Kremlin called the strike an unprovoked act of aggression, with aide Yuri Ushakov saying it could affect US-Russia relations to some degree.",
-          "kn": "ಸೋಮವಾರ ಅಮೆರಿಕ ಸೇನೆ ಕ್ಯೂಬಾ ವಿರುದ್ಧ ನಿಖರ ದಾಳಿ ನಡೆಸಿದೆ ಎಂದು ಅಮೆರಿಕ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ಹೇಳಿದರು; ಹವಾನಾ ಬಂದರಿನಲ್ಲಿನ ಮಿಲಿಟರಿ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆ ಧ್ವಂಸಗೊಂಡಿತು. ಟ್ರುತ್ ಸೋಶಿಯಲ್‌ನಲ್ಲಿ ಪ್ರಕಟಿಸಿದ ಹೇಳಿಕೆಯಲ್ಲಿ, ಕ್ಯೂಬಾದ ಗಮನಾರ್ಹ ಆಕ್ರಮಣಕಾರಿ ಡ್ರೋನ್ ಮತ್ತು ಕ್ಷಿಪಣಿ ಕಾರ್ಯಕ್ರಮ ನಾಶಪಡಿಸಲು ದಕ್ಷಿಣ ಕಮಾಂಡ್ ದಾಳಿ ನಡೆಸಿತು ಎಂದೂ, ಅಮೆರಿಕಕ್ಕೆ ಅಪಾಯವೊಡ್ಡಬಲ್ಲ ದಾಳಿ ಡ್ರೋನ್‌ಗಳನ್ನು ಅಲ್ಲೇ ತಯಾರಿಸಿ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತಿತ್ತು ಎಂದೂ, ದಾಳಿ ಸಂಪೂರ್ಣ ಯಶಸ್ವಿಯಾಗಿದ್ದು ಎಲ್ಲ ಆಕ್ರಮಣಕಾರಿ ಶಸ್ತ್ರಾಸ್ತ್ರಗಳು ನಾಶವಾದವು ಎಂದೂ ತಿಳಿಸಿದರು. ಕ್ಯೂಬಾ ಅಮೆರಿಕದ ವಿರುದ್ಧ ಯಾವುದೇ ಆಕ್ರಮಣಕಾರಿ ಕ್ರಮ ಕೈಗೊಂಡರೆ ಇನ್ನೂ ಬಲಿಷ್ಠ ಮತ್ತು ತೀವ್ರ ದಾಳಿ ನಡೆಸಲಾಗುವುದು ಎಂದು ಅವರು ಎಚ್ಚರಿಕೆ ನೀಡಿದರು. ಈ ದಾಳಿಯನ್ನು ಕ್ರೆಮ್ಲಿನ್ 'ಪ್ರಚೋದನೆ ಇಲ್ಲದ ಆಕ್ರಮಣ' ಎಂದು ಖಂಡಿಸಿದ್ದು, ಇದು ಅಮೆರಿಕ-ರಷ್ಯಾ ಸಂಬಂಧಗಳ ಮೇಲೆ ಸ್ವಲ್ಪ ಮಟ್ಟಿಗೆ ಪರಿಣಾಮ ಬೀರಬಹುದು ಎಂದು ಕ್ರೆಮ್ಲಿನ್ ಸಲಹೆಗಾರ ಯೂರಿ ಉಷಾಕೊವ್ ಹೇಳಿದರು.",
-          "source": "https://www.deccanherald.com/world/us-military-launched-precision-strike-against-cuba-trump-4269742"
         }
       ],
       "quiz": [
@@ -325,23 +325,23 @@
           "why_kn": "ಸೌದಿ ಇಂಧನ ಸೌಲಭ್ಯಗಳ ಮೇಲೆ ದಾಳಿಯ ಬಳಿಕ, ಸೌದಿ ಬಂದರುಗಳಿಗೆ ಪ್ರಯಾಣ ರದ್ದು ಮಾಡುವಂತೆ ಕೋರಿದ ಗುಂಪು, ಸೂಚನೆ ಪಾಲಿಸದ ಹಡಗುಗಳನ್ನು ಗುರಿಯಾಗಿಸಬಹುದು ಎಂದು ಎಚ್ಚರಿಸಿತ್ತು."
         },
         {
-          "q": "What did Trump say the US military struck in Havana?",
+          "q": "Until at least which year does the US law signed by Trump ban the import, sale and manufacture of Chinese cars?",
           "options": [
-            "A military facility and naval shipyard",
-            "A sugar refinery and port terminal",
-            "An airbase and radar station",
-            "A presidential palace and barracks"
+            "2042",
+            "2032",
+            "2037",
+            "2050"
           ],
           "answer": 0,
-          "why": "Trump said the precision strike destroyed the military facility and naval shipyard in the port of Havana, where he said attack drones were being built and tested.",
-          "q_kn": "ಹವಾನಾದಲ್ಲಿ ಅಮೆರಿಕ ಸೇನೆ ಏನನ್ನು ದಾಳಿ ಮಾಡಿ ನಾಶಪಡಿಸಿತು ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು?",
+          "why": "Trump signed the legislation on Wednesday; it passed both chambers of Congress with bipartisan support in mid-December and keeps Chinese cars out of the American market until at least 2042.",
+          "q_kn": "ಟ್ರಂಪ್ ಸಹಿ ಮಾಡಿದ ಅಮೆರಿಕದ ಕಾಯ್ದೆ ಚೀನಾ ಕಾರುಗಳ ಆಮದು, ಮಾರಾಟ ಮತ್ತು ತಯಾರಿಕೆಯನ್ನು ಕನಿಷ್ಠ ಯಾವ ವರ್ಷದವರೆಗೆ ನಿಷೇಧಿಸುತ್ತದೆ?",
           "options_kn": [
-            "ಮಿಲಿಟರಿ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆ",
-            "ಸಕ್ಕರೆ ಕಾರ್ಖಾನೆ ಮತ್ತು ಬಂದರು ಟರ್ಮಿನಲ್",
-            "ವಾಯುನೆಲೆ ಮತ್ತು ರಾಡಾರ್ ಕೇಂದ್ರ",
-            "ಅಧ್ಯಕ್ಷ ಭವನ ಮತ್ತು ಸೈನ್ಯ ಬ್ಯಾರಕ್ಸ್"
+            "2042",
+            "2032",
+            "2037",
+            "2050"
           ],
-          "why_kn": "ಹವಾನಾ ಬಂದರಿನಲ್ಲಿನ ಮಿಲಿಟರಿ ಸೌಲಭ್ಯ ಮತ್ತು ನೌಕಾ ಹಡಗುಕಟ್ಟೆಯನ್ನು ನಿಖರ ದಾಳಿಯಲ್ಲಿ ಧ್ವಂಸಗೊಳಿಸಲಾಗಿದೆ ಎಂದು ಟ್ರಂಪ್ ಹೇಳಿದರು."
+          "why_kn": "ಡಿಸೆಂಬರ್ ಮಧ್ಯದಲ್ಲಿ ಕಾಂಗ್ರೆಸ್‌ನ ಎರಡೂ ಸದನಗಳಲ್ಲಿ ದ್ವಿಪಕ್ಷೀಯ ಬೆಂಬಲದೊಂದಿಗೆ ಅಂಗೀಕಾರವಾದ ಈ ಕಾಯ್ದೆಗೆ ಟ್ರಂಪ್ ಬುಧವಾರ ಸಹಿ ಹಾಕಿದರು; ಇದು ಕನಿಷ್ಠ 2042ರವರೆಗೆ ಚೀನಾ ಕಾರುಗಳನ್ನು ಅಮೆರಿಕ ಮಾರುಕಟ್ಟೆಯಿಂದ ಹೊರಗಿಡುತ್ತದೆ."
         },
         {
           "q": "What does the US Export Controls Modernization Act, due to take effect on 1 January, target?",
@@ -371,9 +371,15 @@
       "items": [
         {
           "id": "b-1",
-          "en": "Indian equity markets closed higher on Thursday, 31 December, the last trading session of 2026, with the BSE Sensex settling at 82,249.19, up 702.77 points or 0.86 per cent, and the NSE Nifty at 25,309.90, up 231.25 points or 0.92 per cent. The NSE Bank Nifty closed at 62,959.55, up 306.10 points or 0.49 per cent. For the year, the Sensex fell 2,971.41 points or 3.48 per cent and the Nifty 819.70 points or 3.13 per cent. The RBI reference rate was 93.7658 to the dollar, while the rupee closed the interbank year at 93.45 (provisional), a gain of 26 paise on the day but a fall of about 4 per cent over 2026, its ninth annual decline. IBJA's 999 purity gold rate was Rs 1,23,791 per 10 grams in the morning and closed at Rs 1,23,272, up from Wednesday's close of Rs 1,22,846.",
-          "kn": "ಗುರುವಾರ, ಡಿಸೆಂಬರ್ 31ರಂದು 2026ರ ಕೊನೆಯ ವಹಿವಾಟು ಅವಧಿಯಲ್ಲಿ ಭಾರತೀಯ ಷೇರು ಮಾರುಕಟ್ಟೆಗಳು ಏರಿಕೆಯೊಂದಿಗೆ ಮುಕ್ತಾಯವಾದವು. ಬಿಎಸ್ಇ ಸೆನ್ಸೆಕ್ಸ್ 702.77 ಅಂಕ ಅಥವಾ ಶೇ.0.86 ಏರಿಕೆಯೊಂದಿಗೆ 82,249.19ಕ್ಕೆ, ಎನ್ಎಸ್ಇ ನಿಫ್ಟಿ 231.25 ಅಂಕ ಅಥವಾ ಶೇ.0.92 ಏರಿಕೆಯೊಂದಿಗೆ 25,309.90ಕ್ಕೆ ಮತ್ತು ಎನ್ಎಸ್ಇ ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ 306.10 ಅಂಕ ಅಥವಾ ಶೇ.0.49 ಏರಿಕೆಯೊಂದಿಗೆ 62,959.55ಕ್ಕೆ ಮುಕ್ತಾಯವಾದವು. ವರ್ಷದ ಒಟ್ಟು ಲೆಕ್ಕದಲ್ಲಿ ಸೆನ್ಸೆಕ್ಸ್ 2,971.41 ಅಂಕ ಅಥವಾ ಶೇ.3.48 ಮತ್ತು ನಿಫ್ಟಿ 819.70 ಅಂಕ ಅಥವಾ ಶೇ.3.13 ಕುಸಿಯಿತು. ಆರ್ಬಿಐ ಉಲ್ಲೇಖ ದರ ಡಾಲರ್ಗೆ 93.7658 ಆಗಿತ್ತು; ಅಂತರ್‌ಬ್ಯಾಂಕ್ ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ರೂಪಾಯಿ 93.45ಕ್ಕೆ (ತಾತ್ಕಾಲಿಕ) ಮುಕ್ತಾಯವಾಗಿ ದಿನದಲ್ಲಿ 26 ಪೈಸೆ ಲಾಭ ಪಡೆದರೂ 2026ರಲ್ಲಿ ಸುಮಾರು ಶೇ.4 ಕುಸಿದು ಸತತ ಒಂಬತ್ತನೇ ವರ್ಷದ ಇಳಿಕೆ ದಾಖಲಿಸಿತು. ಐಬಿಜೆಎ 999 ಪರಿಶುದ್ಧತೆಯ ಚಿನ್ನದ ಬೆಳಗ್ಗಿನ ದರ ಪ್ರತಿ 10 ಗ್ರಾಂಗೆ 1,23,791 ರೂಪಾಯಿ; ಸಂಜೆಯ ಮುಕ್ತಾಯ ದರ 1,23,272 ರೂಪಾಯಿ, ಬುಧವಾರದ ಮುಕ್ತಾಯ ದರ 1,22,846 ರೂಪಾಯಿ ಆಗಿತ್ತು.",
-          "source": "https://www.nseindia.com/market-data/live-market-indices"
+          "en": "Indian equity markets are open for trading on Friday, 1 January: the National Stock Exchange's 2027 holiday list carries no New Year holiday for the cash, equity derivatives, currency derivatives, mutual fund and securities lending segments, though the commodity derivatives segment is closed for New Year. The previous session on 31 December closed with the BSE Sensex at 82,249.19, up 702.77 points or 0.86 per cent, the NSE Nifty at 25,309.90, up 231.25 points or 0.92 per cent, and the NSE Bank Nifty at 62,959.55, up 306.10 points or 0.49 per cent. IBJA's 999 purity gold closed at Rs 1,23,272 per 10 grams on 31 December and the RBI reference rate was 93.7658 to the dollar.",
+          "kn": "ಶುಕ್ರವಾರ, ಜನವರಿ 1ರಂದು ಭಾರತೀಯ ಷೇರು ಮಾರುಕಟ್ಟೆ ವಹಿವಾಟಿಗೆ ತೆರೆದಿದೆ. 2027ರ ಎನ್‌ಎಸ್‌ಇ ರಜಾದಿನಗಳ ಪಟ್ಟಿಯಲ್ಲಿ ನಗದು, ಇಕ್ವಿಟಿ ಉತ್ಪನ್ನ, ಕರೆನ್ಸಿ ಉತ್ಪನ್ನ, ಮ್ಯೂಚುಯಲ್ ಫಂಡ್ ಮತ್ತು ಸೆಕ್ಯುರಿಟೀಸ್ ಸಾಲ ವಿಭಾಗಗಳಿಗೆ ಹೊಸ ವರ್ಷದ ರಜೆ ಇಲ್ಲ; ಆದರೆ ಸರಕು ಉತ್ಪನ್ನ ವಿಭಾಗ ಮಾತ್ರ ಹೊಸ ವರ್ಷದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಬಂದ್ ಆಗಿದೆ. ಹಿಂದಿನ ಅವಧಿ ಡಿಸೆಂಬರ್ 31ರಂದು ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ 702.77 ಅಂಕ ಅಥವಾ ಶೇ.0.86 ಏರಿಕೆಯೊಂದಿಗೆ 82,249.19ಕ್ಕೆ, ಎನ್‌ಎಸ್‌ಇ ನಿಫ್ಟಿ 231.25 ಅಂಕ ಅಥವಾ ಶೇ.0.92 ಏರಿಕೆಯೊಂದಿಗೆ 25,309.90ಕ್ಕೆ ಮತ್ತು ಬ್ಯಾಂಕ್ ನಿಫ್ಟಿ 306.10 ಅಂಕ ಅಥವಾ ಶೇ.0.49 ಏರಿಕೆಯೊಂದಿಗೆ 62,959.55ಕ್ಕೆ ಮುಕ್ತಾಯವಾದವು. ಐಬಿಜೆಎ 999 ಪರಿಶುದ್ಧತೆಯ ಚಿನ್ನ ಡಿಸೆಂಬರ್ 31ರಂದು ಪ್ರತಿ 10 ಗ್ರಾಂಗೆ 1,23,272 ರೂಪಾಯಿಗೆ ಮುಕ್ತಾಯವಾಯಿತು; ಆರ್ಬಿಐ ಉಲ್ಲೇಖ ದರ ಡಾಲರ್ಗೆ 93.7658 ಆಗಿತ್ತು.",
+          "source": "https://www.nseindia.com/resources/exchange-communication-holidays"
+        },
+        {
+          "id": "b-19",
+          "en": "Cash-strapped SpiceJet said on Thursday it would delay reporting its overdue June-quarter financial results until 30 January after a change in auditors, adding to uncertainty over the carrier's financial health. SpiceJet, once India's second-largest domestic airline, is grappling with unpaid staff salaries, attempts to repossess its aircraft and difficulties in raising funds.",
+          "kn": "ಆಡಿಟರ್‌ಗಳ ಬದಲಾವಣೆಯ ನಂತರ ತಡವಾಗಿರುವ ಜೂನ್ ತ್ರೈಮಾಸಿಕದ ಆರ್ಥಿಕ ಫಲಿತಾಂಶಗಳನ್ನು ಜನವರಿ 30ರವರೆಗೆ ಮುಂದೂಡುವುದಾಗಿ ಹಣಕಾಸಿನ ಸಂಕಷ್ಟದಲ್ಲಿರುವ ಸ್ಪೈಸ್‌ಜೆಟ್ ಗುರುವಾರ ತಿಳಿಸಿದೆ. ಒಂದು ಕಾಲದಲ್ಲಿ ಭಾರತದ ಎರಡನೇ ಅತಿದೊಡ್ಡ ದೇಶೀಯ ವಿಮಾನ ಸಂಸ್ಥೆಯಾಗಿದ್ದ ಸ್ಪೈಸ್‌ಜೆಟ್ ಸಿಬ್ಬಂದಿಯ ವೇತನ ಬಾಕಿ, ವಿಮಾನಗಳನ್ನು ಮರುಸ್ವಾಧೀನಪಡಿಸಿಕೊಳ್ಳುವ ಪ್ರಯತ್ನಗಳು ಮತ್ತು ಹಣ ಸಂಗ್ರಹದ ತೊಂದರೆಗಳನ್ನು ಎದುರಿಸುತ್ತಿದೆ.",
+          "source": "https://www.deccanherald.com/business/companies/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-4274014"
         },
         {
           "id": "b-18",
@@ -398,33 +404,27 @@
           "en": "The Atal Pension Yojana, the government's social security scheme run by the Pension Fund Regulatory and Development Authority, has crossed 10 crore total enrolments as of 16 December 2026. PIB said the scheme recorded its fastest single-year enrolment in 2026-27 with 1 crore subscribers, and that women accounted for 55.35 per cent of the enrolments in the year.",
           "kn": "ಪೆನ್ಷನ್ ಫಂಡ್ ನಿಯಂತ್ರಣ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ ನಿರ್ವಹಿಸುವ ಸರ್ಕಾರದ ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಯೋಜನೆ ಅಟಲ್ ಪೆನ್ಷನ್ ಯೋಜನೆ, 2026ರ ಡಿಸೆಂಬರ್ 16ರವರೆಗೆ ಒಟ್ಟು 10 ಕೋಟಿ ದಾಖಲಾತಿಗಳನ್ನು ದಾಟಿ ಐತಿಹಾಸಿಕ ಮೈಲಿಗಲ್ಲು ಸಾಧಿಸಿದೆ. 2026-27ರಲ್ಲಿ ಒಂದೇ ವಷರದಲ್ಲಿ 1 ಕೋಟಿ ಚಂದಾದಾರರ ದಾಖಲಾತಿ ದಾಖಲಾಗಿದ್ದು ಇದು ಯೋಜನೆಯ ಆರಂಭದಿಂದ ಇಲ್ಲಿಯವರೆಗಿನ ವೇಗವಾದ ದಾಖಲಾತಿ ಎಂದು ಪಿಐಬಿ ತಿಳಿಸಿದೆ. ಈ ವಷರದ ಒಟ್ಟು ದಾಖಲಾತಿಗಳಲ್ಲಿ ಮಹಿಳೆಯರ ಪಾಲು ಶೇ.55.35.",
           "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356779"
-        },
-        {
-          "id": "b-8",
-          "en": "The government plans to expand the power transmission network to more than 6.4 lakh circuit kilometres and raise transformation capacity above 23,000 gigavolt-amperes by March 2032 under the National Electricity Plan, Power Minister Manohar Lal told the Lok Sabha. The present network at 220 kV and above is 5.14 lakh circuit kilometres with about 1,545 GVA of transformation capacity, and has grown more than 76 per cent since April 2014.",
-          "kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ ವಿದ್ಯುತ್ ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್‌ಗಳಿಗೂ ಹೆಚ್ಚಿಸಿ, ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯವನ್ನು 23,000 ಗಿಗಾವೋಲ್ಟ್-ಆಂಪಿಯರ್‌ಗಳಿಗೂ ಮೇಲಕ್ಕೆತ್ತಲು ಸರ್ಕಾರ ಯೋಜಿಸಿದೆ ಎಂದು ವಿದ್ಯುತ್ ಸಚಿವ ಮನೋಹರ್ ಲಾಲ್ ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದರು. ಸದ್ಯ 220 ಕೆವಿ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಮಟ್ಟದ ಜಾಲ 5.14 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿಲೋಮೀಟರ್ ಇದ್ದು, ಸುಮಾರು 1,545 ಜಿವಿಎ ಪರಿವರ್ತನಾ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿದೆ; 2014ರ ಏಪ್ರಿಲ್ ನಂತರ ಈ ಜಾಲ ಶೇ.76ಕ್ಕೂ ಹೆಚ್ಚು ಬೆಳೆದಿದೆ.",
-          "source": "https://newsonair.gov.in/india-to-expand-power-transmission-network-to-over-6-4-lakh-circuit-kilometres-by-march-2032/"
         }
       ],
       "quiz": [
         {
-          "q": "At what level did the BSE Sensex close on Thursday, 31 December?",
+          "q": "What does the National Stock Exchange's 2027 holiday list show about 1 January?",
           "options": [
-            "82,249.19",
-            "81,546.42",
-            "82,949.19",
-            "81,749.19"
+            "Equity segments trade, commodity derivatives are closed",
+            "All segments are closed for New Year",
+            "Only currency derivatives are closed",
+            "All segments trade as usual"
           ],
           "answer": 0,
-          "why": "The Sensex ended at 82,249.19, up 702.77 points or 0.86 per cent, while the Nifty closed at 25,309.90, up 0.92 per cent. 81,546.42 was Wednesday's close.",
-          "q_kn": "ಗುರುವಾರ ಡಿಸೆಂಬರ್ 31ರಂದು ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ ಎಷ್ಟು ಮಟ್ಟದಲ್ಲಿ ಮುಕ್ತಾಯವಾಯಿತು?",
+          "why": "The NSE list has no 1 January entry for the cash, equity derivatives, currency derivatives, mutual fund and securities lending segments, while the commodity derivatives segment is closed for New Year.",
+          "q_kn": "ಜನವರಿ 1ರ ಬಗ್ಗೆ ಎನ್‌ಎಸ್‌ಇಯ 2027ರ ರಜಾದಿನಗಳ ಪಟ್ಟಿ ಏನು ತೋರಿಸುತ್ತದೆ?",
           "options_kn": [
-            "82,249.19",
-            "81,546.42",
-            "82,949.19",
-            "81,749.19"
+            "ಇಕ್ವಿಟಿ ವಿಭಾಗಗಳಲ್ಲಿ ವಹಿವಾಟು ನಡೆಯುತ್ತದೆ, ಸರಕು ಉತ್ಪನ್ನಗಳಿಗೆ ರಜೆ",
+            "ಎಲ್ಲಾ ವಿಭಾಗಗಳಿಗೂ ಹೊಸ ವರ್ಷದ ರಜೆ",
+            "ಕರೆನ್ಸಿ ಉತ್ಪನ್ನಗಳಿಗೆ ಮಾತ್ರ ರಜೆ",
+            "ಎಲ್ಲಾ ವಿಭಾಗಗಳಲ್ಲಿ ಎಂದಿನಂತೆ ವಹಿವಾಟು"
           ],
-          "why_kn": "ಸೆನ್ಸೆಕ್ಸ್ 702.77 ಅಂಕ ಅಥವಾ ಶೇ.0.86 ಏರಿಕೆಯೊಂದಿಗೆ 82,249.19ಕ್ಕೆ ಮುಕ್ತಾಯವಾಯಿತು; ನಿಫ್ಟಿ ಶೇ.0.92 ಏರಿಕೆಯೊಂದಿಗೆ 25,309.90ಕ್ಕೆ ನಿಂತಿತು. 81,546.42 ಬುಧವಾರದ ಮುಕ್ತಾಯ ದರ."
+          "why_kn": "ನಗದು, ಇಕ್ವಿಟಿ ಉತ್ಪನ್ನ, ಕರೆನ್ಸಿ ಉತ್ಪನ್ನ, ಮ್ಯೂಚುಯಲ್ ಫಂಡ್ ಮತ್ತು ಸೆಕ್ಯುರಿಟೀಸ್ ಸಾಲ ವಿಭಾಗಗಳಿಗೆ ಜನವರಿ 1ರ ರಜೆ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ; ಸರಕು ಉತ್ಪನ್ನ ವಿಭಾಗ ಮಾತ್ರ ಹೊಸ ವರ್ಷಕ್ಕೆ ಬಂದ್."
         },
         {
           "q": "How many total enrolments has the Atal Pension Yojana crossed?",
@@ -446,23 +446,23 @@
           "why_kn": "2026ರ ಡಿಸೆಂಬರ್ 16ರವರೆಗೆ ಒಟ್ಟು 10 ಕೋಟಿ ದಾಖಲಾತಿ ದಾಟಿದೆ; 2026-27ರಲ್ಲಿ ಒಂದೇ ವಷರದಲ್ಲಿ 1 ಕೋಟಿ ಸೇರಿದೆ."
         },
         {
-          "q": "By when does the government plan to take the transmission network past 6.4 lakh circuit kilometres?",
+          "q": "Until when has SpiceJet delayed reporting its overdue June-quarter results?",
           "options": [
-            "March 2032",
-            "March 2030",
-            "March 2035",
-            "December 2029"
+            "30 January",
+            "31 December",
+            "15 January",
+            "28 February"
           ],
           "answer": 0,
-          "why": "The National Electricity Plan targets more than 6.4 lakh circuit kilometres and 23,000 GVA by March 2032.",
-          "q_kn": "ಪ್ರಸರಣ ಜಾಲವನ್ನು 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ.ಗೆ ಏರಿಸುವ ಗುರಿ ಯಾವಾಗ?",
+          "why": "SpiceJet said on Thursday it would delay the results until 30 January after a change of auditors, as it deals with unpaid staff salaries, attempts to repossess aircraft and difficulty raising funds.",
+          "q_kn": "ತಡವಾಗಿರುವ ಜೂನ್ ತ್ರೈಮಾಸಿಕ ಫಲಿತಾಂಶಗಳನ್ನು ಸ್ಪೈಸ್‌ಜೆಟ್ ಯಾವಾಗಲೊಳಗೆ ಪ್ರಕಟಿಸಲಿದೆ?",
           "options_kn": [
-            "ಮಾರ್ಚ್ 2032",
-            "ಮಾರ್ಚ್ 2030",
-            "ಮಾರ್ಚ್ 2035",
-            "ಡಿಸೆಂಬರ್ 2029"
+            "ಜನವರಿ 30",
+            "ಡಿಸೆಂಬರ್ 31",
+            "ಜನವರಿ 15",
+            "ಫೆಬ್ರವರಿ 28"
           ],
-          "why_kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯುತ್ ಯೋಜನೆಯಡಿ ಮಾರ್ಚ್ 2032ರ ವೇಳೆಗೆ 6.4 ಲಕ್ಷ ಸರ್ಕ್ಯೂಟ್ ಕಿ.ಮೀ. ಮತ್ತು 23,000 ಜಿವಿಎ ಗುರಿ."
+          "why_kn": "ಆಡಿಟರ್ ಬದಲಾವಣೆಯ ನಂತರ ಫಲಿತಾಂಶಗಳನ್ನು ಜನವರಿ 30ರವರೆಗೆ ಮುಂದೂಡುವುದಾಗಿ ಸ್ಪೈಸ್‌ಜೆಟ್ ಗುರುವಾರ ತಿಳಿಸಿದೆ; ಸಿಬ್ಬಂದಿ ವೇತನ ಬಾಕಿ, ವಿಮಾನ ಮರುಸ್ವಾಧೀನ ಪ್ರಯತ್ನ ಮತ್ತು ಹಣ ಸಂಗ್ರಹದ ತೊಂದರೆಗಳನ್ನು ಕಂಪನಿ ಎದುರಿಸುತ್ತಿದೆ."
         },
         {
           "q": "At what share of the full-year Budget target had the Centre's fiscal deficit reached by the end of November?",
