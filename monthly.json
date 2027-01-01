@@ -2,8 +2,8 @@
   "period": {
     "month": "2026-12"
   },
-  "generated": "2026-12-31",
-  "count": 217,
+  "generated": "2027-01-01",
+  "count": 222,
   "questions": [
     {
       "id": "w01",
@@ -5212,6 +5212,126 @@
       "answer": 3,
       "why_en": "Google said the upgrade starts with January 2027 and happens in three phases to defend against store-now-decrypt-later attacks, rolling out without users changing settings.",
       "why_kn": "ಜನವರಿ 2027ರಿಂದ ಮೂರು ಹಂತಗಳಲ್ಲಿ ಈ ಬದಲಾವಣೆ ಮಾಡಲಾಗುತ್ತದೆ ಎಂದು ಗೂಗಲ್ ತಿಳಿಸಿದೆ; ಸಂಗ್ರಹಿಸಿ ನಂತರ ಡೀಕ್ರಿಪ್ಟ್ ಮಾಡುವ ದಾಳಿ ತಡೆಯಲು ಇದು ಸಹಾಯ ಮಾಡುತ್ತದೆ ಮತ್ತು ಬಳಕೆದಾರರು ಏನೂ ಬದಲಿಸಬೇಕಿಲ್ಲ."
+    },
+    {
+      "id": "w198",
+      "item_date": "2027-01-01",
+      "item_id": "ka-48",
+      "headline_en": "AAI to assess Harohalli as fourth site for Bengaluru's second airport",
+      "headline_kn": "ಬೆಂಗಳೂರಿನ ಎರಡನೇ ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ನಾಲ್ಕನೇ ಸ್ಥಳವಾಗಿ ಹರೋಹಳ್ಳಿ ಪರಿಶೀಲನೆ",
+      "q_en": "Which site will the Airports Authority of India assess as the fourth contender for Bengaluru's second airport?",
+      "q_kn": "ಬೆಂಗಳೂರಿನ ಎರಡನೇ ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ನಾಲ್ಕನೇ ಸ್ಪರ್ಧಿಯಾಗಿ ಭಾರತೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ ಪ್ರಾಧಿಕಾರ ಯಾವ ಸ್ಥಳವನ್ನು ಪರಿಶೀಲಿಸಲಿದೆ?",
+      "options_en": [
+        "Tumakuru",
+        "Bidadi",
+        "Harohalli",
+        "Devanahalli"
+      ],
+      "options_kn": [
+        "ತುಮಕೂರು",
+        "ಬಿಡದಿ",
+        "ಹರೋಹಳ್ಳಿ",
+        "ದೇವನಹಳ್ಳಿ"
+      ],
+      "answer": 2,
+      "why_en": "Infrastructure Minister M B Patil said an AAI team will visit Bengaluru to assess Harohalli on the ground, as it did for the three sites shortlisted earlier, while the Meinhardt-KPMG consortium assesses feasibility. No timeline is fixed and the location will be chosen after comparing all four sites.",
+      "why_kn": "ಈಗಾಗಲೇ ಪಟ್ಟಿ ಮಾಡಿದ ಮೂರು ಸ್ಥಳಗಳಿಗೆ ಮಾಡಿದಂತೆ ಹರೋಹಳ್ಳಿಯ ನೆಲದ ಮೇಲಿನ ಪರಿಶೀಲನೆಗೆ ಎಎಐ ತಂಡ ಬೆಂಗಳೂರಿಗೆ ಬರಲಿದೆ ಎಂದು ಸಚಿವ ಎಂ ಬಿ ಪಾಟೀಲ ಹೇಳಿದರು; ಮೆನ್‌ಹಾರ್ಟ್-ಕೆಪಿಎಂಜಿ ಒಕ್ಕೂಟವೂ ಸಾಧ್ಯತೆ ಪರಿಶೀಲಿಸಲಿದೆ. ಗಡುವು ನಿಗದಿಯಾಗಿಲ್ಲ; ನಾಲ್ಕೂ ಸ್ಥಳಗಳ ಹೋಲಿಕೆಯ ನಂತರ ನಿರ್ಧಾರ."
+    },
+    {
+      "id": "w199",
+      "item_date": "2027-01-01",
+      "item_id": "n-76",
+      "headline_en": "India, Pakistan exchange nuclear installation lists",
+      "headline_kn": "ಭಾರತ, ಪಾಕಿಸ್ತಾನ ಪರಮಾಣು ಸ್ಥಾವರಗಳ ಪಟ್ಟಿ ವಿನಿಮಯ",
+      "q_en": "Under which agreement did India and Pakistan exchange lists of nuclear installations on 1 January?",
+      "q_kn": "ಜನವರಿ 1ರಂದು ಭಾರತ ಮತ್ತು ಪಾಕಿಸ್ತಾನ ಪರಮಾಣು ಸ್ಥಾವರಗಳ ಪಟ್ಟಿಗಳನ್ನು ಯಾವ ಒಪ್ಪಂದದ ಅಡಿಯಲ್ಲಿ ವಿನಿಮಯ ಮಾಡಿಕೊಂಡವು?",
+      "options_en": [
+        "Treaty on the Prohibition of Nuclear Weapons",
+        "Simla Agreement",
+        "Indus Waters Treaty",
+        "Agreement on the Prohibition of Attack against Nuclear Installations and Facilities"
+      ],
+      "options_kn": [
+        "ಪರಮಾಣು ಶಸ್ತ್ರಾಸ್ತ್ರ ನಿಷೇಧ ಒಪ್ಪಂದ",
+        "ಸಿಮ್ಲಾ ಒಪ್ಪಂದ",
+        "ಸಿಂಧು ನೀರು ಒಪ್ಪಂದ",
+        "ಪರಮಾಣು ಸ್ಥಾವರಗಳು ಮತ್ತು ಸೌಲಭ್ಯಗಳ ಮೇಲೆ ದಾಳಿ ನಿಷೇಧ ಒಪ್ಪಂದ"
+      ],
+      "answer": 3,
+      "why_en": "The agreement, signed on 31 December 1988 and in force since 27 January 1991, requires both countries to share details of their nuclear installations every 1 January. This was the 36th consecutive exchange since 1992.",
+      "why_kn": "1988ರ ಡಿಸೆಂಬರ್ 31ರಂದು ಸಹಿ ಹಾಕಿ 1991ರ ಜನವರಿ 27ರಿಂದ ಜಾರಿಯಲ್ಲಿರುವ ಈ ಒಪ್ಪಂದ ಪ್ರತಿ ವರ್ಷ ಜನವರಿ 1ರಂದು ಪರಮಾಣು ಸ್ಥಾವರಗಳ ವಿವರ ವಿನಿಮಯ ಮಾಡಿಕೊಳ್ಳುವಂತೆ ಸೂಚಿಸುತ್ತದೆ; 1992ರಿಂದ ಇದು 36ನೇ ಸತತ ವಿನಿಮಯ."
+    },
+    {
+      "id": "w200",
+      "item_date": "2027-01-01",
+      "item_id": "w-45",
+      "headline_en": "US bans Chinese cars until at least 2042",
+      "headline_kn": "ಕನಿಷ್ಠ 2042ರವರೆಗೆ ಚೀನಾ ಕಾರುಗಳಿಗೆ ಅಮೆರಿಕ ನಿಷೇಧ",
+      "q_en": "Until at least which year does the US law signed by Trump ban the import, sale and manufacture of Chinese cars?",
+      "q_kn": "ಟ್ರಂಪ್ ಸಹಿ ಮಾಡಿದ ಅಮೆರಿಕದ ಕಾಯ್ದೆ ಚೀನಾ ಕಾರುಗಳ ಆಮದು, ಮಾರಾಟ ಮತ್ತು ತಯಾರಿಕೆಯನ್ನು ಕನಿಷ್ಠ ಯಾವ ವರ್ಷದವರೆಗೆ ನಿಷೇಧಿಸುತ್ತದೆ?",
+      "options_en": [
+        "2050",
+        "2042",
+        "2032",
+        "2037"
+      ],
+      "options_kn": [
+        "2050",
+        "2042",
+        "2032",
+        "2037"
+      ],
+      "answer": 1,
+      "why_en": "Trump signed the legislation on Wednesday; it passed both chambers of Congress with bipartisan support in mid-December and keeps Chinese cars out of the American market until at least 2042.",
+      "why_kn": "ಡಿಸೆಂಬರ್ ಮಧ್ಯದಲ್ಲಿ ಕಾಂಗ್ರೆಸ್‌ನ ಎರಡೂ ಸದನಗಳಲ್ಲಿ ದ್ವಿಪಕ್ಷೀಯ ಬೆಂಬಲದೊಂದಿಗೆ ಅಂಗೀಕಾರವಾದ ಈ ಕಾಯ್ದೆಗೆ ಟ್ರಂಪ್ ಬುಧವಾರ ಸಹಿ ಹಾಕಿದರು; ಇದು ಕನಿಷ್ಠ 2042ರವರೆಗೆ ಚೀನಾ ಕಾರುಗಳನ್ನು ಅಮೆರಿಕ ಮಾರುಕಟ್ಟೆಯಿಂದ ಹೊರಗಿಡುತ್ತದೆ."
+    },
+    {
+      "id": "w201",
+      "item_date": "2027-01-01",
+      "item_id": "b-1",
+      "headline_en": "Sensex ends first session of 2027 at 82,154.55",
+      "headline_kn": "2027ರ ಮೊದಲ ಅವಧಿಯಲ್ಲಿ ಸೆನ್ಸೆಕ್ಸ್ 82,154.55ಕ್ಕೆ",
+      "q_en": "At what level did the BSE Sensex close in the first trading session of 2027?",
+      "q_kn": "2027ರ ಮೊದಲ ವಹಿವಾಟು ಅವಧಿಯಲ್ಲಿ ಬಿಎಸ್‌ಇ ಸೆನ್ಸೆಕ್ಸ್ ಎಷ್ಟು ಮಟ್ಟದಲ್ಲಿ ಮುಕ್ತಾಯವಾಯಿತು?",
+      "options_en": [
+        "82,249.19",
+        "82,436.19",
+        "82,154.55",
+        "81,967.43"
+      ],
+      "options_kn": [
+        "82,249.19",
+        "82,436.19",
+        "82,154.55",
+        "81,967.43"
+      ],
+      "answer": 2,
+      "why_en": "The Sensex closed at 82,154.55, down 94.64 points or 0.12 per cent, after falling to 81,967.43 in early trade. 82,249.19 was the 31 December close.",
+      "why_kn": "ಸೆನ್ಸೆಕ್ಸ್ 94.64 ಅಂಕ ಅಥವಾ ಶೇ.0.12 ಇಳಿಕೆಯೊಂದಿಗೆ 82,154.55ಕ್ಕೆ ಮುಕ್ತಾಯವಾಯಿತು; ಆರಂಭದ ವಹಿವಾಟಿನಲ್ಲಿ 81,967.43ಕ್ಕೆ ಇಳಿದಿತ್ತು. 82,249.19 ಡಿಸೆಂಬರ್ 31ರ ಮುಕ್ತಾಯ ದರ."
+    },
+    {
+      "id": "w202",
+      "item_date": "2027-01-01",
+      "item_id": "b-19",
+      "headline_en": "SpiceJet delays June-quarter results to 30 January",
+      "headline_kn": "ಸ್ಪೈಸ್‌ಜೆಟ್ ಜೂನ್ ತ್ರೈಮಾಸಿಕ ಫಲಿತಾಂಶ ಜನವರಿ 30ಕ್ಕೆ ಮುಂದೂಡಿಕೆ",
+      "q_en": "Until when has SpiceJet delayed reporting its overdue June-quarter results?",
+      "q_kn": "ತಡವಾಗಿರುವ ಜೂನ್ ತ್ರೈಮಾಸಿಕ ಫಲಿತಾಂಶಗಳನ್ನು ಸ್ಪೈಸ್‌ಜೆಟ್ ಯಾವಾಗಲೊಳಗೆ ಪ್ರಕಟಿಸಲಿದೆ?",
+      "options_en": [
+        "28 February",
+        "30 January",
+        "15 January",
+        "31 December"
+      ],
+      "options_kn": [
+        "ಫೆಬ್ರವರಿ 28",
+        "ಜನವರಿ 30",
+        "ಜನವರಿ 15",
+        "ಡಿಸೆಂಬರ್ 31"
+      ],
+      "answer": 1,
+      "why_en": "SpiceJet said on Thursday it would delay the results until 30 January after a change of auditors, as it deals with unpaid staff salaries, attempts to repossess aircraft and difficulty raising funds.",
+      "why_kn": "ಆಡಿಟರ್ ಬದಲಾವಣೆಯ ನಂತರ ಫಲಿತಾಂಶಗಳನ್ನು ಜನವರಿ 30ರವರೆಗೆ ಮುಂದೂಡುವುದಾಗಿ ಸ್ಪೈಸ್‌ಜೆಟ್ ಗುರುವಾರ ತಿಳಿಸಿದೆ; ಸಿಬ್ಬಂದಿ ವೇತನ ಬಾಕಿ, ವಿಮಾನ ಮರುಸ್ವಾಧೀನ ಪ್ರಯತ್ನ ಮತ್ತು ಹಣ ಸಂಗ್ರಹದ ತೊಂದರೆಗಳನ್ನು ಕಂಪನಿ ಎದುರಿಸುತ್ತಿದೆ."
     }
   ]
 }
