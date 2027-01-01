@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-31",
- "exams": [
-  {
-   "id": "upsc-cbi-dsp-ldce-2027",
-   "body": "UPSC",
-   "name": "CBI (DSP) LDCE 2027, applications close 5 January 2027 at 6 pm",
-   "date": "2027-02-27",
-   "kind": "exam",
-   "notification": "https://www.upsc.gov.in/active-examinations",
-   "checked": "2026-12-31",
-   "application_last_date": "2027-01-05"
-  },
-  {
-   "id": "upsc-cse-prelims-2027",
-   "body": "UPSC",
-   "name": "Civil Services (Preliminary) 2027, applications close 2 February 2027 at 6 pm",
-   "date": "2027-05-23",
-   "kind": "exam",
-   "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-30",
-   "notification_date": "2027-01-13",
-   "application_last_date": "2027-02-02"
-  },
-  {
-   "id": "upsc-ies-iss-2027",
-   "body": "UPSC",
-   "name": "IES and ISS 2027, applications close 2 March 2027 at 6 pm",
-   "date": "2027-06-18",
-   "kind": "exam",
-   "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-30",
-   "notification_date": "2027-02-10",
-   "application_last_date": "2027-03-02"
-  },
-  {
-   "id": "upsc-capf-ac-2027",
-   "body": "UPSC",
-   "name": "CAPF (ACs) 2027, applications close 9 March 2027 at 6 pm",
-   "date": "2027-07-04",
-   "kind": "exam",
-   "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-30",
-   "notification_date": "2027-02-17",
-   "application_last_date": "2027-03-09"
-  },
-  {
-   "id": "upsc-cms-2027",
-   "body": "UPSC",
-   "name": "Combined Medical Services 2027, applications close 23 March 2027 at 6 pm",
-   "date": "2027-07-18",
-   "kind": "exam",
-   "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-30",
-   "notification_date": "2027-03-03",
-   "application_last_date": "2027-03-23"
-  },
-  {
-   "id": "upsc-cse-mains-2027",
-   "body": "UPSC",
-   "name": "Civil Services (Main) 2027",
-   "date": "2027-08-20",
-   "kind": "exam",
-   "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
-   "checked": "2026-12-30"
-  }
- ]
+  "updated": "2027-01-01",
+  "exams": [
+    {
+      "id": "upsc-cbi-dsp-ldce-2027",
+      "body": "UPSC",
+      "name": "CBI (DSP) LDCE 2027, applications close 5 January 2027 at 6 pm",
+      "date": "2027-02-27",
+      "kind": "exam",
+      "notification": "https://www.upsc.gov.in/active-examinations",
+      "checked": "2027-01-01",
+      "application_last_date": "2027-01-05"
+    },
+    {
+      "id": "upsc-cse-prelims-2027",
+      "body": "UPSC",
+      "name": "Civil Services (Preliminary) 2027, applications close 2 February 2027 at 6 pm",
+      "date": "2027-05-23",
+      "kind": "exam",
+      "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+      "checked": "2026-12-30",
+      "notification_date": "2027-01-13",
+      "application_last_date": "2027-02-02"
+    },
+    {
+      "id": "upsc-ies-iss-2027",
+      "body": "UPSC",
+      "name": "IES and ISS 2027, applications close 2 March 2027 at 6 pm",
+      "date": "2027-06-18",
+      "kind": "exam",
+      "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+      "checked": "2026-12-30",
+      "notification_date": "2027-02-10",
+      "application_last_date": "2027-03-02"
+    },
+    {
+      "id": "upsc-capf-ac-2027",
+      "body": "UPSC",
+      "name": "CAPF (ACs) 2027, applications close 9 March 2027 at 6 pm",
+      "date": "2027-07-04",
+      "kind": "exam",
+      "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+      "checked": "2026-12-30",
+      "notification_date": "2027-02-17",
+      "application_last_date": "2027-03-09"
+    },
+    {
+      "id": "upsc-cms-2027",
+      "body": "UPSC",
+      "name": "Combined Medical Services 2027, applications close 23 March 2027 at 6 pm",
+      "date": "2027-07-18",
+      "kind": "exam",
+      "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+      "checked": "2026-12-30",
+      "notification_date": "2027-03-03",
+      "application_last_date": "2027-03-23"
+    },
+    {
+      "id": "upsc-cse-mains-2027",
+      "body": "UPSC",
+      "name": "Civil Services (Main) 2027",
+      "date": "2027-08-20",
+      "kind": "exam",
+      "notification": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+      "checked": "2026-12-30"
+    }
+  ]
 }
