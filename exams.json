@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "exams": [
     {
       "id": "upsc-cbi-dsp-ldce-2027",
@@ -8,8 +8,18 @@
       "date": "2027-02-27",
       "kind": "exam",
       "notification": "https://www.upsc.gov.in/active-examinations",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "application_last_date": "2027-01-05"
+    },
+    {
+      "id": "upsc-ese-prelims-2027",
+      "body": "UPSC",
+      "name": "Engineering Services (Preliminary) 2027, applications closed 6 October 2026",
+      "date": "2027-01-31",
+      "kind": "exam",
+      "notification": "https://www.upsc.gov.in/active-examinations",
+      "checked": "2027-01-02",
+      "application_last_date": "2026-10-06"
     },
     {
       "id": "upsc-cse-prelims-2027",
